@@ -303,15 +303,59 @@
       var b = {el: el, grid: hasGrid(ls), set: set, n: 1, h1: 0, maxG: 0};
       b.width = function(n){ return b.grid ? widthFor(ls, STEP_W) + (n - 1) * (COL_W + COL_GAP) : colsWidth(n); };
       var box = el.querySelector('.cols');
+      var grpEls = box ? Array.prototype.slice.call(box.children) : [];
+      var grpHs = [], curKey = '';
       function put(n){ b.n = n; var w = b.width(n); el.style.width = w + 'px'; set(w); }
-      function clearTall(){ if (box) Array.prototype.forEach.call(box.children, function(g){ g.classList.remove('tall'); }); }
-      // a block takes n columns only when every column gets text and the columns come out near even (the tallest
-      // within a quarter of an even share), otherwise one column fewer: a block is never wider than its text
-      // (Jonan 2026-11-11, "boxes are widened but without any text filling the space"). When a single option group
-      // is taller than a balanced column share (e.g. HER2 ASCO-CAP criteria), allow column breaks between its lines
+      function spanH(a, z){
+        var s = 0;
+        for (var i = a; i < z; i++) s += (grpHs[i] || 0);
+        return s + Math.max(0, z - a - 1) * 12;
+      }
+      function bestPart(n){
+        var G = grpEls.length;
+        if (n <= 1 || G <= 1) return {h: spanH(0, G), cuts: [0, G]};
+        if (n >= G) {
+          var cs = []; for (var i = 0; i <= G; i++) cs.push(i);
+          return {h: b.maxG, cuts: cs};
+        }
+        var dp = [], prev = [];
+        for (var k = 0; k <= n; k++) { dp[k] = []; prev[k] = []; }
+        for (var i = 1; i <= G; i++) dp[1][i] = spanH(0, i);
+        for (var k = 2; k <= n; k++) {
+          for (var i = k; i <= G; i++) {
+            var best = Infinity, bj = k - 1;
+            for (var j = k - 1; j < i; j++) {
+              var cand = Math.max(dp[k - 1][j], spanH(j, i));
+              if (cand < best) { best = cand; bj = j; }
+            }
+            dp[k][i] = best; prev[k][i] = bj;
+          }
+        }
+        var cuts = new Array(n + 1);
+        cuts[n] = G; cuts[0] = 0;
+        for (var k = n, cur = G; k > 1; k--) { cur = prev[k][cur]; cuts[k - 1] = cur; }
+        return {h: dp[n][G], cuts: cuts};
+      }
+      function pack(n, cuts){
+        if (!box) return;
+        var key = n + ':' + cuts.join(',');
+        if (key === curKey) return;
+        curKey = key;
+        box.style.setProperty('--cols', n);
+        var frag = document.createDocumentFragment();
+        for (var c = 0; c < n; c++) {
+          var col = document.createElement('div');
+          col.className = 'col';
+          for (var i = cuts[c]; i < cuts[c + 1]; i++) col.appendChild(grpEls[i]);
+          frag.appendChild(col);
+        }
+        box.innerHTML = '';
+        box.appendChild(frag);
+      }
+      // a block takes n explicit columns only when every column gets at least one whole main point (.grp)
+      // and the resulting column heights are balanced; main points never break across columns
       b.cols = function(n){
         el.classList.remove('one');
-        clearTall();
         // a block with a grid widens as a whole while each step makes it at least a seventh shorter
         if (b.grid) {
           put(1); var k = 1, h = el.offsetHeight;
@@ -323,21 +367,28 @@
           if (b.groups < n) continue;
           var minC = (!course && b.groups >= n) ? n * 55 : n * 80;
           if (!b.band && b.c1 < minC) continue;
+          var part = bestPart(n);
           var lim = Math.min(0.85 * b.c1, Math.max(b.maxG + 8, (course ? 1.25 : 1.35) * b.c1 / n));
-          put(n);
-          var xs = {};
-          Array.prototype.forEach.call(box.children, function(g){ xs[g.offsetLeft] = 1; });
-          if (Object.keys(xs).length === n && box.offsetHeight <= lim) return;
+          if (part.h <= lim) { pack(n, part.cuts); put(n); return; }
         }
+        pack(1, [0, grpEls.length]);
         put(1);
       };
       // a band can instead give each numbered option or ※ group a column of its own, tops aligned
       // (Jonan 2026-11-11: no option spilling under another, no lone ※ column)
-      b.groups = box ? box.children.length : 0;
-      b.split = function(){ b.cols(1); el.classList.add('one'); put(b.groups); };
+      b.groups = grpEls.length;
+      b.split = function(){
+        el.classList.add('one');
+        var cs = []; for (var i = 0; i <= grpEls.length; i++) cs.push(i);
+        pack(grpEls.length, cs);
+        put(b.groups);
+      };
       b.measure1 = function(){
-        b.cols(1); b.h1 = el.offsetHeight; b.c1 = box ? box.offsetHeight : 0; b.maxG = 0;
-        if (box) Array.prototype.forEach.call(box.children, function(g){ g._h1 = g.offsetHeight; if (g._h1 > b.maxG) b.maxG = g._h1; });
+        curKey = '';
+        pack(1, [0, grpEls.length]);
+        put(1);
+        b.h1 = el.offsetHeight; b.c1 = box ? box.offsetHeight : 0; b.maxG = 0;
+        grpHs = grpEls.map(function(g){ var h = g.offsetHeight; if (h > b.maxG) b.maxG = h; return h; });
       };
       b.measure1(); blocks.push(b); return b;
     }

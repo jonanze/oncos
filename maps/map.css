@@ -65,16 +65,12 @@
 .om-world .br7{--brc:var(--br7)}.om-world .br7.pale{--brc:var(--bp7)}
 .om-world .br8{--brc:var(--br8)}.om-world .br8.pale{--brc:var(--bp8)}
 
-/* a block's text in columns of one reading width, balanced by the browser (canvas.js colsHtml); an option and
-   its lines stay together, and the space between options is the group's top margin, dropped at a column top */
-.om-world .cols{column-width:460px;column-gap:32px;column-fill:balance}
-.om-world .cols>.grp{break-inside:avoid}
-.om-world .cols>.grp+.grp{margin-top:12px}
-.om-world .cols>.grp>.ln:first-child{margin-top:0}
-.om-world .blk.one .cols>.grp+.grp{break-before:column;margin-top:0}
-.om-world .cols>.grp.tall{break-inside:auto}
-.om-world .cols>.grp.tall>.ln,.om-world .cols>.grp.tall>.trials{break-inside:avoid}
-.om-world .cols>.grp.tall>.ln.num,.om-world .cols>.grp.tall>.ln.text{break-after:avoid}
+/* a block's text in explicit columns of one reading width (canvas.js sized); each main point (.grp) stays whole
+   inside one column so no chip, sub-bullet, or toxicity note can ever spill over into an adjacent column */
+.om-world .cols{display:grid;grid-template-columns:repeat(var(--cols,1),460px);column-gap:32px;align-items:start}
+.om-world .cols>.col{min-width:0}
+.om-world .cols>.col>.grp+.grp,.om-world .cols>.grp+.grp{margin-top:12px}
+.om-world .cols>.col>.grp>.ln:first-child,.om-world .cols>.grp>.ln:first-child{margin-top:0}
 
 /* the risk key of a map with a risk scale; maps carry no title (Jonan 2026-11-11) */
 .om-world .tblk{color:var(--wb-ink)}
