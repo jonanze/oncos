@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T07:16:03.894Z",
- "commit": "9e2affa7184d8b6709a17c246eb196ee156bf25b",
+ "generated": "2026-11-29T23:41:27.197Z",
+ "commit": "2cf2af7c50f063181b88e86160f64b0332727f8e",
  "waiting": [],
  "check": {
   "ok": true,
@@ -971,8 +971,8 @@
       "name": "WU-KONG1B",
       "pmid": "40923280",
       "url": null,
-      "where": "Later lines, EGFR",
-      "at": 475
+      "where": "Progression, EGFR exon 20",
+      "at": 384
      }
     ],
     "unplaced_items": [],
@@ -1387,8 +1387,8 @@
   "early-nsclc": {
    "sheet": "Early & Locally Adv NSCLC",
    "reviewed": {
-    "commit": "0b9357449dbf0e77dbffdde211072a957afb05fb",
-    "date": "2026-11-21"
+    "commit": "8eab056cdad6b3b764895983d7f962792d6348f7",
+    "date": "2026-11-28"
    },
    "changes": [],
    "guidelines_behind": [],
