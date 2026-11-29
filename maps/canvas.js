@@ -156,7 +156,7 @@
     if (hasGrid(ls)) return linesHtml(ls);
     var groups = [], cur = null, head = false;
     ls.forEach(function(l){
-      var top = !l.level && l.kind !== 'sub' && l.kind !== 'trial' && l.kind !== 'grid';
+      var top = !l.level && l.kind !== 'sub' && l.kind !== 'trial' && l.kind !== 'se' && l.kind !== 'grid';
       if (!cur || (top && !(head && l.kind !== 'text'))) { cur = []; groups.push(cur); head = top && l.kind === 'text'; }
       else if (top) head = false;
       cur.push(l);
@@ -320,21 +320,15 @@
         }
         if (!box) { put(1); return; }
         for (n = Math.max(1, n); n > 1; n--) {
+          if (b.groups < n) continue;
           var minC = (!course && b.groups >= n) ? n * 55 : n * 80;
           if (!b.band && b.c1 < minC) continue;
-          var lim = 1.25 * b.c1 / n, anyTall = false;
-          Array.prototype.forEach.call(box.children, function(g){
-            var t = !!((b.band || b.c1 >= (course ? 260 : 180)) && b.c1 > 0 && (g._h1 || 0) > lim);
-            g.classList.toggle('tall', t);
-            if (t) anyTall = true;
-          });
+          var lim = Math.min(0.85 * b.c1, Math.max(b.maxG + 8, (course ? 1.25 : 1.35) * b.c1 / n));
           put(n);
-          var xs = {}, items = anyTall ? box.querySelectorAll('.ln, .trials') : box.children;
-          Array.prototype.forEach.call(items, function(g){ xs[course ? g.offsetLeft : Math.floor(Math.max(0, g.offsetLeft) / (COL_W + COL_GAP))] = 1; });
-          var hLim = course ? lim : (anyTall ? 1.5 : 1.4) * b.c1 / n;
-          if (Object.keys(xs).length === n && box.offsetHeight <= hLim) return;
+          var xs = {};
+          Array.prototype.forEach.call(box.children, function(g){ xs[g.offsetLeft] = 1; });
+          if (Object.keys(xs).length === n && box.offsetHeight <= lim) return;
         }
-        clearTall();
         put(1);
       };
       // a band can instead give each numbered option or ※ group a column of its own, tops aligned
