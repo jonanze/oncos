@@ -463,6 +463,20 @@ panel: Progression, KRAS G12C > KRAS G12C
   ② After a first-line checkpoint inhibitor alone: platinum-based doublet chemotherapy 〔ESMO III, A〕
   next: Second line | At progression
 
+panel: Course of treatment > No driver
+  Immunotherapy contraindicated: platinum doublet alone 〔NCCN 1, useful in certain circumstances〕 〔ASCO High, Strong〕 〔ESMO I, A〕
+  Platinum doublet with PD-1 antibody for 4 cycles, then the PD-1 antibody alone or with pemetrexed for up to 35 cycles, about 2 years 〔NCCN 2A〕
+  ・Stopping at 2 years 〔ESMO I, B〕
+    + KEYNOTE-189 {pmid 29658856}
+  ※ Most patients who finished 35 cycles were alive at 5 years, in an exploratory analysis
+    * KEYNOTE-024 {pmid 27718847}
+  Pemetrexed is for non-squamous disease only 〔ESMO I, A〕
+  ・Superior to gemcitabine in adenocarcinoma and inferior in squamous disease
+    + Scagliotti 2008 {pmid 18506025}
+  Non-squamous: pemetrexed continued with the PD-1 antibody 〔NCCN 1〕
+  ・Pemetrexed maintenance after platinum and pemetrexed 〔JLCS BQ9, B〕
+  next: Second line | At progression
+
 panel: Dual checkpoint blockade, PS 0–1 > No driver
   ① Nivolumab and ipilimumab with 2 cycles of chemotherapy
   ・PD-L1 below 50% 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕 〔JLCS C, 2〕
@@ -484,20 +498,6 @@ panel: Dual checkpoint blockade, PS 0–1 > No driver
     ~ CheckMate 227 {pmid 29658845}
   ※ The comparator in each dual blockade trial was chemotherapy alone, not chemotherapy with pembrolizumab
   ※ At PD-L1 50% or more, insufficient evidence for dual blockade 〔JLCS〕
-
-panel: Course of treatment > No driver
-  Immunotherapy contraindicated: platinum doublet alone 〔NCCN 1, useful in certain circumstances〕 〔ASCO High, Strong〕 〔ESMO I, A〕
-  Platinum doublet with PD-1 antibody for 4 cycles, then the PD-1 antibody alone or with pemetrexed for up to 35 cycles, about 2 years 〔NCCN 2A〕
-  ・Stopping at 2 years 〔ESMO I, B〕
-    + KEYNOTE-189 {pmid 29658856}
-  ※ Most patients who finished 35 cycles were alive at 5 years, in an exploratory analysis
-    * KEYNOTE-024 {pmid 27718847}
-  Pemetrexed is for non-squamous disease only 〔ESMO I, A〕
-  ・Superior to gemcitabine in adenocarcinoma and inferior in squamous disease
-    + Scagliotti 2008 {pmid 18506025}
-  Non-squamous: pemetrexed continued with the PD-1 antibody 〔NCCN 1〕
-  ・Pemetrexed maintenance after platinum and pemetrexed 〔JLCS BQ9, B〕
-  next: Second line | At progression
 
 panel: Platinum-based chemotherapy
   ① Platinum doublet after all suitable targeted therapies, pemetrexed-based for non-squamous disease 〔ESMO III, A〕

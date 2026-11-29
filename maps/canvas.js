@@ -320,17 +320,19 @@
         }
         if (!box) { put(1); return; }
         for (n = Math.max(1, n); n > 1; n--) {
-          if (!b.band && b.c1 < n * 80) continue;
+          var minC = (!course && b.groups >= n) ? n * 55 : n * 80;
+          if (!b.band && b.c1 < minC) continue;
           var lim = 1.25 * b.c1 / n, anyTall = false;
           Array.prototype.forEach.call(box.children, function(g){
-            var t = !!((b.band || b.c1 >= 260) && b.c1 > 0 && (g._h1 || 0) > lim);
+            var t = !!((b.band || b.c1 >= (course ? 260 : 180)) && b.c1 > 0 && (g._h1 || 0) > lim);
             g.classList.toggle('tall', t);
             if (t) anyTall = true;
           });
           put(n);
           var xs = {}, items = anyTall ? box.querySelectorAll('.ln, .trials') : box.children;
-          Array.prototype.forEach.call(items, function(g){ xs[g.offsetLeft] = 1; });
-          if (Object.keys(xs).length === n && box.offsetHeight <= lim) return;
+          Array.prototype.forEach.call(items, function(g){ xs[course ? g.offsetLeft : Math.floor(Math.max(0, g.offsetLeft) / (COL_W + COL_GAP))] = 1; });
+          var hLim = course ? lim : (anyTall ? 1.5 : 1.4) * b.c1 / n;
+          if (Object.keys(xs).length === n && box.offsetHeight <= hLim) return;
         }
         clearTall();
         put(1);
@@ -547,30 +549,106 @@
           }
           fillCols(bestNs);
         } else if (!course && bestNs) {
-          applyNs(bestNs, true);
-          var byLeft = {}, trial = bestNs.slice(), changed = false;
-          blocks.forEach(function(b, i){
-            if (b.band) return;
-            var lx = Math.round(b.el.offsetLeft / 4) * 4;
-            (byLeft[lx] = byLeft[lx] || []).push({b: b, i: i});
-          });
-          Object.keys(byLeft).forEach(function(lx){
-            var grp = byLeft[lx], colW = grp.reduce(function(m, x){ return Math.max(m, x.b.el.offsetWidth); }, 0);
-            grp.forEach(function(x){
-              var cur = x.b.n, bestK = cur;
-              for (var k = cur + 1; k <= maxC; k++) {
-                if (x.b.width(k) > colW) break;
-                x.b.cols(k);
-                if (x.b.n > bestK) bestK = x.b.n;
-              }
-              if (bestK > cur) { trial[x.i] = bestK; changed = true; }
-              x.b.cols(cur);
+          function treeCols(){
+            var byLeft = {};
+            blocks.forEach(function(b, i){
+              if (b.band) return;
+              var lx = Math.round(b.el.offsetLeft / 20) * 20;
+              (byLeft[lx] = byLeft[lx] || []).push({b: b, i: i});
             });
-          });
-          if (changed) {
-            var ft = applyNs(trial, true);
-            if (ft >= bestFit - 1e-4) { bestFit = Math.max(bestFit, ft); bestNs = blocks.map(function(b){ return b.n; }); }
+            return Object.keys(byLeft).map(function(lx){
+              var items = byLeft[lx];
+              return {
+                lx: +lx,
+                w: items.reduce(function(m, x){ return Math.max(m, x.b.el.offsetWidth); }, 0),
+                h: items.reduce(function(s, x){ return s + x.b.el.offsetHeight; }, 0),
+                items: items
+              };
+            }).sort(function(a, b){ return a.lx - b.lx; });
           }
+          function treeFill(ns){
+            applyNs(ns, true);
+            var cs = treeCols(), trial = ns.slice(), changed = false;
+            cs.forEach(function(col){
+              col.items.forEach(function(x){
+                var cur = x.b.n, bestK = cur;
+                for (var k = cur + 1; k <= maxC; k++) {
+                  if (x.b.width(k) > col.w) break;
+                  x.b.cols(k);
+                  if (x.b.n > bestK) bestK = x.b.n;
+                }
+                if (bestK > cur) { trial[x.i] = bestK; changed = true; }
+                x.b.cols(cur);
+              });
+            });
+            if (!changed) return false;
+            var ft = applyNs(trial, true);
+            if (ft >= bestFit - 1e-4) { bestFit = Math.max(bestFit, ft); bestNs = blocks.map(function(b){ return b.n; }); return true; }
+            return false;
+          }
+          treeFill(bestNs);
+          for (var titer = 0; titer < 16; titer++) {
+            applyNs(bestNs, true);
+            var tcs = treeCols(), tcands = [];
+            if (SCREEN_W / W <= SCREEN_H / H) {
+              // width-limited: try narrowing the widest boxes in each multi-column group
+              tcs.forEach(function(col){
+                if (col.w <= STEP_W + 40) return;
+                var ns2 = bestNs.slice(), moved = [], ok = false;
+                col.items.forEach(function(x){
+                  if (x.b.el.offsetWidth >= col.w - 40 && bestNs[x.i] > 1) { ns2[x.i] = bestNs[x.i] - 1; moved.push(x); ok = true; }
+                });
+                if (ok) tcands.push({ns: ns2, moved: moved, narrow: true});
+              });
+            } else {
+              // height-limited: try widening the tallest box(es) in each column
+              tcs.forEach(function(col){
+                var sorted = col.items.slice().sort(function(a, b){ return b.b.el.offsetHeight - a.b.el.offsetHeight; });
+                var top = sorted.map(function(x){
+                  var cur = bestNs[x.i], hit = 0;
+                  for (var k = cur + 1; k <= maxC; k++) { x.b.cols(k); if (x.b.n > cur) { hit = x.b.n; break; } }
+                  x.b.cols(cur);
+                  return {x: x, nx: hit};
+                }).filter(function(o){ return o.nx > 0; });
+                if (!top.length) return;
+                var nsA = bestNs.slice(); nsA[top[0].x.i] = top[0].nx;
+                tcands.push({ns: nsA, moved: [top[0].x], narrow: false});
+              });
+            }
+            var twinNs = null, twinFit = bestFit + 1e-3;
+            tcands.forEach(function(cd){
+              var f = applyNs(cd.ns, true);
+              if (f <= twinFit) return;
+              if (cd.narrow && cd.moved.some(function(x){ return x.b.el.offsetHeight / x.b.el.offsetWidth > 1.85; })) return;
+              twinFit = f; twinNs = blocks.map(function(b){ return b.n; });
+            });
+            if (!twinNs) break;
+            bestFit = twinFit; bestNs = twinNs;
+            treeFill(bestNs);
+          }
+          treeFill(bestNs);
+          // trim over-wide non-bottleneck columns (e.g. a convergence column with spare vertical room)
+          // whenever narrowing reduces total width W without increasing total height H
+          for (var witer = 0; witer < 8; witer++) {
+            applyNs(bestNs, true);
+            var curW = W, curH = H, wcs = treeCols(), trimmed = false;
+            wcs.forEach(function(col){
+              if (trimmed || col.w <= STEP_W + 40) return;
+              var ns3 = bestNs.slice(), moved = [], ok = false;
+              col.items.forEach(function(x){
+                if (x.b.el.offsetWidth >= col.w - 40 && bestNs[x.i] > 1) { ns3[x.i] = bestNs[x.i] - 1; moved.push(x); ok = true; }
+              });
+              if (!ok) return;
+              applyNs(ns3, true);
+              if (W < curW - 20 && H <= curH + 4 && !moved.some(function(x){ return x.b.el.offsetHeight / x.b.el.offsetWidth > 1.65; })) {
+                bestNs = blocks.map(function(b){ return b.n; });
+                bestFit = Math.min(SCREEN_W / W, SCREEN_H / H);
+                trimmed = true;
+              }
+            });
+            if (!trimmed) break;
+          }
+          treeFill(bestNs);
         }
         best = {ns: bestNs, fit: bestFit};
         if (opts.id) SHAPES[key] = best;
@@ -1257,12 +1335,12 @@
 
       // panels a little wider than on a course map, and the bands in one row above the tree, sharing its width
       var leafR = leaves.reduce(function(m, n){ return Math.max(m, n.leafW); }, 0);
-      var braceX = textX + leafR + 56, BSTEP = 36;
-      var panelX = groups.length ? (braceX + maxLvl * BSTEP + 152) : (textX + leafR + 96);
+      var braceX = textX + leafR + 40, BSTEP = 36;
+      var panelX = groups.length ? (braceX + maxLvl * BSTEP + 132) : (textX + leafR + 84);
       var col5W = col5Panels.concat(loose).reduce(function(m, p){ return Math.max(m, p.w); }, 0);
       var col6W = col6.reduce(function(m, p){ return Math.max(m, p.w); }, 0);
       var stemW = Math.max(88, convMaxLabW + 56);
-      var trunkBaseX = panelX + col5W + 68;
+      var trunkBaseX = panelX + col5W + 56;
       var panelX2 = trunkBaseX + stemW;
       var spanR = col6.length ? (panelX2 + col6W) : (panelX + col5W);
       var b0 = bandsRow(spanR - M), bx = b0.x, treeTop = b0.top;
@@ -1280,8 +1358,8 @@
         // each branch sits just below the one above it, so a tall branch leaves no gap between short ones
         var k = n.children, at = 0, top = Infinity, bot = -Infinity;
         k.forEach(function(c, i){ if (i) at += k[i - 1].down + c.up + GY; c.off = at; });
-        // the node sits level with its middle branch, or halfway between the two middle ones
-        var mi = (k.length - 1) / 2, pc = (k[Math.floor(mi)].off + k[Math.ceil(mi)].off) / 2;
+        // the node sits level with its middle branch, or halfway between its first and last branches (even count)
+        var mi = (k.length - 1) / 2, pc = k.length % 2 ? k[mi].off : (k[0].off + k[k.length - 1].off) / 2;
         k.forEach(function(c){ c.off -= pc; top = Math.min(top, c.off - c.up); bot = Math.max(bot, c.off + c.down); });
         n.up = Math.max(n.h / 2, -top); n.down = Math.max(n.h / 2, bot);
       })(model.tree);
@@ -1317,7 +1395,7 @@
           svg += '<line x1="' + lx + '" y1="' + n.cy + '" x2="' + panelX + '" y2="' + n.cy + '"/>';
         } else {
           var gh = n.leafPanels.reduce(function(s, p){ return s + p.el.offsetHeight; }, 0) + 32 * (n.leafPanels.length - 1);
-          var y = n.cy - gh / 2, fx = panelX - 68;
+          var y = n.cy - gh / 2, fx = panelX - 58;
           n.leafPanels.forEach(function(p){
             p.el.style.left = panelX + 'px'; p.el.style.top = y + 'px';
             var hy = y + p.el.offsetHeight / 2;
@@ -1333,13 +1411,15 @@
       // never overlap (Jonan 2026-11-11, "why are there so many lines")
       groups.forEach(function(g){
         var y1 = g.n.cy - g.n.up, y2 = g.n.cy + g.n.down, mid = (y1 + y2) / 2, bx = braceX + g.lvl * BSTEP;
-        var gh = g.ps.reduce(function(s, p){ return s + p.el.offsetHeight; }, 0) + 32 * (g.ps.length - 1);
-        var y = Math.max(lastBottom + 32, mid - gh / 2);
+        // compute panel centres relative to y=0 so the fork's midpoint aligns with the brace tip
+        var rel = 0, relC = g.ps.map(function(p){ var c = rel + p.el.offsetHeight / 2; rel += p.el.offsetHeight + 32; return c; });
+        var relMid = relC.length % 2 ? relC[relC.length >> 1] : (relC[0] + relC[relC.length - 1]) / 2;
+        var y = Math.max(lastBottom + 32, mid - relMid);
         var hys = g.ps.map(function(p){ p.el.style.left = panelX + 'px'; p.el.style.top = y + 'px'; var hy = y + p.el.offsetHeight / 2; y += p.el.offsetHeight + 32; return hy; });
         lastBottom = y - 32;
         svg += '<path d="' + bracePath(bx, y1, y2, 9) + '"/>';
         // tip to a fork in the gap before the panels, then across to each panel's title
-        var fx = panelX - 68;
+        var fx = panelX - 60;
         hys.forEach(function(hy){ svg += rpath([[bx + 18, mid], [fx, mid], [fx, hy], [panelX, hy]]); });
       });
       loose.forEach(function(p){ p.el.style.left = panelX + 'px'; p.el.style.top = (lastBottom + 32) + 'px'; lastBottom += 32 + p.el.offsetHeight; });
