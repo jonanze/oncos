@@ -117,10 +117,12 @@ course: Testicular germ cell tumours after orchidectomy | parallel
       ・One or two cycles are given, with no preference between them 〔JUA〕 〔NCCN 2A〕
       ・Adjuvant carboplatin is not offered to patients without risk factors 〔ESMO III, D〕 〔EAU Strong〕
     ~ MRC TE19/EORTC 30982 {pmid 16039331}
+    * van de Wetering et al. {pmid 29389229}
     ※ The risk factors for relapse are tumour size over 4 cm and rete testis invasion 〔JUA〕 〔EAU LE 2b〕
       ・Tumour size and rete testis invasion are used as continuous risk factors without a size cut-off 〔ESMO〕
       ・Hilar invasion, lymphovascular invasion and raised preorchidectomy hCG and LDH also predict relapse 〔EAU LE 2a〕 〔NCCN〕
       ・Risk-adapted treatment is not recommended, and any size cut-off is arbitrary 〔NCCN〕
+      * SGCCG risk-adapted studies {pmid 25210015}
     ※ Adjuvant radiotherapy is not recommended 〔JUA 2, B〕 〔ESMO II, D〕 〔EAU Strong〕
       ・Para-aortic radiotherapy of 20 Gy in 10 fractions is an option for patients who decline surveillance 〔NCCN 2A〕
       ・Radiotherapy is reserved for highly selected patients unsuitable for chemotherapy 〔EAU Strong〕
@@ -131,6 +133,7 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     branch: SEM
     ① Three cycles of BEP, or four cycles of EP 〔JUA〕 〔ESMO II, A〕 〔EAU Weak〕 〔NCCN 2A〕
     ~ Giannatempo 2015 {pmid 25214543}
+    ~ Spanish GCCG {pmid 18936476}
     ② Radiotherapy to the para-aortic and ipsilateral iliac nodes: 30 Gy in stage IIA and 36 Gy in stage IIB 〔JUA〕 〔ESMO II, A〕 〔EAU Weak〕
       ・Radiotherapy is limited to nodes under 3 cm, with 30 Gy for 1 to 2 cm and 36 Gy for 2 to 3 cm 〔NCCN 2A〕
       ・In stage IIB, radiotherapy is for patients unsuitable for chemotherapy 〔ESMO II, A〕
@@ -274,6 +277,7 @@ course: Testicular germ cell tumours after orchidectomy | parallel
       ・The evidence is insufficient to recommend high-dose chemotherapy at first relapse before the TIGER trial reports 〔ESMO〕 〔EAU〕
       ・High-dose chemotherapy is given at few centres in Japan, preferably within clinical research, and may suit multiply relapsed, platinum-refractory or mediastinal non-seminoma 〔JUA〕
       ・Sequential high-dose cycles are preferred to a single high-dose cycle 〔EAU〕
+      ~ Einhorn et al. {pmid 17652649}
       ~ TI-CE {pmid 20194867}
       - IT-94 {pmid 15928070}
       ~ Lorch 2007 {pmid 17602082}
@@ -345,8 +349,4 @@ panel: Late relapse > First relapse after cisplatin-based chemotherapy
     ・A clinical trial is an option, and chemotherapy has low expected efficacy 〔NCCN 2A〕
 
 off:
-  van de Wetering et al. {pmid 29389229} | Editorial, not a trial. The carboplatin statement cites MRC TE19/EORTC 30982
-  SGCCG risk-adapted studies {pmid 25210015} | Non-randomised pooled cohorts. The risk factors are stated as text with their guideline tags
-  Spanish GCCG {pmid 18936476} | Single-arm prospective cohort. The chemotherapy statement in stage IIA and IIB seminoma cites the Giannatempo 2015 meta-analysis
-  Einhorn et al. {pmid 17652649} | Retrospective cohort. High-dose chemotherapy cites TI-CE and the randomised IT-94 and Lorch 2007 trials
   CLIMATE (ANZUP 1906) [t-climate] | Observational cohort of microRNA-371a-3p, a test not recommended in routine care

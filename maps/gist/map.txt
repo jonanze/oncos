@@ -112,6 +112,7 @@ course: GIST | parallel
       ~ ACOSOG Z9001 {pmid 19303137}
       ~ EORTC 62024 {pmid 26573069}
       ~ IMADGIST {pmid 39241959}
+      ~ PERSIST-5 {pmid 30383140}
     ② KIT exon 9: imatinib 800 mg daily for 3 years may be considered 〔ESMO II, B〕
     ③ After preoperative imatinib: imatinib continued to a total of 3 years 〔ESMO〕 〔NCCN〕
     ④ Ruptured GIST: adjuvant imatinib 〔Asian〕 〔ESMO IV, A〕
@@ -188,5 +189,4 @@ course: GIST | parallel
     ° Toxicity of note: cognitive effects and intracranial bleeding with avapritinib 〔Asian〕 〔ESMO〕
 
 off:
-  PERSIST-5 {pmid 30383140} | Single-arm study of 5 years of adjuvant imatinib: the duration options rest on SSG XVIII and IMADGIST (inclusion ①)
   PEAK [t-peak] | No licence or recommendation for bezuclastinib: progression-free survival improved with sunitinib, congress abstract (inclusion ③)

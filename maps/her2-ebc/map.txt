@@ -213,8 +213,8 @@ panel: Cardiac monitoring
 off:
   FinHer {pmid 16495393} | Nine weeks of trastuzumab is not an option in any guideline of the set, and 9 weeks of trastuzumab did not significantly improve distant disease-free survival in HER2-positive disease. The trial is cited in the NCCN Discussion and as an NCCN dosing reference, with no 9-week option. The trastuzumab statement rests on NSABP B-31 / NCCTG N9831, HERA, BCIRG 006 and the EBCTCG meta-analysis
   ShortHER {pmid 30219886} | Nine weeks of trastuzumab is not an option in any guideline of the set, and at 10 years 9 weeks could not be claimed non-inferior to 1 year. Cited by no guideline in the set
-  TRAIN-3 {pmid 41713473} | Single-arm trial. Maps cite randomised trials and meta-analyses only (Jonan). MRI-guided shortening of neoadjuvant chemotherapy is not a guideline option
-  PHERGain-2 {pmid 42097893} | Single-arm trial. Maps cite randomised trials and meta-analyses only (Jonan). Chemotherapy-free neoadjuvant treatment is not a guideline option
+  TRAIN-3 {pmid 41713473} | Single-arm trial cited by no guideline in the set. MRI-guided shortening of neoadjuvant chemotherapy is not a guideline option
+  PHERGain-2 {pmid 42097893} | Single-arm trial cited by no guideline in the set. Chemotherapy-free neoadjuvant treatment is not a guideline option
   KRISTINE (TRIO-021) {pmid 29175149} | Neoadjuvant trastuzumab emtansine with pertuzumab is not a standard option, and the trial was negative against docetaxel and carboplatin with trastuzumab and pertuzumab. Standard options only (map rules)
   WSG-ADAPT-TP {pmid 36809046} | Neoadjuvant trastuzumab emtansine or trastuzumab with endocrine therapy and no chemotherapy is not a standard option. Cited by no guideline in the set
   Gulia 2020 {pmid 32833018} | Meta-analysis of 6 against 12 months of trastuzumab. The statement it supported, weighing 12 against 6 months where 12 months cannot be provided, rested on ESMO 2024 alone and has no counterpart in ESMO 2026 (2026-11-27). The 6-month line rests on PERSEPHONE and PHARE

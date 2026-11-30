@@ -89,6 +89,7 @@ band: Work-up, PET and supportive care
   ※ Intensified treatment for a positive interim PET did not improve outcome 〔BSH〕
     - PETAL {pmid 29750632}
   ※ Selection of treatment by cell of origin is not recommended 〔JSH〕 〔EHA〕
+    * Alizadeh et al. {pmid 10676951}
 
 band: CNS prophylaxis
   ① CNS-IPI in every patient 〔EHA III, A〕 〔BSH 1A〕 〔NCCN 2A〕
@@ -102,6 +103,7 @@ band: CNS prophylaxis
   ※ In a retrospective analysis of 1,923 patients at ultra-high CNS risk, high-dose methotrexate did not reduce CNS relapse at 3 years, 8.1% against 9.3%, adjusted HR 1.13
     ・Ultra-high risk: CNS-IPI of 5 to 6, testicular, renal, adrenal or breast involvement, or three or more extranodal sites
     - Wilson et al. {pmid 42274647}
+    - Lewis et al. {pmid 37797284}
   ③ Intrathecal methotrexate or cytarabine is an option 〔JSH 2B〕 〔NCCN 2A〕
     ・Four to eight doses 〔NCCN〕
     ・Not recommended 〔EHA〕
@@ -327,6 +329,7 @@ course: Large B-cell lymphoma
     ~ ZUMA-1 {pmid 29226797}
     ~ JULIET {pmid 30501490}
     ~ TRANSCEND NHL 001 {pmid 32888407}
+    * SCHOLAR-1 {pmid 28774879}
     ② Glofitamab or epcoritamab 〔ESMO III, A〕 〔BSH-RR 1B〕 〔NCCN 2A, preferred〕
       ・After CAR-T 〔EHA III, C〕
       ・Preferred when CAR-T is unsuitable 〔ESMO〕
@@ -473,7 +476,4 @@ panel: Burkitt lymphoma
   ※ No routine imaging after 2 years of follow-up 〔JSH-BL 2B〕
 
 off:
-  Lewis et al. {pmid 37797284} | Retrospective cohort, an earlier analysis of the same question as Wilson et al.
-  Alizadeh et al. {pmid 10676951} | Observational gene-expression study. Cell of origin stays as plain text in the staging band
-  SCHOLAR-1 {pmid 28774879} | Retrospective pooled cohort, the historical comparator for third-line CAR-T
   RE-MIND2 {pmid 35674661} | Retrospective cohort, non-randomised with L-MIND cited for the option
