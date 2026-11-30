@@ -1,0 +1,13 @@
+# Studies other than clinical trials, pooled analyses of trials and meta-analyses that sit on a board map
+# Rule (Jonan 2026-11-30): a study that a guideline on the map's source: lines cites may go on the map whatever
+#   its design. check.cjs fails a non-trial study on a map unless it is listed here with a citing guideline that is
+#   a source: of that map, or with "Jonan" when he named it with no guideline citing it. An entry whose study
+#   is on no map fails too, so the list cannot outlive its chips.
+# Clinical trials of any design (single-arm included) need no entry; the rule needs no check for them.
+# PMID | study | citing guidelines, as source: names | where the citation was checked
+21205748 | SWENOTECA V | EAU | board-maps/germ-cell/notes-eau.md, reference 101
+19307506 | SWENOTECA | EAU | board-maps/germ-cell/notes-eau.md, references 144 and 145
+42274647 | Wilson et al. | Jonan | named by Jonan 2026-11-30; postdates every guideline in the set
+34526717 | Robichaux 2021 | Jonan | named by Jonan 2026-11-30; guideline citation not yet checked
+31435660 | Aguilar 2019 | Jonan | named by Jonan 2026-11-30; guideline citation not yet checked
+29976470 | IWWD | NCCN | board-maps/rectal/guideline-read-notes.md, NCCN Rectal v2.2026 reference 357

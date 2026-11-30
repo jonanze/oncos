@@ -35,8 +35,10 @@
 #   No result colours (the marks above are kept as data, not drawn); colour encodes either risk groups
 #   (scale:) or branches (branch:), never both
 # * Every sheet row is on the map or under off: with a reason
-# * Trial lines cite clinical trials, pooled analyses of trials or meta-analyses; no cohort, review,
-#   consensus, PK, animal or healthy-volunteer papers (the statement can stay as plain text)
+# * Trial lines cite clinical trials, pooled analyses of trials or meta-analyses. A study of another design goes on
+#   the map when a guideline on the source: lines cites it (Jonan 2026-11-30), listed with that guideline in
+#   maps/guideline-cited.txt; otherwise no cohort, review, consensus, PK, animal or healthy-volunteer papers
+#   (the statement can stay as plain text)
 #   Inclusion: maps/inclusion.txt; superseded trials go under off: unless an option still in use rests on them
 #   Standard options only; an EU or US licensed option that a guideline does not list stays on the
 #     line with its licence noted and says which guidelines leave it out

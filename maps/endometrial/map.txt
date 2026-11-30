@@ -13,7 +13,10 @@
 #   Colour means one thing on a box: the two steps carrying the risk ramp stay grey, the other steps take
 #   branch: colours (Jonan 2026-11-11); no result colours
 # * Every sheet row is on the map or under off: with a reason
-# * Trial lines cite clinical trials, pooled analyses of trials or meta-analyses only
+# * Trial lines cite clinical trials, pooled analyses of trials or meta-analyses. A study of another design goes on
+#   the map when a guideline on the source: lines cites it (Jonan 2026-11-30), listed with that guideline in
+#   maps/guideline-cited.txt; otherwise no cohort, review, consensus, PK, animal or healthy-volunteer papers
+#   (the statement can stay as plain text)
 #   Inclusion: maps/inclusion.txt; GOG-86P kept under ⑥d and ⑥e, MITO END-2 under ⑥d (Jonan 2026-11-10)
 #   Standard options only; an EU or US licensed option that a guideline does not list stays on the
 #     line with its licence noted and says which guidelines leave it out

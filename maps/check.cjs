@@ -5,9 +5,9 @@
    - a trial line gives the trial's name only, with no figure; results are on the trial card (Jonan 2026-11-11)
    - outline errors, including more than eight branch: lines or a branch: on a box carrying the risk ramp (outline.js)
    - every row of the sheet is on the map or under off: with a reason; the rest are listed in unplaced.txt and fail
-   - a trial line's Evidence row is a clinical trial, a pooled analysis of trials or a meta-analysis
-     (no cohort, retrospective, observational or genomic studies; the statement can stay as plain text),
-     except the cohort studies Jonan named in COHORTS, each of which must still be cited on a map
+   - a trial line's Evidence row is a clinical trial, a pooled analysis of trials or a meta-analysis, or another
+     design that a guideline on the map's source: lines cites (Jonan 2026-11-30), listed in maps/guideline-cited.txt
+     with that guideline; a listed study cited on no map fails
    - map text uses plain wording: no arrows and none of the words in BANNED
    - a label on a connecting line starts with a capital
    - a source: line names an Evidence row (a guideline) that the map's 〔Name level, grade〕 tags rest on; it counts as placed.
@@ -27,18 +27,18 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'data/evidence.json'), '
 const byAnchor = new Map(rows.map(r => [r.anchor, r]));
 const TRIAL_TYPE = /randomi|meta-analys|pooled analysis|joint analysis|clinical trial/i;
 const NOT_TRIAL = /cohort study|retrospective|observational|registry|case series|review|consensus|genomic/i;
-// Cohort studies Jonan chose to cite on the maps (2026-11-30), by reference PMID. While an Evidence row cites
-// the PMID, it must sit on a map and still be a non-trial row; the check fails otherwise, so the list cannot
-// outlive its chips.
-const COHORTS = {
-  '21205748': 'SWENOTECA V (germ-cell, stage I seminoma surveillance)',
-  '19307506': 'SWENOTECA (germ-cell, stage I non-seminoma surveillance)',
-  '42274647': 'Wilson et al. (aggressive-bcl, CNS prophylaxis)',
-  '34526717': 'Robichaux 2021 (nsclc, EGFR grouping by protein structure)',
-  '31435660': 'Aguilar 2019 (nsclc, PD-L1 TPS 90 to 100%)',
-  '29976470': 'IWWD (rectal, regrowth after watch and wait)'
-};
-const cohortCited = new Set();
+const isTrial = type => TRIAL_TYPE.test(type) &&
+  !(NOT_TRIAL.test(type) && !/clinical trial|randomi/i.test(type) && !/^systematic review and meta-analys/i.test(type));
+// Non-trial studies a guideline cites (Jonan 2026-11-30): PMID -> {study, by: [source names or "Jonan"], at}.
+const CITED_FILE = 'guideline-cited.txt';
+const CITED = {};
+fs.readFileSync(path.join(__dirname, CITED_FILE), 'utf8').split('\n').forEach((t, i) => {
+  if (!t.trim() || /^\s*#/.test(t)) return;
+  const f = t.split('|').map(s => s.trim());
+  if (f.length !== 4 || !/^\d+$/.test(f[0]) || !f[2]) { CITED[':' + (i + 1)] = {bad: t, at: i + 1}; return; }
+  CITED[f[0]] = {study: f[1], by: f[2].split(',').map(s => s.trim()).filter(Boolean), at: i + 1};
+});
+const citedOn = new Set();
 const BANNED = [/→|->|=>|⇒/, /\bbackbone\b/i, /\bhook\b/i, /\bparadigm\b/i, /\bgame[- ]chang/i, /\blandscape\b/i];
 const norm = s => String(s).replace(/·/g, '.').replace(/(\d),(\d{3})/g, '$1$2');
 const JSON_OUT = process.argv.includes('--json');
@@ -89,10 +89,12 @@ for (const dir of fs.readdirSync(__dirname).sort()) {
       intakeItems.push({name: line.name, pmid: null, url: line.url, where, at: line.at}); continue; }
     const r = byAnchor.get(line.anchor);
     if (!r) { fail(dir, line.at, 'link', tag + ': no Evidence row ' + line.anchor + ' (give [t-...] or {pmid N})'); continue; }
-    const cohort = O.pmids(r).find(p => COHORTS[p]);
-    if (cohort) cohortCited.add(cohort);
-    else if (!TRIAL_TYPE.test(r.type) || (NOT_TRIAL.test(r.type) && !/clinical trial|randomi/i.test(r.type) && !/^systematic review and meta-analys/i.test(r.type)))
-      fail(dir, line.at, 'study-type', tag + ': ' + r.anchor + ' is "' + r.type.slice(0, 60) + '"; maps cite trials and meta-analyses only (move it under off:)');
+    if (!isTrial(r.type)) {
+      const p = O.pmids(r).find(x => CITED[x]), e = p && CITED[p];
+      if (e) citedOn.add(p);
+      if (!e) fail(dir, line.at, 'study-type', tag + ': ' + r.anchor + ' is "' + r.type.slice(0, 60) + '"; a study other than a trial goes on a map only when a guideline on its source: lines cites it (list it in maps/' + CITED_FILE + ', or move it under off:)');
+      else if (!e.by.some(b => b === 'Jonan' || m.sources[b])) fail(dir, line.at, 'study-type', tag + ': maps/' + CITED_FILE + ':' + e.at + ' names ' + e.by.join(', ') + ', none of them a source: of this map');
+    }
     if (line.fig) fail(dir, line.at, 'wording', tag + ': figure "' + line.fig + '" on a trial line; maps give trial names only (results are on the card)');
   }
   write(path.join(__dirname, dir, 'intake.txt'),
@@ -128,12 +130,13 @@ for (const dir of fs.readdirSync(__dirname).sort()) {
   };
   if (!JSON_OUT) console.log(dir + ': ' + O.trials(m).length + ' trials, ' + intake.length + ' for intake, ' + off.length + ' new sheet rows to place');
 }
-Object.keys(COHORTS).forEach(p => {
+Object.entries(CITED).forEach(([p, e]) => {
+  const at = 'maps/' + CITED_FILE + ':' + e.at;
+  if (e.bad) return fail(null, null, 'study-type', at + ': lines are "PMID | study | citing guidelines | where checked"');
   const r = rows.find(x => O.pmids(x).includes(p));
   if (!r) return; // no Evidence row cites it (a test's rows, or a row since removed, whose chip fails on its own)
-  if (!cohortCited.has(p)) return fail(null, null, 'study-type', 'COHORTS: PMID ' + p + ' ' + COHORTS[p] + ' is cited on no map; remove it from the list');
-  if (TRIAL_TYPE.test(r.type) && !(NOT_TRIAL.test(r.type) && !/clinical trial|randomi/i.test(r.type)))
-    fail(null, null, 'study-type', 'COHORTS: PMID ' + p + ' ' + COHORTS[p] + ' is now "' + r.type.slice(0, 60) + '", a trial; remove it from the list');
+  if (isTrial(r.type)) return fail(null, null, 'study-type', at + ' ' + e.study + ' is "' + r.type.slice(0, 60) + '", a trial, which needs no entry; remove it');
+  if (!citedOn.has(p)) fail(null, null, 'study-type', at + ' ' + e.study + ' is on no map; remove it from the list');
 });
 if (JSON_OUT) { console.log(JSON.stringify({ok: !bad, problems, maps: summary})); process.exit(bad ? 1 : 0); }
 if (bad) { console.log(bad + ' problem(s)'); process.exit(1); }
