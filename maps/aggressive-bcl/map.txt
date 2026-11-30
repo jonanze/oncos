@@ -101,6 +101,7 @@ band: CNS prophylaxis
     ・Two to four cycles of 3 to 3.5 g/m² during or after first-line treatment 〔NCCN〕
   ※ In a retrospective analysis of 1,923 patients at ultra-high CNS risk, high-dose methotrexate did not reduce CNS relapse at 3 years, 8.1% against 9.3%, adjusted HR 1.13
     ・Ultra-high risk: CNS-IPI of 5 to 6, testicular, renal, adrenal or breast involvement, or three or more extranodal sites
+    - Wilson et al. {pmid 42274647}
   ③ Intrathecal methotrexate or cytarabine is an option 〔JSH 2B〕 〔NCCN 2A〕
     ・Four to eight doses 〔NCCN〕
     ・Not recommended 〔EHA〕
@@ -473,7 +474,6 @@ panel: Burkitt lymphoma
 
 off:
   Lewis et al. {pmid 37797284} | Retrospective cohort, an earlier analysis of the same question as Wilson et al.
-  Wilson et al. {pmid 42274647} | Retrospective cohort. Its finding is a ※ line in the CNS prophylaxis band
   Alizadeh et al. {pmid 10676951} | Observational gene-expression study. Cell of origin stays as plain text in the staging band
   SCHOLAR-1 {pmid 28774879} | Retrospective pooled cohort, the historical comparator for third-line CAR-T
   RE-MIND2 {pmid 35674661} | Retrospective cohort, non-randomised with L-MIND cited for the option
