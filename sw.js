@@ -2,13 +2,13 @@
  * STORAGE FIRST (Jonan, 2026-11-10): the release in storage opens at once; a new
  * release installs in the background and shows at the next open. Every file is
  * stored under its own content hash, so a release downloads only what changed. */
-const VERSION = '29568c4e5427';
+const VERSION = '17e17ffc19f4';
 const STORE = 'oncos-one-files';
 const RUNTIME = 'oncos-one-runtime';
 const PREFIX = 'oncos-one-';
 const ASSETS = [
-  ['./', '9b85b78abf652c73'],
-  ['./index.html', '9b85b78abf652c73'],
+  ['./', 'e9fe6b0dcb891178'],
+  ['./index.html', 'e9fe6b0dcb891178'],
   ['./manifest.webmanifest', '232ec07c01160992'],
   ['./icon-192.png', '5a5c1ffe7e24816d'],
   ['./icon-512.png', 'ce1e5434261aca67'],
@@ -23,12 +23,12 @@ const ASSETS = [
   ['./views/staging.html', 'aca880919f329797'],
   ['./views/drill.html', '933fbbeb9e597324'],
   ['./views/drugs.html', '7ad82e38457b8c7b'],
-  ['./views/tox.html', '73ebbe4b8ed01a3f'],
+  ['./views/tox.html', '049860f4627c46e6'],
   ['./views/acute.html', 'e03ec1bd023d144d'],
-  ['./data/evidence.json', 'feecd97ed974c828'],
+  ['./data/evidence.json', '5a6facf9d2c44300'],
   ['./search/staging.json', 'd3e3e48319ba8a21'],
   ['./search/drugs.json', '66ac2276502c40eb'],
-  ['./search/tox.json', '90a3db256a7996ab'],
+  ['./search/tox.json', '9b2adf5ec1c448d6'],
   ['./search/acute.json', '4f65dca0291f4a90'],
   ['./fonts/BIZUDPGothic-normal-400.woff2', '896a072dc6a9853a'],
   ['./fonts/BIZUDPGothic-normal-700.woff2', '458ff5b82ee524f5'],
