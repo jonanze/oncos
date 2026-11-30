@@ -265,11 +265,11 @@ panel: Men, pregnancy, small tumours and favourable histology
     ・Genetic counselling for germline testing is recommended 〔ESMO V, A〕
   ② Wish for pregnancy in lower-risk disease: endocrine therapy can be interrupted after 18 to 30 months for up to 2 years and then resumed 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕
     ・Long-term safety is unknown 〔NCCN〕
+  ~ POSITIVE {pmid 37133584}
   ※ Fertility preservation is discussed before systemic treatment 〔PAGA V, A〕 〔ESMO V, A〕 〔NCCN〕
   ③ Pregnancy: chemotherapy can be given in the second and third trimesters up to 35 weeks, and endocrine therapy, CDK4/6 inhibitors and olaparib wait until after delivery 〔NCCN〕
   ④ Pure tubular, mucinous or cribriform cancer, node-negative: endocrine therapy for tumours of 3 cm or more, and considered for smaller tumours 〔NCCN 2A〕
   ⑤ pT1a pN0 disease: endocrine therapy is considered 〔NCCN 2B〕, and chemotherapy is not given 〔St Gallen〕
 
 off:
-  POSITIVE {pmid 37133584} | Single-arm trial with an external control cohort. Maps cite randomised trials and meta-analyses only (Jonan). The statement on interrupting endocrine therapy for pregnancy stays as plain text with its guideline tags
   ELPh trial {pmid 22331951} | Cited by no guideline in the set. The statement it supported, a change of endocrine drug for arthralgia, rested on JBCS alone and left the map when Jonan removed JBCS (2026-11-14)
