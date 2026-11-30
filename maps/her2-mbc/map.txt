@@ -1,4 +1,4 @@
-# oncOS board map: HER2+ MBC (systemic course of HER2-positive metastatic breast cancer)
+# ONCOS board map: HER2+ MBC (systemic course of HER2-positive metastatic breast cancer)
 # Rows reviewed: 5e111d76477f76ba4c4ea8949911b16317209ccf (2026-11-27)
 # Draft 1, 2026-11-15: independent review applied and every block rewritten for consolidation. Not approved, not published
 #   Structure plan: board-maps/her2-mbc/structure-plan.md. Clinical content: board-maps/her2-mbc/guideline-read-notes.md only,

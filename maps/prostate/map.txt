@@ -1,4 +1,4 @@
-# oncOS board map: Advanced Prostate
+# ONCOS board map: Advanced Prostate
 # Rows reviewed: de85fabe3aa248d07c0e848cffe6f957917c2b15 (2026-11-28)
 #
 # How to read and edit this file

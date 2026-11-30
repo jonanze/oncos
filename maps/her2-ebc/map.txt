@@ -1,4 +1,4 @@
-# oncOS board map: HER2+ EBC (systemic course of stage I to III HER2-positive breast cancer)
+# ONCOS board map: HER2+ EBC (systemic course of stage I to III HER2-positive breast cancer)
 # Rows reviewed: 73a732d70e7e7b56f8e3269bff97c4fb93cbb5be (2026-11-16)
 # 2026-11-15, approved by Jonan for publication (oncos PR #83). Endocrine-alone line under pT1a-b removed by Jonan 2026-11-15
 #   Retagged to ESMO 2026 on 2026-11-27 (board-maps/breast-guideline-update-2026-11-27/change-list.md)

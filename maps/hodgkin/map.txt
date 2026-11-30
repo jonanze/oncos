@@ -1,4 +1,4 @@
-# oncOS board map: Hodgkin Lymphoma (classic Hodgkin lymphoma from first line to relapse, with older or unfit patients and NLPHL)
+# ONCOS board map: Hodgkin Lymphoma (classic Hodgkin lymphoma from first line to relapse, with older or unfit patients and NLPHL)
 # Rows reviewed: 84a6118054eeded50a45e99e61ff71247ffa098e (2026-11-15)
 # 2026-11-14, approved by Jonan for publication. Intake chips linked to filed rows 2026-11-14. Structure plan: board-maps/hodgkin/structure-plan.md. Changes: draft1-changes.md
 # Format and rules: see the header of maps/early-nsclc/map.txt

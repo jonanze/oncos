@@ -1,4 +1,4 @@
-# oncOS board map: Endometrial Cancer
+# ONCOS board map: Endometrial Cancer
 # Rows reviewed: 3417c9195e61b5fd57f78e1373da7c41d0ede45a (2026-11-22)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 #   scale: Low | ...   the risk ramp, the only colour on any map: tints the adjuvant grid rows, hues their

@@ -1,4 +1,4 @@
-# oncOS board map: SCLC
+# ONCOS board map: SCLC
 # Rows reviewed: 84a6118054eeded50a45e99e61ff71247ffa098e (2026-11-15)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 #   join: Step | label  the line of next:, but the two steps stay in separate branches (limited stage runs down to relapse)

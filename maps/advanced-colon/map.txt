@@ -1,4 +1,4 @@
-# oncOS board map: Advanced CRC (metastatic colon and rectal cancer)  DRAFT 2026-11-11
+# ONCOS board map: Advanced CRC (metastatic colon and rectal cancer)  DRAFT 2026-11-11
 # Rows reviewed: 84a6118054eeded50a45e99e61ff71247ffa098e (2026-11-15)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 # Tags give evidence first, strength second, as printed, on the statement the guideline graded:

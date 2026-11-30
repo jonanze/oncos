@@ -13,6 +13,6 @@ The current release is the number in `VERSION`; `CHANGELOG.md` records each rele
 
 ## Build
 
-Module pages are generated in their source projects, converted to shell views by `fragmentize.py`, and assembled by `build_shell.py` (the oncOS One project). The maps under `maps/` and the drill under `drill/` are maintained in this repository. Vercel publishes `main`; branches under `claude/` build nothing.
+Module pages are generated in their source projects, converted to shell views by `fragmentize.py`, and assembled by `build_shell.py` (the ONCOS One project). The maps under `maps/` and the drill under `drill/` are maintained in this repository. Vercel publishes `main`; branches under `claude/` build nothing.
 
 Production: <https://oncos.vercel.app/>

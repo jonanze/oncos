@@ -1,4 +1,4 @@
-# oncOS board map: STS (one map for the Evidence sheet "STS")
+# ONCOS board map: STS (one map for the Evidence sheet "STS")
 # Rows reviewed: 9d0c29a188d6716b9814c55c114a6ae04a69f03b (2026-11-21)
 # Draft 8, 2026-11-21. NCCN Uterine Neoplasms 3.2026 tags on the uterine sarcoma lines (Jonan's card, 09:24 UTC).
 # Draft 7, 2026-11-20. Line layout (Jonan 07:54 "your lines are a mess"): desmoid and TGCT steps declared before the localised subtree so the advanced fan sits beside its box; angiosarcoma later lines merged into its box.

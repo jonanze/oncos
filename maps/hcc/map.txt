@@ -1,4 +1,4 @@
-# oncOS board map: HCC (hepatocellular carcinoma, one map for the Evidence sheet "HCC")
+# ONCOS board map: HCC (hepatocellular carcinoma, one map for the Evidence sheet "HCC")
 # Rows reviewed: 5e111d76477f76ba4c4ea8949911b16317209ccf (2026-11-27)
 # Version 1, 2026-11-17, after an independent clinical review, a block-by-block rewrite and a prose review. Clinical content:
 #   board-maps/hcc/guideline-read-notes.md and notes-*.md, hcc-rows.json and plan.md only. Licence facts checked

@@ -1,4 +1,4 @@
-# oncOS inclusion rule: which trials go in the Evidence database and on the board maps
+# ONCOS inclusion rule: which trials go in the Evidence database and on the board maps
 # Jonan 2026-11-10, after independent review and the audit of all 49 sheets; applies to every sheet and map
 # Canonical here; oncos-automation agents/references/curator-discovery.md points to this file
 

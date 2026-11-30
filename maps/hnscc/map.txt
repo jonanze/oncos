@@ -1,4 +1,4 @@
-# oncOS board map: Head & Neck SCC (oral cavity, oropharynx, larynx, hypopharynx and unknown primary)
+# ONCOS board map: Head & Neck SCC (oral cavity, oropharynx, larynx, hypopharynx and unknown primary)
 # Rows reviewed: 84a6118054eeded50a45e99e61ff71247ffa098e (2026-11-15)
 # Built 2026-11-12 from the structure plan, an independent review and Jonan's choices (full detail, KEYNOTE-689 numbered, notable trials as ※ lines)
 # Format and rules: see the header of maps/early-nsclc/map.txt
