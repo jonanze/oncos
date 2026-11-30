@@ -43,8 +43,7 @@
 #   cancer. The same exception covers the basket rows of the Tumour-Agnostic sheet (KEYNOTE-158 and its TMB analysis,
 #   the larotrectinib and entrectinib pooled analyses, ROAR, NCI-MATCH Subprotocol H, LIBRETTO-001, eNRGy and
 #   DESTINY-PanTumor02), each behind a guideline option with no randomised trial. Options that NCCN alone lists sit on
-#   ※ or ・ lines (rule ⑦). The Suker meta-analysis is under off: because NEOPAN gives randomised evidence for
-#   FOLFIRINOX in locally advanced disease (Jonan to confirm)
+#   ※ or ・ lines (rule ⑦). The Suker meta-analysis sits beside NEOPAN because ESMO and NCCN cite it (Jonan 2026-11-30)
 # Licence test (Jonan 2026-11-16): S-1 is marketed internationally and is on the Singapore Cancer Drug List, so S-1
 #   options are numbered options. Nimotuzumab is licensed in China only and stays on a ※ line
 # Option order where guidelines disagree is Jonan's call and is drafted here as: FOLFIRINOX, NALIRIFOX, then
@@ -116,6 +115,7 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
       ・With a known BRCA1/2 or PALB2 variant, cisplatin with gemcitabine or FOLFIRINOX is preferred 〔NCCN 2A, preferred〕, and with a germline BRCA variant a platinum-containing regimen is suggested 〔JPS C, weak〕
       ・Resectability is reviewed by the multidisciplinary tumour board every 2 to 3 months 〔PAGA III, A〕 〔ESMO III, A〕, and a second opinion on unresectability is sought from a high-volume centre 〔NCCN〕
       ~ NEOPAN {pmid 40378359}
+      ~ FOLFIRINOX in LAPC (Suker meta-analysis) {pmid 27160474}
       * JCOG1407 {pmid 36652891}
     ② Combination chemotherapy not feasible: gemcitabine 〔JPS C, weak〕 〔NCCN 2A〕, or S-1 〔JPS C, weak〕
     ③ Chemoradiotherapy as the first treatment is an alternative to chemotherapy alone 〔JPS B, weak〕
@@ -259,5 +259,4 @@ panel: Older patients > Metastatic disease: first line
   ② Geriatric assessment is suggested before treatment 〔JPS D, weak〕 〔NCCN〕
 
 off:
-  FOLFIRINOX in LAPC (Suker meta-analysis) {pmid 27160474} | Non-randomised with randomised evidence available: NEOPAN tested FOLFIRINOX against gemcitabine in locally advanced disease
   PANOVA-3 {pmid 40448572} | No licence or recommendation for tumour treating fields in pancreatic cancer

@@ -42,8 +42,8 @@
 # Single-arm exceptions (inclusion rule ①, as LORIN on the early NSCLC map and APT on the HER2+ EBC map): PERUSE, since the
 #   choice of paclitaxel or nab-paclitaxel with trastuzumab and pertuzumab rests on it and no randomised trial compares the
 #   taxanes, and DESTINY-Breast12, since trastuzumab deruxtecan for active brain metastases rests on it and no randomised
-#   trial covers active brain metastases. DESTINY-Breast01 is under off: because DESTINY-Breast02 is the randomised trial
-#   in the same setting
+#   trial covers active brain metastases. DESTINY-Breast01 sits beside DESTINY-Breast02, the randomised trial in the same
+#   setting, because ASCO cites it (Jonan 2026-11-30)
 # China-only drugs (Jonan 2026-11-15): anbenitamab with HB1801, trastuzumab botidotin, trastuzumab rezetecan and pyrotinib
 #   stay on ※ lines that say the trial ran in China and that the drug has no EU or US licence
 # PRECIOUS sits on a ※ line beside the ABC8 statement against dual blockade beyond progression, as the trial that
@@ -161,6 +161,7 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
       ・Trastuzumab deruxtecan is preferred when it was not given in the second line 〔ABC8〕
       ・The three regimens are not ranked, and the choice also weighs toxicity and schedule 〔PAGA〕 〔ESMO〕 〔ASCO〕
     + DESTINY-Breast02 {pmid 37086745}
+    ~ DESTINY-Breast01 {pmid 31825192}
     + HER2CLIMB {pmid 31825569}
     + TH3RESA {pmid 24793816}
     ② After trastuzumab deruxtecan, the tucatinib regimen and trastuzumab emtansine: trastuzumab with a chemotherapy not yet given 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 II/A〕, lapatinib with trastuzumab 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 I/B〕 or with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, neratinib with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, or margetuximab with chemotherapy 〔PAGA I, B〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕
@@ -225,4 +226,3 @@ panel: Brain metastases
   ※ Treatment is planned by a multidisciplinary team 〔ESMO V, A〕 〔NCCN〕 〔ASCO Intermediate, Strong〕 〔ABC8 Expert opinion/C〕
   ※ After treatment, brain MRI is repeated every 2 to 3 months for 1 to 2 years and every 4 to 6 months after that 〔NCCN〕
 off:
-  DESTINY-Breast01 {pmid 31825192} | Single-arm trial with randomised evidence available. DESTINY-Breast02 is the randomised trial of trastuzumab deruxtecan after trastuzumab emtansine and sits on the map, with DESTINY-Breast03 in the second line

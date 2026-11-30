@@ -82,7 +82,7 @@
 #   BRAF and MEK inhibitors, ipilimumab-based therapy, then lifileucel
 # Single-arm trials cited because a licence or recommendation rests on them and no randomised trial of that option exists
 #   in that setting (inclusion.txt ①): C-144-01, IGNYTE, COMBI-MB, GEM-1402, Pelster 2021, Hodi 2013, Guo 2011, TEAM,
-#   LEAP-004 and RELATIVITY-020. CheckMate 204 is under off:, as the randomised ABC trial tested the same option (review 5)
+#   LEAP-004 and RELATIVITY-020. CheckMate 204 sits beside ABC because ASCO and NCCN cite it (Jonan 2026-11-30)
 # Not yet on the sheet, as chips (intake.txt, each needs Jonan's go), PMIDs checked in PubMed 2026-11-26: CheckMate 511,
 #   OpACIN-neo, ANZMTG 01.02/TROG 02.01, IMMUNED, CheckMate 915, RELATIVITY-098, SWOG S1404, E1609, BRIM8, Lian 2013,
 #   MASTERKEY-265, IMspire150, KEYNOTE-022, SWOG S1616, RELATIVITY-020, LEAP-004, Hodi 2013, Guo 2011, TEAM, NEMO, ABC,
@@ -343,6 +343,7 @@ panel: Brain metastases from cutaneous melanoma > Unresectable stage III or stag
     ・Local therapy can be deferred until intracranial progression 〔NCCN〕 〔ASCO〕, with MRI every 6 to 8 weeks for lesions under 3 cm 〔NCCN〕
     ・Early stereotactic radiosurgery may be preferred to salvage radiosurgery 〔ESMO IV, C〕
     ~ ABC {pmid 29602646}
+    ~ CheckMate 204 {pmid 30134131}
   ② Symptomatic brain metastases on prednisolone under 10 mg daily: BRAF and MEK inhibitors for a BRAF V600 mutation, or nivolumab with ipilimumab 〔ESMO III, A〕
     ・Neurosurgery for an accessible symptomatic lesion can precede nivolumab with ipilimumab 〔ESMO IV, C〕
     ~ COMBI-MB {pmid 28592387}
@@ -354,5 +355,4 @@ panel: Brain metastases from cutaneous melanoma > Unresectable stage III or stag
 
 off:
   BRIM-3 {pmid 21639808} | Superseded by BRAF and MEK inhibitor combinations. The line on a BRAF inhibitor alone carries ESMO's grade for encorafenib, whose randomised arm is in COLUMBUS
-  CheckMate 204 {pmid 30134131} | Non-randomised, with randomised evidence available: ABC tested nivolumab with ipilimumab in the same population (inclusion.txt ①)
   Sheng et al. {pmid 31403867} | Single-arm phase Ib trial, and toripalimab with axitinib holds no EU or US licence for melanoma (Jonan 2026-11-26)

@@ -37,7 +37,7 @@ try {
   const mapsDir = path.join(tmp, 'maps'), dataDir = path.join(tmp, 'data'), mDir = path.join(mapsDir, 'demo');
   fs.mkdirSync(mDir, {recursive: true});
   fs.mkdirSync(dataDir, {recursive: true});
-  for (const f of ['outline.js', 'check.cjs', 'watch.cjs']) {
+  for (const f of ['outline.js', 'check.cjs', 'watch.cjs', 'guideline-cited.txt']) {
     fs.copyFileSync(path.join(__dirname, f), path.join(mapsDir, f));
   }
   const mapTxt = [
@@ -144,7 +144,42 @@ try {
   const demo2 = JSON.parse(wt2.stdout).maps.demo;
   assert.strictEqual(demo2.error, null);
   assert.strictEqual(demo2.changes.length, 0);
-  console.log('watch-test ok');
 } finally {
   fs.rmSync(tmp, {recursive: true, force: true});
 }
+
+// 3. check.cjs: a study other than a trial goes on a map only when guideline-cited.txt lists it with a guideline
+//    that is a source: of that map, or with "Jonan" (Jonan 2026-11-30); a listed study on no map fails
+const tmp3 = fs.mkdtempSync(path.join(os.tmpdir(), 'oncos-map-cited-'));
+try {
+  const mapsDir = path.join(tmp3, 'maps'), mDir = path.join(mapsDir, 'demo');
+  fs.mkdirSync(mDir, {recursive: true});
+  fs.mkdirSync(path.join(tmp3, 'data'));
+  for (const f of ['outline.js', 'check.cjs']) fs.copyFileSync(path.join(__dirname, f), path.join(mapsDir, f));
+  fs.writeFileSync(path.join(mapsDir, 'guideline-cited.txt'), [
+    '# demo', '40000001 | COHORT-NCCN | NCCN | notes', '40000002 | COHORT-ESMO | ESMO | notes',
+    '40000004 | COHORT-JONAN | Jonan | named', '40000005 | COHORT-OFF | NCCN | notes', 'not a line'].join('\n') + '\n');
+  fs.writeFileSync(path.join(mDir, 'map.txt'), [
+    '# Demo map', '# Rows reviewed: ' + 'a'.repeat(40) + ' (2026-11-30)', '# 〔NCCN 2.2026〕', 'map: Demo',
+    'source: NCCN {url https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1419} {ver 2.2026}',
+    'tree: Demo disease', '  First line', '    ① Standard regimen 〔NCCN 1〕',
+    '      ~ ARM {pmid 40000000}', '      * COHORT-NCCN {pmid 40000001}', '      * COHORT-ESMO {pmid 40000002}',
+    '      * COHORT-NONE {pmid 40000003}', '      * COHORT-JONAN {pmid 40000004}',
+    'off:', '  COHORT-OFF {pmid 40000005} | Not used'].join('\n') + '\n');
+  const row = (n, study, type) => ({anchor: 't-' + study.toLowerCase(), study, sheet: 'Demo', type, refs: [{label: 'primary', pmid: String(n)}]});
+  fs.writeFileSync(path.join(tmp3, 'data', 'evidence.json'), JSON.stringify({trials: [
+    row(40000000, 'ARM', 'Single-arm clinical trial (phase II)'), row(40000001, 'COHORT-NCCN', 'Retrospective cohort study'),
+    row(40000002, 'COHORT-ESMO', 'Prospective cohort study'), row(40000003, 'COHORT-NONE', 'Registry study'),
+    row(40000004, 'COHORT-JONAN', 'Observational cohort study'), row(40000005, 'COHORT-OFF', 'Retrospective cohort study')]}));
+  const out = JSON.parse(cp.spawnSync(process.execPath, [path.join(mapsDir, 'check.cjs'), '--json'], {cwd: tmp3, encoding: 'utf8'}).stdout);
+  const texts = out.problems.filter(p => p.kind === 'study-type').map(p => p.text);
+  assert.strictEqual(texts.length, 4, texts.join('\n'));
+  assert(texts.some(t => /COHORT-ESMO: .*none of them a source/.test(t)));
+  assert(texts.some(t => /COHORT-NONE: .*list it in maps\/guideline-cited\.txt/.test(t)));
+  assert(texts.some(t => /COHORT-OFF is on no map/.test(t)));
+  assert(texts.some(t => /guideline-cited\.txt:6: lines are/.test(t)));
+  assert(!texts.some(t => /ARM|COHORT-NCCN|COHORT-JONAN/.test(t)));
+} finally {
+  fs.rmSync(tmp3, {recursive: true, force: true});
+}
+console.log('watch-test ok');

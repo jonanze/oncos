@@ -80,6 +80,7 @@ course: Localised colon cancer
     ※ Stage II: ctDNA-guided treatment was non-inferior in one randomised phase 2 trial
       ・Not for treatment decisions outside a trial 〔NCCN 2A〕
       ~ DYNAMIC {pmid 35657320}
+      * GALAXY {pmid 36646802}
     next: Exercise and aspirin after resection
   Stage III, pMMR
     branch: pMMR
@@ -151,7 +152,6 @@ panel: Duration of CAPOX or FOLFOX > Stage III, pMMR
 
 off:
   INT 0035 {pmid 2300087} | Superseded: levamisole is withdrawn and fluorouracil with leucovorin replaced it
-  GALAXY {pmid 36646802} | Non-randomised cohort with randomised evidence available, prognostic only
   IROCAS {pmid 42927853} | Negative adjuvant trial. The Not recommended panel was removed (Jonan 2026-11-11)
   NSABP C-08 {pmid 20940184} | Negative adjuvant trial. The Not recommended panel was removed (Jonan 2026-11-11)
   AVANT {pmid 23168362} | Negative adjuvant trial. The Not recommended panel was removed (Jonan 2026-11-11)
