@@ -363,6 +363,7 @@ panel: Progression, EGFR exon 19 or L858R > Exon 19 or L858R
   ・Not licensed in the EU or US
     + SAFFRON {pmid 42929693}
     ~ SACHI {pmid 41544643}
+    ~ SAVANNAH {pmid 40461383}
     ~ INSIGHT 2 {pmid 39089305}
   ③ After first-line amivantamab with lazertinib: platinum-based chemotherapy, or the first-line options for disease without a driver 〔NCCN 2A〕
   ④ After a TKI and platinum chemotherapy: datopotamab deruxtecan 〔NCCN 2A, preferred〕 〔ASCO Low, Conditional〕 〔ESMO III, B〕
@@ -380,6 +381,7 @@ panel: Progression, EGFR exon 19 or L858R > Exon 19 or L858R
       ~ PANKU-Lung01 {pmid 42933461}
   ⑤ Transformation to small cell: platinum with etoposide
   ・Rebiopsy at progression to detect transformation
+    * Marcoux 2018 {pmid 30550363}
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, EGFR exon 20 > Exon 20 insertion
@@ -562,7 +564,6 @@ off:
   PROFILE 1014 {pmid 25470694} | Crizotinib vs chemotherapy for ALK, replaced by ALEX and CROWN
   BR.21 {pmid 16014882} | Erlotinib in unselected second-line disease, no longer used
   PARAMOUNT {pmid 22341744} | Pemetrexed maintenance after chemotherapy alone, now part of KEYNOTE-189
-  Marcoux 2018 {pmid 30550363} | Retrospective cohort, maps cite trials only, the statement stays
   IPASS {pmid 19692680} | Superseded: EGFR testing is routine, so clinical selection for a TKI is historical
   AENEAS2 {pmid 42296979} | No licence or recommendation: aumolertinib is not licensed in the EU or US
   LUX-Lung 3 {pmid 23816960} | Afatinib vs chemotherapy, superseded by FLAURA
@@ -570,4 +571,3 @@ off:
   DESTINY-Lung01 {pmid 34534430} | 6.4 mg/kg dose, DESTINY-Lung02 set 5.4 mg/kg
   POD1UM-304 {pmid 40983066} | Retifanlimab with chemotherapy: ASCO alone recommends it 〔ASCO Moderate, Conditional〕, with no EU or US licence for NSCLC and no NCCN listing
   Sampath 2025 {pmid 41054436} | Non-randomised, no licence or recommendation rests on it
-  SAVANNAH {pmid 40461383} | Non-randomised with randomised evidence available (SAFFRON, SACHI)
