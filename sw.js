@@ -106,6 +106,15 @@ self.addEventListener('fetch', (e) => {
       hit || fetch(req).catch(() => Response.error())));
     return;
   }
+  // Map engine, styles, and outlines are updated between shell releases: try the network first
+  // so layout and content changes show on the first open, falling back to the runtime cache offline.
+  if (url.pathname.startsWith('/maps/')) {
+    e.respondWith(
+      fetch(req).then((resp) => keep(req, resp))
+        .catch(() => caches.open(RUNTIME).then((c) => c.match(req)).then((hit) => hit || Response.error()))
+    );
+    return;
+  }
   e.respondWith(caches.open(RUNTIME).then((c) => c.match(req)).then((hit) => {
     const fresh = fetch(req).then((resp) => keep(req, resp));
     if (hit) {

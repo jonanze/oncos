@@ -309,7 +309,7 @@
       function spanH(a, z){
         var s = 0;
         for (var i = a; i < z; i++) s += (grpHs[i] || 0);
-        return s + Math.max(0, z - a - 1) * 12;
+        return s + Math.max(0, z - a - 1) * 14;
       }
       function bestPart(n){
         var G = grpEls.length;
@@ -336,6 +336,14 @@
         for (var k = n, cur = G; k > 1; k--) { cur = prev[k][cur]; cuts[k - 1] = cur; }
         return {h: dp[n][G], cuts: cuts};
       }
+      function partStats(part){
+        var n = part.cuts.length - 1, hs = [], minH = Infinity, sumH = 0;
+        for (var c = 0; c < n; c++) {
+          var h = spanH(part.cuts[c], part.cuts[c + 1]);
+          hs.push(h); if (h < minH) minH = h; sumH += h;
+        }
+        return {hs: hs, minH: minH, maxH: part.h, fill: part.h > 0 ? sumH / (n * part.h) : 1};
+      }
       function pack(n, cuts){
         if (!box) return;
         var key = n + ':' + cuts.join(',');
@@ -352,8 +360,9 @@
         box.innerHTML = '';
         box.appendChild(frag);
       }
-      // a block takes n explicit columns only when every column gets at least one whole main point (.grp)
-      // and the resulting column heights are balanced; main points never break across columns
+      // a block takes k explicit columns only when every column gets at least one whole main point (.grp),
+      // each additional column genuinely shortens the box (>=12% and >=32px over k-1), no tiny caveat sits
+      // stranded alone beside a tall column, and overall column fill stays >=58%
       b.cols = function(n){
         el.classList.remove('one');
         // a block with a grid widens as a whole while each step makes it at least a seventh shorter
@@ -363,16 +372,25 @@
           put(k); return;
         }
         if (!box) { put(1); return; }
-        for (n = Math.max(1, n); n > 1; n--) {
-          if (b.groups < n) continue;
-          var minC = (!course && b.groups >= n) ? n * 55 : n * 80;
-          if (!b.band && b.c1 < minC) continue;
-          var part = bestPart(n);
-          var lim = Math.min(0.85 * b.c1, Math.max(b.maxG + 8, (course ? 1.25 : 1.35) * b.c1 / n));
-          if (part.h <= lim) { pack(n, part.cuts); put(n); return; }
+        var cap = Math.min(Math.max(1, n), b.groups);
+        var parts = [null, bestPart(1)];
+        for (var k = 2; k <= cap; k++) parts[k] = bestPart(k);
+        var chosen = 1;
+        for (var k = 2; k <= cap; k++) {
+          var minC = (!course && b.groups >= k) ? k * 55 : k * 80;
+          if (!b.band && b.c1 < minC) break;
+          var pPrev = parts[k - 1], pCur = parts[k];
+          // never add a column that saves <12% or <32px over k-1 columns
+          if (pCur.h > pPrev.h * 0.88 || pPrev.h - pCur.h < 32) continue;
+          var st = partStats(pCur);
+          // never strand a tiny 1-2 line caveat alone beside a tall column
+          if (st.minH < 75 && st.minH < 0.30 * st.maxH) continue;
+          // require solid overall column fill (<=42% empty area)
+          if (st.fill < 0.58) continue;
+          chosen = k;
         }
-        pack(1, [0, grpEls.length]);
-        put(1);
+        pack(chosen, parts[chosen].cuts);
+        put(chosen);
       };
       // a band can instead give each numbered option or ※ group a column of its own, tops aligned
       // (Jonan 2026-11-11: no option spilling under another, no lone ※ column)
@@ -387,8 +405,14 @@
         curKey = '';
         pack(1, [0, grpEls.length]);
         put(1);
-        b.h1 = el.offsetHeight; b.c1 = box ? box.offsetHeight : 0; b.maxG = 0;
-        grpHs = grpEls.map(function(g){ var h = g.offsetHeight; if (h > b.maxG) b.maxG = h; return h; });
+        b.h1 = el.offsetHeight; b.c1 = box ? box.offsetHeight : 0; b.maxG = 0; b.minG = Infinity;
+        grpHs = grpEls.map(function(g){
+          var h = g.offsetHeight;
+          if (h > b.maxG) b.maxG = h;
+          if (h < b.minG) b.minG = h;
+          return h;
+        });
+        if (!grpHs.length) b.minG = 0;
       };
       b.measure1(); blocks.push(b); return b;
     }
@@ -710,9 +734,16 @@
       if (span && bands.length) {
         var bb = blocks.filter(function(b){ return bands.indexOf(b.el) >= 0; });
         var rowW = function(){ return bb.reduce(function(t, b){ return t + b.width(b.n); }, 0) + 40 * (bb.length - 1); };
-        bb.forEach(function(b){ b.full = !!b.flow; });
-        // on a board, first every band with two to four near-even groups takes one column per group, tallest first, while the row fits
-        if (split) bb.filter(function(b){ return !b.grid && !b.flow && b.groups > 1 && b.groups <= COL_MAX && (!b.maxG || b.maxG <= 2 * b.c1 / b.groups); })
+        bb.forEach(function(b){
+          b.full = !!b.flow;
+          if (b.flow && b.groups > 1) {
+            var fitCols = Math.max(1, Math.min(COL_MAX, Math.floor((b.width(1) - PAD + COL_GAP) / (COL_W + COL_GAP))));
+            if (fitCols > 1) b.cols(fitCols);
+          }
+        });
+        // on a board, first every band with two to four genuinely balanced groups takes one column per group,
+        // tallest first, while the row fits; uneven bands fall through to density-checked b.cols() below
+        if (split) bb.filter(function(b){ return !b.grid && !b.flow && b.groups > 1 && b.groups <= COL_MAX && b.maxG > 0 && b.minG >= 0.40 * b.maxG && !(b.minG < 75 && b.minG < 0.30 * b.maxG); })
           .sort(function(x, y){ return y.el.offsetHeight - x.el.offsetHeight; })
           .forEach(function(b){ if (rowW() + (b.groups - b.n) * (COL_W + COL_GAP) <= span) { b.split(); b.full = true; } });
         for (var guard = 0; guard < 24; guard++) {

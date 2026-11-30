@@ -201,6 +201,28 @@ function measure(){
         if (hit) res.push('flowchart: a line runs under "' + name + '"'); });
     });
   });
+  // box structure: every explicit column in a .cols grid starts flush at the top, and no multi-column box
+  // carries a zero-gain extra column whose adjacent columns could have stacked within the same box height
+  world.querySelectorAll('.blk.step, .blk.leaf, .blk.panel, .blk.band').forEach(el => {
+    const cols = el.querySelector('.cols');
+    if (!cols) return;
+    const cs = [...cols.querySelectorAll(':scope > .col')];
+    if (cs.length < 2) return;
+    const title = (el.querySelector('h2, .hd') ? el.querySelector('h2, .hd').textContent : el.textContent).trim().slice(0, 42);
+    const tops = cs.map(c => {
+      const f = c.querySelector('.grp > .ln, .grp > .trials');
+      return f ? f.getBoundingClientRect().top - cols.getBoundingClientRect().top : 0;
+    });
+    if (Math.max(...tops) - Math.min(...tops) > 2)
+      res.push('column tops misaligned by ' + Math.round(Math.max(...tops) - Math.min(...tops)) + ' px in "' + title + '"');
+    const hs = cs.map(c => c.offsetHeight), maxH = Math.max(...hs);
+    for (let i = 0; i < hs.length - 1; i++) {
+      if (hs[i] + 14 + hs[i + 1] <= maxH) {
+        res.push('zero-gain extra column in "' + title + '" (' + hs.join('+') + ')');
+        break;
+      }
+    }
+  });
   return {n:chips.length, res, warn};
 }
 
