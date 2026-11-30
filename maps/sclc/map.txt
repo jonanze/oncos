@@ -245,6 +245,7 @@ course: Small-cell lung cancer
     ・At PS 0–1 〔JLCS B, 1〕
     ・US accelerated licence 2024, full licence 2025, EU licence 2026
       + DeLLphi-304 {pmid 40454646}
+      ~ DeLLphi-301 {pmid 37861218}
     ② Platinum and etoposide rechallenge, with or without immunotherapy, PS 0–2 〔NCCN 2A, preferred〕
     ・Platinum rechallenge 〔ASCO Moderate, Strong〕
     ・Carboplatin and etoposide 〔JLCS A, 2〕
@@ -255,6 +256,7 @@ course: Small-cell lung cancer
     ・Lurbinectedin alone has no US licence since September 2026 and was never licensed alone in the EU
       + O'Brien 2006 {pmid 17135646}
       - von Pawel 1999 {pmid 10080612}
+      ~ PM1183-B-005-14 {pmid 32224306}
     ④ Cisplatin, etoposide and irinotecan 〔JLCS A, 2〕
       + JCOG0605 {pmid 27312053}
     ※ Amrubicin 〔JLCS A, 2〕
@@ -273,6 +275,4 @@ course: Small-cell lung cancer
 off:
   Roth 1992 {pmid 1310103} | CAV and alternating regimens no longer used, platinum and etoposide is standard
   Fukuoka 1991 {pmid 1648142} | CAV and alternating regimens no longer used, platinum and etoposide is standard
-  DeLLphi-301 {pmid 37861218} | Phase II dose selection in third line, DeLLphi-304 set tarlatamab after platinum
-  PM1183-B-005-14 {pmid 32224306} | Single-arm phase II behind the US accelerated approval of lurbinectedin alone, LAGOON did not confirm it and the FDA withdrew the second-line indication in September 2026
   BL-B01D1-101 {pmid 42497381} | Single-arm phase Ib in China, izalontamab brengitecan not licensed

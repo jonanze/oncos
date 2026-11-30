@@ -247,6 +247,7 @@ course: Unresectable pleural mesothelioma
       ~ MAPS2 {pmid 30660609}
       ~ CONFIRM {pmid 34656227}
       - PROMISE-meso {pmid 32976938}
+      ~ KEYNOTE-158 {pmid 33836153}
     ② Gemcitabine with ramucirumab 〔ESMO III, C〕 〔ASCO Moderate, Strong〕 〔NCCN 2A, other recommended〕
     ・Ramucirumab has no licence for this cancer
       + RAMES {pmid 34499874}
@@ -278,4 +279,3 @@ course: Unresectable pleural mesothelioma
     ・Clinical trial participation 〔ESMO V, C〕
 
 off:
-  KEYNOTE-158 {pmid 33836153} | Single-arm cohort of pembrolizumab alone, PROMISE-meso is the randomised evidence for pembrolizumab alone and sits on the map
