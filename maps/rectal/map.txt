@@ -118,6 +118,7 @@ course: Stage II and III rectal cancer
     ② Examination, endoscopy and MRI every 3 months for 2 years, then every 6 months 〔ESMO I, A〕
       ・MRI every 6 months for up to 3 years 〔NCCN〕
     ※ Most regrowths arise in the bowel wall within 2 years
+      * IWWD {pmid 29976470}
     ※ Watch and wait is not recommended after chemotherapy alone 〔ESMO I, D〕
     ※ Near-complete response in a baseline cT2 or cT3a N0 tumour: local excision 〔ESMO II, B〕
     next: Salvage resection | Regrowth
@@ -171,4 +172,3 @@ panel: Order of TNT > High risk, pMMR
 
 off:
   Habr-Gama 2004 {pmid 15383798} | Non-randomised with randomised evidence available: retrospective cohort, watch and wait rests on OPRA
-  IWWD {pmid 29976470} | Non-randomised with randomised evidence available: registry, its regrowth pattern stays as a plain ※ line

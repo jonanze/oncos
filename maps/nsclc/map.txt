@@ -167,6 +167,7 @@ tree: Advanced NSCLC, first line
         ・Licensed in the EU and US for exon 19 deletion or L858R only
           ~ CHRYSALIS-2 Cohort C {pmid 41325571}
         ※ Grouping by protein structure predicts TKI benefit better than grouping by exon
+          * Robichaux 2021 {pmid 34526717}
         ※ T790M before any TKI: osimertinib 〔JLCS D, 2〕
     Fusion
       branch: FUS
@@ -273,6 +274,7 @@ tree: Advanced NSCLC, first line
           * Di Federico {pmid 42240993}
           ° Toxicity of note: grade 3 or higher treatment-related events were more frequent with added chemotherapy (PERSEE)
         ※ Survival on pembrolizumab alone was longer with TPS 90–100% than with 50–89%, in a retrospective study
+          * Aguilar 2019 {pmid 31435660}
         ※ Newer agents improved PFS over pembrolizumab alone from TPS 1%
         ・The trials ran in China only and OS is awaited
         ・None of these drugs is licensed in the EU or US
@@ -558,8 +560,6 @@ off:
   PROFILE 1014 {pmid 25470694} | Crizotinib vs chemotherapy for ALK, replaced by ALEX and CROWN
   BR.21 {pmid 16014882} | Erlotinib in unselected second-line disease, no longer used
   PARAMOUNT {pmid 22341744} | Pemetrexed maintenance after chemotherapy alone, now part of KEYNOTE-189
-  Robichaux 2021 {pmid 34526717} | Retrospective cohort, maps cite trials only, the statement stays
-  Aguilar 2019 {pmid 31435660} | Retrospective cohort, maps cite trials only, the statement stays
   Marcoux 2018 {pmid 30550363} | Retrospective cohort, maps cite trials only, the statement stays
   IPASS {pmid 19692680} | Superseded: EGFR testing is routine, so clinical selection for a TKI is historical
   AENEAS2 {pmid 42296979} | No licence or recommendation: aumolertinib is not licensed in the EU or US
