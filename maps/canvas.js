@@ -1634,83 +1634,178 @@
 
     /* ---- pan and zoom ---- */
     var st = {s:1, x:0, y:0}, fitS = 1, saved = null;
+    var vw = 0, vh = 0, viewLeft = 0, viewTop = 0, rectValid = false;
     try { saved = JSON.parse(sessionStorage.getItem('oncos-map-view-' + opts.id) || 'null'); } catch(e){}
+    function invalidateRect(){ rectValid = false; }
+    function ensureRect(){
+      if (rectValid) return;
+      var r = view.getBoundingClientRect();
+      viewLeft = r.left; viewTop = r.top;
+      if (!vw || !vh) { vw = view.clientWidth; vh = view.clientHeight; }
+      rectValid = true;
+    }
     function size(){
       var r = view.getBoundingClientRect();
       // full screen: the canvas runs to the foot of the window
       var h = document.documentElement.classList.contains('om-full') ? window.innerHeight - Math.max(0, r.top) :
         Math.max(360, window.innerHeight - Math.max(0, r.top) - 12);
       view.style.height = h + 'px';
-      fitS = Math.min(view.clientWidth / W, view.clientHeight / H, 1);
+      vw = view.clientWidth; vh = view.clientHeight;
+      viewLeft = r.left; viewTop = r.top; rectValid = true;
+      fitS = Math.min(vw / W, vh / H, 1);
     }
     function clamp(){
       st.s = Math.min(Math.max(st.s, fitS * 0.6), 2.5);
-      var vw = view.clientWidth, vh = view.clientHeight, w = W * st.s, h = H * st.s, pad = 80;
+      var w = W * st.s, h = H * st.s, pad = 80;
       st.x = Math.min(Math.max(st.x, Math.min(0, vw - w) - pad), Math.max(0, vw - w) + pad);
       st.y = Math.min(Math.max(st.y, Math.min(0, vh - h) - pad), Math.max(0, vh - h) + pad);
     }
-    // while the map moves it is a layer of its own, so a pan or zoom moves the drawn map rather than drawing
-    // it again on every frame; once it rests the layer goes and the text is drawn sharp at the new size
-    var saveT = null, moveT = null;
-    function apply(){
+    // Keep .om-world on a persistent compositor layer so panning translates on the GPU with zero
+    // forced layout, zero style recalcs, and zero layer teardown hitches. Only after a zoom change
+    // settles do we briefly nudge Safari to re-rasterise text sharp at the new scale.
+    var saveT = null, crispT = null, crispRaf = 0, rafId = 0;
+    var lastScalePct = null, lastRasterScale = 1;
+    function flush(){
+      if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
       clamp();
-      view.classList.add('moving');
-      clearTimeout(moveT);
-      moveT = setTimeout(function(){ view.classList.remove('moving'); }, 250);
-      world.style.transform = 'translate(' + st.x + 'px,' + st.y + 'px) scale(' + st.s + ')';
-      if (opts && opts.onScale) opts.onScale(st.s);
-      clearTimeout(saveT);
-      saveT = setTimeout(function(){ try { sessionStorage.setItem('oncos-map-view-' + opts.id, JSON.stringify(st)); } catch(e){} }, 200);
+      world.style.transform = 'translate3d(' + st.x + 'px,' + st.y + 'px,0) scale(' + st.s + ')';
+      var pct = Math.round(st.s * 100);
+      if (pct !== lastScalePct) {
+        lastScalePct = pct;
+        if (opts && opts.onScale) opts.onScale(st.s);
+      }
+      if (Math.abs(st.s - lastRasterScale) > 0.02) {
+        clearTimeout(crispT);
+        crispT = setTimeout(function(){
+          crispT = null;
+          lastRasterScale = st.s;
+          world.style.willChange = 'auto';
+          crispRaf = requestAnimationFrame(function(){ crispRaf = 0; world.style.willChange = ''; });
+        }, 250);
+      }
+      if (!saveT) {
+        saveT = setTimeout(function(){
+          saveT = null;
+          try { sessionStorage.setItem('oncos-map-view-' + opts.id, JSON.stringify(st)); } catch(e){}
+        }, 250);
+      }
     }
+    function scheduleApply(){
+      clamp();
+      if (!rafId) rafId = requestAnimationFrame(flush);
+    }
+    function apply(){ flush(); }
     function fit(){
       size();
-      st.s = fitS; st.x = (view.clientWidth - W * fitS) / 2; st.y = Math.max(0, (view.clientHeight - H * fitS) / 2);
+      st.s = fitS; st.x = (vw - W * fitS) / 2; st.y = Math.max(0, (vh - H * fitS) / 2);
       apply();
     }
-    function zoomAt(f, cx, cy){
+    function zoomAt(f, cx, cy, async){
       var s0 = st.s; st.s = s0 * f; clamp();
-      var k = st.s / s0; st.x = cx - (cx - st.x) * k; st.y = cy - (cy - st.y) * k; apply();
+      var k = st.s / s0; st.x = cx - (cx - st.x) * k; st.y = cy - (cy - st.y) * k;
+      if (async) scheduleApply(); else apply();
     }
-    function local(e){ var r = view.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+    function local(e){ ensureRect(); return [e.clientX - viewLeft, e.clientY - viewTop]; }
 
+    var trackpadUntil = 0, rectIdleT = null;
     view.addEventListener('wheel', function(e){
       e.preventDefault();
-      var p = local(e), dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
-      var mouse = e.deltaMode === 1 || (e.deltaX === 0 && Math.abs(e.deltaY) >= 50 && e.deltaY % 1 === 0);
-      if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-dy * 0.01), p[0], p[1]);
-      else if (mouse) zoomAt(Math.exp(-dy * 0.0015), p[0], p[1]);
-      else { st.x -= e.deltaX; st.y -= e.deltaY; apply(); }
+      var dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * vh : e.deltaY;
+      var dx = e.deltaMode === 1 ? e.deltaX * 16 : e.deltaMode === 2 ? e.deltaX * vw : e.deltaX;
+      clearTimeout(rectIdleT);
+      rectIdleT = setTimeout(invalidateRect, 180);
+      if (e.ctrlKey || e.metaKey) {
+        var p = local(e);
+        zoomAt(Math.exp(-dy * 0.01), p[0], p[1], true);
+        return;
+      }
+      var now = e.timeStamp || Date.now();
+      var isNotchedMouse = false;
+      if (e.deltaMode === 1) {
+        isNotchedMouse = true;
+      } else if (now > trackpadUntil && dx === 0 && dy !== 0) {
+        var ady = Math.abs(dy), wd = e.wheelDeltaY;
+        if (ady >= 100 && (ady % 100 === 0 || ady % 120 === 0 || (wd && wd % 120 === 0))) {
+          isNotchedMouse = true;
+        }
+      }
+      if (isNotchedMouse) {
+        var p2 = local(e);
+        zoomAt(Math.exp(-dy * 0.0015), p2[0], p2[1], true);
+      } else {
+        trackpadUntil = now + 300;
+        st.x -= dx; st.y -= dy;
+        scheduleApply();
+      }
     }, {passive:false});
 
-    var pts = new Map(), moved = false, last = null;
+    var pts = new Map(), moved = false, dragJustEnded = false, last = null, downOrigin = null;
+    function dragSlop(type){ return type === 'mouse' ? 6 : 10; }
     view.addEventListener('pointerdown', function(e){
       if (e.button !== 0 && e.pointerType === 'mouse') return;
+      if (e.pointerType === 'mouse') pts.clear();
       pts.set(e.pointerId, [e.clientX, e.clientY]);
-      if (pts.size === 1) moved = false;
+      if (pts.size === 1) { moved = false; dragJustEnded = false; downOrigin = [e.clientX, e.clientY]; }
+      else { moved = true; invalidateRect(); }
       last = null;
     });
     view.addEventListener('pointermove', function(e){
       if (!pts.has(e.pointerId)) return;
-      var prev = pts.get(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+      if (e.pointerType === 'mouse' && (e.buttons & 1) === 0) { up(e); return; }
+      var prev = pts.get(e.pointerId);
       if (pts.size === 1) {
+        if (!moved) {
+          var ox = downOrigin ? downOrigin[0] : prev[0], oy = downOrigin ? downOrigin[1] : prev[1];
+          if (Math.hypot(e.clientX - ox, e.clientY - oy) < dragSlop(e.pointerType)) return;
+          moved = true;
+          try { view.setPointerCapture(e.pointerId); } catch(err){}
+          view.classList.add('drag');
+        }
         var dx = e.clientX - prev[0], dy = e.clientY - prev[1];
-        if (!moved && Math.abs(dx) + Math.abs(dy) < 4) { pts.set(e.pointerId, prev); return; }
-        if (!moved) { moved = true; try { view.setPointerCapture(e.pointerId); } catch(err){} view.classList.add('drag'); }
-        st.x += dx; st.y += dy; apply();
+        pts.set(e.pointerId, [e.clientX, e.clientY]);
+        st.x += dx; st.y += dy; scheduleApply();
       } else if (pts.size === 2) {
+        pts.set(e.pointerId, [e.clientX, e.clientY]);
         moved = true;
-        var v = Array.from(pts.values()), r = view.getBoundingClientRect();
-        var d = Math.hypot(v[0][0] - v[1][0], v[0][1] - v[1][1]), cx = (v[0][0] + v[1][0]) / 2 - r.left, cy = (v[0][1] + v[1][1]) / 2 - r.top;
-        if (last) { st.x += cx - last.cx; st.y += cy - last.cy; zoomAt(d / last.d, cx, cy); }
+        var v = Array.from(pts.values());
+        ensureRect();
+        var d = Math.hypot(v[0][0] - v[1][0], v[0][1] - v[1][1]);
+        var cx = (v[0][0] + v[1][0]) / 2 - viewLeft, cy = (v[0][1] + v[1][1]) / 2 - viewTop;
+        if (last && last.d > 0) { st.x += cx - last.cx; st.y += cy - last.cy; zoomAt(d / last.d, cx, cy, true); }
         last = {d:d, cx:cx, cy:cy};
       }
     });
-    function up(e){ pts.delete(e.pointerId); last = null; if (!pts.size) view.classList.remove('drag'); }
-    view.addEventListener('pointerup', up); view.addEventListener('pointercancel', up);
-    view.addEventListener('click', function(e){ if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+    function up(e){
+      if (!pts.has(e.pointerId)) return;
+      pts.delete(e.pointerId);
+      last = null;
+      if (!pts.size) {
+        downOrigin = null;
+        view.classList.remove('drag');
+        if (moved) {
+          dragJustEnded = true;
+          moved = false;
+          setTimeout(function(){ dragJustEnded = false; }, 0);
+        }
+      }
+    }
+    view.addEventListener('pointerup', up);
+    view.addEventListener('pointercancel', up);
+    view.addEventListener('lostpointercapture', up);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', up);
+    window.addEventListener('scroll', invalidateRect, {passive:true});
+    var ro = typeof ResizeObserver === 'function' ? new ResizeObserver(function(){
+      vw = view.clientWidth; vh = view.clientHeight; rectValid = false;
+      if (W && H) fitS = Math.min(vw / W, vh / H, 1);
+    }) : null;
+    if (ro) ro.observe(view);
+    view.addEventListener('click', function(e){
+      if (moved || dragJustEnded) { e.stopPropagation(); e.preventDefault(); moved = false; dragJustEnded = false; }
+    }, true);
     view.addEventListener('keydown', function(e){
       if (e.target !== view) return;
-      var c = [view.clientWidth / 2, view.clientHeight / 2], k = e.key;
+      var c = [vw / 2, vh / 2], k = e.key;
       if (k === '+' || k === '=') zoomAt(1.25, c[0], c[1]);
       else if (k === '-') zoomAt(0.8, c[0], c[1]);
       else if (k === '0') fit();
@@ -1728,7 +1823,7 @@
       size();
       st.s = 1;
       st.x = 16 - n.x;
-      st.y = course ? 16 - n.y : view.clientHeight / 2 - (n.y + n.el.offsetHeight / 2);
+      st.y = course ? 16 - n.y : vh / 2 - (n.y + n.el.offsetHeight / 2);
       apply();
     }
     // phone: a row of the main headings above the canvas; a tap moves the map to that heading
@@ -1745,7 +1840,6 @@
       var r = model.tree, c = !course && r.children && r.children[0];
       if (!c) { read(heads[0]); return; }
       size();
-      var vw = view.clientWidth;
       var x0 = Math.min(r.x, c.x), x1 = Math.max(r.x + r.el.offsetWidth, c.x + c.el.offsetWidth);
       var y0 = Math.min(r.y, c.y), y1 = Math.max(r.y + r.el.offsetHeight, c.y + c.el.offsetHeight);
       st.s = Math.max(0.75, Math.min(1, (vw - 32) / (x1 - x0)));
@@ -1756,23 +1850,36 @@
     function start(){
       layout(); size();
       if (saved && saved.s) { st = saved; saved = null; apply(); } else { open(); opened = JSON.stringify(st); }
+      lastRasterScale = st.s;
     }
-    var opened = null;
+    var opened = null, destroyed = false;
     start();
     // once the web font is in, steps change height: an untouched opening view is taken again from the new layout
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){
+      if (destroyed || !document.body.contains(world)) return;
       var s = JSON.stringify(st); layout(); size();
       if (s === opened) { open(); opened = JSON.stringify(st); } else { st = JSON.parse(s); apply(); }
+      lastRasterScale = st.s;
     });
     return {
       fit: fit,
-      zoomIn: function(){ zoomAt(1.25, view.clientWidth / 2, view.clientHeight / 2); },
-      zoomOut: function(){ zoomAt(0.8, view.clientWidth / 2, view.clientHeight / 2); },
-      resetZoom: function(){ zoomAt(1 / st.s, view.clientWidth / 2, view.clientHeight / 2); },
+      zoomIn: function(){ zoomAt(1.25, vw / 2, vh / 2); },
+      zoomOut: function(){ zoomAt(0.8, vw / 2, vh / 2); },
+      resetZoom: function(){ zoomAt(1 / st.s, vw / 2, vh / 2); },
       scale: function(){ return st.s; },
       resize: function(){ size(); apply(); },
       world: world,
-      destroy: function(){ host.innerHTML = ''; }
+      destroy: function(){
+        destroyed = true;
+        if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+        if (crispRaf) { cancelAnimationFrame(crispRaf); crispRaf = 0; }
+        clearTimeout(saveT); clearTimeout(crispT); clearTimeout(rectIdleT);
+        window.removeEventListener('pointerup', up);
+        window.removeEventListener('pointercancel', up);
+        window.removeEventListener('scroll', invalidateRect);
+        if (ro) ro.disconnect();
+        host.innerHTML = '';
+      }
     };
   }
   window.oncosCanvas = {render: render};

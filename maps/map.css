@@ -37,13 +37,13 @@
 .om-sheet .nw{white-space:nowrap}
 
 /* canvas: pan and zoom over dotted paper */
-.om-view{position:relative;overflow:hidden;border:1px solid var(--b-line);border-radius:12px;background:var(--wb-paper,#fff);touch-action:none;cursor:grab;outline:none;user-select:none;-webkit-user-select:none}
+.om-view{position:relative;overflow:hidden;contain:layout paint style;border:1px solid var(--b-line);border-radius:12px;background:var(--wb-paper,#fff);touch-action:none;cursor:grab;outline:none;user-select:none;-webkit-user-select:none}
 :root[data-theme="dark"] .om-view{background:#1e2228}
 .om-view.drag{cursor:grabbing}
-.om-view.moving .om-world{will-change:transform}
+.om-view.drag .om-world{pointer-events:none}
 .om-view:focus-visible{outline:2px solid var(--b-ink);outline-offset:-2px}
-.om-world{position:absolute;left:0;top:0;transform-origin:0 0;background-image:linear-gradient(var(--wb-grid) 1px,transparent 1px),linear-gradient(90deg,var(--wb-grid) 1px,transparent 1px);background-size:40px 40px}
-.om-world .blk{position:absolute;z-index:2}
+.om-world{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform;contain:layout style;background-image:linear-gradient(var(--wb-grid) 1px,transparent 1px),linear-gradient(90deg,var(--wb-grid) 1px,transparent 1px);background-size:40px 40px}
+.om-world .blk{position:absolute;z-index:2;contain:layout style}
 .om-world .blk.jn{width:0;height:0;padding:0;border:0;overflow:hidden}
 
 /* blocks: a course step, a tree node and its text, a band and a panel are each one filled block */
@@ -106,7 +106,8 @@
 
 /* trial names: a plain list, as on the board; a tap opens the trial's card. (intake) marks a trial with no row yet */
 .om-world .trials{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 3px calc(var(--p,0px) + 20px)}
-.om-world .trials>.tch{padding:1px 9px;border-radius:999px;background:var(--wb-chip);color:var(--wb-chip-t);font-size:13px;white-space:nowrap}
+.om-world .trials>.tch{display:inline-flex;border-radius:999px;background:var(--wb-chip);color:var(--wb-chip-t);font-size:13px;white-space:nowrap}
+.om-world .trials>.tch>.trial{display:inline-block;padding:1px 9px;border-radius:999px}
 .om-world .trials>.tch.ni{background:none;color:var(--wb-chip);outline:1.2px dashed var(--wb-chip);outline-offset:-1.2px}
 :root[data-theme="dark"] .om-world .panel.open .trials>.tch{background:#dfe6ee;color:var(--wb-text)}
 :root[data-theme="dark"] .om-world .panel.open .trials>.tch.ni{background:none;color:#dfe6ee;outline-color:#dfe6ee}

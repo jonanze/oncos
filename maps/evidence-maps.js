@@ -75,7 +75,7 @@
     return {
       read: function(){
         var t = n.read();
-        if (mapSheet && t.group === mapSheet && !t.record) t.anchor = ANCHOR;
+        if (mapSheet && t.group === mapSheet) { delete t.record; t.anchor = ANCHOR; }
         else if (mapSheet) { mapSheet = null; schedule(); }
         return t;
       },
@@ -86,7 +86,8 @@
         mapSheet = m ? target.group : null;
         sync();
         var ok = n.open(t);
-        if (!ok && mapSheet) { mapSheet = null; sync(); }
+        if (!ok && mapSheet) { mapSheet = null; }
+        sync();
         return ok;
       }
     };
@@ -139,9 +140,14 @@
     if (on && pane) { pane.tabIndex = -1; pane.focus({preventScroll:true}); }
   }
 
+  var lastZoomPct = null;
   function syncZoom(s){
     var pct = Math.round((s || 1) * 100) + '%';
-    document.querySelectorAll('.om-bar [data-z="reset"], #map .om-fs [data-z="reset"]').forEach(function(b){ b.textContent = pct; });
+    if (pct === lastZoomPct) return;
+    lastZoomPct = pct;
+    document.querySelectorAll('.om-bar [data-z="reset"], #map .om-fs [data-z="reset"]').forEach(function(b){
+      if (b.textContent !== pct) b.textContent = pct;
+    });
   }
   function handleZoom(z){
     if (!ctrl) return;
@@ -218,7 +224,8 @@
     pane.hidden = false;
     if (drawn === id && pane.querySelector('.om-sheet')) { layout(); return; }
     drawn = id;
-    pane.innerHTML = ''; ctrl = null;
+    if (ctrl && ctrl.destroy) ctrl.destroy();
+    pane.innerHTML = ''; ctrl = null; lastZoomPct = null;
     load(id).then(function(html){
       if (drawn !== id || !document.body.contains(pane)) return;
       draw(pane, id, html);
@@ -262,6 +269,7 @@
     }
     window.oncosOutline.link(model, html.rows);
     window.oncosOutline.figures(model, html.rows);
+    lastZoomPct = null;
     ctrl = window.oncosCanvas.render(pane, model, {id: id, onScale: syncZoom, figures: html.rows ? 'Evidence' + (rowsDate ? ' ' + rowsDate : ', live') : 'Evidence did not load'});
     var fs = document.createElement('div');
     fs.className = 'om-fs';
@@ -275,6 +283,7 @@
       else if (b.dataset.fs === 'fit') { if (ctrl) ctrl.fit(); } else full(false);
     });
     pane.appendChild(fs);
+    lastZoomPct = null;
     if (ctrl && ctrl.scale) syncZoom(ctrl.scale());
   }
 
@@ -360,6 +369,10 @@
   }
   document.addEventListener('click', function(e){
     var tb = e.target.closest && e.target.closest('#map .trial');
+    if (!tb) {
+      var tch = e.target.closest && e.target.closest('#map .tch');
+      if (tch) tb = tch.querySelector('.trial');
+    }
     if (tb && tb.tagName !== 'A') {
       var key = tb.dataset.ev;
       if (cardKey === key && card && card.classList.contains('open')) closeCard();
