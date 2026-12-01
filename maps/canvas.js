@@ -1791,7 +1791,9 @@
     }
     view.addEventListener('pointerup', up);
     view.addEventListener('pointercancel', up);
-    view.addEventListener('lostpointercapture', up);
+    // only the view's own capture ending ends a drag: on touch, the browser first captures the finger to the
+    // block under it, and handing that capture to the view fires lostpointercapture on the block, which bubbles here
+    view.addEventListener('lostpointercapture', function(e){ if (e.target === view) up(e); });
     window.addEventListener('pointerup', up);
     window.addEventListener('pointercancel', up);
     window.addEventListener('scroll', invalidateRect, {passive:true});
@@ -1868,6 +1870,20 @@
       resetZoom: function(){ zoomAt(1 / st.s, vw / 2, vh / 2); },
       scale: function(){ return st.s; },
       resize: function(){ size(); apply(); },
+      // moves the map the least distance that brings el into the part of the canvas the caller can see
+      // (a client rect, such as the canvas above an open trial card); a part smaller than el gets its top
+      reveal: function(el, box){
+        var v = view.getBoundingClientRect(), r = el.getBoundingClientRect(), m = 8;
+        var t = Math.max(v.top, box ? box.top : -Infinity) + m, b = Math.min(v.bottom, box ? box.bottom : Infinity) - m;
+        var l = Math.max(v.left, box ? box.left : -Infinity) + m, rt = Math.min(v.right, box ? box.right : Infinity) - m;
+        var dx = 0, dy = 0;
+        if (b - t < r.height) dy = t - r.top;
+        else if (r.top < t || r.bottom > b) dy = (t + b - r.top - r.bottom) / 2;
+        if (rt - l < r.width) dx = l - r.left;
+        else if (r.left < l || r.right > rt) dx = (l + rt - r.left - r.right) / 2;
+        if (!dx && !dy) return;
+        st.x += dx; st.y += dy; apply();
+      },
       world: world,
       destroy: function(){
         destroyed = true;
