@@ -348,6 +348,7 @@
     var ev = card.querySelector('.ev');
     ev.hidden = false; ev.setAttribute('href', '/evidence/#' + anchor);
     card.classList.add('open');
+    inSight(btn);
     evidenceRows().then(function(m){
       if (cardKey !== anchor) return;
       var t = m[anchor];
@@ -359,7 +360,16 @@
       card.querySelector('.t').textContent = t.study + ' \u00b7 ' + t.year;
       body.innerHTML = v.rowFields(t);
       card.querySelector('.cb').scrollTop = 0;
+      inSight(btn);
     }, function(){ if (cardKey === anchor) body.innerHTML = ''; });
+  }
+  // the tapped trial stays in sight beside the card: above a phone's bottom sheet, left of the desktop panel
+  function inSight(btn){
+    if (!ctrl || !ctrl.reveal || !card || !document.body.contains(btn)) return;
+    var c = card.getBoundingClientRect(), box = {top: -Infinity, bottom: Infinity, left: -Infinity, right: Infinity};
+    if (c.left <= 1 && c.right >= window.innerWidth - 1) box.bottom = c.top;
+    else box.right = c.left;
+    ctrl.reveal(btn, box);
   }
   function closeCard(){
     if (card) card.classList.remove('open');
