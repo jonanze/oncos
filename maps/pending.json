@@ -1,7 +1,18 @@
 {
- "generated": "2026-11-30T23:41:08.967Z",
- "commit": "d95eedc8e00b5036c0a13f6a6d66ff3fd94bd752",
- "waiting": [],
+ "generated": "2026-12-01T23:41:30.198Z",
+ "commit": "3a8082ab3ab212edb716c1ab0f9e4ecd7b5c594a",
+ "waiting": [
+  {
+   "commit": "3a8082ab3ab212edb716c1ab0f9e4ecd7b5c594a",
+   "date": "2026-12-01",
+   "subject": "Map refresh 2026-12-01: gastro-oesophageal rows reviewed (CROSS 10-year update, no line change)"
+  },
+  {
+   "commit": "5e307a45ca3698ca0e35a072090fb46d4c44d3bf",
+   "date": "2026-12-02",
+   "subject": "Maps: park CALGB 80803 under off: on gastro-oesophageal"
+  }
+ ],
  "check": {
   "ok": true,
   "problems": [],
@@ -1411,8 +1422,8 @@
   "gastro-oesophageal": {
    "sheet": "Localized Gastroesophageal",
    "reviewed": {
-    "commit": "5e111d76477f76ba4c4ea8949911b16317209ccf",
-    "date": "2026-11-27"
+    "commit": "2b48c4f0ad3fd0f23e76f9bca355224962d5d014",
+    "date": "2026-12-01"
    },
    "changes": [],
    "guidelines_behind": [],
