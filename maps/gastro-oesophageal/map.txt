@@ -269,3 +269,6 @@ panel: Oesophagectomy > After preoperative treatment
   ※ Extended transthoracic resection did not significantly improve survival over transhiatal resection
     ・Perioperative morbidity was higher
     - Hulscher 2002 {pmid 12444180}
+
+off:
+  CALGB 80803 {pmid 34077237} | No licence or recommendation
