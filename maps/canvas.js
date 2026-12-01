@@ -1791,7 +1791,9 @@
     }
     view.addEventListener('pointerup', up);
     view.addEventListener('pointercancel', up);
-    view.addEventListener('lostpointercapture', up);
+    // only the view's own capture ending ends a drag: on touch, the browser first captures the finger to the
+    // block under it, and handing that capture to the view fires lostpointercapture on the block, which bubbles here
+    view.addEventListener('lostpointercapture', function(e){ if (e.target === view) up(e); });
     window.addEventListener('pointerup', up);
     window.addEventListener('pointercancel', up);
     window.addEventListener('scroll', invalidateRect, {passive:true});
