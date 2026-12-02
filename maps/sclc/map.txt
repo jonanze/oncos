@@ -1,5 +1,5 @@
 # ONCOS board map: SCLC
-# Rows reviewed: 84a6118054eeded50a45e99e61ff71247ffa098e (2026-11-15)
+# Rows reviewed: 1a3e0b6e7341a6fdeee66aed14c544dba3405322 (2026-12-02)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 #   join: Step | label  the line of next:, but the two steps stay in separate branches (limited stage runs down to relapse)
 #   Trial {url https://...}  a randomised trial with no PubMed record yet (congress abstract): link, listed for intake
@@ -37,7 +37,7 @@
 
 # Named by Jonan under maps/inclusion.txt: DeLLphi-305 on the main line before licence (③, 2026-11-09);
 #   KEYNOTE-604 and CheckMate 451 kept although negative experimental trials (⑥c: PD-1 alone, and as
-#   maintenance, does not work in extensive stage); TAISHAN-302 on a ※ line (③, trial in China) (2026-11-10);
+#   maintenance, does not work in extensive stage); TAISHAN-302 (2026-11-10) and ARTEMIS-008 (2026-12-02) on a ※ line (③, trials in China);
 #   LAGOON has no trial line until an abstract or paper appears; the FDA withdrawal ※ line stays (2026-11-10)
 
 map: SCLC
@@ -231,9 +231,10 @@ course: Small-cell lung cancer
     ・Nivolumab or pembrolizumab when no immunotherapy was given before 〔NCCN 2A, other recommended〕
     ・Continuation of immunotherapy after progression on maintenance is not recommended 〔ASCO Not applicable, Strong〕
     ※ Brain-only progression: continuation of systemic treatment with brain radiotherapy 〔NCCN 2A〕
-    ※ A B7-H3 antibody-drug conjugate, tambotatug pelitecan, improved OS over topotecan in second line at an interim analysis
-    ・Trial in China, not licensed
+    ※ Two B7-H3 antibody-drug conjugates improved OS over topotecan in second line at interim analyses
+    ・Tambotatug pelitecan and risvutatug rezetecan, tested in China, are not licensed in the EU or US
       + TAISHAN-302 {pmid 42734213}
+      + ARTEMIS-008 {pmid 43112883}
     ※ The FDA withdrew the second-line indication of lurbinectedin alone on 30 September 2026
     ・LAGOON, a phase III trial against topotecan or irinotecan reported only in company topline results, did not improve OS
     ・Still preferred in NCCN 1.2027 and ASCO, both published before LAGOON
