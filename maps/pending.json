@@ -1,7 +1,12 @@
 {
- "generated": "2026-12-01T23:41:30.198Z",
- "commit": "3a8082ab3ab212edb716c1ab0f9e4ecd7b5c594a",
+ "generated": "2026-12-02T12:47:20.859Z",
+ "commit": "2d54d8c04472673ae3724817291cf31078080a63",
  "waiting": [
+  {
+   "commit": "2d54d8c04472673ae3724817291cf31078080a63",
+   "date": "2026-12-02",
+   "subject": "Maps: ARTEMIS-008 on the SCLC map beside TAISHAN-302"
+  },
   {
    "commit": "3a8082ab3ab212edb716c1ab0f9e4ecd7b5c594a",
    "date": "2026-12-01",
@@ -1204,7 +1209,7 @@
     ]
    },
    "sclc": {
-    "trials": 35,
+    "trials": 36,
     "intake": 0,
     "unplaced": 0,
     "intake_items": [],
@@ -1662,12 +1667,12 @@
   "sclc": {
    "sheet": "SCLC",
    "reviewed": {
-    "commit": "84a6118054eeded50a45e99e61ff71247ffa098e",
-    "date": "2026-11-15"
+    "commit": "1a3e0b6e7341a6fdeee66aed14c544dba3405322",
+    "date": "2026-12-02"
    },
    "changes": [],
    "guidelines_behind": [],
-   "excluded_count": 1,
+   "excluded_count": 0,
    "excluded_hits": [],
    "error": null
   },
