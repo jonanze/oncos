@@ -1,23 +1,7 @@
 {
- "generated": "2026-12-02T12:47:20.859Z",
- "commit": "2d54d8c04472673ae3724817291cf31078080a63",
- "waiting": [
-  {
-   "commit": "2d54d8c04472673ae3724817291cf31078080a63",
-   "date": "2026-12-02",
-   "subject": "Maps: ARTEMIS-008 on the SCLC map beside TAISHAN-302"
-  },
-  {
-   "commit": "3a8082ab3ab212edb716c1ab0f9e4ecd7b5c594a",
-   "date": "2026-12-01",
-   "subject": "Map refresh 2026-12-01: gastro-oesophageal rows reviewed (CROSS 10-year update, no line change)"
-  },
-  {
-   "commit": "5e307a45ca3698ca0e35a072090fb46d4c44d3bf",
-   "date": "2026-12-02",
-   "subject": "Maps: park CALGB 80803 under off: on gastro-oesophageal"
-  }
- ],
+ "generated": "2026-12-02T23:41:57.039Z",
+ "commit": "f78b8874a325da7c2f27cd64684fc76e4400bfdb",
+ "waiting": [],
  "check": {
   "ok": true,
   "problems": [],
