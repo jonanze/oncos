@@ -1,23 +1,7 @@
 {
- "generated": "2026-12-02T12:47:20.859Z",
- "commit": "2d54d8c04472673ae3724817291cf31078080a63",
- "waiting": [
-  {
-   "commit": "2d54d8c04472673ae3724817291cf31078080a63",
-   "date": "2026-12-02",
-   "subject": "Maps: ARTEMIS-008 on the SCLC map beside TAISHAN-302"
-  },
-  {
-   "commit": "3a8082ab3ab212edb716c1ab0f9e4ecd7b5c594a",
-   "date": "2026-12-01",
-   "subject": "Map refresh 2026-12-01: gastro-oesophageal rows reviewed (CROSS 10-year update, no line change)"
-  },
-  {
-   "commit": "5e307a45ca3698ca0e35a072090fb46d4c44d3bf",
-   "date": "2026-12-02",
-   "subject": "Maps: park CALGB 80803 under off: on gastro-oesophageal"
-  }
- ],
+ "generated": "2026-12-03T23:41:08.173Z",
+ "commit": "5867ffd8822c148e1c237411b7baafa40ab4d731",
+ "waiting": [],
  "check": {
   "ok": true,
   "problems": [],
@@ -1419,7 +1403,309 @@
     "date": "2026-11-22"
    },
    "changes": [],
-   "guidelines_behind": [],
+   "guidelines_behind": [
+    {
+     "source": "NCCN",
+     "title": "Uterine Neoplasms: NCCN Guidelines",
+     "society": "NCCN",
+     "track": "nccn",
+     "map_version": "3.2026",
+     "latest": "1.2027",
+     "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1473",
+     "tagged_lines": [
+      {
+       "at": 56,
+       "where": "Diagnosis and surgery",
+       "text": "① Total hysterectomy and bilateral salpingo-oophorectomy 〔ESGO II, A〕 〔NCCN 2A〕"
+      },
+      {
+       "at": 57,
+       "where": "Diagnosis and surgery",
+       "text": "By minimally invasive surgery 〔ESGO I, A〕 〔NCCN 2A, preferred〕"
+      },
+      {
+       "at": 59,
+       "where": "Diagnosis and surgery",
+       "text": "② Sentinel node biopsy for staging 〔ESGO II, A〕 〔NCCN 2A, preferred〕"
+      },
+      {
+       "at": 60,
+       "where": "Diagnosis and surgery",
+       "text": "No mapping on one side: lymphadenectomy on that side in high-intermediate or high risk 〔ESGO II, A〕 〔NCCN 2A〕"
+      },
+      {
+       "at": 64,
+       "where": "Diagnosis and surgery",
+       "text": "③ Unfit for surgery: definitive radiotherapy 〔NCCN 2A, preferred〕"
+      },
+      {
+       "at": 67,
+       "where": "Diagnosis and surgery",
+       "text": "A levonorgestrel IUD or other hormonal therapy in selected patients 〔NCCN 2A〕"
+      },
+      {
+       "at": 68,
+       "where": "Diagnosis and surgery",
+       "text": "④ Molecular class by POLE, MMR and p53 in every tumour 〔ESGO IV, A〕 〔NCCN 2A〕"
+      },
+      {
+       "at": 70,
+       "where": "Diagnosis and surgery",
+       "text": "ER in every tumour 〔ESGO IV, A〕, ER and PR in stage III–IV and recurrence 〔NCCN 2A〕"
+      },
+      {
+       "at": 71,
+       "where": "Diagnosis and surgery",
+       "text": "⑤ MMR immunohistochemistry in every tumour, which also screens for Lynch syndrome 〔ESGO III, A〕 〔NCCN 2A〕"
+      },
+      {
+       "at": 73,
+       "where": "Diagnosis and surgery",
+       "text": "HER2 in every p53 abnormal tumour, and in all metastatic or recurrent disease 〔NCCN 2A〕"
+      },
+      {
+       "at": 74,
+       "where": "Diagnosis and surgery",
+       "text": "NTRK and RET fusion testing in metastatic or recurrent disease, and TMB testing, are options 〔NCCN 2A〕"
+      },
+      {
+       "at": 75,
+       "where": "Diagnosis and surgery",
+       "text": "Staging by FIGO 2009 〔NCCN〕, or by FIGO 2023 with molecular class 〔ESGO〕"
+      },
+      {
+       "at": 81,
+       "where": "First-line chemotherapy",
+       "text": "Listed for stage III–IV 〔NCCN 2A, preferred〕 and for recurrence 〔NCCN 2A, other recommended〕"
+      },
+      {
+       "at": 90,
+       "where": "Stage III–IV at diagnosis",
+       "text": "① Complete resection feasible: cytoreduction, removing only suspicious nodes 〔ESGO IV, B〕 〔NCCN 2A〕"
+      },
+      {
+       "at": 91,
+       "where": "Stage III–IV at diagnosis",
+       "text": "Preoperative systemic therapy is an alternative 〔NCCN 2A〕"
+      },
+      {
+       "at": 93,
+       "where": "Stage III–IV at diagnosis",
+       "text": "EBRT with or without brachytherapy or systemic therapy, then reassessment for surgery 〔NCCN 2A〕"
+      },
+      {
+       "at": 94,
+       "where": "Stage III–IV at diagnosis",
+       "text": "Systemic therapy first, then surgery or radiotherapy by response 〔NCCN 2A〕"
+      },
+      {
+       "at": 95,
+       "where": "Stage III–IV at diagnosis",
+       "text": "③ Disseminated disease, or residual disease after surgery: first-line systemic therapy 〔NCCN 2A〕"
+      },
+      {
+       "at": 110,
+       "where": "Newly diagnosed, after hysterectomy and staging",
+       "text": "Observation preferred 〔NCCN 2A〕. Vaginal brachytherapy as an option with LVSI or age 60 or over 〔NCCN 2A〕"
+      },
+      {
+       "at": 111,
+       "where": "Newly diagnosed, after hysterectomy and staging",
+       "text": "Vaginal brachytherapy preferred 〔NCCN 2A〕"
+      },
+      {
+       "at": 112,
+       "where": "Newly diagnosed, after hysterectomy and staging",
+       "text": "EBRT, vaginal brachytherapy or both 〔NCCN 2A〕, with or without systemic therapy 〔NCCN 2B〕"
+      },
+      {
+       "at": 113,
+       "where": "Newly diagnosed, after hysterectomy and staging",
+       "text": "EBRT preferred, vaginal brachytherapy or both 〔NCCN 2A〕, with or without systemic therapy 〔NCCN 2B〕"
+      },
+      {
+       "at": 114,
+       "where": "Newly diagnosed, after hysterectomy and staging",
+       "text": "Systemic therapy with or without EBRT or vaginal brachytherapy, or EBRT with or without vaginal brachytherapy 〔NCCN 2A〕"
+      },
+      {
+       "at": 115,
+       "where": "Newly diagnosed, after hysterectomy and staging",
+       "text": "Systemic therapy with vaginal brachytherapy 〔NCCN 2A〕"
+      },
+      {
+       "at": 116,
+       "where": "Newly diagnosed, after hysterectomy and staging",
+       "text": "Systemic therapy, with or without EBRT or vaginal brachytherapy 〔NCCN 2A〕"
+      },
+      {
+       "at": 133,
+       "where": "Adjuvant treatment by risk group",
+       "text": "Cisplatin with RT, then carboplatin-paclitaxel 〔NCCN 2A, preferred〕"
+      },
+      {
+       "at": 146,
+       "where": "Adjuvant treatment by risk group",
+       "text": "Chemotherapy with a checkpoint inhibitor in stage III–IV 〔NCCN 1, preferred〕"
+      },
+      {
+       "at": 151,
+       "where": "Adjuvant treatment by risk group",
+       "text": "Pembrolizumab in MMR deficient stage III–IV outside the NRG-GY018 criteria, from KEYNOTE-B21 〔NCCN 2A〕"
+      },
+      {
+       "at": 156,
+       "where": "Recurrence",
+       "text": "① No radiotherapy before: EBRT with image-guided brachytherapy 〔ESGO IV, A〕, or EBRT with or without brachytherapy 〔NCCN 2A〕"
+      },
+      {
+       "at": 157,
+       "where": "Recurrence",
+       "text": "With or without chemotherapy 〔ESGO IV, A〕 〔NCCN 2B〕"
+      },
+      {
+       "at": 158,
+       "where": "Recurrence",
+       "text": "Surgical resection is an alternative 〔NCCN 2A〕"
+      },
+      {
+       "at": 163,
+       "where": "Recurrence",
+       "text": "Systemic therapy, or brachytherapy for small-volume vaginal disease, as alternatives to surgery 〔NCCN 2A〕"
+      },
+      {
+       "at": 164,
+       "where": "Recurrence",
+       "text": "④ One to five metastases: surgery, stereotactic radiotherapy or ablation 〔ESGO IV, B〕 〔NCCN 2A〕"
+      },
+      {
+       "at": 166,
+       "where": "Recurrence",
+       "text": "Conventional EBRT is an alternative 〔NCCN 2A〕"
+      },
+      {
+       "at": 167,
+       "where": "Recurrence",
+       "text": "Ablation once the primary cancer is controlled 〔NCCN 2A〕"
+      },
+      {
+       "at": 174,
+       "where": "Advanced or recurrent, first line",
+       "text": "① MMR deficient: carboplatin-paclitaxel with dostarlimab, durvalumab or pembrolizumab, then the antibody as maintenance 〔ESGO I, A〕 〔NCCN 1, preferred〕"
+      },
+      {
+       "at": 179,
+       "where": "Advanced or recurrent, first line",
+       "text": "② MMR proficient: carboplatin-paclitaxel 〔NCCN 2A, preferred〕, for rapidly growing or symptomatic disease 〔ESGO I, A〕"
+      },
+      {
+       "at": 180,
+       "where": "Advanced or recurrent, first line",
+       "text": "Adding pembrolizumab or dostarlimab 〔ESGO I, B〕 〔NCCN 1, preferred〕"
+      },
+      {
+       "at": 181,
+       "where": "Advanced or recurrent, first line",
+       "text": "Durvalumab with chemotherapy, then durvalumab with olaparib 〔ESGO I, B〕 〔NCCN 2B, other recommended〕, at recurrence 〔NCCN 2B, useful in certain circumstances〕"
+      },
+      {
+       "at": 188,
+       "where": "Advanced or recurrent, first line",
+       "text": "HER2 positive serous carcinoma or carcinosarcoma, whether or not a checkpoint inhibitor can be given 〔NCCN 2A, preferred〕"
+      },
+      {
+       "at": 192,
+       "where": "Advanced or recurrent, first line",
+       "text": "Progestin, medroxyprogesterone or megestrol 〔ESGO III, A〕 〔NCCN 2A, other recommended〕"
+      },
+      {
+       "at": 193,
+       "where": "Advanced or recurrent, first line",
+       "text": "Aromatase inhibitor or tamoxifen 〔ESGO IV, C〕 〔NCCN 2A, other recommended〕"
+      },
+      {
+       "at": 194,
+       "where": "Advanced or recurrent, first line",
+       "text": "Megestrol alternating with tamoxifen 〔NCCN 2A, preferred〕, or medroxyprogesterone alternating with tamoxifen 〔NCCN 2A, other recommended〕"
+      },
+      {
+       "at": 195,
+       "where": "Advanced or recurrent, first line",
+       "text": "Everolimus with letrozole 〔NCCN 2A, preferred〕"
+      },
+      {
+       "at": 196,
+       "where": "Advanced or recurrent, first line",
+       "text": "Fulvestrant 〔NCCN 2A, other recommended〕"
+      },
+      {
+       "at": 197,
+       "where": "Advanced or recurrent, first line",
+       "text": "CDK4/6 inhibitor with letrozole or fulvestrant 〔NCCN 2A, useful in certain circumstances〕"
+      },
+      {
+       "at": 202,
+       "where": "Progression after platinum",
+       "text": "MSI or MMR testing at recurrence if not done before 〔NCCN 2A〕"
+      },
+      {
+       "at": 204,
+       "where": "Progression after platinum",
+       "text": "Pembrolizumab or dostarlimab 〔ESGO III, A〕 〔NCCN 2A, useful in certain circumstances〕"
+      },
+      {
+       "at": 205,
+       "where": "Progression after platinum",
+       "text": "Avelumab, nivolumab or tislelizumab 〔NCCN 2A, useful in certain circumstances〕, retifanlimab 〔NCCN 2B〕"
+      },
+      {
+       "at": 207,
+       "where": "Progression after platinum",
+       "text": "Also at relapse after adjuvant platinum 〔NCCN 2A, useful in certain circumstances〕"
+      },
+      {
+       "at": 210,
+       "where": "Progression after platinum",
+       "text": "② MMR proficient, no checkpoint inhibitor before: lenvatinib with pembrolizumab 〔ESGO I, A〕 〔NCCN 1, useful in certain circumstances〕"
+      },
+      {
+       "at": 211,
+       "where": "Progression after platinum",
+       "text": "Axitinib with avelumab 〔NCCN 2A, useful in certain circumstances〕"
+      },
+      {
+       "at": 212,
+       "where": "Progression after platinum",
+       "text": "At relapse after adjuvant chemotherapy only when chemotherapy cannot be given 〔ESGO III, C〕, after any adjuvant platinum 〔NCCN 1, useful in certain circumstances〕"
+      },
+      {
+       "at": 215,
+       "where": "Progression after platinum",
+       "text": "Single agents or doublets such as cisplatin-doxorubicin, doxorubicin or paclitaxel 〔NCCN 2A, other recommended〕"
+      },
+      {
+       "at": 216,
+       "where": "Progression after platinum",
+       "text": "④ HER2 2+ or 3+: trastuzumab deruxtecan 〔ESGO III, B〕 〔NCCN 2A, useful in certain circumstances〕"
+      },
+      {
+       "at": 217,
+       "where": "Progression after platinum",
+       "text": "HER2 1+ as well in carcinosarcoma 〔NCCN 2A, useful in certain circumstances〕"
+      },
+      {
+       "at": 220,
+       "where": "Progression after platinum",
+       "text": "TMB-high tumours: pembrolizumab, or ipilimumab with nivolumab 〔NCCN 2A, useful in certain circumstances〕"
+      },
+      {
+       "at": 221,
+       "where": "Progression after platinum",
+       "text": "Fusion-directed therapy 〔NCCN 2A, useful in certain circumstances〕"
+      }
+     ]
+    }
+   ],
    "excluded_count": 0,
    "excluded_hits": [],
    "error": null
