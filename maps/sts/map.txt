@@ -1,5 +1,6 @@
 # ONCOS board map: STS (one map for the Evidence sheet "STS")
-# Rows reviewed: 9d0c29a188d6716b9814c55c114a6ae04a69f03b (2026-11-21)
+# Rows reviewed: bbfba7f88fd26c5ff99b2d9f0b78dc309cd806b5 (2026-12-05)
+# Draft 9, 2026-12-05. NCCN Uterine Neoplasms 1.2027: no change to the 〔NCCN Uterine〕 lines (UTSARC-1 to UTSARC-C).
 # Draft 8, 2026-11-21. NCCN Uterine Neoplasms 3.2026 tags on the uterine sarcoma lines (Jonan's card, 09:24 UTC).
 # Draft 7, 2026-11-20. Line layout (Jonan 07:54 "your lines are a mess"): desmoid and TGCT steps declared before the localised subtree so the advanced fan sits beside its box; angiosarcoma later lines merged into its box.
 # Draft 6, 2026-11-20. One treatment tree (Jonan 07:38 UTC, "rebuild the entire mind map using this", "integrate the second line
@@ -28,7 +29,7 @@
 #   〔NCCN category〕 NCCN Soft Tissue Sarcoma 5.2026 (23 July 2026), algorithm pages and SARC-G. 2A unless stated.
 #     The preference label is printed on the systemic therapy pages. A bare 〔NCCN〕 marks a footnote, a principles
 #     page or the Discussion. NCCN STS refers uterine sarcoma to NCCN Uterine Neoplasms
-#   〔NCCN Uterine category〕 NCCN Uterine Neoplasms 3.2026 (16 June 2026), uterine sarcoma pages UTSARC-1 to UTSARC-5
+#   〔NCCN Uterine category〕 NCCN Uterine Neoplasms 1.2027 (2 December 2026), uterine sarcoma pages UTSARC-1 to UTSARC-5
 #     and UTSARC-C. 2A unless stated. Used only on lines about uterine sarcoma
 # Uterine leiomyosarcoma (Jonan 2026-11-20): localised uterine LMS is in the uterine box. Advanced uterine LMS is in
 #   the leiomyosarcoma box, as ESMO treats it as STS. LMS-04, GeDDiS, CR018004 and PALETTE enrolled uterine LMS
