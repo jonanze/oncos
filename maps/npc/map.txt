@@ -1,12 +1,14 @@
 # ONCOS board map: Nasopharyngeal Carcinoma (stage IA to III, recurrence, metastatic disease and M1 at diagnosis)
-# Rows reviewed: 3417c9195e61b5fd57f78e1373da7c41d0ede45a (2026-11-22)
+# Rows reviewed: f2f0c8338ed3e2f18fcba3c9237fc96e007b1753 (2026-12-04)
+# NCCN 3.2026 retag, 2026-12-05: a comparison of every page of 2.2026 and 3.2026 found no change on NASO-1 to NASO-B.
+#   The only change in 3.2026 is a new option for non-nasopharyngeal cancers (SYST-A)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 # Stage groups are TNM 9th edition (AJCC 9), as CSCO-ASCO uses them. The NCCN algorithm lists TNM groups that match the 8th edition
 # Tags give evidence first, strength second, as printed, on the statement the guideline graded:
 #   〔CSCO-ASCO evidence, strength〕 CSCO-ASCO Stage IB to III NPC update 2026 (Chen YP, J Clin Oncol, 10 November 2026).
 #     Recommendation table and reference list read 2026-11-12. The discussion text was not read
 #   〔CSCO-ASCO-RM evidence, strength〕 CSCO-ASCO recurrent or metastatic NPC 2026 (Jiang W, J Clin Oncol, 10 November 2026). Read 2026-11-12
-#   〔NCCN category, preference〕 NCCN Head and Neck Cancers 2.2026, NASO-1 to NASO-B. 2A unless stated
+#   〔NCCN category, preference〕 NCCN Head and Neck Cancers 3.2026 (4 December 2026), NASO-1 to NASO-B. 2A unless stated
 #   〔Guo quality, strength〕 Guo QJ, curative-intent management of de novo metastatic NPC, Lancet Oncol 2026;27:e557-e570
 # East Asian guidelines first: CSCO-ASCO tags, then NCCN, then Guo
 # Licensing: toripalimab (FDA, HSA), tislelizumab (EC, HSA) and penpulimab (FDA) are named in numbered options. S-1 is numbered (Singapore CDL)

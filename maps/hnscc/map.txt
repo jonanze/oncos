@@ -1,5 +1,8 @@
 # ONCOS board map: Head & Neck SCC (oral cavity, oropharynx, larynx, hypopharynx and unknown primary)
-# Rows reviewed: 84a6118054eeded50a45e99e61ff71247ffa098e (2026-11-15)
+# Rows reviewed: f2f0c8338ed3e2f18fcba3c9237fc96e007b1753 (2026-12-04)
+# NCCN 3.2026 retag, 2026-12-05: a ※ line adds subcutaneous amivantamab after platinum and a PD-1 inhibitor, which 3.2026
+#   adds on SYST-A, and OrigAMI-4 moves from off: to the map. A comparison of every page of 2.2026 and 3.2026
+#   found no other change than the OrigAMI-4 reference
 # Built 2026-11-12 from the structure plan, an independent review and Jonan's choices (full detail, KEYNOTE-689 numbered, notable trials as ※ lines)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 # One map for the sheet, by setting: early disease and unknown primary (bands), locally advanced disease (course), recurrent or metastatic disease (course)
@@ -8,7 +11,7 @@
 #   〔JSHNC certainty, strength〕 JSHNC 2025 English summary (Hanai, Auris Nasus Larynx 2025;52:709). Certainty A to D, strength Strong or Weak,
 #     "against" where the guideline recommends against. Literature cut-off August 2024. Read 2026-11-12
 #   〔PAGA level, grade〕 ESMO Pan-Asian adaptation for SCCHN (Keam, ESMO Open 2021;6:100309). Read 2026-11-12
-#   〔NCCN category, preference〕 NCCN Head and Neck Cancers 2.2026. Category 2A unless stated (SYST-A). Read 2026-11-12
+#   〔NCCN category, preference〕 NCCN Head and Neck Cancers 3.2026 (4 December 2026). Category 2A unless stated (SYST-A). Read 2026-11-12, 3.2026 changes read 2026-12-05
 #   〔ASCO-RM quality, strength〕 ASCO immunotherapy and biomarkers in recurrent or metastatic disease (Yilmaz, J Clin Oncol 2023;41:1132)
 #   〔ASCO-TORS quality, strength〕 ASCO transoral robotic surgery in HPV-positive oropharynx (Holsinger, J Clin Oncol 2025;43:1369)
 #   〔ASCO-Neck quality, strength〕 ASCO management of the neck in oral cavity and oropharynx (Koyfman, J Clin Oncol 2019;37:1753)
@@ -18,6 +21,8 @@
 # JSHNC 2025 and PAGA 2021 predate KEYNOTE-689. The option carries its NCCN tags and licences
 # Licensing read 2026-11-12: perioperative pembrolizumab FDA, EC and HSA (CPS 1 or more). First-line pembrolizumab in the EU needs CPS 1 or more
 #   for both uses (EPAR). FDA and HSA first-line labels not read. No licence found for adjuvant nivolumab (NIVOPOSTOP)
+#   Subcutaneous amivantamab: FDA accelerated approval 5 November 2026 after platinum and a PD-1 or PD-L1 inhibitor, excluding
+#   p16-positive oropharyngeal cancer. No EU or HSA licence found (read 2026-12-05)
 #   Cetuximab sarotalocan has conditional approval in Japan only. Intra-arterial chemoradiotherapy is a Japanese practice. Both sit on ※ lines marked Japan only
 # Staging: NCCN uses AJCC 9th edition, with 8th edition clinical groups in the oropharynx algorithm. PAGA uses UICC 8th edition
 
@@ -271,8 +276,8 @@ course: Head and neck squamous cell carcinoma
     + CheckMate 141 {pmid 27718784}
     - KEYNOTE-040 {pmid 30509740}
     ② After platinum and a PD-1 inhibitor: a taxane, methotrexate or cetuximab 〔PAGA III, C〕 〔NCCN 2A, other recommended〕
-    ※ Enfortumab vedotin after platinum and a PD-1 inhibitor 〔NCCN 2B, useful in certain circumstances〕
-    ※ MSI-high, mismatch repair deficient or TMB-high disease: pembrolizumab 〔NCCN 2A, useful in certain circumstances〕
-
-off:
-  OrigAMI-4 {pmid 42218660} | Single-arm phase Ib/II. Amivantamab has no licence in head and neck cancer, and JSHNC, PAGA and NCCN do not list it
+    ※ Subcutaneous amivantamab is an option after platinum and a PD-1 inhibitor, except in p16-positive oropharyngeal cancer 〔NCCN 2A, other recommended〕
+      ・The US licence is an accelerated approval with the same exclusion
+      ~ OrigAMI-4 {pmid 42218660}
+    ※ Enfortumab vedotin is an option after platinum and a PD-1 inhibitor 〔NCCN 2B, useful in certain circumstances〕
+    ※ Pembrolizumab is an option for MSI-high, mismatch repair deficient or TMB-high disease 〔NCCN 2A, useful in certain circumstances〕
