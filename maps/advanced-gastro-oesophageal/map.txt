@@ -255,3 +255,6 @@ panel: Choice of chemotherapy > HER2-negative adenocarcinoma
     ・FOLFIRI, including after progression during or soon after perioperative FLOT 〔ESMO I, B〕
     ・In Japan: S-1 alone, docetaxel with S-1, fluorouracil with paclitaxel, or fluorouracil with leucovorin
   ~ Guimbaud 2014 {pmid 25287828}
+
+off:
+  PANKU-Esophagus01 {pmid 43018949} | No licence or recommendation
