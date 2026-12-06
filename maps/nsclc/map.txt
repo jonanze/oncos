@@ -1,5 +1,5 @@
 # ONCOS board map: Advanced NSCLC
-# Rows reviewed: 5e111d76477f76ba4c4ea8949911b16317209ccf (2026-11-27)
+# Rows reviewed: 6987e87d51bccbebd79136a671788e93a3de4011 (2026-12-06)
 #
 # How to read and edit this file
 #   Indent 2 spaces per level.
@@ -65,7 +65,7 @@
 #     A wrapped line starts under its text. No word is carried down to a tag's line. An untagged statement
 #       keeps no single word alone on its last line. Each trial name has a ・ bullet and never wraps
 #   Tags give evidence first, strength second, as printed, on the statement the guideline graded:
-#     〔NCCN category, preference〕 NCCN Non-Small Cell Lung Cancer 1.2027 (20 November 2026), stage IV
+#     〔NCCN category, preference〕 NCCN Non-Small Cell Lung Cancer 2.2027 (4 December 2026), stage IV
 #       pages NSCL-19 to 39, NSCL-C, NSCL-J and NSCL-K; category 2A unless stated; options NCCN alone lists sit on ※ lines
 #       or as ・ lines in their drug class; the tag names the guideline, so the text does not repeat it (Jonan 2026-11-11)
 #     〔ASCO quality, strength〕 ASCO living guidelines for stage IV NSCLC, version 2026.3.4 (30 September 2026):
@@ -149,6 +149,7 @@ tree: Advanced NSCLC, first line
       Exon 20 insertion
         branch: EGFR pale
         ① Amivantamab with carboplatin and pemetrexed 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO I, B〕 〔JLCS B, 1〕
+        ・Final OS was not significantly longer, with crossover to amivantamab in most control patients
         ~ PAPILLON {pmid 37870976}
         ※ Platinum doublet with or without immunotherapy is the option when amivantamab is not available 〔ESMO IV, B〕
         ※ Sunvozertinib alone improved PFS over chemotherapy, OS immature
@@ -374,6 +375,7 @@ panel: Progression, EGFR exon 19 or L858R > Exon 19 or L858R
     ・US and EU applications withdrawn
       ~ TROPION-Lung01 {pmid 39250535}
     ※ After a TKI and before chemotherapy, three antibody–drug conjugates improved PFS over platinum and pemetrexed
+    ・Sacituzumab tirumotecan also improved OS
     ・The trials ran in China only
     ・None of the three drugs is licensed in the EU or US
       + OptiTROP-Lung04 {pmid 41124220}
@@ -402,9 +404,12 @@ panel: Progression, ALK > ALK
   ① After a second-generation TKI: lorlatinib 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, A〕
   ・After alectinib: brigatinib, lorlatinib or ceritinib 〔JLCS C, 2〕
   ・After crizotinib: alectinib 〔ESMO I, A〕, brigatinib, lorlatinib or ceritinib 〔ASCO Moderate, Strong〕
+  ・After any ALK TKI, including lorlatinib: neladalkib 〔NCCN 2A, preferred〕
+  ・US licence after alectinib, or after two or more ALK TKIs and platinum chemotherapy, not EU
   ② After lorlatinib or all suitable ALK TKIs: platinum-based doublet chemotherapy, pemetrexed-based for adenocarcinoma 〔ESMO III, A〕
   ・Atezolizumab with bevacizumab, carboplatin and paclitaxel is an option after lorlatinib 〔ESMO III, C〕
   ※ Tissue or plasma NGS at progression can identify ALK resistance mutations and transformation
+  ・G1202R or L1196M: lorlatinib or neladalkib, and compound L1196M/G1202R: neladalkib 〔NCCN〕
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, ROS1 > ROS1
@@ -571,3 +576,4 @@ off:
   DESTINY-Lung01 {pmid 34534430} | 6.4 mg/kg dose, DESTINY-Lung02 set 5.4 mg/kg
   POD1UM-304 {pmid 40983066} | Retifanlimab with chemotherapy: ASCO alone recommends it 〔ASCO Moderate, Conditional〕, with no EU or US licence for NSCLC and no NCCN listing
   Sampath 2025 {pmid 41054436} | Non-randomised, no licence or recommendation rests on it
+  SYNSTAR01 {pmid 43139048} | No licence or recommendation
