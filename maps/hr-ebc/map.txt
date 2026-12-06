@@ -273,3 +273,4 @@ panel: Men, pregnancy, small tumours and favourable histology
 
 off:
   ELPh trial {pmid 22331951} | Cited by no guideline in the set. The statement it supported, a change of endocrine drug for arthralgia, rested on JBCS alone and left the map when Jonan removed JBCS (2026-11-14)
+  ELIMINATE (ANZ1401) {pmid 43063490} | No licence or recommendation
