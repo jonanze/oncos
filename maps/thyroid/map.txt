@@ -285,7 +285,7 @@ course: Thyroid cancer | parallel
       ・Dabrafenib with trametinib holds a US licence for BRAF V600E anaplastic thyroid cancer 〔ATA-ATC〕 〔NCCN〕
       ※ Pembrolizumab can be added to dabrafenib with trametinib as first-line treatment or at progression 〔ASCO Low, Conditional〕, and holds no licence for this use
         * Hamidi 2024 {pmid 38226606}
-        ~ Cabanillas 2024 {pmid 39446377}
+        ~ Cabanillas 2024 (atezolizumab) {pmid 39446377}
     ② RET or NTRK fusion: selpercatinib or pralsetinib for RET 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, preferred〕 〔ASCO Very low, Conditional〕, larotrectinib or entrectinib for NTRK 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Very low, Conditional〕, or repotrectinib for NTRK 〔NCCN 2A, useful in certain circumstances〕
     ③ No targetable alteration: ipilimumab with nivolumab, or lenvatinib with pembrolizumab 〔NCCN 2A, other recommended〕 〔ASCO Low, Conditional〕, lenvatinib 〔JAES C, Weak〕 〔ASCO Very low, Conditional〕, pembrolizumab or nivolumab alone 〔ATA-ATC Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕, or taxane or anthracycline chemotherapy 〔ATA-ATC Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕
       ~ Sehgal 2024 {pmid 39446365}

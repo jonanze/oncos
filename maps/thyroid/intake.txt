@@ -27,7 +27,7 @@ Wang 2019	PMID 31319771	Stage IVA or IVB: locoregional disease
 Onoda 2016	PMID 27484330	Stage IVA or IVB: locoregional disease
 Cabanillas 2025	PMID 40609521	Anaplastic thyroid cancer after R0 or R1 resection
 Hamidi 2024	PMID 38226606	Stage IVC: distant metastases
-Cabanillas 2024	PMID 39446377	Stage IVC: distant metastases
+Cabanillas 2024 (atezolizumab)	PMID 39446377	Stage IVC: distant metastases
 Sehgal 2024	PMID 39446365	Stage IVC: distant metastases
 Study 205 (anaplastic)	PMID 28299283	Stage IVC: distant metastases
 Capdevila 2020	PMID 32364844	Stage IVC: distant metastases
