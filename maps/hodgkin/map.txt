@@ -48,7 +48,8 @@
 # Single-arm trials are cited only where a licence or recommendation rests on them and no randomised trial exists for that
 #   option (inclusion.txt ①): brentuximab vedotin and nivolumab after transplant, checkpoint inhibitor and brentuximab
 #   vedotin salvage combinations, the regimens for older and unfit patients, and BrECADD at age 61 to 75 (the single-arm
-#   older cohort of GHSG HD21, PMID 40674676, filed as a secondary paper of the HD21 row by Jonan's choice). NLPHL has no trial that qualifies
+#   older cohort of GHSG HD21, PMID 40674676, filed as a secondary paper of the HD21 row by Jonan's choice). In NLPHL, Robin 2025 (retrospective, PMID 40451625)
+#   is on the map because NCCN 1.2027 cites it for bendamustine with rituximab (guideline-cited rule, Jonan 2026-12-06)
 
 map: Hodgkin Lymphoma
 source: ESMO {url https://doi.org/10.1016/j.annonc.2025.07.014}
@@ -105,7 +106,7 @@ course: Classic Hodgkin lymphoma
     next: Advanced stage
   Early-stage favourable
     branch: EF
-    ① Two cycles of ABVD, then ISRT 20 Gy 〔ESMO I, A〕 〔EHA 1A〕 〔NCCN 2A, preferred〕
+    ① Two cycles of ABVD 〔NCCN 1〕, then ISRT 20 Gy 〔ESMO I, A〕 〔EHA 1A〕 〔NCCN 2A, preferred〕
       ・Radiotherapy is given whatever the interim PET result 〔EHA〕
       ・ISRT 20 Gy is given after interim PET with Deauville score 1 to 3, at age 18 to 60 〔NCCN〕
     ~ GHSG HD10 {pmid 20818855}
@@ -353,6 +354,7 @@ panel: Nodular lymphocyte-predominant Hodgkin lymphoma
     ・R-CHOP, bendamustine with rituximab or R-CVP is an alternative to classic Hodgkin regimens, on retrospective data only 〔EHA〕
     ・Observation is limited to asymptomatic disease with a low tumour burden and no splenic involvement 〔NCCN〕
     ・Rituximab alone or local radiotherapy for palliation 〔NCCN 2A, useful in certain circumstances〕
+  ~ Robin 2025 {pmid 40451625}
   ④ Relapse: repeat biopsy to exclude transformation to large B-cell lymphoma 〔EHA〕 〔NCCN 2A〕
     ・From single-agent anti-CD20 antibody to high-dose chemotherapy with ASCT, by age, previous treatment and stage 〔EHA 4B〕 〔NCCN 2A〕
     ・Asymptomatic non-bulky relapse: observation, rituximab or ISRT 〔NCCN〕
