@@ -2,14 +2,14 @@
  * STORAGE FIRST (Jonan, 2026-11-10): the release in storage opens at once; a new
  * release installs in the background and shows at the next open. Every file is
  * stored under its own content hash, so a release downloads only what changed. */
-const VERSION = '3c46f8e751bd';
+const VERSION = '6ea10f571c6f';
 const STORE = 'oncos-one-files';
 const RUNTIME = 'oncos-one-runtime';
 const PREFIX = 'oncos-one-';
 const ASSETS = [
-  ['./', 'e9fe6b0dcb891178'],
-  ['./index.html', 'e9fe6b0dcb891178'],
-  ['./manifest.webmanifest', '232ec07c01160992'],
+  ['./', '4bc9474193da5db2'],
+  ['./index.html', '4bc9474193da5db2'],
+  ['./manifest.webmanifest', '2760e395c2ad5372'],
   ['./icon-192.png', '5a5c1ffe7e24816d'],
   ['./icon-512.png', 'ce1e5434261aca67'],
   ['./icon-maskable-512.png', '54f1a59ed8d3506a'],
@@ -19,9 +19,9 @@ const ASSETS = [
   ['./search/manifest.json', '7e16deb11cb6a299'],
   ['./cell-loader.js', 'c3c3767ed7602a79'],
   ['./cell-loader.png', 'b543a3ef1b48ed09'],
-  ['./views/evidence.html', '7c87cd5fa9c53a90'],
+  ['./views/evidence.html', 'fd7aaee0a4171ba2'],
   ['./views/staging.html', 'aca880919f329797'],
-  ['./views/drill.html', '933fbbeb9e597324'],
+  ['./views/drill.html', '91a13a363f985489'],
   ['./views/drugs.html', '7ad82e38457b8c7b'],
   ['./views/tox.html', '049860f4627c46e6'],
   ['./views/acute.html', 'e03ec1bd023d144d'],
