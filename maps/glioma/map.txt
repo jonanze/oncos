@@ -344,3 +344,6 @@ course: Adult diffuse glioma | parallel
       ・Added to temozolomide, bevacizumab prolonged neither progression-free nor overall survival in recurrent astrocytoma 〔EANO〕
         - TAVAREC {pmid 30115593}
       ・In oligodendroglioma, bevacizumab is limited to symptom control when radiotherapy and alkylating drugs are not options 〔EANO〕
+
+off:
+  van Heumen et al. {pmid 43021570} | No licence or recommendation
