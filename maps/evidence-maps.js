@@ -51,7 +51,8 @@
     'Adult Diffuse Glioma': 'glioma',
     'GIST': 'gist',
     'STS': 'sts',
-    'Melanoma': 'melanoma'
+    'Melanoma': 'melanoma',
+    'Thyroid Cancer': 'thyroid'
   };
   var ANCHOR = 'map';
   var has = function(sheet){ return !!sheet && Object.prototype.hasOwnProperty.call(MAPS, sheet); };
