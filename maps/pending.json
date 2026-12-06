@@ -1,7 +1,72 @@
 {
- "generated": "2026-12-05T23:41:23.916Z",
- "commit": "e4294f3ddcdee7d4d517a5b032ff203850e5634e",
+ "generated": "2026-12-06T23:41:03.617Z",
+ "commit": "eb2b52628d9c5ce073dbf54b3fa9dc1056d1ab04",
  "waiting": [
+  {
+   "commit": "eb2b52628d9c5ce073dbf54b3fa9dc1056d1ab04",
+   "date": "2026-12-06",
+   "subject": "Map refresh 2026-12-06: prostate rows reviewed (STAMPEDE, PEACE-1, TROPIC, TRITON3 updates), no line change"
+  },
+  {
+   "commit": "6492f6d4b3c117a247778526b2a6049e447d2985",
+   "date": "2026-12-07",
+   "subject": "Maps: park NRG-LU002 under off: on nsclc"
+  },
+  {
+   "commit": "57f213d85e738d967befcee5ac793e771b9cfea4",
+   "date": "2026-12-07",
+   "subject": "Maps: park ELIMINATE (ANZ1401) under off: on hr-ebc"
+  },
+  {
+   "commit": "49ad9e6ea5907300a133e311138385fcf89a21f8",
+   "date": "2026-12-07",
+   "subject": "Maps: park van Heumen et al. under off: on glioma"
+  },
+  {
+   "commit": "65dafeb9ad25ee05245ccee6e9f081e41586862a",
+   "date": "2026-12-07",
+   "subject": "Maps: park PANKU-Esophagus01 under off: on advanced-gastro-oesophageal"
+  },
+  {
+   "commit": "dcae8cac2ca0c14a68a78a474d32e75d25e64b39",
+   "date": "2026-12-07",
+   "subject": "Maps: park Germani et al. under off: on advanced-colon"
+  },
+  {
+   "commit": "ba137a421830c77de063043155e8b9d6f1fb6859",
+   "date": "2026-12-07",
+   "subject": "Maps: park CFI-SCORE under off: on advanced-colon"
+  },
+  {
+   "commit": "cc5926a3903726fcddfa2fa78e77a3801baa2ed1",
+   "date": "2026-12-07",
+   "subject": "Maps: park PDIGREE (Alliance A031704) under off: on rcc"
+  },
+  {
+   "commit": "f5ac2b8ab45a89855e6a3818bdfb371128f133a3",
+   "date": "2026-12-06",
+   "subject": "Map release: advanced NSCLC to NCCN 2.2027 (neladalkib), PAPILLON and OptiTROP-Lung04 final OS"
+  },
+  {
+   "commit": "5aff3c69c9e9b354630040143be14afc6fb69b2f",
+   "date": "2026-12-06",
+   "subject": "Maps: park SYNSTAR01 under off: on nsclc"
+  },
+  {
+   "commit": "72e0eb3c7d5e69622297c21863bbdab249a473df",
+   "date": "2026-12-06",
+   "subject": "Map release: Hodgkin early favourable tag split, Robin 2025 chip"
+  },
+  {
+   "commit": "fe44c785f463e19c0d641189cc55efb5e35ea335",
+   "date": "2026-12-06",
+   "subject": "Map release: Hodgkin map to NCCN Hodgkin Lymphoma 1.2027"
+  },
+  {
+   "commit": "18e871153380f74d370e4ca79a8260b391955481",
+   "date": "2026-12-06",
+   "subject": "Map release: early-nsclc header to NCCN Non-Small Cell Lung Cancer 2.2027, no change on its pages"
+  },
   {
    "commit": "e4294f3ddcdee7d4d517a5b032ff203850e5634e",
    "date": "2026-12-05",
@@ -747,7 +812,7 @@
     ]
    },
    "hodgkin": {
-    "trials": 34,
+    "trials": 35,
     "intake": 0,
     "unplaced": 0,
     "intake_items": [],
@@ -986,7 +1051,7 @@
       "pmid": "40923280",
       "url": null,
       "where": "Progression, EGFR exon 20",
-      "at": 390
+      "at": 392
      }
     ],
     "unplaced_items": [],
@@ -1308,7 +1373,50 @@
     "commit": "84a6118054eeded50a45e99e61ff71247ffa098e",
     "date": "2026-11-15"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-cfi-score",
+      "study": "CFI-SCORE",
+      "sheet": "Advanced CRC"
+     },
+     "line": {
+      "at": 246,
+      "name": "CFI-SCORE",
+      "pmid": "43025066"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 246,
+       "text": "CFI-SCORE | No licence or recommendation"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    },
+    {
+     "row": {
+      "anchor": "t-germani-et-al",
+      "study": "Germani et al.",
+      "sheet": "Advanced CRC"
+     },
+     "line": {
+      "at": 247,
+      "name": "Germani et al.",
+      "pmid": "42970859"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 247,
+       "text": "Germani et al. | No licence or recommendation"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
@@ -1320,7 +1428,29 @@
     "commit": "5e111d76477f76ba4c4ea8949911b16317209ccf",
     "date": "2026-11-27"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-panku-esophagus01",
+      "study": "PANKU-Esophagus01",
+      "sheet": "Advanced Gastroesophageal"
+     },
+     "line": {
+      "at": 260,
+      "name": "PANKU-Esophagus01",
+      "pmid": "43018949"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 260,
+       "text": "PANKU-Esophagus01 | No licence or recommendation"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
@@ -1401,8 +1531,8 @@
   "early-nsclc": {
    "sheet": "Early & Locally Adv NSCLC",
    "reviewed": {
-    "commit": "8eab056cdad6b3b764895983d7f962792d6348f7",
-    "date": "2026-11-28"
+    "commit": "6987e87d51bccbebd79136a671788e93a3de4011",
+    "date": "2026-12-06"
    },
    "changes": [],
    "guidelines_behind": [],
@@ -1464,7 +1594,29 @@
     "commit": "5e111d76477f76ba4c4ea8949911b16317209ccf",
     "date": "2026-11-27"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-van-heumen-et-al",
+      "study": "van Heumen et al.",
+      "sheet": "Adult Diffuse Glioma"
+     },
+     "line": {
+      "at": 349,
+      "name": "van Heumen et al.",
+      "pmid": "43021570"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 349,
+       "text": "van Heumen et al. | No licence or recommendation"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 3,
    "excluded_hits": [],
@@ -1521,10 +1673,27 @@
   "hodgkin": {
    "sheet": "Hodgkin Lymphoma",
    "reviewed": {
-    "commit": "84a6118054eeded50a45e99e61ff71247ffa098e",
-    "date": "2026-11-15"
+    "commit": "6987e87d51bccbebd79136a671788e93a3de4011",
+    "date": "2026-12-06"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-robin-et-al",
+      "study": "Robin et al.",
+      "sheet": "Hodgkin Lymphoma"
+     },
+     "line": {
+      "at": 357,
+      "name": "Robin 2025",
+      "pmid": "40451625"
+     },
+     "where": "Nodular lymphocyte-predominant Hodgkin lymphoma",
+     "tied": [],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
@@ -1536,7 +1705,29 @@
     "commit": "5e111d76477f76ba4c4ea8949911b16317209ccf",
     "date": "2026-11-27"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-eliminate",
+      "study": "ELIMINATE (ANZ1401)",
+      "sheet": "HR+ HER2- EBC"
+     },
+     "line": {
+      "at": 276,
+      "name": "ELIMINATE (ANZ1401)",
+      "pmid": "43063490"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 276,
+       "text": "ELIMINATE (ANZ1401) | No licence or recommendation"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
@@ -1593,10 +1784,32 @@
   "nsclc": {
    "sheet": "Advanced NSCLC",
    "reviewed": {
-    "commit": "5e111d76477f76ba4c4ea8949911b16317209ccf",
-    "date": "2026-11-27"
+    "commit": "6987e87d51bccbebd79136a671788e93a3de4011",
+    "date": "2026-12-06"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-nrg-lu002",
+      "study": "NRG-LU002",
+      "sheet": "Advanced NSCLC"
+     },
+     "line": {
+      "at": 580,
+      "name": "NRG-LU002",
+      "pmid": "43071915"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 580,
+       "text": "NRG-LU002 | No licence or recommendation"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
@@ -1629,8 +1842,8 @@
   "prostate": {
    "sheet": "Advanced Prostate",
    "reviewed": {
-    "commit": "de85fabe3aa248d07c0e848cffe6f957917c2b15",
-    "date": "2026-11-28"
+    "commit": "00514fab48d663b16484adb6c64d1f951fa1e364",
+    "date": "2026-12-06"
    },
    "changes": [],
    "guidelines_behind": [],
@@ -1644,7 +1857,29 @@
     "commit": "5e111d76477f76ba4c4ea8949911b16317209ccf",
     "date": "2026-11-27"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-pdigree",
+      "study": "PDIGREE (Alliance A031704)",
+      "sheet": "RCC"
+     },
+     "line": {
+      "at": 315,
+      "name": "PDIGREE (Alliance A031704)",
+      "pmid": "43085380"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 315,
+       "text": "PDIGREE (Alliance A031704) | No licence or recommendation"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
