@@ -571,3 +571,4 @@ off:
   DESTINY-Lung01 {pmid 34534430} | 6.4 mg/kg dose, DESTINY-Lung02 set 5.4 mg/kg
   POD1UM-304 {pmid 40983066} | Retifanlimab with chemotherapy: ASCO alone recommends it 〔ASCO Moderate, Conditional〕, with no EU or US licence for NSCLC and no NCCN listing
   Sampath 2025 {pmid 41054436} | Non-randomised, no licence or recommendation rests on it
+  SYNSTAR01 {pmid 43139048} | No licence or recommendation
