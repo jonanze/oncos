@@ -51,7 +51,7 @@
 
 map: STS
 source: ESMO {url https://doi.org/10.1016/j.annonc.2021.07.006}
-source: NCCN {url https://www.nccn.org/guidelines/category_1}
+source: NCCN {url https://www.nccn.org/guidelines/category_1} {ver 5.2026}
 branch: LOC | Localised extremity or trunk STS | blue
 branch: VIS | Retroperitoneal and uterine sarcoma | sage
 branch: ADV | Chemotherapy-sensitive STS | teal

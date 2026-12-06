@@ -1,5 +1,9 @@
 # ONCOS board map: Early & Locally Adv NSCLC
-# Rows reviewed: 8eab056cdad6b3b764895983d7f962792d6348f7 (2026-11-28)
+# Rows reviewed: 6987e87d51bccbebd79136a671788e93a3de4011 (2026-12-06)
+# NCCN 2.2027 header, 2026-12-06: the four 2.2027 updates add neladalkib after ALK inhibitors in advanced disease
+#   (NSCL-29, NSCL-J, NSCL-K), outside this map. A comparison of 9.2026 and 2.2027 on the stage I–III pages, NSCL-B,
+#   NSCL-C, NSCL-E, NSCL-F and NSCL-H found the 1.2027 changes already on the map, wording changes, and doses and
+#   durations taken off NSCL-F with the regimens and categories unchanged
 #
 # How to read and edit this file
 #   Indent 2 spaces per level.
@@ -128,7 +132,7 @@
 #     A wrapped line starts under its text. No word is carried down to a tag's line. An untagged statement
 #       keeps no single word alone on its last line. Each trial name has a ・ bullet and never wraps
 #   Tags give evidence first, strength second, as printed, on the statement the guideline graded:
-#     〔NCCN category〕 NCCN Non-Small Cell Lung Cancer 1.2027 (20 November 2026), stage I–III pages,
+#     〔NCCN category〕 NCCN Non-Small Cell Lung Cancer 2.2027 (4 December 2026), stage I–III pages,
 #       NSCL-B, NSCL-C, NSCL-E and NSCL-H; category 2A unless stated
 #     〔ESMO evidence, grade〕 ESMO living guideline, early and locally advanced NSCLC v1.3 (August 2026)
 #     〔JLCS evidence, strength〕 Japan Lung Cancer Society guideline 2025 (web edition, 6 November 2025),
