@@ -1,12 +1,7 @@
 # ONCOS board map: Thyroid cancer (one map for the Evidence sheet "Thyroid Cancer")
 # Rows reviewed: a0d90b19c562a08f7e3c94ba75a1279b5aea2977 (2026-12-06)
-# Draft 1, 2026-12-06: draft 0 with the 30 findings of board-maps/thyroid/independent-review.md applied (draft1-changes.md
-#   gives each one) and every block rewritten for consolidation. Option order follows the recommended defaults of the
-#   pending owner cards. The 7 Thyroid Cancer rows are identical at a0d90b1 and at 1a58e69, the commit of thyroid-rows.json.
-#   Planning files: board-maps/thyroid/ (plan.md, structure-plan.md, map-draft0.txt, independent-review.md, map-draft1.txt)
-# Draft 2, 2026-12-06: prose review of draft 1 (board-maps/thyroid/prose-review.md), wording only, clinical content,
-#   grades, option order and chips unchanged
-#   Clinical content: board-maps/thyroid/notes-jaes.md, notes-ata-dtc.md, notes-ata-atc.md, notes-nccn.md and thyroid-rows.json
+# Clinical content: board-maps/thyroid/notes-jaes.md, notes-ata-dtc.md, notes-ata-atc.md, notes-nccn.md, notes-asco.md and
+#   thyroid-rows.json. Option order follows the owner's order cards (board-maps/thyroid/plan.md)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 # Scope (owner card): one map for the whole sheet, four stages in parallel with no line between them. Differentiated
 #   carcinoma (papillary, follicular, oncocytic) from surgery to recurrence, RAI-refractory differentiated, poorly
@@ -21,7 +16,7 @@
 #   goals of care to two boxes by stage, IVA or IVB and IVC, and from IVA or IVB to treatment after R0 or R1 resection.
 #   Medullary carcinoma runs from diagnosis and surgery to markers, recurrence and metastases after surgery. One band
 #   defines the risk groups of both risk systems. Every trial chip appears once
-# Guideline set (owner card) and tag forms. Tag order on every line: JAES, ATA or ATA-ATC, NCCN (then ASCO, not yet read).
+# Guideline set (owner card) and tag forms. Tag order on every line: JAES, ATA or ATA-ATC, NCCN, ASCO.
 #   Tags give evidence first, strength second, as printed (ruleset header)
 #   〔JAES certainty, strength〕 Japan Association of Endocrine Surgery clinical guidelines on the management of thyroid
 #     tumors, 2024 revised 3rd edition, English translation (Sugitani, Endocr J 2025;72:545-635, PMID 40058844). Certainty
@@ -37,18 +32,29 @@
 #     THYR-A to THYR-D. Category 2A unless stated. A bare 〔NCCN〕 marks a page with no category or label, a footnote or the
 #     Discussion. The Discussion (19 August 2024) is stale and is not followed where the algorithm differs. NCCN prints no
 #     systemic doses. The source link is the guideline's own NCCN page (id 1470)
-#   The ATA medullary guideline (2015) was not read and is not used. ASCO systemic therapy of thyroid cancer 2026 (Saba,
-#     J Clin Oncol 2026, PMID 41921121) is to be read and will be tagged 〔ASCO〕 after NCCN
+#   〔ASCO quality, strength〕 ASCO guideline, systemic treatment of thyroid cancer 2026 (Saba, J Clin Oncol 2026;44:1349-1372,
+#     PMID 41921121, published 1 April 2026, literature to 5 November 2025). Evidence quality High, Moderate, Low or Very
+#     low, strength Strong or Conditional. Systemic therapy of recurrent or metastatic RAI-refractory differentiated, poorly
+#     differentiated, high-grade, anaplastic and medullary carcinoma only. A bare 〔ASCO〕 marks the text, a qualifying
+#     statement or a figure. Cites Gao et al. as a congress abstract. Data Supplement unread
+#   The ATA medullary guideline (2015) was not read and is not used
 # East Asian rule (Jonan 2026-11-10, 2026-11-11): lenvatinib in anaplastic carcinoma (licensed in Japan, marketed
 #   worldwide) and encorafenib with binimetinib (Japanese licence for BRAF V600E thyroid cancer) are numbered options with
-#   their tags. Apatinib and donafenib (China only) sit on a ※ line with their trials (inclusion.txt standing naming)
-# Rule ⑦: options NCCN alone lists sit on ・ or ※ lines (lenvatinib with pembrolizumab and ipilimumab with nivolumab in
+#   their tags. Apatinib and donafenib in differentiated carcinoma and anlotinib in medullary carcinoma (China only)
+#   sit on ※ lines with their trials (inclusion.txt standing naming)
+# Rule ⑦: options NCCN alone lists sit on ・ or ※ lines (ipilimumab with nivolumab in
 #   differentiated carcinoma, carboplatin with pemetrexed, other multikinase inhibitors, lutetium-177 dotatate,
 #   dacarbazine-based chemotherapy, pralsetinib in medullary carcinoma). Exception by the owner card default: in stage IVC
 #   anaplastic carcinoma without a target, ipilimumab with nivolumab and lenvatinib with pembrolizumab (NCCN other
-#   recommended, drugs licensed in the EU and US for other cancers) lead the numbered line. ALK inhibitors: recommended by
-#   ATA alone with no thyroid licence and no NCCN listing, so not a map option (ALK testing stays). Percutaneous ablation of
-#   microcarcinoma (ATA alone) is a ・ line
+#   recommended, ASCO conditional, drugs licensed in the EU and US for other cancers) lead the numbered line. Lenvatinib
+#   with pembrolizumab after lenvatinib in differentiated carcinoma (NCCN and ASCO) joins the numbered line. ALK inhibitors:
+#   recommended by ATA alone with no thyroid licence and no NCCN listing, so not a map option (ALK testing stays).
+#   Percutaneous ablation of microcarcinoma (ATA alone) is a ・ line
+# Owner card 2026-12-06: three options ASCO alone recommends sit on ※ lines with their trials, as unlicensed
+#   guideline-backed options (as KEYNOTE-942 on the melanoma map), each saying it holds no licence for this use (owner
+#   card, not checked against regulators): pembrolizumab with dabrafenib and trametinib in BRAF V600E anaplastic
+#   carcinoma (stage IVC only, as one statement of Recs 10.1.1 and 11.2), adjuvant pembrolizumab after multimodal
+#   treatment of stage IVB anaplastic carcinoma, and immunotherapy in poorly differentiated or high-grade carcinoma
 # Licence notes, as printed by the guidelines unless stated (web search 2026-12-06 found titles only, see structure-plan.md):
 #   Dabrafenib with trametinib: US licence for BRAF V600E anaplastic carcinoma (2018) and US tumour-agnostic licence after
 #     earlier treatment. Japanese tumour-agnostic licence (November 2023). No thyroid licence after Gao et al. found
@@ -58,26 +64,33 @@
 #   Singapore (HSA, Cancer Drug List) status of any drug on the map: not checked
 # Single-arm trials cited because a licence or recommendation rests on them and no randomised trial of that option exists
 #   in that setting (inclusion.txt ①): Subbiah et al., ROAR, Tahara 2024, LIBRETTO-001, ARROW, the NTRK pooled analyses,
-#   TRIDENT-1, KEYNOTE-158, Study 205 and Wirth 2021 (lenvatinib in anaplastic carcinoma), Onoda 2016, Capdevila 2020,
-#   Sehgal 2024, French 2024, Ho 2013, Leboulleux 2023. Ho 2022 is a nonrandomised controlled trial
-# Studies other than trials, cited by a guideline of the set and listed in maps/guideline-cited.txt (draft 1): Ito 2014
-#   (ATA, NCCN), Oda 2016 (JAES, NCCN), Wang 2019 (JAES, ATA-ATC, NCCN)
+#   TRIDENT-1, KEYNOTE-158 (its thyroid cohort included), Study 205 and Wirth 2021 (lenvatinib in anaplastic carcinoma),
+#   Cabanillas 2026 (lenvatinib with pembrolizumab in anaplastic carcinoma), Onoda 2016, Capdevila 2020,
+#   Sehgal 2024, French 2024, Ho 2013, Leboulleux 2023, and Cabanillas 2024 (atezolizumab with targeted therapy in
+#   anaplastic carcinoma, ASCO reference 51). Ho 2022 is a nonrandomised controlled trial. Cabanillas 2025 pools a phase 2
+#   trial closed early with a retrospective cohort and compares them with matched controls (ASCO reference 87)
+# Studies other than trials, cited by a guideline of the set and listed in maps/guideline-cited.txt: Ito 2014
+#   (ATA, NCCN), Oda 2016 (JAES, NCCN), Wang 2019 (JAES, ATA-ATC, NCCN), Hamidi 2024 (ASCO, retrospective, reference 59)
 # Not yet on the sheet, as chips (intake.txt, each needs Jonan's go), PMIDs checked in PubMed 2026-12-06: Ito 2014, Oda 2016,
 #   Ho 2022, Viola 2015, Sippel 2020, Ahn 2022, IoN, ESTIMABL1, Sugitani 2010, Study 308, Study 211, LIBRETTO-001 (thyroid),
 #   ARROW (thyroid), larotrectinib in thyroid carcinoma, Ho 2013, Leboulleux 2023, ASTRA, REALITY, donafenib phase 3,
 #   COSMIC-311, Busaidy 2022, French 2024, Wang 2019, Onoda 2016, Tahara 2024, Capdevila 2020, Sehgal 2024, Study 205,
-#   Wirth 2021, EXAM, ZETA. Row updates: HiLo PMID 22551128 and long-term report 30501974, Subbiah et al. updated
-#   analysis 35026411, and later EXAM overall survival 29045520 and ESTIMABL1 5-year report 29807824 once filed.
+#   Wirth 2021, EXAM, ZETA, KEYNOTE-158 (thyroid), Cabanillas 2026, ALTER01031, Hamidi 2024, Cabanillas 2024 and
+#   Cabanillas 2025. Row updates: HiLo PMID 22551128 and
+#   long-term report 30501974, Subbiah et al. updated analysis 35026411, ARROW thyroid update 38009200, and later EXAM overall
+#   survival 29045520 and ESTIMABL1 5-year report 29807824 once filed.
 #   The IoN card should state its population (pT3 and N1a included, beyond ATA low risk)
 # Trial marks (not drawn), as the ruleset defines them: + OS benefit, ~ surrogate only (PFS, response, single-arm),
 #   - no benefit or harm, * no comparison. ESTIMABL2, IoN and Sugitani 2010 are - (the omitted or reduced treatment
-#   lost nothing). The prophylactic central dissection trials are - . Cohorts and case series are *
+#   lost nothing). The prophylactic central dissection trials are - . Cohorts and case series are *,
+#   Hamidi 2024 included. Cabanillas 2025 is ~ (comparison with matched controls, not randomised)
 
 map: Thyroid Cancer
 source: JAES {url https://doi.org/10.1507/endocrj.EJ24-0644}
 source: ATA {url https://doi.org/10.1177/10507256251363120}
 source: ATA-ATC {url https://doi.org/10.1089/thy.2020.0944}
 source: NCCN {url https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1470} {ver 3.2026}
+source: ASCO {url https://doi.org/10.1200/JCO-26-00235}
 branch: DTC | Differentiated thyroid cancer, initial treatment and recurrence | blue
 branch: RAIR | RAI-refractory differentiated, poorly differentiated and high-grade carcinoma | teal
 branch: ATC | Anaplastic thyroid cancer | rose
@@ -175,26 +188,27 @@ course: Thyroid cancer | parallel
       ・Disease is classed as refractory only after an ablative or therapeutic activity, and no further empiric RAI is given 〔ATA〕
     ② Asymptomatic, stable or slowly progressive disease: monitoring on TSH suppression with imaging every 3 to 12 months 〔JAES〕 〔ATA Low, Conditional〕 〔NCCN〕
       ・Rising thyroglobulin without structural progression is not an indication for systemic therapy 〔ATA〕
-    ③ Symptomatic, threatening or clinically significant progressive disease not suited to local therapy: tumour testing on a multigene panel for BRAF V600E and RET, NTRK and ALK fusions, with mismatch repair and tumour mutational burden in selected patients 〔JAES B, Strong〕 〔ATA Moderate, Strong〕 〔NCCN〕, and brain imaging 〔ATA〕 〔NCCN〕, before systemic therapy 〔JAES〕 〔ATA Moderate, Strong〕 〔NCCN〕 or a clinical trial 〔ATA〕 〔NCCN〕
+    ③ Symptomatic, threatening or clinically significant progressive disease not suited to local therapy: tumour testing for BRAF V600E and RET and NTRK fusions 〔ASCO〕 on a multigene panel that also covers ALK fusions, with mismatch repair and tumour mutational burden in selected patients 〔JAES B, Strong〕 〔ATA Moderate, Strong〕 〔NCCN〕, and brain imaging 〔ATA〕 〔NCCN〕, before systemic therapy 〔JAES〕 〔ATA Moderate, Strong〕 〔NCCN〕 or a clinical trial 〔ATA〕 〔NCCN〕
       ・Lenvatinib can start early in asymptomatic disease that progressed over the previous 12 to 14 months when efficacy is the priority 〔ATA〕
       ・Circulating tumour DNA is tested only when no tumour sample is available 〔ATA Low, Conditional〕 〔NCCN〕
       ・BRAF inhibitors are not recommended for BRAF alterations other than V600E 〔ATA Moderate, Strong〕
-    ④ No RET or NTRK fusion: lenvatinib 〔JAES〕 〔ATA High, Strong〕 〔NCCN 1, preferred〕, or sorafenib 〔JAES〕 〔ATA High, Strong〕 〔NCCN 1, useful in certain circumstances〕
+    ④ No RET or NTRK fusion: lenvatinib 〔JAES〕 〔ATA High, Strong〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕, or sorafenib 〔JAES〕 〔ATA High, Strong〕 〔NCCN 1, useful in certain circumstances〕 〔ASCO High, Strong〕
       ~ SELECT {pmid 25671254}
       ~ Study 308 {pmid 34326132}
       ~ DECISION {pmid 24768112}
       ・Lenvatinib starts at 24 mg once daily, or 14 mg with creatinine clearance under 30 mL/min or Child-Pugh C liver disease 〔ATA High, Strong〕
         ~ Study 211 {pmid 34664662}
-      ・With BRAF V600E, dabrafenib with trametinib is a first-line option when a VEGFR inhibitor is unsuitable 〔JAES〕 〔ATA Moderate, Conditional〕 〔NCCN〕
-    ⑤ RET fusion: selpercatinib or pralsetinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕, or a multikinase inhibitor 〔JAES〕
+      ・With BRAF V600E, dabrafenib with trametinib is a first-line option when a VEGFR inhibitor is unsuitable 〔JAES〕 〔ATA Moderate, Conditional〕 〔NCCN〕, and before a multikinase inhibitor in any patient 〔ASCO Low, Conditional〕
+    ⑤ RET fusion: selpercatinib or pralsetinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, or a multikinase inhibitor 〔JAES〕
       ~ LIBRETTO-001 (thyroid) {pmid 32846061}
       ~ ARROW (thyroid) {pmid 34118198}
-    ⑥ NTRK fusion: larotrectinib or entrectinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕, repotrectinib 〔NCCN 2A, preferred〕, or a multikinase inhibitor 〔JAES〕
+    ⑥ NTRK fusion: larotrectinib or entrectinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, repotrectinib 〔NCCN 2A, preferred〕, or a multikinase inhibitor 〔JAES〕
       ~ Larotrectinib pooled analysis {pmid 29466156}
       ~ Larotrectinib in thyroid carcinoma {pmid 35333737}
       ~ ALKA/STARTRK {pmid 31838007}
       ~ TRIDENT-1 (NTRK) {pmid 41639379}
-      ・Larotrectinib is the preferred agent 〔ATA〕
+      ・Larotrectinib may be the preferred agent 〔ATA〕 〔ASCO〕
+    ※ In poorly differentiated or high-grade carcinoma, lenvatinib 〔ASCO Moderate, Conditional〕, and sorafenib, targeted therapy for a driver and immunotherapy in any line 〔ASCO Low, Conditional〕 are options, and immunotherapy holds no licence for this use
     ※ Redifferentiation with a BRAF or MEK inhibitor before RAI can be considered in selected progressive BRAF- or RAS-mutant disease, preferably in a trial 〔ATA Low, Conditional〕
       ・Redifferentiation therapy is not recommended pending randomised trials 〔NCCN〕
       ~ Ho 2013 {pmid 23406027}
@@ -206,36 +220,37 @@ course: Thyroid cancer | parallel
     next: Progression on first-line systemic therapy | Progression
   Progression on first-line systemic therapy
     branch: RAIR pale
-    ① No actionable driver, after lenvatinib or sorafenib: cabozantinib 60 mg daily 〔ATA High, Strong〕 〔NCCN 1, useful in certain circumstances〕, or another multikinase inhibitor not given before 〔JAES B, Weak〕 〔ATA〕
+    ① No actionable driver, after lenvatinib or sorafenib: cabozantinib 〔NCCN 1, useful in certain circumstances〕 〔ASCO High, Strong〕 at 60 mg daily 〔ATA High, Strong〕, another multikinase inhibitor not given before 〔JAES B, Weak〕 〔ATA〕 〔ASCO〕, or pembrolizumab added to lenvatinib on progression after a sustained response to lenvatinib alone 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Low, Conditional〕
       ~ COSMIC-311 {pmid 34237250}
+      ~ French 2024 {pmid 38922338}
       ・Cabozantinib is graded 2A in follicular and oncocytic carcinoma 〔NCCN 2A, useful in certain circumstances〕
       ・Cabozantinib holds no licence for thyroid cancer in Japan 〔JAES〕
-    ② BRAF V600E after a VEGFR inhibitor: dabrafenib with trametinib 〔JAES〕 〔ATA Moderate, Strong〕 〔NCCN 2A, useful in certain circumstances〕, encorafenib with binimetinib 〔JAES〕 〔NCCN 2A, useful in certain circumstances〕, or dabrafenib alone 〔ATA〕 〔NCCN 2B, useful in certain circumstances〕
+    ② BRAF V600E after a VEGFR inhibitor: dabrafenib with trametinib 〔JAES〕 〔ATA Moderate, Strong〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕, encorafenib with binimetinib 〔JAES〕 〔NCCN 2A, useful in certain circumstances〕, or dabrafenib alone 〔ATA〕 〔NCCN 2B, useful in certain circumstances〕 〔ASCO〕
       ~ Busaidy 2022 {pmid 35658604}
       ~ Tahara 2024 {pmid 38343359}
       ・Dabrafenib with trametinib is licensed in the US and Japan for BRAF V600E solid tumours after earlier treatment 〔JAES〕 〔ATA〕, and encorafenib with binimetinib in Japan for BRAF V600E thyroid cancer 〔JAES〕
         ~ ROAR {pmid 37059834}
-      ※ Dabrafenib with trametinib prolonged progression-free survival over placebo in a phase 3 trial published after the JAES and ATA guidelines, and remains category 2A, useful in certain circumstances 〔NCCN〕
+      ※ In a phase 3 trial reported after the JAES and ATA guidelines, dabrafenib with trametinib prolonged progression-free survival over placebo 〔ASCO〕, and it remains category 2A, useful in certain circumstances 〔NCCN〕
         ~ Gao et al. {pmid 42442381}
-    ③ RET or NTRK fusion progressing on a selective inhibitor: biopsy with next-generation sequencing 〔ATA〕, then lenvatinib or another multikinase inhibitor 〔JAES〕 〔ATA〕
+    ③ RET or NTRK fusion progressing on a selective inhibitor: biopsy with next-generation sequencing 〔ATA〕, then lenvatinib or another multikinase inhibitor 〔JAES〕 〔ATA〕, or repotrectinib for NTRK 〔ASCO〕
     ④ High tumour mutational burden or mismatch repair deficiency after earlier treatment: pembrolizumab 〔JAES〕 〔ATA Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕
       ~ KEYNOTE-158 (TMB) {pmid 32919526}
       ~ KEYNOTE-158 (MSI-H/dMMR) {pmid 31682550}
       ・Pembrolizumab holds US and Japanese licences for these tumour-agnostic indications 〔JAES〕 〔ATA〕
-    ※ Lenvatinib with pembrolizumab after progression on lenvatinib, ipilimumab with nivolumab in oncocytic carcinoma, and carboplatin with pemetrexed after earlier treatment are options 〔NCCN 2A, useful in certain circumstances〕
-      ~ French 2024 {pmid 38922338}
-    ※ Axitinib, everolimus, pazopanib, sunitinib and vandetanib are options when trials and other treatments are unavailable 〔NCCN〕, as is vemurafenib for BRAF V600E 〔NCCN 2B〕
-    ※ Cytotoxic chemotherapy has minimal efficacy and is reserved for rapidly progressive disease without other options, preferably in a trial 〔ATA Low, Conditional〕 〔NCCN〕
+      ・Immunotherapy outside a clinical trial is not recommended as first-line treatment 〔ASCO Moderate, Strong〕
+        ~ KEYNOTE-158 (thyroid) {pmid 36748723}
+    ※ Ipilimumab with nivolumab in oncocytic carcinoma and carboplatin with pemetrexed after earlier treatment are options 〔NCCN 2A, useful in certain circumstances〕, as are axitinib, everolimus, pazopanib, sunitinib and vandetanib when trials and other treatments are unavailable 〔NCCN〕, and vemurafenib for BRAF V600E 〔NCCN 2B〕
+    ※ Cytotoxic chemotherapy is reserved for rapidly progressive disease without other options, preferably in a trial 〔ATA Low, Conditional〕 〔NCCN〕 〔ASCO Low, Conditional〕, and has minimal efficacy 〔NCCN〕
 
   Anaplastic thyroid cancer: diagnosis and goals of care
     branch: ATC
     ① Core biopsy alongside fine-needle aspiration to confirm the diagnosis and provide tissue for molecular testing, before any resection 〔ATA-ATC Low, Strong〕 〔NCCN〕
-    ② BRAF V600E immunohistochemistry at diagnosis to give a rapid result, confirmed by molecular profiling that includes RET, NTRK and ALK fusions 〔JAES〕 〔ATA-ATC Moderate, Strong〕 〔NCCN〕
+    ② Prompt determination of BRAF V600E status 〔ASCO〕, by immunohistochemistry at diagnosis to give a rapid result, confirmed by molecular profiling that includes RET, NTRK and ALK fusions 〔JAES〕 〔ATA-ATC Moderate, Strong〕 〔NCCN〕
     ③ Staging by contrast CT of the neck, chest, abdomen and pelvis or FDG-PET/CT 〔ATA-ATC Moderate, Strong〕 〔NCCN〕, with brain MRI and laryngoscopy for vocal cord function 〔ATA-ATC Low, Strong〕 〔NCCN〕
-    ④ Multidisciplinary goals-of-care discussion at diagnosis, with palliative care from the start 〔JAES〕 〔ATA-ATC Low, Strong〕 〔NCCN〕
+    ④ Multidisciplinary goals-of-care discussion at diagnosis, with palliative care from the start 〔JAES〕 〔ATA-ATC Low, Strong〕 〔NCCN〕 〔ASCO〕
       ・Aggressive treatment is considered with a good performance status and a low prognostic index, which counts acute worsening within 1 month, a tumour over 5 cm, leucocytes over 10,000/µL (10 × 10⁹/L) and distant metastases 〔JAES〕
     ⑤ Aggressive treatment not chosen: palliative radiotherapy and best supportive care or hospice, which can be chosen at any point 〔JAES〕 〔ATA-ATC〕 〔NCCN〕
-    ⑥ Unresectable or metastatic disease awaiting genomic results: cytotoxic chemotherapy until the results are available 〔ATA-ATC Low, Conditional〕, such as weekly paclitaxel 〔JAES〕
+    ⑥ Unresectable or metastatic disease awaiting genomic results: cytotoxic chemotherapy until the results are available 〔ATA-ATC Low, Conditional〕 〔ASCO〕, such as weekly paclitaxel 〔JAES〕
     ⑦ Any stage: a clinical trial where available 〔ATA-ATC〕 〔NCCN〕
     ※ Pre-emptive tracheostomy is avoided without impending airway compromise 〔ATA-ATC〕 〔NCCN〕
     ※ RAI is ineffective in anaplastic carcinoma and is not recommended 〔ATA-ATC〕
@@ -249,36 +264,42 @@ course: Thyroid cancer | parallel
       ・Weekly paclitaxel is not covered by Japanese insurance for anaplastic carcinoma 〔JAES〕
         ~ Onoda 2016 {pmid 27484330}
       ・Combined resection of invaded organs is proposed when it achieves complete resection 〔JAES D, Weak〕, while laryngectomy and tracheal, oesophageal or major vascular resection are generally not recommended 〔ATA-ATC Low, Strong〕
-    ② Unresectable disease or R2 resection with BRAF V600E: dabrafenib with trametinib 〔JAES B, Strong〕 〔ATA-ATC Low, Conditional〕 〔NCCN〕, then resection or chemoradiotherapy by response 〔JAES〕 〔ATA-ATC Low, Strong〕 〔NCCN〕, or intensity-modulated radiotherapy with concurrent chemotherapy 〔ATA-ATC Low, Strong〕 〔NCCN〕
+    ② Unresectable disease or R2 resection with BRAF V600E: dabrafenib with trametinib 〔JAES B, Strong〕 〔ATA-ATC Low, Conditional〕 〔NCCN〕 〔ASCO Moderate, Strong〕, then resection or chemoradiotherapy by response 〔JAES〕 〔ATA-ATC Low, Strong〕 〔NCCN〕 〔ASCO〕, or intensity-modulated radiotherapy with concurrent chemotherapy 〔ATA-ATC Low, Strong〕 〔NCCN〕
       ・Chemoradiotherapy remains the standard when radiotherapy is feasible 〔ATA-ATC〕, and dabrafenib with trametinib is the first choice when radiotherapy is declined 〔ATA-ATC Low, Strong〕
       ・Targeted neoadjuvant therapy, when safe, and chemoradiotherapy are equal options 〔NCCN〕
-    ③ Unresectable disease or R2 resection without BRAF V600E: intensity-modulated radiotherapy with concurrent chemotherapy 〔ATA-ATC Low, Strong〕 〔NCCN〕, or a RET or NTRK inhibitor for a fusion 〔JAES C, Weak〕 〔ATA-ATC〕 〔NCCN〕, then resection when the tumour becomes resectable 〔ATA-ATC Low, Strong〕 〔NCCN〕
+    ③ Unresectable disease or R2 resection without BRAF V600E: intensity-modulated radiotherapy with concurrent chemotherapy 〔ATA-ATC Low, Strong〕 〔NCCN〕, or a RET or NTRK inhibitor for a fusion 〔JAES C, Weak〕 〔ATA-ATC〕 〔NCCN〕 〔ASCO Very low, Conditional〕, then resection when the tumour becomes resectable 〔ATA-ATC Low, Strong〕 〔NCCN〕
     ※ Debulking surgery is not indicated 〔ATA-ATC〕 〔NCCN〕
     ※ With poor performance status, palliative locoregional radiotherapy replaces high-dose radiotherapy 〔ATA-ATC〕
     next: Anaplastic thyroid cancer after R0 or R1 resection | R0 or R1 resection
   Anaplastic thyroid cancer after R0 or R1 resection
     branch: ATC pale
-    ① Good performance status without metastases: postoperative radiotherapy 〔JAES D, Weak〕, as intensity-modulated radiotherapy of 60 to 66 Gy with concurrent weekly taxane-based chemotherapy 〔ATA-ATC Low, Strong〕 〔NCCN〕, to start 2 to 3 weeks after surgery and no later than 6 weeks 〔ATA-ATC〕 〔NCCN〕
+    ① Good performance status without metastases: postoperative radiotherapy 〔JAES D, Weak〕 〔ASCO〕, as intensity-modulated radiotherapy of 60 to 66 Gy with concurrent weekly taxane-based chemotherapy 〔ATA-ATC Low, Strong〕 〔NCCN〕, to start 2 to 3 weeks after surgery and no later than 6 weeks 〔ATA-ATC〕 〔NCCN〕
       ・Carboplatin with paclitaxel, docetaxel alone and paclitaxel alone are options for concurrent chemotherapy 〔ATA-ATC〕 〔NCCN 2A, other recommended〕, as is docetaxel with doxorubicin 〔ATA-ATC〕
       ・Chemotherapy can start within 1 week of surgery, ahead of chemoradiotherapy, once the wound has healed 〔ATA-ATC〕
+    ※ Adjuvant pembrolizumab for 2 years, starting 4 to 6 weeks after radiotherapy, can be considered after multimodal treatment of stage IVB disease 〔ASCO〕, and holds no licence for this use
+      ~ Cabanillas 2025 {pmid 40609521}
   Stage IVC: distant metastases
     branch: ATC pale
-    ① BRAF V600E: dabrafenib with trametinib 〔JAES B, Strong〕 〔ATA-ATC Low, Strong〕 〔NCCN 2A, preferred〕, or encorafenib with binimetinib 〔JAES B, Strong〕 〔NCCN 2A, preferred〕
+    ① BRAF V600E: dabrafenib with trametinib 〔JAES B, Strong〕 〔ATA-ATC Low, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, or encorafenib with binimetinib 〔JAES B, Strong〕 〔NCCN 2A, preferred〕
       ~ Subbiah et al. {pmid 29072975}
       ・Dabrafenib with trametinib holds a US licence for BRAF V600E anaplastic thyroid cancer 〔ATA-ATC〕 〔NCCN〕
-    ② RET or NTRK fusion: selpercatinib or pralsetinib for RET 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, preferred〕, larotrectinib or entrectinib for NTRK 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕, or repotrectinib for NTRK 〔NCCN 2A, useful in certain circumstances〕
-    ③ No targetable alteration: ipilimumab with nivolumab without a RAS mutation, or lenvatinib with pembrolizumab 〔NCCN 2A, other recommended〕, lenvatinib 〔JAES C, Weak〕, pembrolizumab or nivolumab alone 〔ATA-ATC Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕, or taxane or anthracycline chemotherapy 〔ATA-ATC Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕
+      ※ Pembrolizumab can be added to dabrafenib with trametinib as first-line treatment or at progression 〔ASCO Low, Conditional〕, and holds no licence for this use
+        * Hamidi 2024 {pmid 38226606}
+        ~ Cabanillas 2024 {pmid 39446377}
+    ② RET or NTRK fusion: selpercatinib or pralsetinib for RET 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, preferred〕 〔ASCO Very low, Conditional〕, larotrectinib or entrectinib for NTRK 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Very low, Conditional〕, or repotrectinib for NTRK 〔NCCN 2A, useful in certain circumstances〕
+    ③ No targetable alteration: ipilimumab with nivolumab, or lenvatinib with pembrolizumab 〔NCCN 2A, other recommended〕 〔ASCO Low, Conditional〕, lenvatinib 〔JAES C, Weak〕 〔ASCO Very low, Conditional〕, pembrolizumab or nivolumab alone 〔ATA-ATC Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕, or taxane or anthracycline chemotherapy 〔ATA-ATC Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕
       ~ Sehgal 2024 {pmid 39446365}
       ~ Study 205 (anaplastic) {pmid 28299283}
       ~ Capdevila 2020 {pmid 32364844}
+      ~ Cabanillas 2026 {pmid 42673705}
       ・Checkpoint inhibitors are reserved for high PD-L1 expression 〔ATA-ATC Low, Conditional〕, and a tumour mutational burden of 10 mutations/Mb or more also qualifies 〔ATA-ATC〕
-      ・Pembrolizumab or nivolumab can be given regardless of tumour mutational burden or PD-L1 〔NCCN〕
+      ・Pembrolizumab or nivolumab can be given regardless of tumour mutational burden or PD-L1, and ipilimumab with nivolumab only without a RAS mutation 〔NCCN〕
       ・Lenvatinib is licensed for anaplastic carcinoma in Japan, not in the EU or US 〔JAES〕 〔ATA-ATC〕
-      ・Carboplatin with paclitaxel and docetaxel with doxorubicin are category 2B 〔NCCN 2B〕
+      ・Carboplatin with paclitaxel and docetaxel with doxorubicin are category 2B 〔NCCN 2B〕, while cytotoxic chemotherapy outside a clinical trial is not recommended first line in candidates for a multikinase inhibitor 〔ASCO Low, Strong〕 and is an option after targeted therapy, multikinase inhibitors and immunotherapy 〔ASCO Low, Conditional〕
       ※ A US phase 2 trial of lenvatinib closed early for lack of efficacy 〔ATA-ATC〕
         - Wirth 2021 {pmid 33961488}
     ④ Low-volume metastases with aggressive care chosen: resection of the primary when R0 or R1 resection is possible 〔JAES〕 〔ATA-ATC〕 〔NCCN〕
-    ⑤ Progression on first-line therapy: a clinical trial or an option not yet given 〔ATA-ATC〕 〔NCCN〕, or a multikinase inhibitor after BRAF and MEK inhibitors 〔JAES〕
+    ⑤ Progression on first-line therapy: a clinical trial 〔ATA-ATC〕 〔NCCN〕 〔ASCO Low, Conditional〕, an option not yet given 〔ATA-ATC〕 〔NCCN〕, or, after BRAF and MEK or other targeted inhibitors, lenvatinib 〔JAES〕 〔ASCO Very low, Conditional〕 or another multikinase inhibitor 〔JAES〕
       ・Local therapy of up to five progressing sites can defer a change of systemic therapy 〔ATA-ATC〕
     ° Toxicity of note: bleeding and fistula with lenvatinib when tumour invades the trachea, oesophagus or great vessels 〔JAES〕 〔ATA-ATC〕
 
@@ -302,15 +323,18 @@ course: Thyroid cancer | parallel
     ② Levothyroxine to a TSH in the normal range, without suppression 〔NCCN〕
     ③ Locoregional recurrence: resection 〔JAES〕 〔NCCN 2A, preferred〕, with somatic RET testing 〔JAES〕 〔NCCN〕
     ④ Asymptomatic stable disease: monitoring, without systemic therapy for rising calcitonin or CEA alone 〔JAES〕 〔NCCN〕
-    ⑤ Symptomatic or RECIST-progressive disease with a RET mutation: selpercatinib 〔JAES B, Strong〕 〔NCCN 1, preferred〕
+    ⑤ Symptomatic or RECIST-progressive disease with a RET mutation: selpercatinib 〔JAES B, Strong〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
       ~ LIBRETTO-531 {pmid 37870969}
-      ・Pralsetinib is an option 〔NCCN 2B, useful in certain circumstances〕
+      ・Pralsetinib is an option 〔NCCN 2B, useful in certain circumstances〕, while it is not recommended in the absence of a phase 3 trial 〔ASCO〕
       ・The US licence of pralsetinib for medullary carcinoma was withdrawn in 2023 〔ATA〕 〔NCCN〕
-    ⑥ Symptomatic or RECIST-progressive disease without a RET mutation, or after a RET inhibitor: cabozantinib or vandetanib 〔JAES〕 〔NCCN 1, other recommended〕
+    ⑥ Symptomatic or RECIST-progressive disease without a RET mutation, or after a RET inhibitor: cabozantinib or vandetanib 〔JAES〕 〔NCCN 1, other recommended〕 〔ASCO High, Strong〕
       ~ EXAM {pmid 24002501}
       ~ ZETA {pmid 22025146}
+      ・After a RET inhibitor, or after cabozantinib or vandetanib in RET wild-type disease, a clinical trial is recommended, with cabozantinib or vandetanib, whichever has not been given, when no trial is available 〔ASCO Low, Conditional〕
       ・Cabozantinib holds no licence for medullary carcinoma in Japan 〔JAES〕
+    ※ Anlotinib prolonged progression-free survival over placebo in a randomised phase 2 trial in China, and holds no EU or US licence
+      ~ ALTER01031 {pmid 33832949}
     ⑦ Symptomatic distant metastases: palliative radiotherapy, resection, ablation or embolisation 〔JAES〕 〔NCCN〕, with zoledronic acid or denosumab for bone metastases 〔NCCN〕
     ※ External beam radiotherapy is rarely indicated after resection and is considered for unresectable disease not suited to targeted therapy 〔NCCN〕
-    ※ Lutetium-177 dotatate for somatostatin receptor-positive disease is an option 〔NCCN 2A, useful in certain circumstances〕, as are other multikinase inhibitors and dacarbazine-based chemotherapy when preferred options are unsuitable 〔NCCN〕
+    ※ Lutetium-177 dotatate for somatostatin receptor-positive disease is an option 〔NCCN 2A, useful in certain circumstances〕, as are other multikinase inhibitors 〔NCCN〕 and cytotoxic chemotherapy such as dacarbazine-based regimens after targeted therapy and multikinase inhibitors 〔NCCN〕 〔ASCO Low, Conditional〕, or when these are unsuitable 〔NCCN〕
     ° Toxicity of note: QTc prolongation with vandetanib, available in the US only through a restricted distribution programme 〔NCCN〕

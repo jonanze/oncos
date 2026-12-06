@@ -19,14 +19,20 @@ Leboulleux 2023	PMID 37074727	RAI-refractory differentiated, poorly differentiat
 REALITY	PMID 34913959	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
 Donafenib phase 3	PMID 37184934	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
 COSMIC-311	PMID 34237250	Progression on first-line systemic therapy
+French 2024	PMID 38922338	Progression on first-line systemic therapy
 Busaidy 2022	PMID 35658604	Progression on first-line systemic therapy
 Tahara 2024	PMID 38343359	Progression on first-line systemic therapy
-French 2024	PMID 38922338	Progression on first-line systemic therapy
+KEYNOTE-158 (thyroid)	PMID 36748723	Progression on first-line systemic therapy
 Wang 2019	PMID 31319771	Stage IVA or IVB: locoregional disease
 Onoda 2016	PMID 27484330	Stage IVA or IVB: locoregional disease
+Cabanillas 2025	PMID 40609521	Anaplastic thyroid cancer after R0 or R1 resection
+Hamidi 2024	PMID 38226606	Stage IVC: distant metastases
+Cabanillas 2024	PMID 39446377	Stage IVC: distant metastases
 Sehgal 2024	PMID 39446365	Stage IVC: distant metastases
 Study 205 (anaplastic)	PMID 28299283	Stage IVC: distant metastases
 Capdevila 2020	PMID 32364844	Stage IVC: distant metastases
+Cabanillas 2026	PMID 42673705	Stage IVC: distant metastases
 Wirth 2021	PMID 33961488	Stage IVC: distant metastases
 EXAM	PMID 24002501	Medullary thyroid cancer after surgery
 ZETA	PMID 22025146	Medullary thyroid cancer after surgery
+ALTER01031	PMID 33832949	Medullary thyroid cancer after surgery

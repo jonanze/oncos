@@ -24,3 +24,4 @@
 24001104 | Ito 2014 | ATA, NCCN | board-maps/thyroid/notes-ata-dtc.md (active surveillance, R11 to R14) and notes-nccn.md (active surveillance, Discussion MS-8 and MS-22)
 26426735 | Oda 2016 | JAES, NCCN | board-maps/thyroid/notes-jaes.md (CQ 2-1) and notes-nccn.md (active surveillance, Discussion MS-8 and MS-22)
 31319771 | Wang 2019 | JAES, ATA-ATC, NCCN | board-maps/thyroid/notes-jaes.md (CQ 6-2), notes-ata-atc.md (reference 221, Recs 16 and 21) and notes-nccn.md (ANAP-2, basis of the category 2B neoadjuvant option)
+38226606 | Hamidi 2024 | ASCO | board-maps/thyroid/notes-asco.md (ASCO 2026 reference 59, Recs 10.1.1 and 11.2, pembrolizumab with dabrafenib and trametinib)
