@@ -243,3 +243,4 @@ panel: Choice of chemotherapy > RAS mutant, or wild-type and right-sided
 off:
   ASAC {pmid 42777749} | Not a map statement: aspirin after resection of liver metastases is in no guideline and the trial was negative
   STELLAR-303 {pmid 41130252} | No licence or recommendation: zanzalintinib with atezolizumab is in none of the four guidelines
+  CFI-SCORE {pmid 43025066} | No licence or recommendation
