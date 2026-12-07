@@ -1589,7 +1589,10 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     // `current`, which go() has already moved on, the first switch to any module
     // restored the old page as the new module's).
     if (!active || !mounted || failedView) return false;
-    kept[mounted] = {view:active, root:Array.prototype.slice.call(viewroot.childNodes),
+    // Strip any outgoing download overlay (.viewload) before snapshotting viewroot,
+    // or returning to this kept view restores a stuck "Loading <other>…" badge.
+    if (typeof hideViewLoading === 'function') hideViewLoading();
+    kept[mounted] = {view:active, root:Array.prototype.slice.call(viewroot.childNodes).filter(function(n){ return !(n && n.classList && n.classList.contains('viewload')); }),
       nav:Array.prototype.slice.call(viewnav.childNodes), listeners:capt,
       labelled:viewroot.getAttribute('aria-labelledby')};
     capt.forEach(function(c){ (c[0]==='d'?document:window).removeEventListener(c[1],c[2],c[3]); });
@@ -1601,6 +1604,7 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     viewroot.replaceChildren.apply(viewroot, k.root);
     viewnav.replaceChildren.apply(viewnav, k.nav);
     if (k.labelled) viewroot.setAttribute('aria-labelledby', k.labelled);
+    if (typeof hideViewLoading === 'function') hideViewLoading();
     k.listeners.forEach(function(c){ (c[0]==='d'?document:window).addEventListener(c[1],c[2],c[3]); });
     capt = k.listeners;
     active = k.view; window.oncosView = k.view;
@@ -1719,6 +1723,8 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     markSuite(name);
     if (name !== 'hub' && !(typeof cache !== 'undefined' && cache[name]) && !kept[name]) {
       viewroot.classList.add('leaving'); showViewLoading(name);
+    } else {
+      viewroot.classList.remove('leaving'); hideViewLoading();
     }
     var fetched = name==='hub' ? Promise.resolve(null) : fetchView(name);
     fetched.then(function(prepared){
@@ -1727,7 +1733,7 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
         if (seq !== navSeq) return;
         current = name;
         try {
-          mount(name,prepared); viewroot.classList.remove('leaving');
+          mount(name,prepared); viewroot.classList.remove('leaving'); hideViewLoading();
           settleLocation(name,requested,push);
         } catch (error) {
           console.error('ONCOS view failed:',name,error.message); showViewError(name,true);
