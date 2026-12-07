@@ -298,7 +298,7 @@ function watch(dir) {
     if (c) changes.push(Object.assign({row: {anchor: row.anchor, study: row.study, sheet: row.sheet}, line: {at, name, pmid: linePmid || null}, where, tied: lines}, c));
   };
   blocks(m).forEach(b => b.lines.forEach(l => { if (l.kind === 'trial') add(byAnchor[l.anchor], l.at, l.name, b.where, tied(b.lines, l), l.pmid); }));
-  m.off.forEach(o => add(byAnchor[o.anchor], o.at, o.name, 'off:', [{at: o.at, text: o.name + ' | ' + o.reason}], o.pmid));
+  m.off.forEach(o => add(byAnchor[o.anchor], o.at, o.name, 'off:', [{at: o.at, text: o.reason ? o.name + ' | ' + o.reason : o.name}], o.pmid));
   Object.values(m.sources).forEach(s => { if (s.anchor) add(byAnchor[s.anchor], s.at, s.name, 'source:', [{at: s.at, text: 'source: ' + s.name}], null); });
   if (SNAPSHOT) {
     const snap = {reviewed_at: new Date().toISOString().slice(0, 10), commit: point ? point[1] : null,
