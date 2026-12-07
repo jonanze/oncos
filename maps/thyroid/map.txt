@@ -70,7 +70,8 @@
 #   anaplastic carcinoma, ASCO reference 51). Ho 2022 is a nonrandomised controlled trial. Cabanillas 2025 pools a phase 2
 #   trial closed early with a retrospective cohort and compares them with matched controls (ASCO reference 87)
 # Studies other than trials, cited by a guideline of the set and listed in maps/guideline-cited.txt: Ito 2014
-#   (ATA, NCCN), Oda 2016 (JAES, NCCN), Wang 2019 (JAES, ATA-ATC, NCCN), Hamidi 2024 (ASCO, retrospective, reference 59)
+#   (ATA, NCCN), Oda 2016 (JAES, NCCN), Wang 2019 (JAES, ATA-ATC, NCCN), Hamidi 2024 (ASCO, retrospective, reference 59),
+#   Cabanillas 2025 (ASCO, combined phase 2 trial and retrospective cohort, reference 87)
 # Not yet on the sheet, as chips (intake.txt, each needs Jonan's go), PMIDs checked in PubMed 2026-12-06: Ito 2014, Oda 2016,
 #   Ho 2022, Viola 2015, Sippel 2020, Ahn 2022, IoN, ESTIMABL1, Sugitani 2010, Study 308, Study 211, LIBRETTO-001 (thyroid),
 #   ARROW (thyroid), larotrectinib in thyroid carcinoma, Ho 2013, Leboulleux 2023, ASTRA, REALITY, donafenib phase 3,

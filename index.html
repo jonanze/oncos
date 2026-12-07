@@ -1536,14 +1536,11 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     window.scrollTo(0,0);
   }
 
-  // Section groups start collapsed (2026-09-23). A header tap opens or closes
-  // only its own group, so nothing above it moves (Jonan, 2026-10-04). When an
-  // ITEM becomes active (a sheet chosen in the
-  // sidebar, a search result, a deep link), its group opens at once. On a phone
-  // every other group also closes, keeping the Sections sheet tidy; on desktop
-  // the other groups stay as the reader left them (Jonan, 2026-10-04: no
-  // auto-close on desktop). Where the list can scroll it is scrolled so the
-  // active row keeps its place on screen.
+  // Section groups start collapsed (2026-09-23). Only one group stays open at a
+  // time on both desktop and mobile (Jonan, 2026-12-07): opening a group header
+  // or activating an item (sidebar, search result, deep link) auto-collapses
+  // every sibling group, and adjusts scroll so the active row or clicked header
+  // keeps its place when the list is scrolled.
   function setGroup(sec, open){
     sec.classList.toggle('collapsed', !open);
     var head = sec.querySelector('.secname,.sysname');
@@ -1552,13 +1549,13 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
   function focusGroup(el){
     var sec = el.closest && el.closest('.navsec');
     if (!sec || !sec.parentNode) return;
-    var phone = window.matchMedia('(max-width:760px)').matches;
-    var groups = phone ? Array.prototype.filter.call(sec.parentNode.children, function(g){ return g.classList.contains('navsec'); }) : [sec];
+    var groups = Array.prototype.filter.call(sec.parentNode.children, function(g){ return g.classList.contains('navsec'); });
     var change = groups.filter(function(g){ return g === sec ? g.classList.contains('collapsed') : !g.classList.contains('collapsed'); });
     if (!change.length) return;
-    var before = el.getBoundingClientRect().top;
+    var anchor = el === sec ? (sec.querySelector('.secname,.sysname') || sec) : el;
+    var before = anchor.getBoundingClientRect().top;
     change.forEach(function(g){ setGroup(g, g === sec); });
-    var moved = el.getBoundingClientRect().top - before;
+    var moved = anchor.getBoundingClientRect().top - before;
     for (var box = sec.parentElement; moved && box && box !== document.body; box = box.parentElement) {
       var overflow = getComputedStyle(box).overflowY;
       if ((overflow === 'auto' || overflow === 'scroll') && box.scrollHeight > box.clientHeight) { box.scrollTop += moved; break; }
@@ -1568,7 +1565,11 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     records.forEach(function(r){
       if (r.type === 'attributes') {
         var el = r.target;
-        if (el.nodeType !== 1 || el.classList.contains('navsec')) return;
+        if (el.nodeType !== 1) return;
+        if (el.classList.contains('navsec')) {
+          if (!el.classList.contains('collapsed') && /\bcollapsed\b/.test(r.oldValue || '')) focusGroup(el);
+          return;
+        }
         if (el.matches('.active,.on') && !/\b(active|on)\b/.test(r.oldValue || '')) focusGroup(el);
       } else {
         r.addedNodes.forEach(function(node){
@@ -1589,7 +1590,10 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     // `current`, which go() has already moved on, the first switch to any module
     // restored the old page as the new module's).
     if (!active || !mounted || failedView) return false;
-    kept[mounted] = {view:active, root:Array.prototype.slice.call(viewroot.childNodes),
+    // Strip any outgoing download overlay (.viewload) before snapshotting viewroot,
+    // or returning to this kept view restores a stuck "Loading <other>…" badge.
+    if (typeof hideViewLoading === 'function') hideViewLoading();
+    kept[mounted] = {view:active, root:Array.prototype.slice.call(viewroot.childNodes).filter(function(n){ return !(n && n.classList && n.classList.contains('viewload')); }),
       nav:Array.prototype.slice.call(viewnav.childNodes), listeners:capt,
       labelled:viewroot.getAttribute('aria-labelledby')};
     capt.forEach(function(c){ (c[0]==='d'?document:window).removeEventListener(c[1],c[2],c[3]); });
@@ -1601,6 +1605,7 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     viewroot.replaceChildren.apply(viewroot, k.root);
     viewnav.replaceChildren.apply(viewnav, k.nav);
     if (k.labelled) viewroot.setAttribute('aria-labelledby', k.labelled);
+    if (typeof hideViewLoading === 'function') hideViewLoading();
     k.listeners.forEach(function(c){ (c[0]==='d'?document:window).addEventListener(c[1],c[2],c[3]); });
     capt = k.listeners;
     active = k.view; window.oncosView = k.view;
@@ -1719,6 +1724,8 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
     markSuite(name);
     if (name !== 'hub' && !(typeof cache !== 'undefined' && cache[name]) && !kept[name]) {
       viewroot.classList.add('leaving'); showViewLoading(name);
+    } else {
+      viewroot.classList.remove('leaving'); hideViewLoading();
     }
     var fetched = name==='hub' ? Promise.resolve(null) : fetchView(name);
     fetched.then(function(prepared){
@@ -1727,7 +1734,7 @@ window.oncosViews = {"evidence": {"title": "Evidence", "searchId": "q"}, "stagin
         if (seq !== navSeq) return;
         current = name;
         try {
-          mount(name,prepared); viewroot.classList.remove('leaving');
+          mount(name,prepared); viewroot.classList.remove('leaving'); hideViewLoading();
           settleLocation(name,requested,push);
         } catch (error) {
           console.error('ONCOS view failed:',name,error.message); showViewError(name,true);
