@@ -1,7 +1,17 @@
 {
- "generated": "2026-12-06T23:41:03.617Z",
- "commit": "eb2b52628d9c5ce073dbf54b3fa9dc1056d1ab04",
+ "generated": "2026-12-07T23:41:07.321Z",
+ "commit": "de2842c1c99e11d1defcad75ad6b49ea80001059",
  "waiting": [
+  {
+   "commit": "de2842c1c99e11d1defcad75ad6b49ea80001059",
+   "date": "2026-12-07",
+   "subject": "Map refresh 2026-12-07: HERIZON-GEA-01 OS update and LIBRETTO-001 thyroid row read, no line change"
+  },
+  {
+   "commit": "6acd73f17846435f09281f43c1fe9d7a3438bb37",
+   "date": "2026-12-07",
+   "subject": "Maps: park LAGOON under off: on sclc"
+  },
   {
    "commit": "eb2b52628d9c5ce073dbf54b3fa9dc1056d1ab04",
    "date": "2026-12-06",
@@ -1319,6 +1329,45 @@
      }
     ]
    },
+   "thyroid": {
+    "trials": 50,
+    "intake": 0,
+    "unplaced": 0,
+    "intake_items": [],
+    "unplaced_items": [],
+    "sources": [
+     {
+      "name": "JAES",
+      "url": "https://doi.org/10.1507/endocrj.EJ24-0644",
+      "anchor": null,
+      "ver": null
+     },
+     {
+      "name": "ATA",
+      "url": "https://doi.org/10.1177/10507256251363120",
+      "anchor": null,
+      "ver": null
+     },
+     {
+      "name": "ATA-ATC",
+      "url": "https://doi.org/10.1089/thy.2020.0944",
+      "anchor": null,
+      "ver": null
+     },
+     {
+      "name": "NCCN",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1470",
+      "anchor": null,
+      "ver": "3.2026"
+     },
+     {
+      "name": "ASCO",
+      "url": "https://doi.org/10.1200/JCO-26-00235",
+      "anchor": null,
+      "ver": null
+     }
+    ]
+   },
    "tnbc": {
     "trials": 37,
     "intake": 0,
@@ -1425,32 +1474,10 @@
   "advanced-gastro-oesophageal": {
    "sheet": "Advanced Gastroesophageal",
    "reviewed": {
-    "commit": "5e111d76477f76ba4c4ea8949911b16317209ccf",
-    "date": "2026-11-27"
+    "commit": "068c1e024adcab0607d59d9a3eea20b9ed722505",
+    "date": "2026-12-07"
    },
-   "changes": [
-    {
-     "row": {
-      "anchor": "t-panku-esophagus01",
-      "study": "PANKU-Esophagus01",
-      "sheet": "Advanced Gastroesophageal"
-     },
-     "line": {
-      "at": 260,
-      "name": "PANKU-Esophagus01",
-      "pmid": "43018949"
-     },
-     "where": "off:",
-     "tied": [
-      {
-       "at": 260,
-       "text": "PANKU-Esophagus01 | No licence or recommendation"
-      }
-     ],
-     "kind": "filed",
-     "tier": "linked"
-    }
-   ],
+   "changes": [],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
@@ -1795,14 +1822,14 @@
       "sheet": "Advanced NSCLC"
      },
      "line": {
-      "at": 580,
+      "at": 569,
       "name": "NRG-LU002",
       "pmid": "43071915"
      },
      "where": "off:",
      "tied": [
       {
-       "at": 580,
+       "at": 569,
        "text": "NRG-LU002 | No licence or recommendation"
       }
      ],
@@ -1903,7 +1930,29 @@
     "commit": "1a3e0b6e7341a6fdeee66aed14c544dba3405322",
     "date": "2026-12-02"
    },
-   "changes": [],
+   "changes": [
+    {
+     "row": {
+      "anchor": "t-lagoon",
+      "study": "LAGOON",
+      "sheet": "SCLC"
+     },
+     "line": {
+      "at": 280,
+      "name": "LAGOON",
+      "pmid": "43143305"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 280,
+       "text": "LAGOON"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    }
+   ],
    "guidelines_behind": [],
    "excluded_count": 0,
    "excluded_hits": [],
@@ -1918,6 +1967,18 @@
    "changes": [],
    "guidelines_behind": [],
    "excluded_count": 0,
+   "excluded_hits": [],
+   "error": null
+  },
+  "thyroid": {
+   "sheet": "Thyroid Cancer",
+   "reviewed": {
+    "commit": "068c1e024adcab0607d59d9a3eea20b9ed722505",
+    "date": "2026-12-07"
+   },
+   "changes": [],
+   "guidelines_behind": [],
+   "excluded_count": 2,
    "excluded_hits": [],
    "error": null
   },
