@@ -2,7 +2,7 @@
  * STORAGE FIRST (Jonan, 2026-11-10): the release in storage opens at once; a new
  * release installs in the background and shows at the next open. Every file is
  * stored under its own content hash, so a release downloads only what changed. */
-const VERSION = 'c597f9ab4463';
+const VERSION = 'da268e222e11';
 const STORE = 'oncos-one-files';
 const RUNTIME = 'oncos-one-runtime';
 const PREFIX = 'oncos-one-';
@@ -16,7 +16,7 @@ const ASSETS = [
   ['./apple-touch-icon-180.png', 'd4c8e006d10ba297'],
   ['./search_runtime.js', '8827946cea335b51'],
   ['./search_ui.js', '0fad8f7c7be7b0da'],
-  ['./search/manifest.json', '7271d14fdc462925'],
+  ['./search/manifest.json', 'bad1e921283c6ce7'],
   ['./cell-loader.js', 'c3c3767ed7602a79'],
   ['./cell-loader.png', 'b543a3ef1b48ed09'],
   ['./views/evidence.html', '7c87cd5fa9c53a90'],
@@ -25,7 +25,7 @@ const ASSETS = [
   ['./views/drugs.html', '7ad82e38457b8c7b'],
   ['./views/tox.html', '049860f4627c46e6'],
   ['./views/acute.html', 'e03ec1bd023d144d'],
-  ['./data/evidence.json', '408839fd0cdd1947'],
+  ['./data/evidence.json', '1cbbe7963dbf5150'],
   ['./search/staging.json', 'd3e3e48319ba8a21'],
   ['./search/drugs.json', '66ac2276502c40eb'],
   ['./search/tox.json', '9b2adf5ec1c448d6'],
