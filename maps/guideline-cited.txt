@@ -21,3 +21,7 @@
 29389229 | van de Wetering et al. | NCCN | board-maps/germ-cell/notes-nccn.md, reference 84
 30550363 | Marcoux 2018 | NCCN | board-maps/nsclc/notes-citations-2026-11-30.md (NCCN 9.2026 reference 266)
 40451625 | Robin 2025 | NCCN | board-maps/hodgkin/nccn-1-2027/check.md (NCCN Hodgkin Lymphoma 1.2027, HODG-B 5 of 10 reference 23)
+24001104 | Ito 2014 | ATA, NCCN | board-maps/thyroid/notes-ata-dtc.md (active surveillance, R11 to R14) and notes-nccn.md (active surveillance, Discussion MS-8 and MS-22)
+26426735 | Oda 2016 | JAES, NCCN | board-maps/thyroid/notes-jaes.md (CQ 2-1) and notes-nccn.md (active surveillance, Discussion MS-8 and MS-22)
+31319771 | Wang 2019 | JAES, ATA-ATC, NCCN | board-maps/thyroid/notes-jaes.md (CQ 6-2), notes-ata-atc.md (reference 221, Recs 16 and 21) and notes-nccn.md (ANAP-2, basis of the category 2B neoadjuvant option)
+38226606 | Hamidi 2024 | ASCO | board-maps/thyroid/notes-asco.md (ASCO 2026 reference 59, Recs 10.1.1 and 11.2, pembrolizumab with dabrafenib and trametinib)

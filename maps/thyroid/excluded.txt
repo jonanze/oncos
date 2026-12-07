@@ -1,0 +1,4 @@
+# Thyroid cancer trials screened and left out of the Evidence database and the map (maps/inclusion.txt ④)
+# Trial | identifier | screened | class and result | reason
+NRG/RTOG 0912 | PMID 36681089 | 2026-12-06 | class C, negative | Pazopanib added to paclitaxel with intensity-modulated radiotherapy against placebo in anaplastic thyroid cancer, overall survival not improved. Pazopanib has no licence or recommendation in anaplastic carcinoma
+FACT | PMID 23721245 | 2026-12-06 | class C, inconclusive | Fosbretabulin added to carboplatin with paclitaxel in anaplastic thyroid cancer, closed early with 80 of 180 planned patients, overall survival not improved. Fosbretabulin has no licence or recommendation and is not available

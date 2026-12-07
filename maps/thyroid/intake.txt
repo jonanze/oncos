@@ -1,0 +1,38 @@
+# Trials on the Thyroid Cancer map with no Evidence row yet (name, PMID, where on the map)
+Ito 2014	PMID 24001104	Differentiated thyroid cancer: extent of surgery
+Oda 2016	PMID 26426735	Differentiated thyroid cancer: extent of surgery
+Ho 2022	PMID 36107411	Differentiated thyroid cancer: extent of surgery
+Viola 2015	PMID 25590215	Differentiated thyroid cancer: extent of surgery
+Sippel 2020	PMID 33759836	Differentiated thyroid cancer: extent of surgery
+Ahn 2022	PMID 34391573	Differentiated thyroid cancer: extent of surgery
+IoN	PMID 40543520	After surgery: RAI and TSH by risk
+ESTIMABL1	PMID 22551127	After surgery: RAI and TSH by risk
+ASTRA	PMID 35192411	After surgery: RAI and TSH by risk
+Sugitani 2010	PMID 20660039	After surgery: RAI and TSH by risk
+Study 308	PMID 34326132	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+Study 211	PMID 34664662	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+LIBRETTO-001 (thyroid)	PMID 32846061	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+ARROW (thyroid)	PMID 34118198	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+Larotrectinib in thyroid carcinoma	PMID 35333737	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+Ho 2013	PMID 23406027	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+Leboulleux 2023	PMID 37074727	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+REALITY	PMID 34913959	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+Donafenib phase 3	PMID 37184934	RAI-refractory differentiated, poorly differentiated or high-grade carcinoma
+COSMIC-311	PMID 34237250	Progression on first-line systemic therapy
+French 2024	PMID 38922338	Progression on first-line systemic therapy
+Busaidy 2022	PMID 35658604	Progression on first-line systemic therapy
+Tahara 2024	PMID 38343359	Progression on first-line systemic therapy
+KEYNOTE-158 (thyroid)	PMID 36748723	Progression on first-line systemic therapy
+Wang 2019	PMID 31319771	Stage IVA or IVB: locoregional disease
+Onoda 2016	PMID 27484330	Stage IVA or IVB: locoregional disease
+Cabanillas 2025	PMID 40609521	Anaplastic thyroid cancer after R0 or R1 resection
+Hamidi 2024	PMID 38226606	Stage IVC: distant metastases
+Cabanillas 2024 (atezolizumab)	PMID 39446377	Stage IVC: distant metastases
+Sehgal 2024	PMID 39446365	Stage IVC: distant metastases
+Study 205 (anaplastic)	PMID 28299283	Stage IVC: distant metastases
+Capdevila 2020	PMID 32364844	Stage IVC: distant metastases
+Cabanillas 2026	PMID 42673705	Stage IVC: distant metastases
+Wirth 2021	PMID 33961488	Stage IVC: distant metastases
+EXAM	PMID 24002501	Medullary thyroid cancer after surgery
+ZETA	PMID 22025146	Medullary thyroid cancer after surgery
+ALTER01031	PMID 33832949	Medullary thyroid cancer after surgery
