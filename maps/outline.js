@@ -98,11 +98,11 @@
       }
       if (!sec) { out.errors.push(at + ': line outside a section'); return; }
       if (ind % 2) out.errors.push(at + ': indent by 2 spaces');
-      if (sec === out.off) {             // off: Evidence rows left off the map on purpose, with the reason
-        // "Trial {pmid N} | reason" names the row by its paper, as a trial line does, so a renamed row stays named
-        var o = /^(.+?)\s*(?:\[(t-[^\]\s]+)\])?\s*(?:\{pmid\s+(\d+)\})?\s*\|\s*(.+)$/.exec(text);
-        if (!o) { out.errors.push(at + ': off: lines are "Trial | reason"'); return; }
-        out.off.push({name:o[1], anchor:o[2] || (o[3] ? null : slug(o[1])), pmid:o[3] || null, reason:o[4], at:at});
+      if (sec === out.off) {             // off: Evidence rows left off the map on purpose (optional reason)
+        // "Trial {pmid N}" (or "Trial {pmid N} | reason") names the row by its paper, so a renamed row stays named
+        var o = /^(.+?)\s*(?:\[(t-[^\]\s]+)\])?\s*(?:\{pmid\s+(\d+)\})?\s*(?:\|\s*(.*))?$/.exec(text);
+        if (!o) { out.errors.push(at + ': off: lines are "Trial" or "Trial | reason"'); return; }
+        out.off.push({name:o[1].trim(), anchor:o[2] || (o[3] ? null : slug(o[1].trim())), pmid:o[3] || null, reason:(o[4] || '').trim(), at:at});
         return;
       }
       if (sec !== out.tree) {            // band or panel: every line is content

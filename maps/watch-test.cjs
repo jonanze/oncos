@@ -16,11 +16,17 @@ const O = (function(){ const m = {exports:{}}; new Function('module', fs.readFil
     '  Step A',
     '    ① Option one 〔NCCN 2A〕 〔ESMO I, A〕',
     '      + TRIAL-A {pmid 11111111}',
+    'off:',
+    '  TRIAL-B {pmid 22222222}',
+    '  [177Lu]TRIAL-C [t-trial-c] | Superseded',
   ].join('\n');
   const m = O.parse(src);
   assert.strictEqual(m.errors.length, 0, m.errors.join('; '));
   assert.strictEqual(m.sources.NCCN.ver, '2.2026');
   assert.strictEqual(m.sources.ESMO.ver, null);
+  assert.strictEqual(m.off.length, 2);
+  assert.deepStrictEqual({name: m.off[0].name, pmid: m.off[0].pmid, reason: m.off[0].reason}, {name: 'TRIAL-B', pmid: '22222222', reason: ''});
+  assert.deepStrictEqual({name: m.off[1].name, anchor: m.off[1].anchor, reason: m.off[1].reason}, {name: '[177Lu]TRIAL-C', anchor: 't-trial-c', reason: 'Superseded'});
   const tags = O.tags(m);
   assert.strictEqual(tags.length, 2);
   assert.strictEqual(tags[0].where, 'Step A');
