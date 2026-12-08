@@ -1,5 +1,5 @@
 # ONCOS board map: Advanced Gastroesophageal (unresectable, recurrent and metastatic gastric, junctional and oesophageal cancer)
-# Rows reviewed: 068c1e024adcab0607d59d9a3eea20b9ed722505 (2026-12-07)
+# Rows reviewed: 77a29695622f898fad9568ee0d4e6e21e1a670cd (2026-12-08)
 # 2026-11-13, approved by Jonan. Companion of the Localized Gastroesophageal map
 # Format and rules: see the header of maps/early-nsclc/map.txt
 # One map, two histologies: adenocarcinoma of the stomach, junction and oesophagus together (as ESMO and NCCN treat them),
