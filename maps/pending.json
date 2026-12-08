@@ -1,7 +1,17 @@
 {
- "generated": "2026-12-07T23:41:07.321Z",
- "commit": "de2842c1c99e11d1defcad75ad6b49ea80001059",
+ "generated": "2026-12-08T23:41:06.002Z",
+ "commit": "4c97ef629e7f9c9b4ed6b814901296ddd995b36c",
  "waiting": [
+  {
+   "commit": "4c97ef629e7f9c9b4ed6b814901296ddd995b36c",
+   "date": "2026-12-08",
+   "subject": "Map refresh 2026-12-08: JUPITER-06 final OS read, no line change"
+  },
+  {
+   "commit": "65f75d0180b0410eb1afe48112fc3545d17958b0",
+   "date": "2026-12-08",
+   "subject": "Maps: park TREASURE (AIO-TRK-0320) under off: on sclc"
+  },
   {
    "commit": "de2842c1c99e11d1defcad75ad6b49ea80001059",
    "date": "2026-12-07",
@@ -1474,8 +1484,8 @@
   "advanced-gastro-oesophageal": {
    "sheet": "Advanced Gastroesophageal",
    "reviewed": {
-    "commit": "068c1e024adcab0607d59d9a3eea20b9ed722505",
-    "date": "2026-12-07"
+    "commit": "77a29695622f898fad9568ee0d4e6e21e1a670cd",
+    "date": "2026-12-08"
    },
    "changes": [],
    "guidelines_behind": [],
@@ -1947,6 +1957,27 @@
       {
        "at": 280,
        "text": "LAGOON"
+      }
+     ],
+     "kind": "filed",
+     "tier": "linked"
+    },
+    {
+     "row": {
+      "anchor": "t-treasure",
+      "study": "TREASURE (AIO-TRK-0320)",
+      "sheet": "SCLC"
+     },
+     "line": {
+      "at": 281,
+      "name": "TREASURE (AIO-TRK-0320)",
+      "pmid": "42424047"
+     },
+     "where": "off:",
+     "tied": [
+      {
+       "at": 281,
+       "text": "TREASURE (AIO-TRK-0320)"
       }
      ],
      "kind": "filed",
