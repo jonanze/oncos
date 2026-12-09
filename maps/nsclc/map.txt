@@ -1,5 +1,5 @@
 # ONCOS board map: Advanced NSCLC
-# Rows reviewed: 6987e87d51bccbebd79136a671788e93a3de4011 (2026-12-06)
+# Rows reviewed: 58f7e5155c5df82263b8c307e650dd805616da07 (2026-12-09)
 #
 # How to read and edit this file
 #   Indent 2 spaces per level.
@@ -310,6 +310,8 @@ tree: Advanced NSCLC, first line
         ・KEYNOTE-042 tested it from TPS 1%, and the 1–49% group was not a primary analysis
         ・US licence from TPS 1%, EU licence from TPS 50%
           + KEYNOTE-042 {pmid 30955977}
+        ・Across first-line trials, overall survival was longer with a checkpoint inhibitor and chemotherapy than with a checkpoint inhibitor alone, in a comparison between trials
+          ~ Di Federico 2026 {pmid 43154167}
         ※ Atezolizumab with platinum and pemetrexed improved PFS but not OS in non-squamous disease
         ・This regimen is not licensed
           ~ IMpower132 {pmid 33333328}
