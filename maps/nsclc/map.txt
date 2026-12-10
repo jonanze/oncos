@@ -310,8 +310,6 @@ tree: Advanced NSCLC, first line
         ・KEYNOTE-042 tested it from TPS 1%, and the 1–49% group was not a primary analysis
         ・US licence from TPS 1%, EU licence from TPS 50%
           + KEYNOTE-042 {pmid 30955977}
-        ・Across first-line trials, overall survival was longer with a checkpoint inhibitor and chemotherapy than with a checkpoint inhibitor alone, in a comparison between trials
-          ~ Di Federico 2026 {pmid 43154167}
         ※ Atezolizumab with platinum and pemetrexed improved PFS but not OS in non-squamous disease
         ・This regimen is not licensed
           ~ IMpower132 {pmid 33333328}
@@ -569,3 +567,4 @@ off:
   Sampath 2025 {pmid 41054436} | Non-randomised, no licence or recommendation rests on it
   SYNSTAR01 {pmid 43139048} | No licence or recommendation
   NRG-LU002 {pmid 43071915} | No licence or recommendation
+  Di Federico 2026 {pmid 43154167} | Meta-analysis across trials, no licence or recommendation rests on it (Jonan 2026-12-10)
