@@ -301,3 +301,6 @@ panel: Special populations
   ⑤ Brain metastases: brain imaging in patients without neurological symptoms may be considered when the result would change systemic therapy 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕
     ・With a germline BRCA1/2 variant and stable brain metastases, a PARP inhibitor is preferred to chemotherapy 〔ESMO I, A〕
     ・Trastuzumab deruxtecan is recommended for HER2-low disease with active brain metastases, without an EMA or FDA licence in this setting 〔ESMO III, A〕
+
+off:
+  OptiTROP-Breast03 {pmid 43158512}
