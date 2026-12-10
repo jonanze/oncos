@@ -39,7 +39,7 @@
 #   MF07-01 is marked - because its 36-month survival analysis was not improved (inclusion.txt, Result), with the later
 #   survival gain left to Jonan
 # Giredestrant with everolimus was a ※ line after first progression while ABC8 alone listed it (Jonan 2026-11-14). NCCN
-#   10.2026 lists it in the ESR1 class (category 1), so it moves there as a ・ line (proposed 2026-12-10, for Jonan's call).
+#   10.2026 lists it in the ESR1 class (category 1), so it moves there as a ・ line (Jonan 2026-12-10).
 #   Gedatolisib is in ⑥ after first progression (Jonan 2026-11-14)
 # ※ lines for options that NCCN lists and no core guideline grades: camizestrant switch. Imlunestrant with
 #   abemaciclib, vepdegestrant and giredestrant with everolimus sit as ・ lines in the ESR1 class (header Rule ⑦)

@@ -34,6 +34,8 @@
 #     word of a tag as the source name)
 # Trial marks: + overall survival or mortality benefit, ~ surrogate endpoint or non-inferiority, - no benefit from the
 #   tested change, * no comparison for the statement. Single-arm trials go under off: (Jonan), so POSITIVE is off the map
+# Giredestrant is a ・ option under ② and ④, with its shared caveats on one ※ line (Jonan 2026-12-10, after NCCN 10.2026
+#   and the FDA licence)
 
 map: HR+ HER2- EBC
 source: PAGA {url https://doi.org/10.1016/j.esmoop.2024.102974}
@@ -160,27 +162,28 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
     ② Postmenopausal, lower risk, or an aromatase inhibitor not tolerated or contraindicated: tamoxifen for 5 years 〔PAGA I, A〕 〔ESMO I, B〕 〔ASCO High, Strong〕 〔NCCN 1〕
       ・Tamoxifen alone is limited to patients who decline or cannot take an aromatase inhibitor 〔NCCN〕
       ・Significant osteoporosis is a further reason for tamoxifen 〔ASCO〕
+      ・Giredestrant for 5 years is a further option in high-risk disease in place of standard endocrine therapy 〔ESMO I, B〕, or when an aromatase inhibitor is contraindicated, declined or not tolerated 〔NCCN 2A〕
     + EBCTCG 2011 {pmid 21802721}
+    ~ lidERA (BC) [t-lidera]
     ③ Premenopausal, low risk, such as luminal A-like stage I disease: tamoxifen for 5 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕
     ④ Premenopausal, higher risk: ovarian function suppression with an aromatase inhibitor 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕, or with tamoxifen 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕
       ・Higher risk means young age, grade 3 disease or positive nodes 〔NCCN〕 〔St Gallen〕, or an estimated 10-year risk of breast cancer death above 10% 〔ASCO〕
       ・The aromatase inhibitor gives the greater benefit 〔ESMO〕 and is preferred, with a change to tamoxifen for toxicity 〔ASCO High, Strong〕
+      ・Giredestrant with ovarian function suppression for 5 years is a further option in high-risk disease in place of standard endocrine therapy 〔ESMO I, B〕, or when tamoxifen or an aromatase inhibitor, with or without ovarian function suppression, is not tolerated 〔NCCN 2A〕
+      ・Giredestrant alone before menopause has no safety data on symptomatic ovarian cysts 〔NCCN〕
     ~ TEXT & SOFT {pmid 24881463}
     ~ SOFT {pmid 25495490}
     ~ EBCTCG 2022 {pmid 35123662}
     + EBCTCG 2026 {pmid 42070572}
+    ~ lidERA (BC) [t-lidera]
     ※ Ovarian function suppression lasts 5 years, with a minimum of 2 years 〔NCCN〕
       ・Extension beyond 5 years is unproven 〔ASCO〕 〔NCCN〕 but may reduce recurrence further 〔St Gallen〕
     ※ A GnRH agonist, such as goserelin 3.6 mg every 4 weeks or 10.8 mg every 12 weeks, starts before or with chemotherapy 〔NCCN〕, or after it in patients who remain premenopausal 〔ESMO〕 〔NCCN〕
       ~ ASTRRA {pmid 37607321}
-    ※ In high-risk stage I to III disease, giredestrant for 5 years, with ovarian function suppression before menopause, is an option in place of standard endocrine therapy 〔ESMO I, B〕
-      ・High risk means node-positive disease, or node-negative disease over 1 cm with grade 3, a Ki-67 of 20% or more or a high-risk genomic signature 〔ESMO〕 〔NCCN〕
-      ・Giredestrant is considered after menopause when an aromatase inhibitor is contraindicated, declined or not tolerated, and before menopause when tamoxifen or an aromatase inhibitor, with or without ovarian function suppression, is not tolerated 〔NCCN 2A〕
+    ※ High risk for giredestrant means node-positive disease, or node-negative disease over 1 cm with grade 3, a Ki-67 of 20% or more or a high-risk genomic signature 〔ESMO〕 〔NCCN〕
       ・Follow-up of lidERA is short 〔NCCN〕
-      ・Safety data on symptomatic ovarian cysts are lacking for giredestrant alone before menopause 〔NCCN〕
       ・Giredestrant has not been studied with a CDK4/6 inhibitor 〔ESMO〕, nor in place of one in patients eligible for it 〔NCCN〕
       ・Giredestrant has no EMA licence 〔ESMO〕, and has held an FDA licence since November 2026 for stage I to III disease at intermediate or high risk
-      ~ lidERA (BC) [t-lidera]
     ° Toxicity of note: fractures with aromatase inhibitors, and thrombosis and endometrial cancer with tamoxifen 〔ASCO〕
     next: Treatment added to endocrine therapy in higher-risk disease
   Treatment added to endocrine therapy in higher-risk disease
