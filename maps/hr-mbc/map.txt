@@ -20,7 +20,7 @@
 # One narrative: a point several guidelines agree on is one statement with all their tags. A ・ line gives a difference
 #   (a cut-off, a line of treatment, a grade), a condition or a licence. One numbered line per population
 # Guideline set (Jonan 2026-11-14): PAGA 2023, ESMO 2026 with Living Guideline v2.0, ASCO 2021 with rapid updates to
-#   2024, NCCN 9.2026, and ABC8 2026 tagged only where it adds a point. JBCS is out. Tag order PAGA, ESMO, ASCO, NCCN, ABC8
+#   2024, NCCN 10.2026, and ABC8 2026 tagged only where it adds a point. JBCS is out. Tag order PAGA, ESMO, ASCO, NCCN, ABC8
 # Tags give the grade as printed, evidence first and strength second, on the statement the guideline graded:
 #   〔PAGA level, grade〕 Pan-Asian adapted ESMO guideline for metastatic breast cancer 2023 (Im, ESMO Open 2023;8:101541),
 #     adapted from ESMO 2021. A bare 〔PAGA〕 marks body text, a figure footnote or an ungraded Table 1 row
@@ -30,7 +30,7 @@
 #     update 2021 (Moy) and the rapid updates of 2022 (trastuzumab deruxtecan), 2023 (sacituzumab govitecan, ESR1) and
 #     2024 (capivasertib). A bare 〔ASCO〕 marks a 2016 recommendation reprinted without a rating, a qualifying statement,
 #     a table or the clinical interpretation
-#   〔NCCN category〕 NCCN Breast Cancer 9.2026 (22 October 2026), with "preferred" as printed. A bare 〔NCCN〕 marks a
+#   〔NCCN category〕 NCCN Breast Cancer 10.2026 (7 December 2026), with "preferred" as printed. A bare 〔NCCN〕 marks a
 #     footnote, a principles page or the Discussion
 #   〔ABC8 level/grade〕 ABC8 international consensus 2026 (Cardoso, Breast 2026;90:104921), LoE/GoR as printed, without
 #     the consensus percentage. The two SERENA-6 grades were placed from the row image on PDF page 15
@@ -38,10 +38,11 @@
 #   * no comparison for the statement. Single-arm trials are not chips (Jonan), so TBCRC 048 and BYLieve stay off the map.
 #   MF07-01 is marked - because its 36-month survival analysis was not improved (inclusion.txt, Result), with the later
 #   survival gain left to Jonan
-# Giredestrant with everolimus is a ※ line after first progression (ABC8 alone, Jonan 2026-11-14). Gedatolisib is in ⑥
-#   after first progression (Jonan 2026-11-14)
+# Giredestrant with everolimus was a ※ line after first progression while ABC8 alone listed it (Jonan 2026-11-14). NCCN
+#   10.2026 lists it in the ESR1 class (category 1), so it moves there as a ・ line (Jonan 2026-12-10).
+#   Gedatolisib is in ⑥ after first progression (Jonan 2026-11-14)
 # ※ lines for options that NCCN lists and no core guideline grades: camizestrant switch. Imlunestrant with
-#   abemaciclib and vepdegestrant sit as ・ lines in the ESR1 class (header Rule ⑦)
+#   abemaciclib, vepdegestrant and giredestrant with everolimus sit as ・ lines in the ESR1 class (header Rule ⑦)
 
 map: HR+ HER2- MBC
 source: PAGA {url https://doi.org/10.1016/j.esmoop.2023.101541}
@@ -126,7 +127,7 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
       - FACT {pmid 22370325}
       - SoFEA {pmid 23902874}
     ※ When an ESR1 mutation appears in ctDNA after at least 6 months of treatment, without radiological progression, a switch of the aromatase inhibitor to camizestrant, with the same CDK4/6 inhibitor, can be considered 〔NCCN 2B〕
-      ・The clinical utility of serial ctDNA testing to change treatment before progression is not yet established 〔ABC8 I/D〕
+      ・ESR1 testing without symptoms of progression is not recommended 〔NCCN〕, and the clinical utility of serial ctDNA testing to change treatment before progression is not yet established 〔ABC8 I/D〕
       ~ SERENA-6 {pmid 40454637}
     ※ After an adjuvant CDK4/6 inhibitor, a CDK4/6 inhibitor is used again when relapse comes 12 months or more after its completion, in ER-positive disease without visceral crisis 〔ABC8 Expert opinion/B〕
     next: After progression on first-line therapy
@@ -140,7 +141,7 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
     ~ PALOMA-3 {pmid 26030518}
     ② PIK3CA mutation: fulvestrant with palbociclib and inavolisib 〔ESMO I, A〕 〔NCCN 1, preferred〕, with controlled glycaemia 〔ABC8 I/A〕, or fulvestrant with a CDK4/6 inhibitor 〔ESMO I, B〕
     + INAVO120 {pmid 39476340}
-    ※ With an ESR1 mutation after an adjuvant aromatase inhibitor, imlunestrant alone is an option 〔NCCN 2A〕 〔ABC8 I/B〕
+    ※ With an ESR1 mutation after an adjuvant aromatase inhibitor, imlunestrant alone is an option 〔NCCN 1〕 〔ABC8 I/B〕
     ※ After relapse during or within 12 months of an adjuvant CDK4/6 inhibitor, another endocrine-based treatment is chosen by biomarker, and a CDK4/6 inhibitor is not preferred 〔ABC8 Expert opinion/B〕
     ※ Primary endocrine resistance is relapse in the first 2 years of adjuvant endocrine therapy, or progression in the first 6 months of first-line endocrine-based therapy 〔ABC8 III/B〕
     ° Toxicity of note: hyperglycaemia, rash, diarrhoea and stomatitis with inavolisib, which need careful monitoring and early management 〔ABC8 I/A〕
@@ -169,15 +170,17 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
       ・After progression on a PI3K pathway inhibitor, another has limited data 〔NCCN〕 and is not recommended 〔ABC8 NA/D〕
     ~ CAPItello-291 {pmid 37256976}
     ~ SOLAR-1 {pmid 31091374}
-    ③ ESR1 mutation: elacestrant 〔PAGA〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 2A〕 or imlunestrant 〔ESMO I, A〕 〔NCCN 2A〕
+    ③ ESR1 mutation: elacestrant 〔PAGA〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕 or imlunestrant 〔ESMO I, A〕 〔NCCN 1〕
       ・Patients whose response to the previous CDK4/6 inhibitor lasted more than 6 months are the preferred candidates 〔ESMO〕 〔ABC8 I/C〕
-      ・Imlunestrant with abemaciclib is a further option 〔NCCN 2A〕
+      ・Imlunestrant with abemaciclib is a further option 〔NCCN 1〕
       ・The combination is approved in ESR1-mutated disease 〔NCCN〕, while only imlunestrant monotherapy is approved 〔ABC8〕
-      ・Vepdegestrant is a further option after endocrine therapy with a CDK4/6 inhibitor for metastatic disease 〔NCCN 2A〕, where approved 〔ABC8 I/C〕
+      ・Vepdegestrant is a further option after endocrine therapy with a CDK4/6 inhibitor for metastatic disease 〔NCCN 1〕, where approved 〔ABC8 I/C〕
+      ・Giredestrant with everolimus is a further option after progression during or after an aromatase inhibitor with a CDK4/6 inhibitor, adjuvant or metastatic 〔NCCN 1〕, and in the second or third line after a CDK4/6 inhibitor and before chemotherapy for advanced disease, where approved 〔ABC8 I/B〕
       ・An oral SERD after progression on another oral SERD is not recommended 〔ABC8 NA/D〕
     ~ EMERALD {pmid 35584336}
     ~ EMBER-3 {pmid 39660834}
     ~ VERITAC-2 {pmid 40454645}
+    ~ evERA Breast Cancer {pmid 42814929}
     ④ Germline BRCA1/2 variant: olaparib or talazoparib 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Intermediate, Strong〕 〔NCCN 1, preferred〕
       ・A PARP inhibitor replaces chemotherapy from the first to the third line once endocrine therapy no longer gives benefit, after endocrine therapy with a CDK4/6 inhibitor 〔ASCO〕 〔ABC8 Expert opinion/A〕
       ・Complete endocrine resistance and previous anthracycline and taxane treatment are not required 〔PAGA II, B〕
@@ -206,8 +209,6 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
     ※ In endocrine-sensitive disease, endocrine therapy continues with agents not yet received for metastatic disease 〔PAGA III, B〕 〔ESMO III, B〕, including tamoxifen, megestrol acetate or oestradiol in indolent disease 〔ASCO〕 〔NCCN 2A〕
     ※ The choice between endocrine-based and other treatment rests on disease aggressiveness and extent, organ function, the response to previous endocrine therapy, mutation status and toxicity 〔PAGA〕 〔ESMO V, B〕
       ・With both a PI3K pathway alteration and an ESR1 mutation, either targeted treatment can come first 〔ABC8 Expert opinion/C〕
-    ※ In ESR1-mutated disease after a CDK4/6 inhibitor and no chemotherapy for advanced disease, giredestrant with everolimus is an option in the second or third line, where approved 〔ABC8 I/B〕
-      ~ evERA Breast Cancer {pmid 42814929}
     ° Toxicity of note: hyperglycaemia with PI3K pathway and mTOR inhibitors, monitored with glycaemia and lipids from baseline 〔ABC8 II/A〕, and weekly in the first 4 weeks of alpelisib, which is withheld in uncontrolled diabetes 〔ASCO〕
     ° Toxicity of note: stomatitis with everolimus, prevented by a steroid mouthwash 〔PAGA〕 〔ESMO V, A〕
     next: First cytotoxic line in endocrine-resistant disease

@@ -1,5 +1,5 @@
 # ONCOS board map: Thyroid cancer (one map for the Evidence sheet "Thyroid Cancer")
-# Rows reviewed: a0d90b19c562a08f7e3c94ba75a1279b5aea2977 (2026-12-06)
+# Rows reviewed: 068c1e024adcab0607d59d9a3eea20b9ed722505 (2026-12-07)
 # Clinical content: board-maps/thyroid/notes-jaes.md, notes-ata-dtc.md, notes-ata-atc.md, notes-nccn.md, notes-asco.md and
 #   thyroid-rows.json. Option order follows the owner's order cards (board-maps/thyroid/plan.md)
 # Format and rules: see the header of maps/early-nsclc/map.txt

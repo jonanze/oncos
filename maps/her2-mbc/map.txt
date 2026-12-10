@@ -15,7 +15,7 @@
 #   Biopsy and HER2 status, the rules for every line and toxicity monitoring are bands
 # One narrative: a point several guidelines agree on is one statement with all their tags. A ・ line gives a real
 #   difference (an option, an order, a population, a cut-off, a grade), a condition or a licence. One numbered line per population
-# Guideline set (Jonan 2026-11-15): PAGA 2023, ESMO 2026 living, NCCN 9.2026, ASCO 2022 and ABC8 2026, all full members.
+# Guideline set (Jonan 2026-11-15): PAGA 2023, ESMO 2026 living, NCCN 10.2026, ASCO 2022 and ABC8 2026, all full members.
 #   Tag order PAGA, ESMO, NCCN, ASCO, ABC8 (East Asian guideline first). No JBCS
 # Tags give the grade as printed, evidence first and strength second, on the statement the guideline graded:
 #   〔PAGA level, grade〕 Pan-Asian adapted ESMO guideline for metastatic breast cancer 2023 (Im, ESMO Open 2023;8:101541),
@@ -24,7 +24,7 @@
 #     from the Living Guideline v2.0 pages (August 2026, first-line pages edited 12 October 2026). A bare 〔ESMO〕 marks an
 #     algorithm footnote, a printed order or preference label, a licence note or an ESMO-MCBS score. For brain metastases
 #     the grades of the HER2-positive brain metastases page are used, not those of the line algorithms
-#   〔NCCN category〕 NCCN Breast Cancer 9.2026 (22 October 2026), with "preferred" as printed. A bare 〔NCCN〕 marks a
+#   〔NCCN category〕 NCCN Breast Cancer 10.2026 (7 December 2026), with "preferred" as printed. A bare 〔NCCN〕 marks a
 #     footnote, a principles page or the Discussion. On the brain metastases panel the tag is NCCN Central Nervous System
 #     Cancers 4.2026 (2 November 2026), to which NCCN Breast defers (Jonan 2026-11-15), except the imaging lines, which
 #     rest on NCCN Breast

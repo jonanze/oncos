@@ -312,3 +312,4 @@ course: Renal cell carcinoma | parallel
 off:
   AVOREN {pmid 18156031} | Superseded: bevacizumab with interferon is no longer a first-line option
   RAMPART (Arm C) [t-rampart] | No licence or recommendation for durvalumab with tremelimumab in RCC, and no peer-reviewed report yet
+  PDIGREE (Alliance A031704) {pmid 43085380} | No licence or recommendation

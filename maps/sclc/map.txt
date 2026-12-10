@@ -277,3 +277,5 @@ off:
   Roth 1992 {pmid 1310103} | CAV and alternating regimens no longer used, platinum and etoposide is standard
   Fukuoka 1991 {pmid 1648142} | CAV and alternating regimens no longer used, platinum and etoposide is standard
   BL-B01D1-101 {pmid 42497381} | Single-arm phase Ib in China, izalontamab brengitecan not licensed
+  LAGOON {pmid 43143305}
+  TREASURE (AIO-TRK-0320) {pmid 42424047}

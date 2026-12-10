@@ -20,7 +20,7 @@
 # One narrative: a point several guidelines agree on is one statement with all their tags. A ・ line gives a difference
 #   (a cut-off, a line of treatment, a grade), a condition or a licence. One numbered line per population
 # Guideline set (Jonan 2026-11-16): PAGA 2024 (early) and 2023 (metastatic), ESMO 2026 (early, in place of ESMO 2024 from 2026-11-27) and 2026 with Living
-#   Guideline v2.0 (metastatic), ASCO, NCCN 9.2026, St Gallen 2025 (early) and ABC8 2026 (advanced). No JBCS.
+#   Guideline v2.0 (metastatic), ASCO, NCCN 10.2026, St Gallen 2025 (early) and ABC8 2026 (advanced). No JBCS.
 #   Tag order PAGA, ESMO, ASCO, NCCN, St Gallen, ABC8
 #   The ASCO 2021 neoadjuvant guideline (Korde) and its 2022 pembrolizumab update are archived (Jonan 2026-11-16) and
 #   are never tagged. Early ASCO tags come only from the 2021 adjuvant olaparib update (Tung), which prints no rating
@@ -36,7 +36,7 @@
 #     (Moy) with its rapid updates of 2022 on trastuzumab deruxtecan (Moy) and of 2023 on sacituzumab govitecan (Moy,
 #     J Clin Oncol 2023;41:1318-1320, PMID 36626701). The 2023 update changes only the recommendation for HR-positive
 #     disease. A bare 〔ASCO〕 marks the unrated 2021 adjuvant olaparib update (Tung) or a qualifying statement
-#   〔NCCN category〕 NCCN Breast Cancer 9.2026 (22 October 2026), with "preferred" as printed. A bare 〔NCCN〕 marks a
+#   〔NCCN category〕 NCCN Breast Cancer 10.2026 (7 December 2026), with "preferred" as printed. A bare 〔NCCN〕 marks a
 #     footnote, a dosing page or the Discussion
 #   〔St Gallen〕 St Gallen consensus 2025 (Burstein, Ann Oncol 2025;36:1433-1446), a panel vote with no grade. The
 #     source is declared as "St" so that the tag prints "St Gallen"
@@ -301,3 +301,6 @@ panel: Special populations
   ⑤ Brain metastases: brain imaging in patients without neurological symptoms may be considered when the result would change systemic therapy 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕
     ・With a germline BRCA1/2 variant and stable brain metastases, a PARP inhibitor is preferred to chemotherapy 〔ESMO I, A〕
     ・Trastuzumab deruxtecan is recommended for HER2-low disease with active brain metastases, without an EMA or FDA licence in this setting 〔ESMO III, A〕
+
+off:
+  OptiTROP-Breast03 {pmid 43158512}
