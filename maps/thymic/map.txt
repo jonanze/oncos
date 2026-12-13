@@ -1,0 +1,229 @@
+# ONCOS board map: Thymic epithelial tumours (one map for the Evidence sheet "Thymic Epithelial Tumours")
+# Rows reviewed: 7cee5a63fe5d0860ce5b88d79e45093add61341f (2026-12-13)
+# Clinical content: JLCS 2025 (web edition), ESMO 2026 (Girard et al., ESMO Open 2026;11(12):108635) and NCCN 1.2027
+#   (14 October 2026). Option order follows the owner's cards (2026-12-12 and 2026-12-13)
+# Format and rules: see the header of maps/early-nsclc/map.txt
+# Scope (owner card 2026-12-12): thymoma and thymic carcinoma only. Thymic neuroendocrine tumours, mediastinal germ cell
+#   tumours and lymphoma are left out. Myasthenia and other autoimmune disease appear only where they change a choice.
+#   Left out: imaging follow-up schedules, surgical technique beyond the extent of resection, drug doses other than
+#   lenvatinib
+# Layout (owner cards 2026-12-12 and 2026-12-13): resectability first, histology splits inside each stage. Four stages
+#   in parallel with no line between them: resectable tumour, locally advanced tumour, advanced or recurrent thymoma,
+#   advanced or recurrent thymic carcinoma. Resection leads to one step of treatment after resection formatted as a
+#   ruled grid by margin and Masaoka-Koga stage across thymoma and thymic carcinoma (two separate steps made the
+#   induction lines cross the resection lines). Induction treatment joins that step, or leads to definitive radiotherapy.
+#   Advanced thymoma and thymic carcinoma each lead to their own step of progression after first-line chemotherapy.
+#   Bands give the TNM 9th edition stages with the Masaoka-Koga equivalent, the WHO 5th edition histological types, the
+#   work-up, and radiotherapy doses
+# Guideline set (owner card) and tag forms. Tag order on every line: JLCS, ESMO, NCCN.
+#   Tags give evidence first, strength second, as printed (ruleset header)
+#   〔JLCS evidence, strength〕 Japan Lung Cancer Society guideline 2025 (web edition, 6 November 2025), part 3 thymic
+#     tumours, diagnosis CQ1 to CQ8 and treatment CQ1 to CQ27, errata of 15 January 2026 checked. Strength 1 strong or
+#     2 weak, evidence A to D. A bare 〔JLCS〕 marks the text, the regimen table or a question with no recommendation.
+#     Stages are Masaoka stages. Votes 2020 to 2024, so it predates RELEVENT, MARBLE and PECATI
+#   〔ESMO level, grade〕 ESMO Clinical Practice Guideline, thymic epithelial tumours 2026 (Girard, ESMO Open
+#     2026;11(12):108635, PMID 43165941). A bare 〔ESMO〕 marks an ungraded statement, the text or a figure.
+#     Note: ESMO 2026 prints sunitinib [III, A] in thymoma and lenvatinib [III, A] or sunitinib [III, B] in thymic
+#     carcinoma
+#   〔NCCN category, label〕 NCCN Thymomas and Thymic Carcinomas 1.2027 (14 October 2026). Every recommendation is
+#     category 2A, labels only on THYM-D. A bare 〔NCCN〕 marks the algorithm without a category, a footnote or the
+#     Discussion (10 April 2026). NCCN prints no systemic doses
+# Staging (owner card 2026-12-12): TNM 9th edition stages with the Masaoka-Koga equivalent. Postoperative decisions
+#   follow Masaoka-Koga, as JLCS, ESMO and NCCN do. The equivalents in the stage band other than stage I and pleural
+#   disease are read from the two definitions, not printed by a guideline
+# Owner cards 2026-12-12 and 2026-12-13: postoperative radiotherapy after R0 resection of thymoma split by stage with
+#   JLCS leading; Treatment after resection as a ruled grid; octreotide with or without prednisone a numbered option
+#   when an octreotide scan or dotatate PET is positive; first-line thymic carcinoma in the order carboplatin with
+#   paclitaxel, then with ramucirumab, then with atezolizumab; pembrolizumab and lenvatinib with pembrolizumab under
+#   thymic carcinoma, with pure B3 thymoma on a ※ line (ESMO alone); multi-cohort trials repeated wherever a key or
+#   preferred option rests on them (Lemma, Palmieri 2014, PECATI, Korst 2014, Thomas et al.)
+# Rule ⑦ and the East Asian rule (owner decision 2026-12-13): lenvatinib (Japanese licence for thymic carcinoma, 2021)
+#   is a numbered option. S-1 (JLCS alone, marketed internationally in East Asia, no licence for thymic carcinoma) is
+#   retained on a ※ line by explicit owner exception. Japan-only amrubicin (Hellyer 2019, NJLCG0803) is omitted under
+#   Rule ⑦ and recorded in excluded.txt. Avelumab with axitinib (NCCN alone) sits on a ※ line. Imatinib, sorafenib or
+#   sunitinib for a KIT mutation and hyperthermic intrathoracic chemotherapy (ESMO alone) sit on ※ lines
+# Single-arm trials cited because a recommendation rests on them and no randomised trial of that option exists
+#   (inclusion.txt ①): every sheet row except ITMIG and RYTHMIC, and the intake trials other than S1701, the
+#   meta-analyses and the cohorts listed below
+# Studies other than trials, cited by a guideline of the set and listed in maps/guideline-cited.txt: ITMIG PORT Analysis
+#   (JLCS, ESMO, NCCN), RYTHMIC (ESMO, NCCN), JART (JLCS, NCCN), Jackson 2017 (JLCS, ESMO, NCCN), Rimner 2024 (ESMO, NCCN)
+# Not yet on the sheet, as chips (intake.txt, each needs Jonan's go). Row updates pending for existing sheet rows:
+#   REMORA long-term report 38626709 (ESMO cites it), Giaccone 2021 follow-up 33248322, PECATI final analysis 43025701
+# Trial marks (not drawn), as the ruleset defines them: + OS benefit, ~ surrogate only (PFS, response, single-arm),
+#   - no benefit or harm, * no comparison. Cohorts are *. The PORT meta-analyses are + (overall survival). S1701 is -
+#   (randomised phase 2 closed early, no PFS benefit)
+
+map: Thymic Epithelial Tumours
+source: JLCS {url https://www.haigan.gr.jp/publication/guideline/examination/2025/}
+source: ESMO {url https://doi.org/10.1016/j.esmoop.2026.108635}
+source: NCCN {url https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1469} {ver 1.2027}
+branch: RES | Resectable tumour | blue
+branch: LA | Locally advanced tumour | teal
+branch: THY | Advanced or recurrent thymoma | sage
+branch: TC | Advanced or recurrent thymic carcinoma | rose
+
+band: Stage by TNM 9th edition, with the Masaoka-Koga equivalent
+  ① Stage I, T1 N0 M0: tumour encapsulated or extending into the mediastinal fat or mediastinal pleura, T1a up to 5 cm and T1b over 5 cm 〔NCCN〕, Masaoka-Koga I and II 〔ESMO〕, or III when the mediastinal pleura is invaded
+  ② Stage II, T2 N0 M0: invasion of the pericardium, lung or phrenic nerve 〔ESMO〕 〔NCCN〕, Masaoka-Koga III
+  ③ Stage IIIA, T3 N0 M0: invasion of the brachiocephalic vein, superior vena cava, chest wall or extrapericardial pulmonary vessels 〔NCCN〕, Masaoka-Koga III
+  ④ Stage IIIB, T4 N0 M0: invasion of the aorta, arch vessels, intrapericardial pulmonary vessels, myocardium, trachea or oesophagus 〔NCCN〕, Masaoka-Koga III
+  ⑤ Stage IVA, any T: separate pleural or pericardial nodules (M1a), Masaoka-Koga IVA, or anterior perithymic nodes (N1), Masaoka-Koga IVB 〔ESMO〕 〔NCCN〕
+  ⑥ Stage IVB, any T: deep intrathoracic or cervical nodes (N2), or lung or distant metastases (M1b) 〔NCCN〕, Masaoka-Koga IVB
+  ※ Masaoka-Koga stage, recorded after resection, guides postoperative treatment 〔ESMO IV, A〕 〔NCCN〕: I encapsulated, IIA microscopic and IIB macroscopic invasion through the capsule, III invasion of a neighbouring organ, IVA pleural or pericardial spread, and IVB lymphatic or haematogenous metastases
+
+band: Histological type by WHO 5th edition
+  ① Type A: bland spindle or oval epithelial cells with few or no immature T cells
+  ② Type AB: type A areas mixed with lymphocyte-rich areas
+  ③ Type B1: lymphocyte-rich tumour resembling normal thymic cortex, with scattered epithelial cells and medullary islands
+  ④ Type B2: plump polygonal epithelial cells in clusters, more numerous than in B1, among abundant immature T cells
+  ⑤ Type B3: sheets of mildly atypical polygonal epithelial cells with few immature T cells
+  ⑥ Thymic carcinoma: overt cytological atypia without immature T cells, most often squamous cell carcinoma, with CD5 and CD117 expression 〔ESMO IV, A〕
+  ※ Histology follows the WHO 5th edition 〔ESMO V, A〕, with all components reported in mixed tumours and review by a second expert pathologist in difficult cases 〔ESMO III, A〕
+  ※ Autoimmune syndromes occur predominantly in thymoma and rarely in thymic carcinoma, type A thymoma may respond poorly to chemotherapy 〔ESMO〕, and checkpoint inhibitors are not recommended in types A to B2 〔ESMO III, E〕
+
+band: Diagnosis and work-up
+  ① Contrast CT of the chest, with MRI when CT leaves doubt 〔ESMO IV, A〕 〔NCCN〕
+    ・Chemical-shift MRI separates thymic hyperplasia from thymoma 〔ESMO IV, A〕
+    ・FDG-PET/CT is not routine for an isolated thymic mass, and can detect occult metastases in aggressive tumours such as type B3 thymoma and thymic carcinoma 〔ESMO V, C〕 〔NCCN〕
+  ② Search for autoimmune disease before any treatment: myasthenic symptoms, anti-acetylcholine receptor antibody, full blood count with reticulocytes for pure red cell aplasia, and serum immunoglobulins 〔JLCS D, 1〕 〔ESMO IV, A〕 〔NCCN〕
+    ・Myasthenia is controlled by an experienced neurologist before surgery or other treatment 〔ESMO IV, A〕 〔NCCN〕
+  ③ Resectability judged by an experienced thoracic surgeon in a specialised multidisciplinary team before any treatment 〔ESMO IV, A〕 〔NCCN〕
+  ④ Tumour judged resectable with typical features: resection without biopsy 〔JLCS D, 1〕 〔ESMO IV, B〕 〔NCCN〕
+  ⑤ Tumour judged unresectable, treatment before surgery planned, or another diagnosis possible: percutaneous biopsy 〔JLCS C, 1〕 〔ESMO IV, A〕 〔NCCN〕, by core needle 〔NCCN〕 or fine-needle aspiration with a cell block 〔ESMO IV, A〕, avoiding a transpleural route 〔NCCN〕
+    ・Serum beta-hCG and AFP are measured when a germ cell tumour is possible 〔ESMO IV, A〕 〔NCCN〕
+  ⑥ CD5 and CD117 immunohistochemistry to separate thymic carcinoma from other squamous carcinomas 〔ESMO IV, A〕
+    ・NUT immunohistochemistry identifies NUT carcinoma, and EBER in situ hybridisation identifies lymphoepithelial carcinoma 〔ESMO IV, A〕
+
+band: Radiotherapy dose and technique
+  ① Postoperative radiotherapy in 1.8 to 2 Gy fractions 〔ESMO IV, A〕 to start within 3 months of surgery 〔ESMO V, B〕, to the tumour bed: 45 to 50 Gy after R0 resection 〔ESMO IV, B〕 〔NCCN〕 and 50 to 54 Gy after R1 resection 〔JLCS〕 〔ESMO IV, B〕 〔NCCN〕
+    ・The R0 dose is 40 to 50 Gy 〔JLCS〕
+  ② Gross residual or unresectable disease: 60 to 66 Gy 〔NCCN〕, up to 70 Gy 〔ESMO IV, B〕
+    ・The dose for gross residual disease is 54 to 60 Gy 〔JLCS〕
+  ③ No elective nodal irradiation 〔JLCS〕 〔ESMO〕 〔NCCN〕, with intensity-modulated radiotherapy preferred, proton therapy an option, and mean heart dose kept as low as achievable 〔ESMO〕 〔NCCN〕
+
+course: Thymic epithelial tumours | parallel
+  Resectable tumour: surgery
+    branch: RES
+    ① Total thymectomy with complete resection of the tumour 〔JLCS C, 1〕 〔ESMO IV, A〕 〔NCCN〕
+      ・Total thymectomy is mandatory with myasthenia or a locally advanced tumour 〔ESMO〕, and thymomectomy alone can be considered in select early-stage tumours without myasthenia or anti-acetylcholine receptor antibody 〔ESMO〕
+    ② En bloc resection of invaded structures to achieve R0 resection 〔JLCS C, 1〕 〔ESMO IV, A〕 〔NCCN〕, with clips at uncertain margins 〔ESMO IV, B〕 〔NCCN〕
+      ・Bilateral phrenic nerve resection is avoided, particularly with myasthenia 〔JLCS D, 2〕 〔ESMO〕 〔NCCN〕
+    ③ Minimally invasive resection by trained surgeons for early-stage tumours 〔JLCS C, 2〕 〔ESMO IV, A〕 〔NCCN〕
+      ・Minimally invasive resection is not recommended for TNM stage III 〔ESMO IV, D〕
+    ④ Nodal staging with removal of anterior mediastinal nodes 〔ESMO IV, A〕 〔NCCN〕, and sampling of deeper nodes in advanced tumours 〔JLCS C, 2〕 〔ESMO IV, B〕 〔NCCN〕
+      ・Thymic carcinoma requires systematic N1 and N2 lymphadenectomy 〔ESMO V, B〕
+    ⑤ Pleural metastases of thymoma: resection when macroscopic complete resection is expected 〔JLCS D, 2〕 〔ESMO IV, A〕 〔NCCN〕
+      ※ Hyperthermic intrathoracic chemotherapy can be added in select thymomas with pleural disease 〔ESMO IV, C〕
+    ※ Debulking surgery of stage IV thymoma when complete resection is not possible is an option 〔JLCS D, 2〕, while intentional debulking is discouraged 〔ESMO〕 〔NCCN〕
+    next: Treatment after resection | Resected
+  Treatment after resection
+    branch: RES pale
+    | Margin and Masaoka-Koga stage | Thymoma | Thymic carcinoma |
+    | R0, stage I | No postoperative treatment 〔JLCS C, 1〕 〔ESMO II, E〕 〔NCCN〕 | No postoperative radiotherapy 〔JLCS C, 2〕 〔NCCN〕. Postoperative radiotherapy can be discussed 〔ESMO IV, C〕 |
+    | R0, stage II | No postoperative radiotherapy 〔JLCS C, 1〕. Multidisciplinary discussion of postoperative radiotherapy 〔ESMO IV, C〕 〔NCCN〕 | Postoperative radiotherapy 〔JLCS C, 2〕 〔ESMO IV, B〕 〔NCCN〕 |
+    | R0, stage III | Postoperative radiotherapy to be considered 〔ESMO IV, B〕 〔NCCN〕. Evidence judged insufficient for a recommendation 〔JLCS〕 | Postoperative radiotherapy when feasible 〔JLCS C, 2〕 〔ESMO IV, A〕 〔NCCN〕 |
+    | R0, stage IV | Postoperative radiotherapy to be considered individually 〔ESMO V, C〕 〔NCCN〕 | Postoperative radiotherapy in select patients with all disease in one field 〔ESMO IV, C〕 〔NCCN〕 |
+    | R1 resection | Postoperative radiotherapy 〔JLCS D, 1〕 〔ESMO IV, A〕 〔NCCN〕 | Postoperative radiotherapy 〔JLCS D, 1〕 〔ESMO IV, A〕 〔NCCN〕, with chemotherapy 〔ESMO IV, B〕, or with or without chemotherapy 〔JLCS D, 1〕 〔NCCN〕 |
+    | R2 resection | Definitive radiotherapy 〔JLCS D, 1〕 〔ESMO III, A〕 〔NCCN〕, with or without chemotherapy 〔JLCS D, 1〕 〔ESMO III, C〕 〔NCCN〕 | Definitive radiotherapy 〔JLCS D, 1〕 〔ESMO III, A〕 〔NCCN〕 with chemotherapy 〔ESMO IV, B〕 〔NCCN〕. Radiotherapy alone is an option 〔JLCS D, 1〕 |
+    * JART {pmid 25565590}
+    * ITMIG PORT Analysis {pmid 27346413}
+    + Tateishi 2021 {pmid 33515812}
+    * Jackson 2017 {pmid 28126540}
+    + Hamaji 2017 {pmid 28366466}
+    * Rimner 2024 {pmid 38070599}
+    ※ Postoperative chemotherapy after R0 resection of thymoma is not recommended 〔ESMO III, E〕
+    ※ Postoperative chemotherapy after R0 resection of thymic carcinoma is recommended in Masaoka-Koga III or IV 〔ESMO IV, B〕 and can be considered in Masaoka-Koga II 〔ESMO IV, C〕, using cisplatin with etoposide for 4 cycles 〔ESMO IV, A〕
+
+  Locally advanced tumour
+    branch: LA
+    ① Thymoma with complete resection doubtful: cisplatin-based chemotherapy before surgery 〔JLCS D, 2〕 〔ESMO III, A〕 〔NCCN〕, with cisplatin, doxorubicin and cyclophosphamide, or cisplatin with etoposide 〔ESMO III, A〕, or chemoradiotherapy before surgery 〔ESMO〕
+      ~ Kim 2004 {pmid 15140551}
+      ~ Korst 2014 {pmid 24139613}
+      ・Carboplatin with paclitaxel is used when cisplatin is unsuitable 〔ESMO IV, A〕
+    ② Thymic carcinoma with complete resection doubtful: chemotherapy before surgery 〔JLCS D, 2〕 〔ESMO III, A〕 〔NCCN〕, with carboplatin and paclitaxel 〔ESMO III, B〕, or chemoradiotherapy before surgery 〔JLCS D, 2〕 〔ESMO〕
+      ~ Korst 2014 {pmid 24139613}
+    ③ Resectability reassessed after 2 to 4 cycles 〔ESMO III, A〕, with CT or PET/CT 〔NCCN〕
+    ④ Technically or medically unresectable tumour: definitive treatment without induction 〔JLCS D, 1〕 〔ESMO III, A〕 〔NCCN〕
+    ※ Checkpoint inhibitors, alone or with chemotherapy, are not recommended before surgery 〔ESMO III, E〕 〔NCCN〕
+      ~ Bang 2025 {pmid 41109992}
+    join: Treatment after resection | Resected after induction
+    next: Unresectable locoregional tumour | Unresectable
+  Unresectable locoregional tumour
+    branch: LA pale
+    ① Tumour unresectable at presentation or after induction: definitive radiotherapy with chemotherapy, concurrent where possible, or radiotherapy alone when chemotherapy is unsuitable 〔JLCS D, 1〕 〔ESMO III, A〕 〔NCCN〕
+      ~ Intergroup PAC + RT {pmid 9294472}
+      ~ Fan 2020 {pmid 31987968}
+      ・Concurrent chemoradiotherapy uses carboplatin with paclitaxel, or cisplatin with etoposide 〔NCCN〕, while anthracycline regimens such as cisplatin, doxorubicin and cyclophosphamide are given sequentially before radiotherapy 〔ESMO〕
+
+  Advanced or recurrent thymoma
+    branch: THY
+    ① Resectable recurrence or limited metastases: resection 〔JLCS C, 2〕 〔ESMO IV, A〕 〔NCCN〕, with radiotherapy for limited distant sites 〔ESMO IV, A〕
+      ・Stereotactic radiotherapy or thermal ablation is an option for limited disease in inoperable patients 〔ESMO〕 〔NCCN〕
+    ② First-line chemotherapy for 4 to 6 cycles: cisplatin, doxorubicin and cyclophosphamide 〔JLCS D, 1〕 〔ESMO III, A〕 〔NCCN 2A, preferred〕, or another cisplatin and anthracycline regimen such as ADOC 〔JLCS D, 1〕 〔NCCN 2A, other recommended〕
+      ~ Intergroup PAC trial {pmid 8201378}
+      ~ Fornasiero 1991 {pmid 2049749}
+      * RYTHMIC {pmid 30138763}
+      ・Cisplatin, doxorubicin and cyclophosphamide with prednisone is an option 〔NCCN 2A, other recommended〕
+      ・Carboplatin with paclitaxel 〔ESMO III, A〕 〔NCCN 2A, other recommended〕 and carboplatin with etoposide 〔ESMO III, A〕 are options when cisplatin is unsuitable
+        ~ Carboplatin-Paclitaxel (Lemma) {pmid 21502559}
+      ・Cisplatin with etoposide is an option without an anthracycline 〔NCCN 2A, other recommended〕
+        ~ Cisplatin-Etoposide (Giaccone) {pmid 8622029}
+    next: Thymoma: progression after first-line chemotherapy | Progression
+  Thymoma: progression after first-line chemotherapy
+    branch: THY pale
+    ① Everolimus 〔ESMO III, B〕 〔NCCN 2A, preferred〕, capecitabine with gemcitabine 〔ESMO III, B〕 〔NCCN 2A, preferred〕, or pemetrexed 〔JLCS D, 2〕 〔ESMO III, B〕 〔NCCN 2A, preferred〕
+      ~ Zucali et al. {pmid 29240542}
+      ~ Palmieri 2014 {pmid 25471029}
+      ~ Gbolahan 2018 {pmid 30121390}
+      ・Paclitaxel 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, fluorouracil with leucovorin 〔NCCN 2A, other recommended〕, etoposide or ifosfamide 〔ESMO III, B〕 〔NCCN 2A, useful in certain circumstances〕, and a platinum doublet not given before 〔ESMO III, B〕 are further options
+      ・Rechallenge with the first-line regimen is an option after a response lasting over 6 months 〔ESMO IV, B〕
+    ② Positive octreotide scan or dotatate PET: octreotide with or without prednisone 〔JLCS D, 2〕 〔NCCN 2A, preferred〕
+      ~ ECOG E1C97 {pmid 14722038}
+      ※ Octreotide is generally not recommended due to other available regimens 〔ESMO III, D〕
+    ※ Sunitinib is an option 〔ESMO III, A〕
+      ~ Thomas et al. {pmid 25592632}
+    ※ Checkpoint inhibitors are not recommended in thymoma 〔JLCS〕 〔NCCN〕, or in type A, AB, B1 or B2 thymoma 〔ESMO III, E〕
+      ~ Remon 2023 {pmid 36592506}
+    ※ Pembrolizumab, alone or with lenvatinib, is an option in pretreated pure type B3 thymoma after autoimmune disease is excluded, with close monitoring 〔ESMO III, B〕
+      ~ PECATI {pmid 40907517}
+    ° Toxicity of note: myocarditis and other severe immune-related events with checkpoint inhibitors, substantially more frequent in thymoma than in thymic carcinoma 〔ESMO〕 〔NCCN〕
+
+  Advanced or recurrent thymic carcinoma
+    branch: TC
+    ① Limited metastases: resection with radiotherapy 〔ESMO IV, A〕 〔NCCN〕
+      ・Surgical resection of recurrence is restricted to thymoma rather than thymic carcinoma 〔JLCS C, 2〕
+    ② First-line chemotherapy for 4 to 6 cycles: carboplatin with paclitaxel 〔JLCS D, 2〕 〔ESMO III, A〕 〔NCCN 2A, preferred〕, carboplatin with paclitaxel and ramucirumab 〔ESMO III, B〕 〔NCCN 2A, preferred〕, or carboplatin with paclitaxel and atezolizumab 〔ESMO III, C〕 〔NCCN 2A, other recommended〕
+      ~ Carboplatin-Paclitaxel (Lemma) {pmid 21502559}
+      ~ WJOG4207L {pmid 25403584}
+      ~ RELEVENT {pmid 38857846}
+      ~ MARBLE {pmid 40049197}
+      ・Ramucirumab continues alone after the chemotherapy cycles until progression, and atezolizumab continues to 2 years from the start
+      ・Ramucirumab is not used before surgery, and excludes patients with major antiangiogenic contraindications such as major vessel invasion or uncontrolled hypertension 〔NCCN〕
+      ・Atezolizumab is given after autoimmune disease is excluded, with close monitoring 〔ESMO〕 〔NCCN〕
+      ・Cisplatin, doxorubicin and cyclophosphamide, or cisplatin with etoposide, is used when carboplatin is unsuitable 〔ESMO III, A〕 〔NCCN 2A, other recommended〕
+      ・ADOC and cisplatin, doxorubicin and cyclophosphamide with prednisone are options 〔NCCN 2A, other recommended〕
+      ※ In a randomised phase 2 trial closed early, adding ramucirumab to carboplatin with paclitaxel did not significantly prolong progression-free survival 〔ESMO〕
+        - S1701 {pmid 39619274}
+    ° Toxicity of note: myocarditis and other severe immune-related events with checkpoint inhibitors 〔ESMO〕 〔NCCN〕
+    next: Thymic carcinoma: progression after first-line chemotherapy | Progression
+  Thymic carcinoma: progression after first-line chemotherapy
+    branch: TC pale
+    ① Lenvatinib 〔JLCS C, 2〕 〔ESMO III, A〕 〔NCCN 2A, preferred〕, pembrolizumab 〔ESMO III, B〕 〔NCCN 2A, preferred〕, sunitinib 〔ESMO III, B〕 〔NCCN 2A, preferred〕, or capecitabine with gemcitabine 〔ESMO III, B〕 〔NCCN 2A, preferred〕
+      ~ REMORA {pmid 32502444}
+      ~ Giaccone et al. {pmid 29395863}
+      ~ Cho et al. (SMC) {pmid 29906252}
+      ~ Thomas et al. {pmid 25592632}
+      ~ Palmieri 2014 {pmid 25471029}
+      ・Lenvatinib starts at 24 mg daily 〔JLCS〕 〔ESMO〕 and needs frequent dose reduction 〔JLCS〕 〔ESMO〕 〔NCCN〕
+      ・Lenvatinib holds a Japanese licence for thymic carcinoma 〔JLCS〕
+      ・Pembrolizumab, alone or with lenvatinib, is given after autoimmune disease and a mixed thymoma component are excluded, with close monitoring 〔ESMO III, B〕
+      ・Pembrolizumab holds a tumour-agnostic Japanese licence for MSI-high or high tumour mutational burden disease 〔JLCS〕
+      ・Lenvatinib with pembrolizumab is a further option 〔ESMO III, B〕 〔NCCN 2A, useful in certain circumstances〕
+        ~ PECATI {pmid 40907517}
+      ・Further options are everolimus 〔ESMO III, C〕 〔NCCN 2A, other recommended〕, pemetrexed 〔JLCS C, 2〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, paclitaxel 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, fluorouracil with leucovorin 〔NCCN 2A, other recommended〕, etoposide or ifosfamide 〔ESMO III, B〕 〔NCCN 2A, useful in certain circumstances〕, and a platinum doublet not given before 〔ESMO III, B〕
+    ※ Avelumab with axitinib is an option 〔NCCN 2A, other recommended〕
+      ~ CAVEATT {pmid 40958361}
+    ※ Molecular testing in advanced disease 〔ESMO IV, A〕 guides imatinib, sorafenib or sunitinib after first-line treatment for a KIT-activating mutation, and matched therapy for another activating alteration 〔ESMO IV, A〕
+    ※ S-1 is a later-line option, and holds no licence for this use 〔JLCS C, 2〕
+      ~ Okuma 2020 {pmid 32813912}
+    ° Toxicity of note: myocarditis and other severe immune-related events with checkpoint inhibitors, more frequent in thymoma than in thymic carcinoma 〔ESMO〕 〔NCCN〕

@@ -52,7 +52,8 @@
     'GIST': 'gist',
     'STS': 'sts',
     'Melanoma': 'melanoma',
-    'Thyroid Cancer': 'thyroid'
+    'Thyroid Cancer': 'thyroid',
+    'Thymic Epithelial Tumours': 'thymic'
   };
   var ANCHOR = 'map';
   var has = function(sheet){ return !!sheet && Object.prototype.hasOwnProperty.call(MAPS, sheet); };
