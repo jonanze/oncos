@@ -82,10 +82,22 @@ function cite(r) {
   return 'cite ' + (author ? author[0] : '') + ' ' + (year ? year[0] : '') + ' ' + (journal ? journal[1] : '');
 }
 const papers = r => [r.pmid ? 'pmid ' + r.pmid : null, cite(r)].filter(Boolean);
-// The same row then: its anchor, else the one row that cited one of its PMIDs (rows are renamed)
+// Match by unique PMID (preferring the same sheet, then any sheet for renames), else anchor only on the same sheet
+// when the row is the same study/PMID (prevents cross-sheet anchor collisions like Kim et al.).
 function before(row, old) {
-  if (old.anchors[row.anchor]) return old.anchors[row.anchor];
-  for (const p of O.pmids(row)) if ((old.papers[p] || []).length === 1) return old.papers[p][0];
+  const rowPmids = O.pmids(row);
+  for (const p of rowPmids) {
+    const hits = old.papers[p] || [];
+    const sameSheet = hits.filter(h => h.sheet === row.sheet);
+    if (sameSheet.length === 1) return sameSheet[0];
+    if (hits.length === 1) return hits[0];
+  }
+  const byAnc = old.anchors[row.anchor];
+  if (byAnc && byAnc.sheet === row.sheet) {
+    if (!rowPmids.length || normDiff(byAnc.study) === normDiff(row.study)) return byAnc;
+    const oldPmids = new Set(O.pmids(byAnc));
+    if (rowPmids.some(p => oldPmids.has(p))) return byAnc;
+  }
   return null;
 }
 function compare(row, old, linePmid, savedSig) {
@@ -240,19 +252,20 @@ function checkExcluded(dir) {
   if (!fs.existsSync(exFile)) return {count: 0, hits: []};
   const entries = O.parseExcluded(fs.readFileSync(exFile, 'utf8'));
   if (!entries.length) return {count: 0, hits: []};
-  const trialByPmid = {};
-  rows.forEach(r => O.pmids(r).forEach(p => { trialByPmid[p] = r; }));
   const litByPmid = Object.fromEntries(((watchData.literature && watchData.literature.items) || []).filter(i => i.pmid).map(i => [String(i.pmid), i]));
   const congByDoi = Object.fromEntries(((watchData.congress && watchData.congress.items) || []).filter(i => i.doi).map(i => [String(i.doi).toLowerCase(), i]));
+  const isNewer = (item, screened) => {
+    const d = String((item && (item.date || item.published)) || '').slice(0, 10);
+    return !screened || !d || d > screened;
+  };
   const hits = [];
   for (const ex of entries) {
     const matched = [];
     for (const p of ex.pmids) {
-      if (trialByPmid[p]) matched.push({where: 'evidence', study: trialByPmid[p].study, sheet: trialByPmid[p].sheet, pmid: p});
-      if (litByPmid[p]) matched.push({where: 'literature', title: litByPmid[p].title, date: litByPmid[p].date || '', pmid: p});
+      if (litByPmid[p] && isNewer(litByPmid[p], ex.screened)) matched.push({where: 'literature', title: litByPmid[p].title, date: litByPmid[p].date || '', pmid: p});
     }
     for (const d of ex.dois) {
-      if (congByDoi[d]) matched.push({where: 'congress', title: congByDoi[d].title, meeting: congByDoi[d].meeting || '', doi: d});
+      if (congByDoi[d] && isNewer(congByDoi[d], ex.screened)) matched.push({where: 'congress', title: congByDoi[d].title, meeting: congByDoi[d].meeting || '', doi: d});
     }
     if (matched.length) hits.push({trial: ex.trial, screened: ex.screened, reason: ex.reason, matches: matched});
   }
