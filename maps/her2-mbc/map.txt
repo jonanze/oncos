@@ -1,5 +1,6 @@
 # ONCOS board map: HER2+ MBC (systemic course of HER2-positive metastatic breast cancer)
-# Rows reviewed: 5e111d76477f76ba4c4ea8949911b16317209ccf (2026-11-27)
+# Rows reviewed: 34148611e69c4bc0fdbdf83adcd601ffe8748649 (2026-12-21)
+# NCCN Central Nervous System Cancers 5.2026 header, 2026-12-21: reviewed in Maps tab; no map change needed
 # Draft 1, 2026-11-15: independent review applied and every block rewritten for consolidation. Not approved, not published
 #   Structure plan: board-maps/her2-mbc/structure-plan.md. Clinical content: board-maps/her2-mbc/guideline-read-notes.md only,
 #   with trial results from the Evidence rows (board-maps/her2-mbc/her2-mbc-rows.json)
@@ -26,7 +27,7 @@
 #     the grades of the HER2-positive brain metastases page are used, not those of the line algorithms
 #   〔NCCN category〕 NCCN Breast Cancer 10.2026 (7 December 2026), with "preferred" as printed. A bare 〔NCCN〕 marks a
 #     footnote, a principles page or the Discussion. On the brain metastases panel the tag is NCCN Central Nervous System
-#     Cancers 4.2026 (2 November 2026), to which NCCN Breast defers (Jonan 2026-11-15), except the imaging lines, which
+#     Cancers 5.2026 (2 November 2026), to which NCCN Breast defers (Jonan 2026-11-15), except the imaging lines, which
 #     rest on NCCN Breast
 #   〔ASCO quality, strength〕 ASCO 2022 updates on systemic therapy (Giordano, J Clin Oncol 2022;40:2612-2635) and on brain
 #     metastases (Ramakrishna, J Clin Oncol 2022;40:2636-2655) in HER2-positive advanced breast cancer. A bare 〔ASCO〕 marks
