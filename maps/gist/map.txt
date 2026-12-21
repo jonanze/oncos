@@ -1,5 +1,5 @@
 # ONCOS board map: GIST (one map for the Evidence sheet "GIST")
-# Rows reviewed: 5e111d76477f76ba4c4ea8949911b16317209ccf (2026-11-27)
+# Rows reviewed: f9422a6b0c838d6acabb47284a3c63f1207db0e4 (2026-12-21)
 # Draft 0, 2026-11-20. Planning files: board-maps/sarcoma/ (plan.md, structure-plan-gist.md)
 #   Clinical content: board-maps/sarcoma/notes-asian-gist.md, notes-esmo-gist.md, notes-nccn-gist.md
 # Format and rules: see the header of maps/early-nsclc/map.txt
@@ -15,7 +15,7 @@
 #     and Tables 2 to 4. Consensus rates under 80% are given on a ・ line
 #   〔ESMO level, grade〕 ESMO-EURACAN-GENTURIS GIST 2022 (Casali, Ann Oncol 2022;33:20-33, PMID 34560242). A bare
 #     〔ESMO〕 marks the text or a figure. ESMO-MCBS and ESCAT scores are left off. It predates INTRIGUE and IMADGIST
-#   〔NCCN category〕 NCCN Gastrointestinal Stromal Tumors 1.2026, algorithm pages. 2A unless stated. A bare 〔NCCN〕
+#   〔NCCN category〕 NCCN Gastrointestinal Stromal Tumors 2.2026, algorithm pages. 2A unless stated. A bare 〔NCCN〕
 #     marks a footnote, a principles page or the Discussion
 # Option order where guidelines disagree (defaults, Jonan's call):
 #   1. KIT exon 9, first line: 400 mg with escalation on progression (Asian, NCCN) before 800 mg from the start (ESMO).
@@ -52,7 +52,7 @@ band: Diagnosis and molecular testing
     ・Syndromes: Carney triad (SDHC epimutation), Carney-Stratakis syndrome (germline SDH subunit mutation), NF1, and familial KIT or PDGFRA mutations 〔Asian〕 〔ESMO〕
 
 band: Risk of recurrence after resection
-  ① Risk is set by mitotic count per 5 mm² (50 high-power fields), tumour size, site and rupture, before any TKI 〔Asian〕 〔ESMO〕 〔NCCN〕
+  ① Risk is set by mitotic count per 5 mm² (50 high-power fields), tumour size, site and rupture, before any TKI 〔Asian〕 〔ESMO〕 〔NCCN〕, and cannot be classified after neoadjuvant imatinib 〔Asian〕 〔NCCN〕
   ② Modified NIH criteria, high risk: size over 10 cm, more than 10 mitoses per 5 mm², rupture, or size over 5 cm with more than 5 mitoses per 5 mm² 〔Asian〕
     ・Non-gastric GIST with size over 5 cm or more than 5 mitoses per 5 mm² is also high risk 〔Asian〕
     ・The modified NIH criteria select patients for adjuvant imatinib 〔Asian〕
@@ -60,7 +60,6 @@ band: Risk of recurrence after resection
     ・Prognostic contour maps use size and mitotic count as continuous variables and include rupture 〔ESMO〕 〔NCCN〕
   ④ Rupture: tumour spillage or fracture, piecemeal resection, incisional biopsy, perforation into the abdomen, blood-stained ascites, or microscopic transperitoneal infiltration 〔Asian〕 〔ESMO〕 〔NCCN〕
     ・Core needle biopsy, superficial capsule laceration and R1 margins are not rupture 〔ESMO〕
-  ⑤ Risk cannot be classified after neoadjuvant imatinib 〔Asian〕 〔NCCN〕
 
 band: Response assessment on TKI
   ① Contrast CT or MRI every 8 to 12 weeks 〔NCCN〕
@@ -86,8 +85,7 @@ course: GIST | parallel
     ① Resectable GIST without expected major morbidity: complete resection with negative macroscopic margins and the pseudocapsule intact 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
       ・Wedge or segmental resection is usually sufficient, without routine lymphadenectomy 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
       ・Enlarged nodes are removed in SDH-deficient GIST 〔Asian〕 〔NCCN〕
-      ・Laparoscopic resection is recommended for smaller GIST in favourable sites 〔Asian〕 〔NCCN〕
-      ・Laparoscopic resection follows the principles of oncological surgery 〔ESMO III, A〕 and is discouraged for large tumours 〔ESMO〕
+      ・Laparoscopic resection is recommended for smaller GIST in favourable sites 〔Asian〕 〔NCCN〕, is discouraged for large tumours 〔ESMO〕, and follows the principles of oncological surgery 〔ESMO III, A〕
       ・Re-resection is not routine after R1 resection 〔ESMO〕 〔NCCN〕
     ② Gastric or duodenal GIST under 2 cm without high-risk features: active surveillance or resection 〔Asian〕 〔ESMO IV, C〕 〔NCCN〕
       ・High-risk EUS features: irregular border, cystic spaces, ulceration, echogenic foci and heterogeneity 〔NCCN〕
@@ -96,15 +94,14 @@ course: GIST | parallel
     ③ R0 resection not feasible, or feasible only with major morbidity such as multivisceral resection, total gastrectomy or abdominoperineal resection: preoperative imatinib for an imatinib-sensitive mutation 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
       ・Size over 10 cm is an indication 〔Asian〕
       ・Surgery follows at maximal response, usually after 6 to 12 months 〔Asian〕 〔ESMO〕 〔NCCN〕
-      ・Mutational analysis precedes treatment 〔Asian〕 〔ESMO〕 〔NCCN〕, and imatinib may start before the result 〔NCCN〕
+      ・Imatinib may start before the mutational analysis result 〔NCCN〕
       ・KIT exon 9: imatinib 800 mg is an option 〔ESMO〕
       ~ RTOG 0132 {pmid 18942073}
     next: After resection: adjuvant imatinib
   After resection: adjuvant imatinib
     branch: LOC pale
     ① High risk of recurrence with an imatinib-sensitive mutation: imatinib 400 mg daily for 3 years 〔Asian strong〕 〔ESMO I, A〕 〔NCCN 1〕
-      ・Intermediate risk is an indication 〔NCCN 1〕
-      ・At intermediate risk, treatment is a shared decision 〔ESMO〕
+      ・At intermediate risk, adjuvant imatinib is a shared decision 〔ESMO〕 or an indication 〔NCCN 1〕
       ・Benefit is greatest with KIT exon 11 deletions 〔ESMO〕 〔NCCN〕
       ・A duration of at least 6 years, based on disease-free survival, is an option 〔Asian〕 〔NCCN〕
       ・Consensus on 6 years was 66.7% 〔Asian〕
@@ -116,9 +113,7 @@ course: GIST | parallel
     ② KIT exon 9: imatinib 800 mg daily for 3 years may be considered 〔ESMO II, B〕
     ③ After preoperative imatinib: imatinib continued to a total of 3 years 〔ESMO〕 〔NCCN〕
     ④ Ruptured GIST: adjuvant imatinib 〔Asian〕 〔ESMO IV, A〕
-      ・Treatment is extended or lifelong 〔Asian〕
-      ・The optimal duration is not defined 〔ESMO〕
-      ・Ruptured GIST is managed as metastatic disease 〔NCCN〕
+      ・Treatment is extended or lifelong 〔Asian〕, optimal duration is not defined 〔ESMO〕, and management follows metastatic disease 〔NCCN〕
     ⑤ Low risk, PDGFRA D842V, SDH-deficient, NF1-related, BRAF-mutated or NTRK-rearranged GIST: no adjuvant treatment 〔Asian〕 〔ESMO IV, D〕 〔NCCN〕
     ⑥ Follow-up: CT or MRI at intervals set by risk of recurrence and time since surgery 〔Asian weak〕 〔ESMO〕 〔NCCN〕
   Advanced or metastatic GIST: first line
@@ -134,8 +129,7 @@ course: GIST | parallel
       ・Short interruptions of 1 to 2 weeks are acceptable 〔NCCN〕
       ~ BFR14 {pmid 20864406}
     ④ Responding metastatic disease: resection, individualised by the multidisciplinary team 〔Asian〕 〔ESMO III, C〕 〔NCCN〕
-      ・Surgery is not routine for disease responding to imatinib 〔Asian〕
-      ・Resection is considered when complete resection is possible 〔NCCN〕
+      ・Surgery is not routine 〔Asian〕 and is considered when complete resection is possible 〔NCCN〕
       ・Upfront surgery is not recommended for metastatic or recurrent GIST 〔Asian〕 〔ESMO〕
     ※ A randomised trial of resection of residual disease during imatinib closed early with 41 of 210 planned patients
       ~ Du 2014 {pmid 24768330}
@@ -149,9 +143,11 @@ course: GIST | parallel
       ~ S0033 {pmid 18235122}
       ~ EORTC 62005 {pmid 15451219}
     ③ Second line: sunitinib 〔Asian〕 〔ESMO I, A〕 〔NCCN 1〕
+      ・Bezuclastinib with sunitinib is an option 〔NCCN〕
       ・Ripretinib is an option after intolerance of sunitinib 〔NCCN〕
       ~ A6181004 {pmid 17046465}
       - INTRIGUE {pmid 35947817}
+      ~ PEAK
     ④ Third line: regorafenib 〔Asian〕 〔ESMO I, A〕 〔NCCN 1〕
       ~ GRID {pmid 23177515}
     ⑤ Fourth line: ripretinib 150 mg daily 〔Asian strong〕 〔ESMO I, A〕 〔NCCN 1〕
@@ -188,5 +184,3 @@ course: GIST | parallel
     ⑤ NF1-associated GIST: observation for indolent disease 〔NCCN〕
     ° Toxicity of note: cognitive effects and intracranial bleeding with avapritinib 〔Asian〕 〔ESMO〕
 
-off:
-  PEAK [t-peak] | No licence or recommendation for bezuclastinib: progression-free survival improved with sunitinib, congress abstract (inclusion ③)
