@@ -1,5 +1,6 @@
 # ONCOS board map: Adult Diffuse Glioma (one map for the Evidence sheet "Adult Diffuse Glioma")
 # Rows reviewed: 5e111d76477f76ba4c4ea8949911b16317209ccf (2026-11-27)
+# NCCN Central Nervous System Cancers 5.2026 header, 2026-12-21: reviewed in Maps tab; no map change needed
 # Draft 7, 2026-11-19. Draft 5 moved vorasidenib into the regimens and option ② lines; draft 6 draws the WHO
 #   diagnosis band as a flowchart. Draft 7 makes surgery the first step, with lines to the three diagnoses. Draft 2 was rewritten block by block after the prose review (prose-review.md). Draft 3 merged
 #   the glioblastoma first boxes. Draft 4 removes the diffuse midline glioma branch (Jonan 2026-11-19) and splits the
@@ -38,7 +39,7 @@
 #     tier〕 is the tier Update 1 prints for a drug target, written hyphenated (Update 1 prints both forms). The 2021 guideline follows WHO 2016 with cIMPACT-NOW and
 #     predates INDIGO, the CATNON 2021 and 2026 analyses and RTOG 1205. Its Figure 2 and
 #     reference list are unread (notes-eano.md)
-#   〔NCCN category〕 NCCN Central Nervous System Cancers 4.2026 (2 November 2026), algorithm pages GLIO-2 to GLIO-13.
+#   〔NCCN category〕 NCCN Central Nervous System Cancers 5.2026 (2 November 2026), algorithm pages GLIO-2 to GLIO-13.
 #     2A unless stated. The preference label of the systemic therapy tables (GLIO-A) is printed too. A bare 〔NCCN〕
 #     marks a footnote, a principles page (BRAIN-B, BRAIN-C, BRAIN-E) or the Discussion. The glioblastoma Discussion
 #     dates from 2022. It still calls regorafenib a preferred option, while the current tables carry no regorafenib,
