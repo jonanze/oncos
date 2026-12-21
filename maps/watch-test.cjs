@@ -74,6 +74,8 @@ try {
       {anchor: 't-beta', study: 'BETA', sheet: 'Demo', type: 'Randomised phase III trial', population: 'Pop', arms: 'ⓐ Drug A vs ⓑ Drug B', endpoint: 'PFS', findings: '★ Improved PFS.\n・PFS: HR 0.60', refs: [{label: 'primary', text: 'Lee et al. Lancet 2024', pmid: '10000002'}]},
       {anchor: 't-gamma', study: 'GAMMA', sheet: 'Demo', type: 'Randomised phase III trial', population: 'Stage IV patients', arms: 'ⓐ A vs ⓑ B', endpoint: 'OS', findings: '★ Positive.\n・OS: HR 0.70', refs: [{label: 'primary', text: 'Kim et al. JCO 2024', pmid: '10000003'}]},
       {anchor: 't-old', study: 'OLD', sheet: 'Demo', type: 'Randomised phase III trial', population: 'Pop', arms: 'ⓐ X vs ⓑ Y', endpoint: 'OS', findings: '★ Old.', refs: [{label: 'primary', text: 'Old et al. JCO 2010', pmid: '10000006'}]},
+      // Anchor collision fixture: at review commit, t-kim belonged to AnotherSheet / PMID 77777771
+      {anchor: 't-kim', study: 'Kim et al. (GI)', sheet: 'OtherSheet', type: 'Randomised phase III trial', population: 'GI', arms: 'ⓐ GI', endpoint: 'OS', findings: '★ GI.', refs: [{label: 'primary', text: 'Kim et al. Ann Oncol 2019', pmid: '77777771'}]},
     ]
   };
   const afterEv = {
@@ -89,7 +91,11 @@ try {
       // EPSILON: filed since AND already carries an extra newer PMID -> promoted to kind: reference, tier: action!
       {anchor: 't-epsilon', study: 'EPSILON', sheet: 'Demo', type: 'Randomised phase III trial', population: 'Pop', arms: 'ⓐ A vs ⓑ B', endpoint: 'PFS', findings: '★ Positive.', refs: [{label: 'primary', text: 'Park et al. Lancet 2025', pmid: '10000005'}, {label: 'update', text: 'Park et al. Ann Oncol 2026', pmid: '20000005'}]},
       {anchor: 't-old', study: 'OLD', sheet: 'Demo', type: 'Randomised phase III trial', population: 'Pop', arms: 'ⓐ X vs ⓑ Y', endpoint: 'OS', findings: '★ Old.', refs: [{label: 'primary', text: 'Old et al. JCO 2010', pmid: '10000006'}]},
-      // NEW-UNPLACED: unplaced row on sheet
+      // Excluded trial filed in Evidence: must NOT appear in unplaced or trigger excluded_hits!
+      {anchor: 't-ex-trial', study: 'EX-TRIAL', sheet: 'Demo', subcat: 'First line', yearnum: 2020, type: 'Randomised phase II trial', population: 'Pop', arms: 'ⓐ X vs ⓑ Y', endpoint: 'OS', findings: '★ Neg.', refs: [{label: 'primary', text: 'Ex et al. JCO 2020', pmid: '88888888'}]},
+      // Kim et al. collision: OtherSheet row shifted anchor, Demo row took t-kim with PMID 77777772 -> must NOT diff against OtherSheet!
+      {anchor: 't-kim--othersheet', study: 'Kim et al. (GI)', sheet: 'OtherSheet', type: 'Randomised phase III trial', population: 'GI', arms: 'ⓐ GI', endpoint: 'OS', findings: '★ GI.', refs: [{label: 'primary', text: 'Kim et al. Ann Oncol 2019', pmid: '77777771'}]},
+      // NEW-UNPLACED: unplaced row on sheet (informational only; check.cjs passes)
       {anchor: 't-new', study: 'NEW-UNPLACED', sheet: 'Demo', subcat: 'First line', yearnum: 2026, type: 'Randomised phase III trial', population: 'Pop', arms: 'ⓐ A vs ⓑ B', endpoint: 'OS', findings: '★ New.', refs: [{label: 'primary', text: 'Ng et al. NEJM 2026', pmid: '30000001'}]},
     ],
     watch: {
@@ -105,12 +111,12 @@ try {
   fs.writeFileSync(beforePath, JSON.stringify(beforeEv));
   fs.writeFileSync(path.join(dataDir, 'evidence.json'), JSON.stringify(afterEv));
 
-  // check.cjs --json
+  // check.cjs --json: unplaced rows are informational and excluded.txt trials are skipped
   const chk = cp.spawnSync(process.execPath, [path.join(mapsDir, 'check.cjs'), '--json'], {cwd: tmp, encoding: 'utf8'});
+  assert.strictEqual(chk.status, 0, chk.stderr);
   const chkJson = JSON.parse(chk.stdout);
-  assert.strictEqual(chkJson.ok, false); // 1 unplaced row, 0 header errors ({ver} accepted!)
-  assert.strictEqual(chkJson.problems.length, 1);
-  assert.strictEqual(chkJson.problems[0].kind, 'unplaced');
+  assert.strictEqual(chkJson.ok, true);
+  assert.strictEqual(chkJson.problems.length, 0);
   assert.strictEqual(chkJson.maps.demo.intake_items.length, 1);
   assert.strictEqual(chkJson.maps.demo.intake_items[0].name, 'WAITING');
   assert.strictEqual(chkJson.maps.demo.unplaced_items.length, 1);
@@ -136,10 +142,14 @@ try {
   assert.strictEqual(demo.guidelines_behind.length, 1);
   assert.strictEqual(demo.guidelines_behind[0].source, 'NCCN');
   assert.strictEqual(demo.guidelines_behind[0].tagged_lines.length, 1);
-  // Excluded Rule 9 hit
+  // Excluded Rule 9 hit: literature update after screened date matches; Evidence filing alone does not
   assert.strictEqual(demo.excluded_count, 1);
   assert.strictEqual(demo.excluded_hits.length, 1);
   assert.strictEqual(demo.excluded_hits[0].trial, 'EX-TRIAL');
+  assert.strictEqual(demo.excluded_hits[0].matches.length, 1);
+  assert.strictEqual(demo.excluded_hits[0].matches[0].where, 'literature');
+  // Cross-sheet anchor shift (OtherSheet t-kim -> t-kim--othersheet) does NOT trigger a false diff
+  assert(!byAnchor['t-kim--othersheet'], 'shifted anchor matched by PMID should not produce false diff');
 
   // --snapshot creates reviewed.json so shallow runs (without --against and without git commit) work cleanly with 0 changes
   const snap = cp.spawnSync(process.execPath, [path.join(mapsDir, 'watch.cjs'), '--json', '--against', beforePath, '--snapshot'], {cwd: tmp, encoding: 'utf8'});

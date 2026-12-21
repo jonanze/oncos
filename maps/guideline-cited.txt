@@ -26,3 +26,8 @@
 31319771 | Wang 2019 | JAES, ATA-ATC, NCCN | board-maps/thyroid/notes-jaes.md (CQ 6-2), notes-ata-atc.md (reference 221, Recs 16 and 21) and notes-nccn.md (ANAP-2, basis of the category 2B neoadjuvant option)
 38226606 | Hamidi 2024 | ASCO | board-maps/thyroid/notes-asco.md (ASCO 2026 reference 59, Recs 10.1.1 and 11.2, pembrolizumab with dabrafenib and trametinib)
 40609521 | Cabanillas 2025 | ASCO | board-maps/thyroid/notes-asco.md (ASCO 2026 reference 87, adjuvant pembrolizumab after multimodal treatment of stage IVB ATC)
+27346413 | ITMIG PORT Analysis | JLCS, ESMO, NCCN | ESMO 2026 reference 50 (Rimner et al., J Thorac Oncol 2016), NCCN 1.2027 THYM-C reference 6, JLCS 2025 PORT CQ
+30138763 | RYTHMIC | ESMO, NCCN | ESMO 2026 reference 70 (Merveilleux du Vignaux et al., J Thorac Oncol 2018), NCCN 1.2027 Discussion
+25565590 | JART | JLCS, NCCN | JLCS 2025 PORT CQ (Omasa et al., J Thorac Cardiovasc Surg 2015), NCCN 1.2027 Discussion
+28126540 | Jackson 2017 | JLCS, ESMO, NCCN | ESMO 2026 reference 51 (Jackson et al., Ann Thorac Surg 2017), NCCN 1.2027 Discussion, JLCS 2025 PORT CQ
+38070599 | Rimner 2024 | ESMO, NCCN | ESMO 2026 reference 55 (Rimner et al., J Thorac Oncol 2024), NCCN 1.2027 Discussion

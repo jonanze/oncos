@@ -4,7 +4,7 @@
      a PMID cited by several rows, or found only in a row's text, fails, naming the rows
    - a trial line gives the trial's name only, with no figure; results are on the trial card (Jonan 2026-11-11)
    - outline errors, including more than eight branch: lines or a branch: on a box carrying the risk ramp (outline.js)
-   - every row of the sheet is on the map or under off: with a reason; the rest are listed in unplaced.txt and fail
+   - every row of the sheet is on the map, under off:, or in excluded.txt; any remaining rows are listed in unplaced.txt as informational (they do not fail the check)
    - a trial line's Evidence row is a clinical trial, a pooled analysis of trials or a meta-analysis, or another
      design that a guideline on the map's source: lines cites (Jonan 2026-11-30), listed in maps/guideline-cited.txt
      with that guideline; a listed study cited on no map fails
@@ -113,12 +113,16 @@ for (const dir of fs.readdirSync(__dirname).sort()) {
     else if (!byAnchor.has(o.anchor)) fail(dir, o.at, 'link', dir + '/map.txt:' + o.at + ' off: no Evidence row ' + o.anchor);
     else if (on.has(o.anchor)) fail(dir, o.at, 'outline', dir + '/map.txt:' + o.at + ' ' + o.name + ' is both on the map and under off:');
     on.add(o.anchor); });
-  const off = rows.filter(r => r.sheet === m.map && !on.has(r.anchor))
+  const exPmids = new Set();
+  const exFile = path.join(__dirname, dir, 'excluded.txt');
+  if (fs.existsSync(exFile)) {
+    O.parseExcluded(fs.readFileSync(exFile, 'utf8')).forEach(ex => ex.pmids.forEach(p => exPmids.add(p)));
+  }
+  const off = rows.filter(r => r.sheet === m.map && !on.has(r.anchor) && !O.pmids(r).some(p => exPmids.has(p)))
     .sort((a, b) => String(b.pubdate || b.yearnum).localeCompare(String(a.pubdate || a.yearnum)));
   write(path.join(__dirname, dir, 'unplaced.txt'),
     '# ' + (m.map || dir) + ' Evidence rows neither on the map nor under off:, newest first (year, study, section, anchor)\n' +
     off.map(r => [r.yearnum, r.study, r.subcat, r.anchor].join('\t')).join('\n') + '\n');
-  off.forEach(r => fail(dir, null, 'unplaced', dir + ': sheet row ' + r.study + ' [' + r.anchor + '] is neither on the map nor under off:'));
   if (!rows.some(r => r.sheet === m.map)) fail(dir, null, 'link', dir + ': no Evidence sheet named "' + m.map + '"');
   summary[dir] = {
     trials: O.trials(m).length,

@@ -1,0 +1,6 @@
+# Thymic epithelial tumour trials screened and left out of the Evidence database and the map (maps/inclusion.txt ④ and ⑦)
+# Trial | identifier | screened | class and result | reason
+Park 2013 | PMID 23722169 | 2026-12-13 | single-arm phase II | Neoadjuvant docetaxel with cisplatin in locally advanced thymic tumours (9 thymomas, 18 thymic carcinomas); not cited by ESMO 2026 or NCCN 1.2027 and does not match the recommended induction regimens (carboplatin with paclitaxel, PAC or cisplatin with etoposide)
+JCOG9605 | PMID 19809436 | 2026-12-13 | single-arm phase II | Weekly dose-dense CODE (cisplatin, vincristine, doxorubicin and etoposide with daily G-CSF for 9 weeks) in disseminated thymoma; not cited by ESMO 2026 or NCCN 1.2027 and not in routine clinical use
+Hellyer 2019 | PMID 31557562 | 2026-12-13 | single-arm phase II, Rule ⑦ | Amrubicin monotherapy in pretreated thymoma and thymic carcinoma; recommended by JLCS alone with no licence for thymic tumours, no NCCN listing and Japan-only marketing (high febrile neutropenia and cardiotoxicity)
+NJLCG0803 | PMID 25393793 | 2026-12-13 | single-arm phase II, Rule ⑦ | First-line carboplatin with amrubicin in advanced thymic carcinoma and invasive thymoma; recommended by JLCS alone with no licence for thymic tumours, no NCCN listing and Japan-only marketing

@@ -1,5 +1,5 @@
 # ONCOS board map: Advanced Pancreatic (locally advanced and metastatic pancreatic ductal adenocarcinoma)
-# Rows reviewed: 80740681b3c8599ab80a932c74d4f51c4ea0fcf0 (2026-12-05)
+# Rows reviewed: e0a35e40acb8e256a291cf557717994d3703e7a0 (2026-12-14)
 # Draft 1, 2026-11-17: draft 0 rewritten after the independent review (board-maps/pancreatic/independent-review.md),
 #   decisions in board-maps/pancreatic/draft1-changes.md. Clinical content: the guideline notes in that folder and
 #   pancreatic-rows.json only. Structure plan: board-maps/pancreatic/structure-plan.md
@@ -19,7 +19,7 @@
 #   biomarker-directed therapy, and older patients are panels
 # One narrative: a point several guidelines agree on is one statement with all their tags. A ・ line gives a difference
 #   (a cut-off, a population, an order, a grade), a condition or a licence. One numbered line per population
-# Guideline set (Jonan 2026-11-16): PAGA 2025, JPS 2025, ESMO 2023 with the 2025 and 2026 Express Updates, NCCN 4.2026,
+# Guideline set (Jonan 2026-11-16): PAGA 2025, JPS 2025, ESMO 2023 with the 2025 and 2026 Express Updates, NCCN 1.2027,
 #   ASTRO 2026. No ASCO. Tag order PAGA, JPS, ESMO, NCCN, ASTRO (East Asian first)
 # Tags give the grade as printed, evidence first and strength second, on the statement the guideline graded:
 #   〔PAGA level, grade〕 Pan-Asian adapted ESMO guideline for pancreatic cancer 2025 (Tai, ESMO Open 2025;10:105826),
@@ -31,7 +31,7 @@
 #     disease, maintenance and biomarker-directed therapy. The Express Updates of 2025 (ESMO Open 2025;10:104528) and
 #     2026 (Ann Oncol 2026;37:1463-1466) for testing at diagnosis and for first-line and later-line treatment of
 #     metastatic disease. A bare 〔ESMO〕 marks ungraded text, an algorithm node or a licence note
-#   〔NCCN category〕 NCCN Pancreatic Adenocarcinoma 4.2026 (11 September 2026), with "preferred" as printed. Category 2A
+#   〔NCCN category〕 NCCN Pancreatic Adenocarcinoma 1.2027 (11 December 2026), with "preferred" as printed. Category 2A
 #     unless stated. A bare 〔NCCN〕 marks a footnote, a principles page (radiotherapy doses) or the Discussion
 #   〔ASTRO quality, strength〕 ASTRO radiation therapy for pancreatic cancer guideline 2026 (Chuong, Pract Radiat Oncol
 #     2026;16:598-625). A bare 〔ASTRO〕 marks an implementation remark or the narrative. Doses are written in Gy
@@ -118,10 +118,14 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
       ~ FOLFIRINOX in LAPC (Suker meta-analysis) {pmid 27160474}
       * JCOG1407 {pmid 36652891}
     ② Combination chemotherapy not feasible: gemcitabine 〔JPS C, weak〕 〔NCCN 2A〕, or S-1 〔JPS C, weak〕
+      ・At ECOG performance status 3, pembrolizumab or larotrectinib 〔NCCN 2A〕, or entrectinib, repotrectinib or dabrafenib with trametinib 〔NCCN 2B〕, is an option in biomarker-selected disease alongside single-agent chemotherapy or palliative radiotherapy 〔NCCN 2A〕
     ③ Chemoradiotherapy as the first treatment is an alternative to chemotherapy alone 〔JPS B, weak〕
       ・Upfront chemoradiotherapy or SBRT is reserved for patients who are not candidates for induction chemotherapy, or who have poorly controlled pain or local obstruction 〔NCCN 2A〕
       ・Gemcitabine alone is not suggested as induction chemotherapy before chemoradiotherapy 〔JPS C, weak〕
       ~ E4201 {pmid 21969502}
+    ※ Tumour treating fields with gemcitabine and nab-paclitaxel is useful in certain circumstances at ECOG performance status 0 to 2 〔NCCN 2A〕
+      ・The impact on subsequent surgical resectability is uncertain, so multidisciplinary discussion is critical when surgery may be considered 〔NCCN〕
+      + PANOVA-3 {pmid 40448572}
     ※ Enrolment in a clinical trial is encouraged 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
     next: Locally advanced disease: after induction | After induction
     next: Locally advanced disease: conversion surgery | Response
@@ -191,6 +195,7 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
     ① RAS G12 mutation and ECOG performance status 0 to 1, after chemotherapy: daraxonrasib 〔ESMO I, A〕 〔NCCN 1, preferred〕
       ・Daraxonrasib is preferred at performance status 0 to 2 and useful at performance status 3, whatever the RAS status 〔NCCN 1〕, and expert opinion is divided for RAS wild-type, G13 or Q61 tumours 〔ESMO〕
       ・The FDA licence covers metastatic disease after one or more lines 〔NCCN〕, and no EMA licence exists 〔ESMO〕
+      ・Extrapolation to subsequent therapy for locally advanced disease is considered reasonable despite limited clinical data 〔NCCN〕
       ・Metastatic relapse within 6 months of neoadjuvant or adjuvant chemotherapy is treated in the same way 〔ESMO I, A〕 〔NCCN 1〕
       + RASolute 302 {pmid 42223072}
     ② After a gemcitabine-based first line: liposomal irinotecan with 5-FU and leucovorin 〔PAGA I, B〕 〔JPS B, strong〕 〔ESMO I, B〕 〔NCCN 1, preferred〕, mFOLFIRINOX or FOLFIRINOX 〔PAGA II, B〕 〔JPS C, weak〕 〔NCCN 2A, preferred〕, or mFOLFOX6 or OFF when oxaliplatin was not given before 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, preferred〕
@@ -216,9 +221,9 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
 
 panel: Radiotherapy dose and technique > Locally advanced disease: after induction
   ① Standard dose: 50 to 54 Gy in 25 to 30 fractions, or SBRT of 33 to 40 Gy in 5 fractions 〔ASTRO Moderate, Strong〕
-    ・Chemoradiotherapy uses 45 to 56 Gy in fractions of 1.8 to 2.2 Gy, and SBRT uses 25 to 50 Gy in 5 fractions 〔NCCN〕
+    ・Chemoradiotherapy uses 45 to 56 Gy in fractions of 1.8 to 2.2 Gy, and standard SBRT uses 33 to 40 Gy in 5 fractions or 30 Gy in 3 fractions 〔NCCN〕
   ② Dose escalation with high-precision radiotherapy 〔JPS C, weak〕: 67.5 Gy in 15 fractions, 75 Gy in 25 fractions, or SBRT of more than 40 Gy and up to 50 Gy in 5 fractions 〔ASTRO Low, Strong〕
-    ・Ablative doses are acceptable, optimally in a trial 〔NCCN〕
+    ・Dose escalation with these schedules or with SBRT of more than 30 to 45 Gy in 3 fractions is acceptable at experienced centres, optimally in a trial 〔NCCN〕
     ・Dose-escalated SBRT requires adaptive radiotherapy 〔ASTRO Moderate, Strong〕
   ③ Concurrent drug with conventional fractionation: a fluoropyrimidine or gemcitabine 〔JPS C, weak〕 〔ASTRO Moderate, Strong〕, with capecitabine or infusional 5-FU preferred to gemcitabine 〔NCCN 2A, preferred〕 〔ASTRO〕
     ・Concurrent chemotherapy is not given with SBRT, and gemcitabine calls for caution with dose-escalated regimens 〔ASTRO〕
@@ -228,13 +233,13 @@ panel: Radiotherapy dose and technique > Locally advanced disease: after inducti
 
 panel: Biomarker-directed therapy > Metastatic disease: second and later lines
   ① MSI-H or dMMR: pembrolizumab in the second or a later line 〔PAGA II, B〕 〔JPS C, weak〕 〔ESMO II, B〕 〔NCCN 2A〕
-    ・Pembrolizumab is also an option for a tumour mutational burden of 10 mutations per megabase or more 〔JPS D, weak〕 〔NCCN 2A〕, and in the first line 〔NCCN 2A〕
+    ・Pembrolizumab is also an option for high tumour mutational burden, at 10 mutations per megabase or more 〔JPS D, weak〕 or 13 mutations per megabase or more 〔NCCN 2A〕, and in the first line 〔NCCN 2A〕
+    ・Ipilimumab with nivolumab is an option in the first line for a tumour mutational burden of 10 mutations per megabase or more at ECOG performance status 0 to 2 〔NCCN 2B〕
     ・The FDA licence is tumour-agnostic, and the EMA licence excludes pancreatic cancer 〔PAGA〕 〔ESMO〕
     ~ KEYNOTE-158 {pmid 31682550}
     ~ KEYNOTE-158 TMB analysis {pmid 32919526}
   ② NTRK fusion: larotrectinib or entrectinib 〔PAGA III, A〕 〔JPS C, weak〕 〔ESMO III, A〕 〔NCCN 2A〕, or repotrectinib 〔PAGA III, A〕 〔NCCN 2A〕
     ・These agents are given from the second line 〔PAGA〕 〔ESMO〕, or from the first line 〔NCCN〕
-    ・In later lines, repotrectinib follows progression on another NTRK inhibitor 〔NCCN〕
     ~ Larotrectinib pooled analysis {pmid 29466156}
     ~ Entrectinib integrated analysis {pmid 35144967}
     ~ ALKA/STARTRK {pmid 31838007}
@@ -242,7 +247,7 @@ panel: Biomarker-directed therapy > Metastatic disease: second and later lines
     ・The combination is suggested when standard options are limited 〔JPS〕, and is also a first-line option 〔NCCN〕
     ~ ROAR {pmid 37059834}
     ~ NCI-MATCH Subprotocol H {pmid 41533998}
-  ④ RET fusion: selpercatinib 〔JPS C, weak〕 〔NCCN 2A〕
+  ④ RET fusion: selpercatinib 〔JPS C, weak〕 〔NCCN 2A〕, or pralsetinib 〔NCCN 2A〕
     ~ LIBRETTO-001 {pmid 36108661}
   ※ KRAS G12C: sotorasib or adagrasib is useful in certain circumstances in later lines 〔NCCN 2A〕
     ・Response rates were modest and progression-free survival was short in previously treated disease 〔ESMO〕
@@ -252,11 +257,10 @@ panel: Biomarker-directed therapy > Metastatic disease: second and later lines
     ~ eNRGy {pmid 39908431}
   ※ HER2 IHC 3+, or IHC 2+ with amplification: trastuzumab deruxtecan in later lines 〔NCCN 2A〕
     ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials]
+  ※ FGFR somatic alteration: futibatinib or pemigatinib in later lines 〔NCCN 2A〕
 
 panel: Older patients > Metastatic disease: first line
   ① Older patients, by performance status and comorbidity: gemcitabine with nab-paclitaxel, gemcitabine or S-1 〔JPS C, weak〕
     ・Treatment is chosen by ECOG performance status at any age 〔NCCN〕
   ② Geriatric assessment is suggested before treatment 〔JPS D, weak〕 〔NCCN〕
 
-off:
-  PANOVA-3 {pmid 40448572} | No licence or recommendation for tumour treating fields in pancreatic cancer

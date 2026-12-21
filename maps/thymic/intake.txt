@@ -1,0 +1,20 @@
+# Trials on the Thymic Epithelial Tumours map with no Evidence row yet (name, PMID, where on the map)
+JART	PMID 25565590	Treatment after resection
+Tateishi 2021	PMID 33515812	Treatment after resection
+Jackson 2017	PMID 28126540	Treatment after resection
+Hamaji 2017	PMID 28366466	Treatment after resection
+Rimner 2024	PMID 38070599	Treatment after resection
+Kim 2004	PMID 15140551	Locally advanced tumour
+Korst 2014	PMID 24139613	Locally advanced tumour
+Korst 2014	PMID 24139613	Locally advanced tumour
+Bang 2025	PMID 41109992	Locally advanced tumour
+Fan 2020	PMID 31987968	Unresectable locoregional tumour
+Fornasiero 1991	PMID 2049749	Advanced or recurrent thymoma
+Palmieri 2014	PMID 25471029	Thymoma: progression after first-line chemotherapy
+Gbolahan 2018	PMID 30121390	Thymoma: progression after first-line chemotherapy
+Remon 2023	PMID 36592506	Thymoma: progression after first-line chemotherapy
+WJOG4207L	PMID 25403584	Advanced or recurrent thymic carcinoma
+S1701	PMID 39619274	Advanced or recurrent thymic carcinoma
+Palmieri 2014	PMID 25471029	Thymic carcinoma: progression after first-line chemotherapy
+CAVEATT	PMID 40958361	Thymic carcinoma: progression after first-line chemotherapy
+Okuma 2020	PMID 32813912	Thymic carcinoma: progression after first-line chemotherapy
