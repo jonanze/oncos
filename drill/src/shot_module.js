@@ -18,23 +18,27 @@ const [VW, VH] = (process.argv[4] || '390x1100').split('x').map(Number), PHONE =
       // page error; search_ui.js catches it, so it is not counted.
       p.on('pageerror', e => { if (!/\/search\/\w+\.json due to access control checks/.test(e.message)) errs.push(e.message); });
       await p.goto(BASE + '/drill/'); await p.waitForSelector('#drill-app .opts button');
-      // Staging's two tabs, the Practise cell and the sidebar scope
+      // Staging's two tabs, Practice deep-link scope and the sidebar scope
       if (scheme === 'light') {
         await p.goto(BASE + '/staging/?record=breast'); await p.waitForSelector('#viewroot .dvhead');
         const tabs = await p.$$eval('#viewroot .st-tabs .wl-tab', t => t.map(x => x.textContent + (x.getAttribute('aria-selected') === 'true' ? '*' : '')).join('|'));
-        await p.click('#viewroot .st-practise');
+        if (await p.$('#viewroot .st-practise')) errs.push('duplicate .st-practise button still present');
+        await p.click('#viewroot .st-tabs a.wl-tab');
+        await p.waitForFunction(() => document.documentElement.getAttribute('data-view') === 'drill' && document.querySelector('#drill-app .vig'));
+        const hereTab = await p.$eval('.oncos-rail .suite-link[aria-current="page"]', a => a.textContent.trim());
+        const tabs2 = await p.$$eval('#viewroot .st-tabs .wl-tab', t => t.map(x => x.textContent + (x.getAttribute('aria-selected') === 'true' ? '*' : '')).join('|'));
+        await p.goto(BASE + '/drill/?record=breast');
         await p.waitForFunction(() => document.documentElement.getAttribute('data-view') === 'drill' && document.querySelector('#drill-app .vig'));
         const scope = await p.$eval('#drill-app .scope .v', e => e.textContent), here = await p.$eval('.oncos-rail .suite-link[aria-current="page"]', a => a.textContent.trim());
-        const tabs2 = await p.$$eval('#viewroot .st-tabs .wl-tab', t => t.map(x => x.textContent + (x.getAttribute('aria-selected') === 'true' ? '*' : '')).join('|'));
         if (PHONE) { await p.click('#burger'); await p.waitForTimeout(200); }
         await p.evaluate(() => [...document.querySelectorAll('#viewnav .navsec[data-sec="Thoracic"] .secname')].forEach(b => b.closest('.navsec').classList.contains('collapsed') && b.click()));
         await p.evaluate(() => [...document.querySelectorAll('#viewnav button')].find(b => b.textContent === 'All Thoracic').click());
         await p.waitForTimeout(200);
         const scope2 = await p.$eval('#drill-app .scope .v', e => e.textContent), ed2 = await p.$eval('#drill-app .ed', e => e.textContent);
         const sheetOpen = await p.evaluate(() => document.body.classList.contains('nav-open'));
-        console.log(name, 'tabs', tabs, '->', tabs2, '| Practise scope:', scope, '| marked:', here, '| sidebar scope:', scope2, '(' + ed2 + ')', PHONE ? '| sheet open after choice: ' + sheetOpen : '');
-        if (tabs !== 'Tables*|Practice' || tabs2 !== 'Tables|Practice*') errs.push('tabs ' + tabs + ' ' + tabs2);
-        if (scope !== 'Breast · Breast cancer' || here !== 'Staging') errs.push('Practise scope ' + scope + ' ' + here);
+        console.log(name, 'tabs', tabs, '->', tabs2, '| Practice scope:', scope, '| marked:', here, '| sidebar scope:', scope2, '(' + ed2 + ')', PHONE ? '| sheet open after choice: ' + sheetOpen : '');
+        if (tabs !== 'Tables*|Practice' || tabs2 !== 'Tables|Practice*' || hereTab !== 'Staging') errs.push('tabs ' + tabs + ' ' + tabs2 + ' ' + hereTab);
+        if (scope !== 'Breast · Breast cancer' || here !== 'Staging') errs.push('Practice scope ' + scope + ' ' + here);
         if (scope2 !== 'Thoracic' || !/Lung|Mesothelioma|Thym|NSCLC|SCLC|IASLC|Masaoka/.test(ed2)) errs.push('sidebar scope ' + scope2 + ' ' + ed2);
         if (PHONE && sheetOpen) errs.push('sheet stayed open');
         if (PHONE) { await p.click('#burger'); await p.waitForTimeout(150); }

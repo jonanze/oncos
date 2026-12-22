@@ -2,7 +2,7 @@
  * STORAGE FIRST (Jonan, 2026-11-10): the release in storage opens at once; a new
  * release installs in the background and shows at the next open. Every file is
  * stored under its own content hash, so a release downloads only what changed. */
-const VERSION = 'dabb55c5f6c3';
+const VERSION = 'b290a9a406f2';
 const STORE = 'oncos-one-files';
 const RUNTIME = 'oncos-one-runtime';
 const PREFIX = 'oncos-one-';
@@ -20,7 +20,7 @@ const ASSETS = [
   ['./cell-loader.js', 'c3c3767ed7602a79'],
   ['./cell-loader.png', 'b543a3ef1b48ed09'],
   ['./views/evidence.html', 'c8380e7193ba79e8'],
-  ['./views/staging.html', 'aca880919f329797'],
+  ['./views/staging.html', 'e0c13c10418b58f6'],
   ['./views/drill.html', '91a13a363f985489'],
   ['./views/drugs.html', '7ad82e38457b8c7b'],
   ['./views/tox.html', '049860f4627c46e6'],
