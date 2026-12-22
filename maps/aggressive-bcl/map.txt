@@ -469,7 +469,6 @@ panel: Burkitt lymphoma
   + Ribrag 2016 {pmid 27080498}
   ⑨ Relapse: salvage chemotherapy, then autologous or allogeneic transplant in responders 〔JSH-BL 2A〕 〔EHA-ESMO-HIV IV, C〕 〔NCCN 2A〕
   ※ Relapsed or refractory disease: brexucabtagene autoleucel 〔NCCN 2A, useful in certain circumstances〕
-  ※ Relapsed or refractory disease: brexucabtagene autoleucel 〔NCCN 2A, useful in certain circumstances〕
   ※ CHOP is not adequate treatment 〔NCCN〕
     ・One cycle to stabilise before an intensive regimen 〔JSH-BL〕 〔EHA-ESMO-HIV III, C〕
   ※ No routine imaging after 2 years of follow-up 〔JSH-BL 2B〕
