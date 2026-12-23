@@ -1,5 +1,5 @@
 # ONCOS board map: Hodgkin Lymphoma (classic Hodgkin lymphoma from first line to relapse, with older or unfit patients and NLPHL)
-# Rows reviewed: 6987e87d51bccbebd79136a671788e93a3de4011 (2026-12-06)
+# Rows reviewed: 8de1a950afbf459c6cfc8b3e8be6f566f95577e2 (2026-12-23)
 # NCCN 1.2027, 2026-12-06: lines changed for EORTC-favourable Deauville score 3 (one further cycle with ISRT 30 Gy), the
 #   second interim PET after ABVD in advanced stage, ISRT after BrECADD, relapse after abbreviated treatment, salvage
 #   after a checkpoint inhibitor, treatment duration when not eligible for transplant, G-CSF with nivolumab-AVD over age 60,
@@ -81,25 +81,23 @@ band: Supportive care, radiotherapy technique and pregnancy
     ・DLCO of 60% or more is acceptable for bleomycin 〔NCCN〕
     ・Checkpoint inhibitors are used with caution in active or previous autoimmune disease or with current immunosuppressive treatment, and brentuximab vedotin regimens are used with caution in neuropathy 〔NCCN〕
   ② Fertility counselling before treatment 〔ESMO V, A〕 〔EHA〕 〔NCCN 2A〕
-  ③ Primary G-CSF and Pneumocystis prophylaxis with BrECADD and with brentuximab vedotin and AVD 〔EHA〕 〔NCCN〕
-    ・The same prophylaxis applies to escalated BEACOPP and eBEACOPDac 〔EHA〕
+  ③ Primary G-CSF and Pneumocystis prophylaxis with BrECADD and brentuximab vedotin with AVD 〔EHA〕 〔NCCN〕, and with escalated BEACOPP and eBEACOPDac 〔EHA〕
     ・Pneumocystis prophylaxis is given with every brentuximab vedotin regimen 〔NCCN〕
-    ・Routine G-CSF is not recommended with ABVD, and neutropenia is not a reason to delay or reduce ABVD or nivolumab-AVD 〔NCCN〕
+    ・Routine G-CSF is not recommended with ABVD, neutropenia is not a reason to delay or reduce ABVD or nivolumab-AVD, and G-CSF is given with every cycle of nivolumab-AVD over age 60 at every stage 〔NCCN〕
   ④ ISRT planned with deep-inspiration breath hold for mediastinal disease 〔EHA〕 〔NCCN〕
     ・Protons in selected patients, such as young adults with mediastinal disease 〔EHA〕 〔NCCN〕
   ※ Pregnancy: chemotherapy is avoided in the first trimester, and ABVD can be given in the second and third trimesters 〔NCCN 2A〕
     ・First trimester with severe symptoms: single-agent vinblastine, then ABVD from the second trimester, or termination of pregnancy and urgent treatment 〔NCCN〕
-    ・PET, CT and radiotherapy are avoided during pregnancy 〔NCCN〕
+    ・Staging by shielded chest radiograph and ultrasound or MRI without gadolinium, avoiding PET, CT and radiotherapy 〔NCCN〕
     ・Escalated BEACOPP, BrECADD, nivolumab-AVD and brentuximab vedotin with AVD are avoided 〔NCCN〕
-    ・Staging by shielded chest radiograph and ultrasound or MRI without gadolinium 〔NCCN〕
-  ° Toxicity of note: pulmonary toxicity with bleomycin, peripheral neuropathy and febrile neutropenia with brentuximab vedotin and AVD, and haematological and infectious toxicity with BrECADD
+  ° Toxicity of note: pulmonary toxicity with bleomycin, especially in older patients 〔EHA〕 〔NCCN〕, peripheral neuropathy and febrile neutropenia with brentuximab vedotin and AVD, and haematological and infectious toxicity with BrECADD
 
 course: Classic Hodgkin lymphoma
   Newly diagnosed classic Hodgkin lymphoma
     ① Early-stage favourable: stage I–II with no risk factor 〔ESMO III, A〕 〔EHA〕 〔NCCN 2A〕
     ② Early-stage unfavourable: stage I or IIA with one or more risk factors, or stage IIB with a raised ESR or three or more nodal areas 〔ESMO〕 〔EHA〕
     ③ Advanced stage: stage III–IV, and stage IIB with a large mediastinal mass or extranodal disease 〔ESMO〕 〔EHA〕
-      ・Stage IIB with a large mediastinal mass or extranodal disease: PET-adapted BrECADD, four or six cycles, is an option 〔NCCN 2A〕
+      ・In this stage IIB subgroup: PET-adapted BrECADD, four or six cycles, is an option 〔NCCN 2A〕
     ※ SWOG S1826 and ECHELON-1 enrolled stage III–IV only, and HD21 included stage IIB with a large mediastinal mass or extranodal disease
     next: Early-stage favourable
     next: Early-stage unfavourable
@@ -111,8 +109,8 @@ course: Classic Hodgkin lymphoma
       ・ISRT 20 Gy is given after interim PET with Deauville score 1 to 3, at age 18 to 60 〔NCCN〕
     ~ GHSG HD10 {pmid 20818855}
     ② Interim PET negative: chemotherapy alone is an option 〔EHA〕 〔NCCN 2A, useful in certain circumstances〕
-      ・Chemotherapy alone is chosen when the late risk of radiotherapy outweighs the gain in tumour control, judged by age, sex, family history of cancer or heart disease, comorbidity and sites of disease, especially mediastinum and axilla 〔EHA〕 〔NCCN〕
-      ・Two further cycles of ABVD, four in total, and for Deauville score 3 also four cycles of AVD after the two of ABVD 〔NCCN〕
+      ・Chosen when the late risk of radiotherapy outweighs the gain in tumour control, judged by age, sex, family history of cancer or heart disease, comorbidity and sites of disease, especially mediastinum and axilla 〔EHA〕 〔NCCN〕
+      ・Two further cycles of ABVD, four in total, or four further cycles of AVD as an alternative for Deauville score 3 〔NCCN〕
     - GHSG HD16 {pmid 31498753}
     ~ UK RAPID {pmid 25901426}
     ~ EORTC/LYSA/FIL H10 {pmid 28291393}
@@ -140,14 +138,13 @@ course: Classic Hodgkin lymphoma
     ~ RATHL {pmid 27332902}
     ※ Interim PET positive after two cycles of ABVD: escalation to escalated BEACOPP only in selected patients 〔EHA〕
       ・The progression-free survival gain of escalation in H10 at 5 years was lost at 10 years 〔EHA〕 〔NCCN〕
-      ・Two further cycles of ABVD, or two of BrECADD with G-CSF, then restaging 〔NCCN 2A〕
-      ・BrECADD has not been formally tested in this setting 〔NCCN〕
+      ・Two further cycles of ABVD, or two of BrECADD, then restaging 〔NCCN 2A〕, noting BrECADD has not been formally tested in this setting 〔NCCN〕
       ・Deauville score 1 to 3 at restaging: ISRT 30 Gy, or two more cycles of BrECADD after BrECADD 〔NCCN〕
       ・Deauville score 4 at restaging: ISRT 36 to 40 Gy 〔NCCN〕
     ※ Four cycles of nivolumab-AVD, then ISRT 〔NCCN 2A〕
       ・NIVAHL enrolled GHSG early-stage unfavourable disease at age 18 to 60, without stage IIB with a large mediastinal mass or extranodal disease 〔NCCN〕
       ~ NIVAHL {pmid 36508302}
-    ※ Four cycles of brentuximab vedotin with AVD and G-CSF, then ISRT 〔NCCN 2A〕
+    ※ Four cycles of brentuximab vedotin with AVD, then ISRT 〔NCCN 2A〕
       ・BREACH enrolled EORTC early-stage unfavourable disease 〔NCCN〕
       ~ BREACH {pmid 35867960}
     next: End of treatment and follow-up
@@ -162,19 +159,17 @@ course: Classic Hodgkin lymphoma
       ・Response is assessed by PET at the end of six cycles, without interim PET 〔NCCN〕
       ・FDA approved, not EMA approved 〔ESMO〕
     ~ SWOG S1826 {pmid 39413375}
-    ③ Six cycles of brentuximab vedotin with AVD and G-CSF 〔ESMO I, A〕 〔EHA〕 〔NCCN 1, useful in certain circumstances〕
+    ③ Six cycles of brentuximab vedotin with AVD 〔ESMO I, A〕 〔EHA〕 〔NCCN 1, useful in certain circumstances〕
       ・Used when nivolumab-AVD is unavailable and BrECADD is unsuitable 〔ESMO〕 〔EHA〕
       ・Superiority to PET-adapted ABVD has not been established 〔NCCN〕
     + ECHELON-1 {pmid 29224502}
     ④ ABVD when brentuximab vedotin and PD-1 inhibitors are unavailable or contraindicated 〔ESMO I, A〕 〔EHA〕 〔NCCN 1, useful in certain circumstances〕
       ・Two cycles of ABVD, then four cycles of AVD for Deauville score 1 to 3 on interim PET 〔EHA〕 〔NCCN 1〕
-      ・Interim PET positive: escalated BEACOPP-based treatment or BEACOPP-14 〔EHA〕
-      ・Interim PET positive: three cycles of BrECADD with G-CSF, or two further cycles of ABVD, then restaging 〔NCCN 2A〕
-      ・After four cycles of ABVD: two cycles of AVD for Deauville score 1 to 3, or two of BrECADD with or without ISRT for Deauville score 4 to 5 〔NCCN〕
-      ・BrECADD has not been formally tested in this setting 〔NCCN〕
+      ・Interim PET positive: escalated BEACOPP-based treatment or BEACOPP-14 〔EHA〕, or three cycles of BrECADD or two further cycles of ABVD followed by restaging 〔NCCN 2A〕
+      ・After four cycles of ABVD: two cycles of AVD for Deauville score 1 to 3, or two of BrECADD with or without ISRT for Deauville score 4 to 5, noting BrECADD has not been formally tested after ABVD 〔NCCN〕
     ~ RATHL {pmid 27332902}
     ⑤ PET-guided eBEACOPDac, four or six cycles, when targeted agents are unavailable 〔ESMO IV, B〕 〔EHA 4A〕
-      ・Escalated BEACOPP, four or six cycles guided by PET, is an alternative 〔EHA〕
+      ・Escalated BEACOPP on the same PET-guided schedule is an alternative 〔EHA〕
     ~ GHSG HD18 {pmid 29061295}
     next: End of treatment and follow-up
   End of treatment and follow-up
@@ -190,8 +185,7 @@ course: Classic Hodgkin lymphoma
     ③ Thyroid function yearly after radiotherapy to the neck 〔ESMO V, A〕 〔EHA〕 〔NCCN〕
     ④ Yearly breast screening after radiotherapy to the chest or axilla 〔ESMO V, A〕 〔EHA〕 〔NCCN〕
       ・Women aged 40 or under at radiotherapy, by mammography from 8 to 10 years after it, with MRI added for those aged 30 or under 〔ESMO〕
-      ・Radiotherapy before age 36, by mammography or MRI from 8 years after it, starting no earlier than age 25 〔EHA〕
-      ・Radiotherapy between ages 10 and 30, by mammography with MRI from 8 years after it, starting no earlier than age 25 〔NCCN〕
+      ・From 8 years after radiotherapy and no earlier than age 25: before age 36 by mammography or MRI 〔EHA〕, or between ages 10 and 30 by mammography with MRI 〔NCCN〕
     ⑤ Structured survivorship care with blood pressure, lipids and screening for second cancers 〔EHA 4B〕 〔NCCN〕
       ・HbA1c is checked yearly when the pancreas was in the radiotherapy field 〔NCCN〕
     ※ Routine surveillance PET-CT or CT in complete remission is not recommended 〔ESMO III, D〕 〔EHA〕 〔NCCN〕
@@ -222,10 +216,7 @@ course: Classic Hodgkin lymphoma
       ・Combined with DHAP, ESHAP, ICE or bendamustine 〔EHA〕 〔NCCN〕
     ~ BRaVE {pmid 32273476}
     ③ Salvage chemotherapy alone: DHAP, ICE or GVD 〔ESMO III, B〕 〔EHA〕 〔NCCN 2A〕
-      ・ESHAP or BEGEV 〔ESMO〕 〔EHA〕
-      ・IGEV 〔EHA〕 〔NCCN〕
-      ・GDP 〔ESMO〕
-      ・Gemcitabine, bendamustine and vinorelbine 〔NCCN〕
+      ・Other regimens: ESHAP or BEGEV 〔ESMO〕 〔EHA〕, IGEV 〔EHA〕 〔NCCN〕, GDP 〔ESMO〕, or gemcitabine, bendamustine and vinorelbine 〔NCCN〕
       ・No regimen has been shown to be superior 〔EBMT〕, and none has been compared in a randomised trial 〔NCCN〕 〔EBMT〕
     ④ A complete metabolic response is the aim before ASCT 〔EHA〕 〔NCCN〕 〔EBMT〕
       ・Without it: third-line treatment, or ASCT with radiotherapy to PET-positive sites, brentuximab vedotin maintenance or both 〔EHA 3B〕
@@ -239,8 +230,7 @@ course: Classic Hodgkin lymphoma
     ~ GHSG/EBMT HD-R1 {pmid 12086759}
     ~ BNLI {pmid 8096958}
     ⑥ Radiotherapy to PET-positive or previously unirradiated sites, before or after ASCT, is an option 〔ESMO IV, C〕 〔EHA 3A〕 〔NCCN 2A〕 〔EBMT〕
-      ・Radiotherapy is mostly given after ASCT 〔EHA〕
-      ・Radiotherapy with a clinically significant lung dose is used with caution 〔EBMT〕
+      ・Mostly given after ASCT 〔EHA〕, and used with caution when the lung dose is clinically significant 〔EBMT〕
     ※ Late relapse after treatment for early-stage favourable disease, or early-stage relapse after abbreviated treatment: conventional chemotherapy with or without brentuximab vedotin, a checkpoint inhibitor and radiotherapy is an option 〔EHA 3C〕 〔EBMT〕
       ・After abbreviated first-line treatment of early-stage disease, defined as two to four cycles of chemotherapy with or without ISRT: second-line systemic treatment, then ISRT or ASCT for Deauville score 1 to 3 〔NCCN 2A〕
     ※ ASCT is an option for chemotherapy-refractory disease that responds to pembrolizumab 〔ESMO IV, C〕
@@ -252,13 +242,9 @@ course: Classic Hodgkin lymphoma
       ・High risk: primary refractory disease, relapse within 12 months, or extranodal disease at relapse 〔EHA〕
       ・Two or more of: remission under 1 year, extranodal disease, PET-positive response at transplant, B symptoms, more than one salvage regimen 〔NCCN〕
       ・No complete remission before transplant, or one or more of six risk factors 〔EBMT〕
-      ・It is an option in patients not given brentuximab vedotin before 〔ESMO〕 〔NCCN〕
-      ・After prior brentuximab vedotin, its role is not defined 〔NCCN〕
-      ・After one to six prior cycles of brentuximab vedotin without refractoriness or neurotoxicity, it is an option after a response, to 16 cycles in total 〔EHA〕 〔EBMT〕
+      ・Prior brentuximab vedotin: an option when not given before 〔ESMO〕 〔NCCN〕, with an undefined role after prior exposure 〔NCCN〕, or after a response following one to six prior cycles without refractoriness or neurotoxicity, to 16 cycles in total 〔EHA〕 〔EBMT〕
     ~ AETHERA {pmid 25796459}
-    ※ Off-label pembrolizumab or nivolumab consolidation is an option for high-risk disease refractory to or intolerant of brentuximab vedotin 〔EBMT〕
-      ・Brentuximab vedotin with nivolumab, off-label, when neither refractory nor intolerant 〔EBMT〕
-      ・Brentuximab vedotin is the only agent approved for consolidation after ASCT 〔EBMT〕
+    ※ Off-label consolidation for high-risk disease, as brentuximab vedotin is the only approved agent after ASCT: pembrolizumab or nivolumab if refractory to or intolerant of brentuximab vedotin, or brentuximab vedotin with nivolumab when neither applies 〔EBMT〕
     ※ Lenalidomide and everolimus have no evidence of benefit after ASCT 〔EBMT〕
     next: Relapse after autologous transplant | Relapse
   Not eligible for transplant
@@ -266,28 +252,27 @@ course: Classic Hodgkin lymphoma
     ① A PD-1 inhibitor as single agent 〔EHA 2A〕 〔NCCN 2A, preferred〕
       ・Pembrolizumab is preferred over brentuximab vedotin when neither was given before, including relapse after ASCT 〔ESMO I, A〕
       ・A PD-1 inhibitor is preferred especially after first-line brentuximab vedotin 〔EHA〕
-      ・In patients who are not candidates for chemotherapy, a single-agent checkpoint inhibitor continues until progression or unacceptable toxicity, and can continue through progression on imaging while clinical benefit lasts 〔NCCN〕
-      ・Stopping can be considered in durable complete response after 6 months of a checkpoint inhibitor 〔NCCN〕
+      ・If not a candidate for chemotherapy, continued until progression or unacceptable toxicity, and can continue through progression on imaging while clinical benefit lasts, while stopping can be considered in durable complete response after 6 months 〔NCCN〕
     ~ KEYNOTE-204 {pmid 33721562}
     ② Brentuximab vedotin 〔EHA 2A〕 〔NCCN 2A〕
       ・For up to 16 cycles when a PD-1 inhibitor is unsuitable or not reimbursed, especially without prior brentuximab vedotin 〔EHA〕
       ・Continued to complete a full course of treatment while clinical benefit lasts 〔NCCN〕
     ③ Chemotherapy alone or with a PD-1 inhibitor 〔EHA 2B〕 〔NCCN 2A〕
-      ・Chemotherapy with a PD-1 inhibitor is preferred when no checkpoint inhibitor was given before 〔NCCN 2A, preferred〕
+      ・Preferred with a PD-1 inhibitor when no checkpoint inhibitor was given before 〔NCCN 2A, preferred〕
     ④ Localised relapse: radiotherapy alone or with a PD-1 inhibitor is an option 〔EHA 3A〕
-      ・Consolidative ISRT is strongly considered for localised relapse 〔NCCN〕
+      ・Consolidative ISRT is strongly considered 〔NCCN〕
   Relapse after autologous transplant
     branch: AFT
     ① Treatment as for patients not eligible for transplant 〔ESMO〕 〔NCCN 2A〕
-      ・Treatment is chosen individually by previous treatment 〔EHA 3A〕
+      ・Chosen individually by previous treatment 〔EHA 3A〕
       ・No prior PD-1 inhibitor: a PD-1 inhibitor for up to 2 years, with first response assessment after four cycles 〔EHA〕
       ・After brentuximab vedotin and a PD-1 inhibitor: a clinical trial, or the earlier treatment with the best response, with a donor search 〔EHA〕
     ~ CheckMate 205 {pmid 27451390}
     ~ Brentuximab vedotin (pivotal) {pmid 22454421}
     ② Allogeneic transplant is an option in eligible patients 〔ESMO III, B〕 〔EHA〕 〔NCCN 2A〕 〔EBMT〕
-      ・Sensitive disease after brentuximab vedotin and a checkpoint inhibitor: transplant is recommended 〔EBMT〕, and discussed with every eligible patient whose disease responds 〔EHA 3B〕
-      ・Refractory disease: the decision is individual 〔EBMT〕, and transplant is discussed with every fit patient whose disease is refractory to or progresses on a PD-1 inhibitor 〔EHA 3A〕
-      ・Transplant can be postponed in complete remission after a checkpoint inhibitor 〔EBMT〕
+      ・Sensitive disease after brentuximab vedotin and a checkpoint inhibitor: recommended 〔EBMT〕, and discussed with every eligible responding patient 〔EHA 3B〕
+      ・Refractory disease: individual decision 〔EBMT〕, and discussed with every fit patient with disease refractory to or progressing on a PD-1 inhibitor 〔EHA 3A〕
+      ・Can be postponed in complete remission after a checkpoint inhibitor 〔EBMT〕
       ・Referral is considered after three or more lines 〔NCCN〕
       ・PD-1 inhibitor stopped at least 6 weeks before transplant 〔EHA〕 〔EBMT〕
       ・Bridging treatment before transplant to lower the risk of relapse 〔EBMT〕
@@ -295,8 +280,7 @@ course: Classic Hodgkin lymphoma
       ・Reduced-intensity conditioning, and post-transplant cyclophosphamide for GVHD prophylaxis with every donor type 〔EBMT〕
     ※ Disease refractory to three or more lines: bendamustine, gemcitabine-based regimens, or pembrolizumab with decitabine or vorinostat 〔NCCN 2A〕
     ※ Maintenance after allogeneic transplant is not recommended outside a trial 〔EBMT〕
-    ※ Relapse after allogeneic transplant: tapering of immunosuppression, donor lymphocyte infusion, brentuximab vedotin, or a checkpoint inhibitor started at a low dose 〔EBMT〕
-      ・The checkpoint inhibitor is nivolumab or pembrolizumab 〔EBMT〕 〔NCCN〕
+    ※ Relapse after allogeneic transplant: tapering of immunosuppression, donor lymphocyte infusion, brentuximab vedotin, or a checkpoint inhibitor started at a low dose 〔EBMT〕, using nivolumab or pembrolizumab 〔EBMT〕 〔NCCN〕
     ° Toxicity of note: severe acute GVHD with allogeneic transplant after a PD-1 inhibitor 〔EHA〕 〔EBMT〕
 
 panel: Risk factors in early-stage disease > Newly diagnosed classic Hodgkin lymphoma
@@ -320,15 +304,13 @@ panel: Age over 60, or unfit for intensive treatment
     ・Four cycles of nivolumab-AVD, then ISRT, is an option 〔NCCN 2A〕
   ④ Advanced stage, fit for multiagent chemotherapy: six cycles of nivolumab-AVD 〔ESMO I, A〕 〔EHA 2A〕 〔NCCN 1, preferred〕
     ・Up to age 80 〔ESMO〕 〔EHA〕
-    ・G-CSF is given with every cycle of nivolumab-AVD over age 60, at every stage 〔NCCN〕
   ~ SWOG S1826 {pmid 39413375}
   ⑤ Advanced stage, very fit, age 61 to 75: PET-guided BrECADD, four or six cycles, is an option 〔ESMO III, B〕 〔EHA 2B〕
   ~ GHSG HD21 {pmid 38971175}
   ⑥ Advanced stage: two cycles of ABVD or AVD, then four of AVD, as an alternative to targeted agents 〔EHA 3A〕
   ⑦ Unfit for multiagent chemotherapy: brentuximab vedotin with dacarbazine or with nivolumab 〔EHA 3B〕 〔NCCN 2A〕
-    ・Nivolumab or pembrolizumab alone is used when brentuximab vedotin is contraindicated 〔NCCN 2A〕
+    ・Single-agent nivolumab or pembrolizumab when brentuximab vedotin is contraindicated 〔NCCN 2A〕, or single-agent brentuximab vedotin or a PD-1 inhibitor, though neither appears to give long-term disease control 〔EHA〕
     ・Single-agent conventional chemotherapy is an alternative 〔EHA〕
-    ・Single-agent brentuximab vedotin or a PD-1 inhibitor is an option, but neither appears to give long-term disease control 〔EHA〕
     ・ISRT alone is an option when systemic treatment is not feasible 〔NCCN〕
   ~ SGN35-015 {pmid 29038340}
   ※ Two cycles of brentuximab vedotin, six of AVD, then two of brentuximab vedotin after a complete or partial response without neuropathy 〔NCCN 2A〕
@@ -336,14 +318,11 @@ panel: Age over 60, or unfit for intensive treatment
     ~ Evens 2018 {pmid 30179569}
   ※ Brentuximab vedotin with AVD did not improve progression-free survival over ABVD in older patients, with more neutropenia and neuropathy 〔EHA〕
     + ECHELON-1 {pmid 29224502}
-  ° Toxicity of note: bleomycin lung toxicity in older patients 〔EHA〕 〔NCCN〕
 
 panel: Nodular lymphocyte-predominant Hodgkin lymphoma
   ① Stage IA without risk factors: ISRT alone 〔EHA 2A〕 〔NCCN 2A, preferred〕
-    ・30 Gy 〔EHA〕 〔NCCN〕
-    ・ISRT alone also applies to contiguous non-bulky stage IIA 〔NCCN〕
-    ・ISRT is also given after complete excision 〔EHA〕
-    ・Observation after complete excision of a solitary node is an option 〔NCCN 2A, useful in certain circumstances〕
+    ・30 Gy 〔EHA〕 〔NCCN〕, with ISRT alone also applying to contiguous non-bulky stage IIA 〔NCCN〕
+    ・After complete excision: ISRT is still given 〔EHA〕, whereas observation is an option for a solitary node 〔NCCN 2A, useful in certain circumstances〕
   ② Other early stages: treatment as for classic Hodgkin lymphoma, with or without an anti-CD20 antibody 〔EHA 2A〕
     ・ABVD with or without rituximab, two cycles for favourable or four for unfavourable disease, then radiotherapy 〔EHA〕
     ・Stage IB: chemotherapy with rituximab and ISRT 〔NCCN 2A, preferred〕, or ISRT alone 〔NCCN 2A〕
@@ -360,8 +339,7 @@ panel: Nodular lymphocyte-predominant Hodgkin lymphoma
     ・Asymptomatic non-bulky relapse: observation, rituximab or ISRT 〔NCCN〕
   ※ Brentuximab vedotin and PD-1 inhibitors are not recommended 〔EHA 5A〕
   ※ LP-IPS adverse factors: age 45 or over, stage III–IV, haemoglobin below 10.5 g/dL (105 g/L) and splenic involvement 〔EHA〕 〔NCCN〕
-  ※ Transformation to large B-cell lymphoma occurs in about 10% at 10 years 〔EHA〕
-    ・About 7% at 10 years and 30% at 20 years 〔NCCN〕
+  ※ Transformation to large B-cell lymphoma: about 10% at 10 years 〔EHA〕, or about 7% at 10 years and 30% at 20 years 〔NCCN〕
   ※ ICC 2022 name: nodular lymphocyte-predominant B-cell lymphoma 〔EHA〕 〔NCCN〕
 
 off:
