@@ -622,6 +622,55 @@
             fillCols(bestNs);
           }
           fillCols(bestNs);
+          // Rebalance oversized fork branches and extreme skinny single-column towers
+          // without sacrificing more than 15% cumulative fit zoom.
+          var origFit = bestFit;
+          for (var rb = 0; rb < 4; rb++) {
+            applyNs(bestNs, true);
+            var curH = H, cs = colStats(), rebalanced = false;
+            for (var ci = 0; ci < cs.length; ci++) {
+              var col = cs[ci];
+              if (col.items.length < 2) continue;
+              var sorted = col.items.slice().sort(function(a, z){ return z.b.el.offsetHeight - a.b.el.offsetHeight; });
+              var tallest = sorted[0], shortest = sorted[sorted.length - 1];
+              var maxH = tallest.b.el.offsetHeight, minH = shortest.b.el.offsetHeight;
+              if (maxH >= 850 && maxH >= 1.8 * minH) {
+                var nx = nextN(tallest.b, bestNs[tallest.i], maxC);
+                if (nx > 0) {
+                  var trial = bestNs.slice(); trial[tallest.i] = nx;
+                  var f = applyNs(trial, true);
+                  var newMaxH = tallest.b.el.offsetHeight;
+                  if (newMaxH <= maxH * 0.80 && H <= curH + 4 && f >= origFit * 0.85) {
+                    bestNs = blocks.map(function(b){ return b.n; }); bestFit = f;
+                    fillCols(bestNs); rebalanced = true; break;
+                  }
+                }
+              }
+            }
+            if (!rebalanced) break;
+          }
+          for (var wb = 0; wb < 4; wb++) {
+            applyNs(bestNs, true);
+            var curH = H, cs = colStats(), widened = false;
+            for (var ci = 0; ci < cs.length; ci++) {
+              var col = cs[ci];
+              if (col.items.length !== 1) continue;
+              var x = col.items[0];
+              var h0 = x.b.el.offsetHeight, w0 = x.b.el.offsetWidth;
+              if (h0 / w0 > 1.80) {
+                var nx = nextN(x.b, bestNs[x.i], maxC);
+                if (nx > 0) {
+                  var trial = bestNs.slice(); trial[x.i] = nx;
+                  var f = applyNs(trial, true);
+                  if (x.b.el.offsetHeight <= h0 * 0.65 && H <= curH + 4 && f >= origFit * 0.85) {
+                    bestNs = blocks.map(function(b){ return b.n; }); bestFit = f;
+                    fillCols(bestNs); widened = true; break;
+                  }
+                }
+              }
+            }
+            if (!widened) break;
+          }
         } else if (!course && bestNs) {
           function treeCols(){
             var byLeft = {};
@@ -1039,6 +1088,15 @@
         });
       });
 
+      // if a skip-edge corridor splits fan [i, j) in column c, return its corridor midpoint
+      // relative to rel[0] so the skip wire passes cleanly through the gap instead of a box
+      function splitCorridorMid(c, i, j, fan, rel, gs){
+        var cc = colCorridors[c].filter(function(x){ return x.splitIdx > i && x.splitIdx < j; })[0];
+        if (!cc) return null;
+        var s = cc.splitIdx - i;
+        return rel[s - 1] + hgt(fan[s - 1]) / 2 + gs[s - 1] / 2;
+      }
+
       // helper: compute exact target centers for a column from predecessors (forward sweep)
       function forwardTargets(c){
         var list = cols[c];
@@ -1058,7 +1116,8 @@
               for (var k = 1; k < fan.length; k++) {
                 rel[k] = rel[k - 1] + hgt(fan[k - 1]) / 2 + gs[k - 1] + hgt(fan[k]) / 2;
               }
-              var fanMid = midOf(rel);
+              var splitMid = splitCorridorMid(c, i, j, fan, rel, gs);
+              var fanMid = splitMid !== null ? splitMid : midOf(rel);
               for (var k = 0; k < fan.length; k++) targets[i + k] = p0.cy + (rel[k] - fanMid);
             } else {
               targets[i] = p0.cy;
@@ -1074,6 +1133,76 @@
         return targets;
       }
 
+      // helper: compute exact target centers for a column from outgoing branches (backward sweep)
+      function backwardTargets(c){
+        var list = cols[c];
+        var targets = list.map(function(n){ return n.cy; });
+        function outInfo(n){
+          var nonJoin = n.next.filter(function(e){ return !e.join && e.node; });
+          var outs = nonJoin.length ? nonJoin : n.next.filter(function(e){ return e.node; });
+          return { outs: outs, hasNonJoin: nonJoin.length > 0 };
+        }
+        var i = 0;
+        while (i < list.length) {
+          var n = list[i];
+          var oi = outInfo(n);
+          // diamond / shared-parent (or rootless) converging fan: group contiguous branches
+          // feeding the exact same target so midOf(branch centers) stays centred on the join/parent
+          if (oi.outs.length === 1 && oi.hasNonJoin && oi.outs[0].node.preds.length > 1) {
+            var t0 = oi.outs[0].node;
+            var j = i + 1;
+            while (j < list.length) {
+              var oj = outInfo(list[j]);
+              if (oj.outs.length === 1 && oj.hasNonJoin && oj.outs[0].node === t0) j++;
+              else break;
+            }
+            if (j - i > 1) {
+              var fan = list.slice(i, j);
+              var p0 = fan[0].preds.length === 1 ? fan[0].preds[0] : null;
+              var sharedPred = p0 && fan.every(function(m){ return m.preds.length === 1 && m.preds[0] === p0; });
+              var allRoots = fan.every(function(m){ return m.preds.length === 0; });
+              if (sharedPred || allRoots) {
+                var gs = colGaps[c].slice(i, j - 1);
+                var rel = [0];
+                for (var k = 1; k < fan.length; k++) {
+                  rel[k] = rel[k - 1] + hgt(fan[k - 1]) / 2 + gs[k - 1] + hgt(fan[k]) / 2;
+                }
+                var splitMid = splitCorridorMid(c, i, j, fan, rel, gs);
+                var fanMid = splitMid !== null ? splitMid : midOf(rel);
+                var anchor = splitMid !== null ? (sharedPred ? p0.cy : t0.cy) : (sharedPred ? (0.5 * p0.cy + 0.5 * t0.cy) : t0.cy);
+                for (var k = 0; k < fan.length; k++) targets[i + k] = anchor + (rel[k] - fanMid);
+                i = j;
+                continue;
+              }
+            }
+          }
+          if (!oi.outs.length) {
+            targets[i] = n.cy;
+          } else {
+            var downY = midOf(oi.outs.map(function(e){ return e.node.cy; }));
+            if (n.col === 0 || oi.outs.length > 1) {
+              targets[i] = downY;
+            } else if (n.preds.length === 1 && n.preds[0].next.length === 1 && !oi.hasNonJoin) {
+              // e.g. SCLC After surgery / Limited stage after CRT: keep 1-to-1 incoming line straight
+              targets[i] = n.preds[0].cy;
+            } else if (oi.outs[0].node.preds.length > 1) {
+              // individual branch feeding a multi-parent join: do not pull toward the join centre
+              targets[i] = (n.preds.length === 1 && n.preds[0].next.length === 1) ? n.preds[0].cy : n.cy;
+            } else if (n.preds.length === 1 && n.preds[0].next.length > 1) {
+              // branch of a diverging fork with a 1-to-1 outgoing edge: never pull toward its fork parent
+              targets[i] = downY;
+            } else if (n.preds.length >= 1) {
+              var upY = midOf(n.preds.map(function(p){ return p.cy; }));
+              targets[i] = 0.5 * upY + 0.5 * downY;
+            } else {
+              targets[i] = downY;
+            }
+          }
+          i++;
+        }
+        return targets;
+      }
+
       // bidirectional symmetry relaxation
       for (var iter = 0; iter < 24; iter++) {
         // 1. Forward sweep (cols 1 .. C-1): center children/fans/joins on predecessors
@@ -1083,28 +1212,8 @@
         }
         // 2. Backward sweep (cols C-2 .. 0): center parents on their outgoing branches
         for (var c = numCols - 2; c >= 0; c--) {
-          var list = cols[c];
-          if (!list || !list.length) continue;
-          var targets = list.map(function(n){
-            if (!n.next.length) return n.cy;
-            // prefer non-join outgoing edges when mixed; for pure join outputs whose incoming line is 1-to-1,
-            // blend gently so chains remain straight
-            var nonJoin = n.next.filter(function(e){ return !e.join && e.node; });
-            var outs = nonJoin.length ? nonJoin : n.next.filter(function(e){ return e.node; });
-            if (!outs.length) return n.cy;
-            var downY = midOf(outs.map(function(e){ return e.node.cy; }));
-            if (n.col === 0 || outs.length > 1) return downY;
-            if (n.preds.length === 1 && n.preds[0].next.length === 1 && !nonJoin.length) {
-              // e.g. SCLC After surgery / Limited stage after CRT: keep 1-to-1 incoming line straight
-              return n.preds[0].cy;
-            }
-            if (n.preds.length >= 1) {
-              var upY = midOf(n.preds.map(function(p){ return p.cy; }));
-              return 0.5 * upY + 0.5 * downY;
-            }
-            return downY;
-          });
-          projectColumn(list, targets, colGaps[c]);
+          if (!cols[c] || !cols[c].length) continue;
+          projectColumn(cols[c], backwardTargets(c), colGaps[c]);
         }
         // 3. Enforce skip-edge corridor clearance in every intermediate column
         for (var si = 0; si < skipEdges.length; si++) {
