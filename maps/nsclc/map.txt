@@ -497,7 +497,7 @@ panel: Dual checkpoint blockade, PS 0–1 > No driver
   ・From PD-L1 1% only for ESMO and the US licence, not licensed in the EU
     ~ CheckMate 227 {pmid 29658845}
   ※ Comparator in all three trials was chemotherapy alone, not chemotherapy with pembrolizumab
-  ※ At PD-L1 50% or more, dual blockade with chemotherapy is downgraded 〔ESMO IV, B〕 and JLCS lists insufficient evidence 〔JLCS〕
+  ※ At PD-L1 50% or more, dual blockade with chemotherapy is downgraded 〔ESMO IV, B〕, and evidence is insufficient 〔JLCS〕
 
 panel: Platinum-based chemotherapy
   ① Platinum doublet after all suitable targeted therapies, pemetrexed-based for non-squamous disease 〔ESMO III, A〕

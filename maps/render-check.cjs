@@ -16,10 +16,11 @@
    - a single word is alone on the last line, or a wrapped line starts left of the text (under ① or ※)
    - in a flowchart (a flow band): a line under a box, lines crossing, a branch label off its line's centre, or a
      label over a box, another label or another line
-   Needs Playwright (require('playwright')). Run it with node maps/check.cjs before every draft and release. */
+   Uses Playwright when installed, otherwise falls back to local Chrome/Chromium over CDP.
+   Run it with node maps/check.cjs before every draft and release. */
 'use strict';
-const http = require('http'), fs = require('fs'), path = require('path');
-const { chromium } = require('playwright');
+const http = require('http'), fs = require('fs'), os = require('os'), path = require('path');
+const { spawn } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
 const TYPES = {'.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.json':'application/json', '.txt':'text/plain',
   '.png':'image/png', '.svg':'image/svg+xml', '.woff2':'font/woff2', '.woff':'font/woff', '.ttf':'font/ttf', '.webmanifest':'application/manifest+json', '.ico':'image/x-icon'};
@@ -226,24 +227,161 @@ function measure(){
   return {n:chips.length, res, warn};
 }
 
+async function tryPlaywright(){
+  try {
+    const { chromium } = require('playwright');
+    return await chromium.launch();
+  } catch (e) {
+    return null;
+  }
+}
+
+function findChrome(){
+  const candidates = [
+    process.env.CHROME_PATH,
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/Applications/Chromium.app/Contents/MacOS/Chromium',
+    '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+    '/usr/bin/google-chrome',
+    '/usr/bin/chromium',
+    '/usr/bin/chromium-browser',
+  ].filter(Boolean);
+  return candidates.find(p => fs.existsSync(p)) || null;
+}
+
+class CDP {
+  constructor(wsUrl){
+    this.ws = new WebSocket(wsUrl);
+    this.id = 0;
+    this.pending = new Map();
+    this.ready = new Promise((ok, fail) => {
+      this.ws.addEventListener('open', ok, { once: true });
+      this.ws.addEventListener('error', fail, { once: true });
+    });
+    this.ws.addEventListener('message', ev => {
+      const m = JSON.parse(String(ev.data));
+      if (m.id && this.pending.has(m.id)) {
+        const { ok, fail } = this.pending.get(m.id);
+        this.pending.delete(m.id);
+        if (m.error) fail(new Error(m.error.message || JSON.stringify(m.error)));
+        else ok(m.result);
+      }
+    });
+  }
+  send(method, params){
+    const id = ++this.id;
+    return new Promise((ok, fail) => {
+      this.pending.set(id, { ok, fail });
+      this.ws.send(JSON.stringify({ id, method, params: params || {} }));
+    });
+  }
+  async eval(expression){
+    const r = await this.send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
+    if (r.exceptionDetails) throw new Error(r.exceptionDetails.text || 'Evaluation failed');
+    return r.result ? r.result.value : undefined;
+  }
+  close(){
+    try { this.ws.close(); } catch (e) {}
+  }
+}
+
+async function runWithChromeCDP(chromePath, port, list){
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'oncos-rc-'));
+  const proc = spawn(chromePath, [
+    '--headless=new', '--remote-debugging-port=0', '--window-size=1440,900',
+    '--no-sandbox', '--disable-gpu', '--disable-extensions',
+    '--disable-background-networking', '--user-data-dir=' + tmpDir,
+  ], { stdio: ['ignore', 'ignore', 'pipe'] });
+  let browserCdp = null, pageCdp = null, bad = 0;
+  try {
+    const wsUrl = await new Promise((ok, fail) => {
+      let buf = '';
+      const timer = setTimeout(() => fail(new Error('Chrome DevTools timed out')), 15000);
+      proc.stderr.on('data', d => {
+        buf += String(d);
+        const m = buf.match(/DevTools listening on (ws:\/\/\S+)/);
+        if (m) { clearTimeout(timer); ok(m[1]); }
+      });
+      proc.once('exit', code => { clearTimeout(timer); fail(new Error('Chrome exited early (' + code + ')')); });
+    });
+    browserCdp = new CDP(wsUrl);
+    await browserCdp.ready;
+    const { targetId } = await browserCdp.send('Target.createTarget', { url: 'about:blank' });
+    const httpBase = wsUrl.replace(/^ws:/, 'http:').replace(/\/devtools\/browser\/.*$/, '');
+    const targets = await (await fetch(httpBase + '/json/list')).json();
+    const pageWs = (targets.find(t => t.id === targetId) || {}).webSocketDebuggerUrl;
+    if (!pageWs) throw new Error('Could not connect to Chrome page target');
+    pageCdp = new CDP(pageWs);
+    await pageCdp.ready;
+    await pageCdp.send('Page.enable');
+    await pageCdp.send('Runtime.enable');
+    await pageCdp.send('Network.enable');
+    await pageCdp.send('Network.setBlockedURLs', { urls: ['https://*'] });
+    await pageCdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+    const measureSrc = measure.toString();
+    for (const m of list) for (const theme of ['light', 'dark']) {
+      await pageCdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: theme }] });
+      await pageCdp.send('Page.navigate', { url: 'http://127.0.0.1:' + port + '/evidence/?group=' + encodeURIComponent(m.sheet) + '#map' });
+      await pageCdp.eval(`new Promise(resolve => {
+        let tries = 0;
+        const check = () => {
+          if (document.querySelector('.om-world .om-wires path, .om-world .om-wires line') || tries > 150) {
+            document.fonts.ready.then(() => setTimeout(resolve, 800));
+            return;
+          }
+          tries++;
+          setTimeout(check, 100);
+        };
+        check();
+      })`);
+      const out = await pageCdp.eval('(' + measureSrc + ')()');
+      bad += out.res.length;
+      console.log(m.id + ' (' + theme + '): ' + out.n + ' line labels, ' + (out.res.length ? out.res.length + ' fault(s)' : '0 faults'));
+      out.res.forEach(r => console.log('  ' + r));
+      out.warn.forEach(r => console.log('  note: ' + r));
+    }
+    return bad;
+  } finally {
+    if (pageCdp) pageCdp.close();
+    if (browserCdp) browserCdp.close();
+    try { proc.kill('SIGTERM'); } catch (e) {}
+    try { fs.rmSync(tmpDir, { recursive: true, force: true }); } catch (e) {}
+  }
+}
+
 (async () => {
   const want = process.argv.slice(2), list = maps().filter(m => !want.length || want.includes(m.id));
-  const srv = await serve(), port = srv.address().port, b = await chromium.launch();
+  const srv = await serve(), port = srv.address().port;
+  const b = await tryPlaywright();
   let bad = 0;
-  for (const m of list) for (const theme of ['light', 'dark']) {
-    const ctx = await b.newContext({viewport:{width:1440, height:900}, colorScheme:theme, serviceWorkers:'block'}), p = await ctx.newPage();
-    await p.route('**/*', r => r.request().url().startsWith('http://127.0.0.1:' + port) ? r.continue() : r.abort());
-    await p.goto('http://127.0.0.1:' + port + '/evidence/?group=' + encodeURIComponent(m.sheet) + '#map', {waitUntil:'domcontentloaded'});
-    try { await p.waitForSelector('.om-world .om-wires path', {timeout:15000, state:'attached'}); } catch (e) {}
-    await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(800);
-    const out = await p.evaluate(measure);
-    bad += out.res.length;
-    console.log(m.id + ' (' + theme + '): ' + out.n + ' line labels, ' + (out.res.length ? out.res.length + ' fault(s)' : '0 faults'));
-    out.res.forEach(r => console.log('  ' + r));
-    out.warn.forEach(r => console.log('  note: ' + r));
-    await ctx.close();
+  try {
+    if (b) {
+      for (const m of list) for (const theme of ['light', 'dark']) {
+        const ctx = await b.newContext({viewport:{width:1440, height:900}, colorScheme:theme, serviceWorkers:'block'}), p = await ctx.newPage();
+        await p.route('**/*', r => r.request().url().startsWith('http://127.0.0.1:' + port) ? r.continue() : r.abort());
+        await p.goto('http://127.0.0.1:' + port + '/evidence/?group=' + encodeURIComponent(m.sheet) + '#map', {waitUntil:'domcontentloaded'});
+        try { await p.waitForSelector('.om-world .om-wires path', {timeout:15000, state:'attached'}); } catch (e) {}
+        await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(800);
+        const out = await p.evaluate(measure);
+        bad += out.res.length;
+        console.log(m.id + ' (' + theme + '): ' + out.n + ' line labels, ' + (out.res.length ? out.res.length + ' fault(s)' : '0 faults'));
+        out.res.forEach(r => console.log('  ' + r));
+        out.warn.forEach(r => console.log('  note: ' + r));
+        await ctx.close();
+      }
+      await b.close();
+    } else {
+      const chromePath = findChrome();
+      if (!chromePath || typeof WebSocket !== 'function') {
+        console.error("Cannot find module 'playwright' (and no local Chrome found)");
+        process.exitCode = 1;
+        return;
+      }
+      bad = await runWithChromeCDP(chromePath, port, list);
+    }
+  } finally {
+    srv.close();
   }
-  await b.close(); srv.close();
   console.log(bad ? bad + ' fault(s)' : 'render check passed');
   process.exit(bad ? 1 : 0);
 })();

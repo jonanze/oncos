@@ -67,7 +67,7 @@
 
 /* a block's text in explicit columns of one reading width (canvas.js sized); each main point (.grp) stays whole
    inside one column so no chip, sub-bullet, or toxicity note can ever spill over into an adjacent column */
-.om-world .cols{display:grid;grid-template-columns:repeat(var(--cols,1),460px);column-gap:32px;align-items:start}
+.om-world .cols{display:grid;grid-template-columns:repeat(var(--cols,1),minmax(0,1fr));column-gap:32px;align-items:start}
 .om-world .cols>.col{min-width:0}
 .om-world .cols>.col>.grp+.grp,.om-world .cols>.grp+.grp{margin-top:14px}
 .om-world .cols>.col>.grp:first-child,.om-world .cols>.col>.grp:first-child>.ln:first-child,.om-world .cols>.col>.grp>.ln:first-child,.om-world .cols>.grp>.ln:first-child{margin-top:0}

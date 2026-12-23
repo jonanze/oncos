@@ -1,5 +1,5 @@
 # ONCOS board map: SCLC
-# Rows reviewed: 1a3e0b6e7341a6fdeee66aed14c544dba3405322 (2026-12-02)
+# Rows reviewed: 5505bbb0d29976c82115b1128e790d6741e3b647 (2026-12-22)
 # Format and rules: see the header of maps/early-nsclc/map.txt
 #   join: Step | label  the line of next:, but the two steps stay in separate branches (limited stage runs down to relapse)
 #   Trial {url https://...}  a randomised trial with no PubMed record yet (congress abstract): link, listed for intake
@@ -23,7 +23,7 @@
 #   Consolidation, PCI and maintenance are a later step after the primary treatment, never a branch beside it
 # * Plain clinical wording
 #   Tags give evidence first, strength second, as printed, on the statement the guideline graded:
-#     〔NCCN category, preference〕 NCCN Small Cell Lung Cancer 1.2027 (1 July 2026); options NCCN alone
+#     〔NCCN category, preference〕 NCCN Small Cell Lung Cancer 2.2027 (18 December 2026); options NCCN alone
 #       lists sit on ※ lines or as ・ lines in their drug class; the tag names the guideline, so the text
 #       does not repeat it (Jonan 2026-11-11)
 #     〔ASCO quality, strength〕 ASCO-Ontario Health 2023 (Khurshid), systemic therapy only, with the
@@ -38,7 +38,6 @@
 # Named by Jonan under maps/inclusion.txt: DeLLphi-305 on the main line before licence (③, 2026-11-09);
 #   KEYNOTE-604 and CheckMate 451 kept although negative experimental trials (⑥c: PD-1 alone, and as
 #   maintenance, does not work in extensive stage); TAISHAN-302 (2026-11-10) and ARTEMIS-008 (2026-12-02) on a ※ line (③, trials in China);
-#   LAGOON has no trial line until an abstract or paper appears; the FDA withdrawal ※ line stays (2026-11-10)
 
 map: SCLC
 source: NCCN {url https://www.nccn.org/guidelines/category_1}
@@ -83,7 +82,7 @@ course: Small-cell lung cancer
       + CASPIAN {pmid 33285097}
       ※ CASPIAN included asymptomatic untreated brain metastases
     ② Immunotherapy contraindicated: platinum and etoposide for 4–6 cycles 〔NCCN 2A, other recommended〕
-    ③ Irinotecan with a platinum, cisplatin or carboplatin 〔NCCN 2A, useful in certain circumstances〕
+    ③ Cisplatin or carboplatin with irinotecan 〔NCCN 2A, useful in certain circumstances〕
     ・Platinum doublets including cisplatin and irinotecan, at age 70 or under 〔JLCS BQ1, A〕
     ・The survival gain in Japan was not confirmed in North America
       + JCOG9511 {pmid 11784874}
@@ -98,12 +97,11 @@ course: Small-cell lung cancer
     ※ PS 2
     ・The same regimens as for PS 0–1 〔NCCN 1, preferred〕
     ・Carboplatin, etoposide and immunotherapy 〔ASCO Low, Weak〕
-    ・Platinum with etoposide or irinotecan 〔JLCS B, 1〕
-    ・Immunotherapy only at PS 0–1 〔JLCS〕
+    ・Platinum with etoposide or irinotecan, without immunotherapy 〔JLCS B, 1〕
     ※ PS 3–4 due to SCLC
     ・Systemic treatment 〔NCCN 2A〕
     ・Chemotherapy 〔ASCO Low, Weak〕
-    ・At PS 3, carboplatin and etoposide, or cisplatin and etoposide in split doses 〔JLCS C, 2〕
+    ・At PS 3, carboplatin or split-dose cisplatin with etoposide 〔JLCS C, 2〕
     ・Drug treatment is not recommended at PS 4 〔JLCS D, 2〕
     ※ Age 71 or over: platinum-based treatment 〔JLCS BQ2, B〕
     ・Carboplatin and irinotecan did not improve OS over carboplatin and etoposide
@@ -127,12 +125,11 @@ course: Small-cell lung cancer
     ・PS 2 due to SCLC 〔ASCO Low, Weak〕
     ・Older patients with PS 0–1 〔ASCO Moderate, Strong〕
     Platinum and etoposide for 4 cycles 〔JLCS C, 1〕
-    ・Cisplatin and etoposide 〔NCCN 2A, preferred〕 〔ASCO High, Strong〕
-    ・Carboplatin and etoposide when cisplatin is contraindicated or not tolerated 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
+    ・Cisplatin 〔NCCN 2A, preferred〕 〔ASCO High, Strong〕
+    ・Carboplatin when cisplatin is contraindicated or not tolerated 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
       + Sundstrøm 2002 {pmid 12488411}
     ※ Myeloid growth factors
-    ・GM-CSF is not recommended 〔NCCN 1〕
-    ・G-CSF is not recommended 〔NCCN 2A〕
+    ・Not recommended: GM-CSF 〔NCCN 1〕, G-CSF 〔NCCN 2A〕
     ・G-CSF is an option 〔ASCO Moderate, Weak〕
     next: Thoracic radiotherapy | Concurrent
   Thoracic radiotherapy
@@ -146,15 +143,14 @@ course: Small-cell lung cancer
     ※ Survival was numerically longer with concurrent than with sequential radiotherapy, without statistical significance
       - JCOG 9104 {pmid 12118018}
     ② 66–70 Gy in once-daily fractions over 6.5–7 weeks, an accepted alternative 〔NCCN 2A〕
-    ・Once-daily treatment only when twice daily is not feasible 〔JLCS〕
+    ・Only when twice daily is not feasible 〔JLCS〕
+    ・Neither 66 Gy nor 70 Gy once daily was superior to 45 Gy twice daily
       - CONVERT {pmid 28642008}
-    ※ 70 Gy once daily was not superior to 45 Gy twice daily
       - CALGB 30610 {pmid 36623230}
     ※ Higher-dose accelerated radiotherapy
     ・54 Gy in 30 twice-daily fractions, with a simultaneous boost to the gross tumour, improved OS in a phase III trial in China
     ・60 Gy twice daily and 65 Gy daily were tested in randomised phase II trials
-    ・These trials indicate an advantage 〔NCCN〕
-    ・Doses above 45 Gy twice daily are not recommended, and the dose with durvalumab is not defined 〔NCCN〕
+    ・Despite an apparent advantage, doses above 45 Gy twice daily are not recommended, and the dose with durvalumab is not defined 〔NCCN〕
       + Yu 2024 {pmid 39146944}
       + THORA [t-thora]
       ~ Qiu 2021 {pmid 33992717}
@@ -172,13 +168,13 @@ course: Small-cell lung cancer
     join: Recurrent/progressive disease | Relapse
   Limited stage, after chemoradiotherapy
     branch: CRT pale
-    ① PCI 25 Gy in 10 fractions after response, given before durvalumab 〔NCCN 2A〕
+    ① PCI after response, given before durvalumab 〔NCCN 2A〕
     ・After complete response 〔JLCS B, 1〕
-    ・25 Gy in 10 fractions 〔JLCS B, 2〕
+    ・25 Gy in 10 fractions 〔NCCN 2A〕 〔JLCS B, 2〕
       + Aupérin 1999 {pmid 10441603}
       - PCI 99-01 {pmid 19386548}
       ※ PCI is not recommended with PS 3–4 or impaired cognition 〔NCCN 2A〕
-      ・Cognitive decline after PCI is more likely from age 60
+      ・Cognitive decline is more likely from age 60
       ※ Brain MRI surveillance without PCI is also accepted 〔NCCN 2A〕
       ・Not an accepted alternative 〔JLCS〕
       ※ Memantine during and after PCI, and hippocampal-avoidance PCI, are options 〔NCCN 2A〕
@@ -191,7 +187,7 @@ course: Small-cell lung cancer
     ・ACHILES is a congress abstract
       - NRG LU005 {pmid 41529214}
       - ACHILES [t-achiles]
-    join: Recurrent/progressive disease | Relapse
+    next: Recurrent/progressive disease | Relapse
   Extensive stage, after induction
     branch: ES pale
     ① Atezolizumab or durvalumab maintenance until progression 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
@@ -200,9 +196,9 @@ course: Small-cell lung cancer
     ・US licence 2025, EU licence 2026
     ・The ASCO guideline predates IMforte
       + IMforte {pmid 40473449}
-    ③ After induction with durvalumab: tarlatamab with durvalumab
-    ・Not licensed as of November 2026
+    ③ After induction with durvalumab: tarlatamab with durvalumab 〔NCCN 1, preferred〕
       + DeLLphi-305 {pmid 42929702}
+    ※ After induction with atezolizumab: tarlatamab with atezolizumab 〔NCCN 2B, other recommended〕
     ※ Nivolumab with or without ipilimumab after chemotherapy alone did not improve OS
       - CheckMate 451 {pmid 33683919}
     ※ Thoracic radiotherapy, 30 Gy in 10 fractions up to definitive doses 〔NCCN 2A〕
@@ -211,12 +207,11 @@ course: Small-cell lung cancer
     ・No recommendation 〔JLCS〕
       - CREST {pmid 25230595}
     ※ PCI
-    ・PCI is not recommended 〔JLCS B, 1〕
-    ・Brain MRI surveillance, with PCI as an option 〔NCCN 2A〕
-    ・PCI dose 25 Gy in 10 fractions or 20 Gy in 5 〔NCCN 2A〕
+    ・Not recommended 〔JLCS B, 1〕
+    ・Brain MRI surveillance, with PCI as an option at 25 Gy in 10 fractions or 20 Gy in 5 〔NCCN 2A〕
       + EORTC 22993-08993 {pmid 17699816}
       - Takahashi 2017 {pmid 28343976}
-    next: Recurrent/progressive disease | Progression
+    join: Recurrent/progressive disease | Progression
   Recurrent/progressive disease
     branch: REL
     ※ Relapse interval
@@ -227,6 +222,10 @@ course: Small-cell lung cancer
     ※ Other single agents and regimens
     ・Irinotecan, an option with brain metastases 〔NCCN 2A, preferred〕
     ・CAV 〔NCCN 2A, other recommended〕
+    ※ Amrubicin
+    ・Sensitive relapse 〔JLCS A, 2〕
+    ・Refractory relapse 〔JLCS C, 2〕
+    ・Licensed in Japan
     ※ Immunotherapy alone is not recommended outside a trial 〔ASCO Moderate, Strong〕
     ・Nivolumab or pembrolizumab when no immunotherapy was given before 〔NCCN 2A, other recommended〕
     ・Continuation of immunotherapy after progression on maintenance is not recommended 〔ASCO Not applicable, Strong〕
@@ -236,8 +235,9 @@ course: Small-cell lung cancer
       + TAISHAN-302 {pmid 42734213}
       + ARTEMIS-008 {pmid 43112883}
     ※ The FDA withdrew the second-line indication of lurbinectedin alone on 30 September 2026
-    ・LAGOON, a phase III trial against topotecan or irinotecan reported only in company topline results, did not improve OS
-    ・Still preferred in NCCN 1.2027 and ASCO, both published before LAGOON
+    ・Never licensed alone in the EU
+    ・LAGOON, a phase III trial against topotecan or irinotecan, did not improve OS
+      - LAGOON {pmid 43143305}
     next: Sensitive relapse | Relapse ≥ 90 days
     next: Refractory relapse | Relapse < 90 days
   Sensitive relapse
@@ -251,31 +251,26 @@ course: Small-cell lung cancer
     ・Platinum rechallenge 〔ASCO Moderate, Strong〕
     ・Carboplatin and etoposide 〔JLCS A, 2〕
       ~ GFPC 01–13 {pmid 32888454}
-    ③ Topotecan or lurbinectedin as a single agent
-    ・Topotecan, oral or intravenous, PS 0–2 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS A, 2〕
-    ・Lurbinectedin if not given before 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕
-    ・Lurbinectedin alone has no US licence since September 2026 and was never licensed alone in the EU
+    ③ Topotecan or lurbinectedin as a single agent, PS 0–2 〔ASCO Moderate, Strong〕
+    ・Topotecan, oral or intravenous 〔NCCN 2A, preferred〕 〔JLCS A, 2〕
+    ・Lurbinectedin if not given before 〔NCCN 2B, other recommended〕
       + O'Brien 2006 {pmid 17135646}
       - von Pawel 1999 {pmid 10080612}
       ~ PM1183-B-005-14 {pmid 32224306}
     ④ Cisplatin, etoposide and irinotecan 〔JLCS A, 2〕
       + JCOG0605 {pmid 27312053}
-    ※ Amrubicin 〔JLCS A, 2〕
-    ・Amrubicin is licensed in Japan
     ※ Tarlatamab, topotecan and lurbinectedin are equally preferred single agents, in a guideline predating DeLLphi-304 〔ASCO〕
     ※ In GFPC 01–13 the PFS gain was significant only for relapse 180 days or more after chemotherapy
   Refractory relapse
     branch: REL pale
     ① Tarlatamab 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS B, 1〕
     ・DeLLphi-304 included progression during first-line platinum
-    ② Topotecan or lurbinectedin as a single agent, PS 0–2 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕
-    ・Lurbinectedin alone has no US or EU licence
-    ※ Amrubicin 〔JLCS C, 2〕
-    ・Amrubicin is licensed in Japan
+    ② Topotecan or lurbinectedin as a single agent, PS 0–2 〔ASCO Moderate, Strong〕
+    ・Topotecan, oral or intravenous 〔NCCN 2A, preferred〕
+    ・Lurbinectedin if not given before 〔NCCN 2B, other recommended〕
 
 off:
   Roth 1992 {pmid 1310103} | CAV and alternating regimens no longer used, platinum and etoposide is standard
   Fukuoka 1991 {pmid 1648142} | CAV and alternating regimens no longer used, platinum and etoposide is standard
   BL-B01D1-101 {pmid 42497381} | Single-arm phase Ib in China, izalontamab brengitecan not licensed
-  LAGOON {pmid 43143305}
   TREASURE (AIO-TRK-0320) {pmid 42424047}

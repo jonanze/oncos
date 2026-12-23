@@ -47,19 +47,31 @@
   // a block's branch fill: brN, with pale for the tint (outline.js HUES)
   function brc(o){ return o.br ? ' br' + o.br + (o.pale ? ' pale' : '') : ''; }
   function keep(s){
-    var t = String(s == null ? '' : s), out = '', k = 0, m, re = new RegExp(window.oncosOutline.TAG.source, 'g');
+    var t = String(s == null ? '' : s), parts = [], k = 0, m, re = new RegExp(window.oncosOutline.TAG.source, 'g');
     function plain(x){ return esc(x).replace(/(\S*\S[-–]\S+)/g, '<span class="nw">$1</span>'); }
     while ((m = re.exec(t))) {
       var src = SRC[m[1]], label = esc(m[2] ? m[1] + ' ' + m[2] : m[1]);
       // the statement wraps as plain text and a tag wraps as a whole; no word is carried down with a tag,
       // which left a single word alone on its line (Jonan 2026-11-11)
-      out += plain(t.slice(k, m.index)) + '<span class="tag">〔' + (src && src.anchor
+      parts.push({ text: t.slice(k, m.index) });
+      parts.push({ html: '<span class="tag">〔' + (src && src.anchor
         ? '<span class="trial src" role="button" tabindex="0" data-ev="' + esc(src.anchor) + '">' + label + '</span>'
         : src && src.url ? '<a class="trial src" href="' + esc(src.url) + '" target="_blank" rel="noopener">' + label + '</a>'
-        : label) + '〕</span>';
+        : label) + '〕</span>' });
       k = re.lastIndex;
     }
-    return out + plain(t.slice(k));
+    parts.push({ text: t.slice(k) });
+    // Prevent single-word widows on the final prose segment by binding its last two words with \u00A0
+    for (var i = parts.length - 1; i >= 0; i--) {
+      if (parts[i].text === undefined) continue;
+      if (!parts[i].text.trim()) continue;
+      var tm = parts[i].text.match(/^([\s\S]*?)(\S+)(\s+)(\S+)(\s*)$/);
+      if (tm && (tm[1].trim() !== '') && (tm[2].length + tm[4].length <= 28)) {
+        parts[i].text = tm[1] + tm[2] + '\u00A0' + tm[4] + tm[5];
+      }
+      break;
+    }
+    return parts.map(function(p){ return p.html !== undefined ? p.html : plain(p.text); }).join('');
   }
 
   function trialLink(l){
@@ -425,7 +437,7 @@
         if (n.junction) { n.el = add('jn', ''); n.hd = n.el; n.w = 0; return; }
         n.el = add('step' + brc(n), '<div class="box lbl hd"><span>' + keep(n.label) + '</span></div>' + colsHtml(n.lines));
         n.hd = n.el.firstChild;
-        sized(n.el, n.lines, function(w){ n.w = w; }).step = n;
+        sized(n.el, n.lines, function(w){ n.w = w; n.natW = w; }).step = n;
       });
       // join: lines to one step with one label carry that label once, on their shared line
       var joinLab = {};
@@ -476,30 +488,22 @@
     });
 
     var W = 0, H = 0;
-    // a course that runs as one line of columns, each step leading only to the next column, is laid out
-    // as the whiteboard drew the early colon plan (Jonan 2026-11-11: "EXACTLY as in whiteboard")
-    function boardShape(){
-      if (!course || steps.some(function(n){ return n.junction; })) return false;
-      var by = {}; steps.forEach(function(n){ by[n.label] = n; n.preds = []; n.col = null; });
-      var ok = true;
-      steps.forEach(function(n){ n.next.forEach(function(e){ if (e.join) ok = false; e.node = by[e.to]; e.node.preds.push(n); }); });
-      if (!ok) return false;
-      function col(n){ if (n.col === null) { n.col = 0; n.preds.forEach(function(p){ n.col = Math.max(n.col, col(p) + 1); }); } return n.col; }
-      steps.forEach(col);
-      // a line may pass a column (a step that also leads to later steps, as second line to the biomarker steps
-      // and to the standard refractory step); it runs through a gap left for it in that column
-      // only through a column of two or more steps, so the line has a gap between them
-      var size = []; steps.forEach(function(n){ size[n.col] = (size[n.col] || 0) + 1; });
-      return steps.every(function(n){ return n.next.every(function(e){
-        if (e.node.col <= n.col) return false;
-        for (var c = n.col + 1; c < e.node.col; c++) if (size[c] < (model.tree.parallel ? 1 : 2)) return false;
-        return true;
-      }); });
+    // precompute course graph predecessors and longest-path columns once for all 34 course maps
+    if (course) {
+      var byInit = {};
+      steps.forEach(function(n){ byInit[n.label] = n; n.preds = []; n.col = null; });
+      steps.forEach(function(n){ n.next.forEach(function(e){ e.node = byInit[e.to]; if (e.node) e.node.preds.push(n); }); });
+      steps.forEach(function colFn(n){
+        if (n.col === null) {
+          n.col = 0;
+          n.preds.forEach(function(p){ n.col = Math.max(n.col, colFn(p) + 1); });
+        }
+        return n.col;
+      });
     }
-    var board = boardShape();
-    var multiRoot = board && !!model.tree.parallel && steps.filter(function(n){ return n.col === 0; }).length > 1;
+    var board = course;
     function layoutOnce(trial){
-      if (board) layoutBoard(); else if (course) layoutCourse(); else layoutTree();
+      if (course) layoutCourse(); else layoutTree();
       finish(trial);
     }
     // the map is laid out to show as large as it can on a PC screen: a 1920 x 1080 screen leaves a map area of
@@ -509,10 +513,10 @@
     function layout(){
       flows.forEach(function(f){ f(); });
       blocks.forEach(function(b){ b.measure1(); });
-      var maxC = board && steps.reduce(function(m, n){ return Math.max(m, n.col); }, 0) <= 2 ? 5 : COL_MAX;
+      var maxC = course && steps.reduce(function(m, n){ return Math.max(m, n.col); }, 0) <= 2 ? 5 : COL_MAX;
       function applyNs(ns, trial){
-        // bands (and board bottom panels) start at 1 column and widen to fill the step span
-        blocks.forEach(function(b, i){ b.cols(b.band || (board && b.panel) ? 1 : ns[i]); });
+        // bands (and course bottom panels) start at 1 column and widen to fill the step span
+        blocks.forEach(function(b, i){ b.cols(b.band || (course && b.panel) ? 1 : ns[i]); });
         layoutOnce(trial);
         return Math.min(SCREEN_W / W, SCREEN_H / H);
       }
@@ -538,7 +542,7 @@
             sblks.forEach(function(x){
               var c = x.b.step.col;
               if (!cs[c]) cs[c] = {c: c, w: 0, h: 0, items: []};
-              cs[c].w = Math.max(cs[c].w, x.b.step.w);
+              cs[c].w = Math.max(cs[c].w, x.b.step.natW || x.b.step.w);
               cs[c].h += x.b.el.offsetHeight;
               cs[c].items.push(x);
             });
@@ -584,7 +588,8 @@
                 if (col.w <= STEP_W + 40) return;
                 var ns2 = bestNs.slice(), moved = [], ok = false;
                 col.items.forEach(function(x){
-                  if (x.b.step.w >= col.w - 40 && bestNs[x.i] > 1) { ns2[x.i] = bestNs[x.i] - 1; moved.push(x); ok = true; }
+                  var nw = x.b.step.natW || x.b.step.w;
+                  if (nw >= col.w - 40 && bestNs[x.i] > 1) { ns2[x.i] = bestNs[x.i] - 1; moved.push(x); ok = true; }
                 });
                 if (ok) cands.push({ns: ns2, moved: moved, narrow: true});
               });
@@ -617,6 +622,55 @@
             fillCols(bestNs);
           }
           fillCols(bestNs);
+          // Rebalance oversized fork branches and extreme skinny single-column towers
+          // without sacrificing more than 15% cumulative fit zoom.
+          var origFit = bestFit;
+          for (var rb = 0; rb < 4; rb++) {
+            applyNs(bestNs, true);
+            var curH = H, cs = colStats(), rebalanced = false;
+            for (var ci = 0; ci < cs.length; ci++) {
+              var col = cs[ci];
+              if (col.items.length < 2) continue;
+              var sorted = col.items.slice().sort(function(a, z){ return z.b.el.offsetHeight - a.b.el.offsetHeight; });
+              var tallest = sorted[0], shortest = sorted[sorted.length - 1];
+              var maxH = tallest.b.el.offsetHeight, minH = shortest.b.el.offsetHeight;
+              if (maxH >= 850 && maxH >= 1.8 * minH) {
+                var nx = nextN(tallest.b, bestNs[tallest.i], maxC);
+                if (nx > 0) {
+                  var trial = bestNs.slice(); trial[tallest.i] = nx;
+                  var f = applyNs(trial, true);
+                  var newMaxH = tallest.b.el.offsetHeight;
+                  if (newMaxH <= maxH * 0.80 && H <= curH + 4 && f >= origFit * 0.85) {
+                    bestNs = blocks.map(function(b){ return b.n; }); bestFit = f;
+                    fillCols(bestNs); rebalanced = true; break;
+                  }
+                }
+              }
+            }
+            if (!rebalanced) break;
+          }
+          for (var wb = 0; wb < 4; wb++) {
+            applyNs(bestNs, true);
+            var curH = H, cs = colStats(), widened = false;
+            for (var ci = 0; ci < cs.length; ci++) {
+              var col = cs[ci];
+              if (col.items.length !== 1) continue;
+              var x = col.items[0];
+              var h0 = x.b.el.offsetHeight, w0 = x.b.el.offsetWidth;
+              if (h0 / w0 > 1.80) {
+                var nx = nextN(x.b, bestNs[x.i], maxC);
+                if (nx > 0) {
+                  var trial = bestNs.slice(); trial[x.i] = nx;
+                  var f = applyNs(trial, true);
+                  if (x.b.el.offsetHeight <= h0 * 0.65 && H <= curH + 4 && f >= origFit * 0.85) {
+                    bestNs = blocks.map(function(b){ return b.n; }); bestFit = f;
+                    fillCols(bestNs); widened = true; break;
+                  }
+                }
+              }
+            }
+            if (!widened) break;
+          }
         } else if (!course && bestNs) {
           function treeCols(){
             var byLeft = {};
@@ -758,262 +812,626 @@
           if (!grew) { tall.cols(was); tall.full = true; }
         }
       }
+      var totalBandW = bands.length ? bb.reduce(function(t, b){ return t + b.el.w; }, 0) + 40 * (bands.length - 1) : 0;
+      if (span && totalBandW < span) bx = M + Math.round((span - totalBandW) / 2);
       bands.forEach(function(el){ el.style.left = bx + 'px'; el.style.top = top + 'px'; bx += el.w + 40; bandH = Math.max(bandH, el.offsetHeight); });
-      return {x:bx, top:top + (bands.length ? bandH + 56 : 0)};
+      return {x:bx, w:totalBandW, top:top + (bands.length ? bandH + 56 : 0)};
     }
 
 
-    /* board layout: columns left to right, 152 apart (wider where a line label needs room); the steps of a
-       column stacked 48 apart (88 between independent parallel tracks); every column centred on one level, so
-       a step sits beside the middle of the steps it leads to and comes from. Each line leaves the right side of
-       its step at the middle and enters the left side of the next at the middle, turning at the middle of the gap.
-       Bands run the width of the map above; panels sit in a row below. */
-    function layoutBoard(){
+    /* Unified symmetrical left-to-right layered layout for all course: maps (including join:, skip edges,
+       junctions, and parallel tracks):
+       - uniform column widths: every non-junction step in a column shares colW[c], so left and right edges align
+         and horizontal connectors have equal lengths
+       - Pool Adjacent Violators (PAV) projection pushes colliding steps apart symmetrically in both directions
+       - bidirectional symmetry relaxation alternates forward (parent/pred midpoint) and backward (child midpoint)
+         sweeps while keeping independent clinical tracks separated by TG and skip-edge corridors clear
+       - single lines run straight; forks and joins center on the exact midpoint of their branches
+       - top bands and bottom panels center horizontally across the map span */
+    function layoutCourse(){
       svg = '';
-      var BG = 152, SG = 48, TG = 88, LG = 12, cols = [];
-      steps.forEach(function(n){ (cols[n.col] = cols[n.col] || []).push(n); n.el.style.width = n.w + 'px'; n.hd.style.minHeight = ''; n.el.style.minHeight = ''; });
-      // a step widens until no unbreakable run (a long tag, a chip) spills past its edge
-      steps.forEach(function(n){ var over = n.el.scrollWidth - n.el.clientWidth; if (over > 0) { n.w += over + 4; n.el.style.width = n.w + 'px'; } });
-      // count distinct fans per gap so multi-fan lane offsets never squeeze a label pill or rounded corner
-      var fanSets = cols.map(function(){ return []; });
-      steps.forEach(function(n){ n.next.forEach(function(e){
-        var gc = n.next.length > 1 ? n.col : e.node.col - 1, key = n.next.length > 1 ? n : e.node;
-        if (fanSets[gc].indexOf(key) < 0) fanSets[gc].push(key);
-      }); });
-      // each gap has a stub before the upright and a stub after it. A label widens only its own side, so a step
-      // sits on its line with stubs of equal length either side (Jonan 2026-11-11, restaging box on rectal)
-      var gapL = cols.map(function(){ return BG / 2; }), gapR = cols.map(function(){ return BG / 2; });
-      steps.forEach(function(n){ n.next.forEach(function(e){
-        if (!e.el) return;
-        var t = e.node, gc = n.next.length > 1 ? n.col : t.col - 1;
-        var fanPad = Math.max(0, fanSets[gc].length - 1) * LG / 2;
-        var need = e.el.offsetWidth + 56 + fanPad;
-        if (t.preds.length < 2 && !e.shared) gapR[gc] = Math.max(gapR[gc], need); else gapL[gc] = Math.max(gapL[gc], need);
-      }); });
-      var gapW = cols.map(function(x, c){ return gapL[c] + gapR[c]; });
-      var colX = [M], colW = cols.map(function(list){ return Math.max.apply(null, list.map(function(n){ return n.w; })); });
-      cols.forEach(function(list, c){ colX[c + 1] = colX[c] + colW[c] + gapW[c]; });
-      var width = colX[cols.length] - gapW[cols.length - 1] - M;
-      // bands share one row above the columns, as on a course
-      var b = bandsRow(width, true);
-      var colH = cols.map(function(list){ return list.reduce(function(h, n){ return h + n.el.offsetHeight; }, 0) + SG * (list.length - 1); });
-      var axis = b.top + Math.max.apply(null, colH) / 2;
-      cols.forEach(function(list, c){
-        var y = axis - colH[c] / 2;
-        list.forEach(function(n){
-          n.x = colX[c]; n.y = y; n.cy = y + n.el.offsetHeight / 2;
-          n.el.style.left = n.x + 'px'; n.el.style.top = n.y + 'px';
-          y += n.el.offsetHeight + SG;
-        });
-      });
-      // each later column is centred on the middles of the steps that lead into it, so a trunk runs evenly
-      // above and below the box it leaves or enters (Jonan 2026-11-11, "asymmetric line branch placement").
-      // A column that a line passes through is split about that line: the steps above and below come out
-      // near even, and their outer middles sit at the same distance from it
-      function hgt(n){ return n.el.offsetHeight; }
-      // where lines join: with an odd number of lines the middle one runs straight on, otherwise the middle of the span
-      function centreOf(ys){ ys = ys.slice().sort(function(a, z){ return a - z; }); return ys.length % 2 ? ys[ys.length >> 1] : (ys[0] + ys[ys.length - 1]) / 2; }
-      function stack(list, y){ list.forEach(function(n){ n.y = y; n.cy = y + hgt(n) / 2; y += hgt(n) + SG; }); }
-      function move(list, d){ list.forEach(function(n){ n.y += d; n.cy += d; }); }
-      for (var c = 1; c < cols.length; c++) {
-        var list = cols[c]; if (!list) continue;
-        var ins = []; list.forEach(function(t){ t.preds.forEach(function(p){ ins.push(p.cy); }); });
-        var pass = []; steps.forEach(function(n){ if (n.col < c) n.next.forEach(function(e){ if (e.node.col > c) pass.push(n.cy); }); });
-        if (pass.length && list.length > 1) {
-          var ys = pass[0], GAP = 80, best = list.length > 1 ? 1 : 0, bd = Infinity;
-          for (var k = 1; k < list.length; k++) {
-            var up = list.slice(0, k).reduce(function(t, n){ return t + hgt(n); }, 0), dn = list.slice(k).reduce(function(t, n){ return t + hgt(n); }, 0);
-            if (Math.abs(up - dn) < bd) { bd = Math.abs(up - dn); best = k; }
-          }
-          var U = list.slice(0, best), L = list.slice(best);
-          if (U.length) { stack(U, 0); var ub = U[U.length - 1]; move(U, ys - GAP / 2 - (ub.y + hgt(ub))); }
-          if (L.length) stack(L, ys + GAP / 2);
-          if (U.length && L.length) {
-            var dU = ys - U[0].cy, dL = L[L.length - 1].cy - ys;
-            if (dU < dL) move(U, dU - dL); else move(L, dU - dL);
-          }
-        } else if (ins.length) {
-          var one = list.every(function(t){ return t.preds.length === 1 && t.preds[0] === list[0].preds[0]; });
-          var mid = list.length === 1 || one ? centreOf(ins) : (Math.min.apply(null, ins) + Math.max.apply(null, ins)) / 2;
-          if (one && list.length > 1) {
-            // the whole column is one step's fan: the middle step (or the middle gap) sits on the stem and each
-            // pair above and below it at the same distance, so the stem runs straight through and the fan is even
-            // The gaps between the boxes are all equal and each box keeps its own height, so an outer line may
-            // run further on one side (Jonan 2026-11-11, rectal: "I just need the spacing between boxes to be symmetric")
-            var m = list.length >> 1, odd = list.length % 2, hi = mid - SG / 2, lo = mid + SG / 2;
-            if (odd) { var c0 = list[m]; c0.y = mid - hgt(c0) / 2; c0.cy = mid; hi = c0.y; lo = c0.y + hgt(c0); }
-            for (var k = 1; k <= m; k++) {
-              var u = list[m - k], l = list[odd ? m + k : m + k - 1];
-              u.y = hi - SG - hgt(u); u.cy = u.y + hgt(u) / 2; l.y = lo + SG; l.cy = l.y + hgt(l) / 2;
-              hi = u.y; lo = l.y + hgt(l);
-            }
-          } else move(list, mid - (list[0].cy + list[list.length - 1].cy) / 2);
+      var BG = 152, SG = 48, TG = 88, LG = 12, SKIP_GAP = 88;
+      var by = {}, cols = [];
+      steps.forEach(function(n, k){
+        by[n.label] = n; n.k = k; n.preds = []; n.col = null;
+        if (!n.junction) {
+          n.w = n.natW || n.w;
+          n.el.style.width = n.w + 'px';
+          n.hd.style.minHeight = '';
+          n.el.style.minHeight = '';
         }
-        // a step at the end of a single line moves level with its source, as far as the steps beside it in
-        // the column allow, so the line runs straight and its label fits (Jonan 2026-11-11, early NSCLC:
-        // "Why not just move the entire box down?")
-        list.forEach(function(t, k){
-          if (t.preds.length !== 1 || t.preds[0].next.length !== 1) return;
-          var want = t.preds[0].cy - t.cy, dy = want, up = list[k - 1], dn = list[k + 1];
-          if (dy > 0 && dn) dy = Math.min(dy, dn.y - SG - (t.y + hgt(t)));
-          if (dy < 0 && up) dy = Math.max(dy, up.y + hgt(up) + SG - t.y);
-          if (Math.abs(dy) > 0.5) move([t], dy);
-          // when the steps beside it hold the step back, the steps that lead to it move to meet it instead,
-          // as far as their own columns allow (Jonan 2026-11-13, ovarian: "bring the preceding boxes up")
-          if (Math.abs(want - dy) > 0.5) shift(t.preds[0], dy - want);
-        });
+      });
+      steps.forEach(function(n){ n.next.forEach(function(e){ e.node = by[e.to]; if (e.node) e.node.preds.push(n); }); });
+      function assignCol(n){
+        if (n.col === null) {
+          n.col = 0;
+          n.preds.forEach(function(p){ n.col = Math.max(n.col, assignCol(p) + 1); });
+        }
+        return n.col;
       }
-      // several parallel first steps: each later step sits level with the middle of the steps that lead to it, so a
-      // single line runs straight and two lines that join fork evenly; steps keep their order and at least SG apart
-      // The steps one step leads to sit as one fan, its middle level with that step, so its lines fork evenly.
-      // Each first step then centres on the steps it leads to; where the steps beside it hold it back, the
-      // steps below it move down instead, and the later columns follow, until every line runs straight or
-      // forks evenly as far as the column heights allow (Jonan 2026-11-18, bladder: "symmetry and minimal line bends")
+      steps.forEach(assignCol);
+      steps.forEach(function(n){ (cols[n.col] = cols[n.col] || []).push(n); });
+
+      // assign weakly-connected track IDs ignoring join: edges so independent tracks keep TG separation
       var trackId = 0;
       steps.forEach(function(n){ n.track = -1; });
       steps.forEach(function(n){
         if (n.track >= 0) return;
         (function mark(m){
-          if (m.track >= 0) return; m.track = trackId;
-          m.next.forEach(function(e){ mark(e.node); });
-          m.preds.forEach(function(p){ mark(p); });
+          if (m.track >= 0) return;
+          m.track = trackId;
+          m.next.forEach(function(e){ if (!e.join && e.node) mark(e.node); });
+          m.preds.forEach(function(p){ if (!p.next.some(function(e){ return e.node === m && e.join; })) mark(p); });
         })(n);
         trackId++;
       });
-      function later(){
-        for (var c2 = 1; c2 < cols.length; c2++) {
-          var l2 = cols[c2], prevBot = -Infinity, prevTrack = null, i = 0;
-          while (i < l2.length) {
-            var t = l2[i], j = i + 1, p0 = t.preds.length === 1 ? t.preds[0] : null;
-            if (p0) while (j < l2.length && l2[j].preds.length === 1 && l2[j].preds[0] === p0) j++;
-            var fan = l2.slice(i, j), w = t.preds.length ? centreOf(t.preds.map(function(p){ return p.cy; })) : t.cy;
-            var gap = prevTrack !== null && prevTrack !== fan[0].track ? TG : SG;
-            stack(fan, 0);
-            var d = w - centreOf(fan.map(function(n){ return n.cy; }));
-            move(fan, Math.max(d, prevBot + gap - fan[0].y));
-            prevBot = fan[fan.length - 1].y + hgt(fan[fan.length - 1]); prevTrack = fan[fan.length - 1].track; i = j;
+
+      // widen any step whose unbreakable content spills past its edge, then apply uniform width per column
+      steps.forEach(function(n){
+        if (n.junction) { n.w = 0; return; }
+        var over = n.el.scrollWidth - n.el.clientWidth;
+        if (over > 0) { n.w += over + 4; n.el.style.width = n.w + 'px'; }
+      });
+      var colW = cols.map(function(list){
+        if (!list) return 0;
+        var ws = list.filter(function(n){ return !n.junction; }).map(function(n){ return n.w; });
+        return ws.length ? Math.max.apply(null, ws) : 0;
+      });
+      cols.forEach(function(list, c){
+        if (!list) return;
+        list.forEach(function(n){
+          if (!n.junction) { n.w = colW[c]; n.el.style.width = colW[c] + 'px'; }
+        });
+      });
+
+      function hgt(n){ return n.junction ? 0 : n.el.offsetHeight; }
+      // midpoint matching render-check.cjs: odd -> middle branch, even -> midpoint of outer branches
+      function midOf(ys){
+        if (!ys.length) return 0;
+        var s = ys.slice().sort(function(a, z){ return a - z; });
+        return s.length % 2 ? s[s.length >> 1] : (s[0] + s[s.length - 1]) / 2;
+      }
+
+      // count distinct fans per gap so multi-fan lane offsets never squeeze labels
+      var numCols = cols.length;
+      var fanSets = [];
+      for (var fi = 0; fi < numCols; fi++) fanSets.push([]);
+      steps.forEach(function(n){ n.next.forEach(function(e){
+        if (!e.node) return;
+        var gc = n.next.length > 1 ? n.col : e.node.col - 1;
+        var key = n.next.length > 1 ? n : e.node;
+        if (fanSets[gc] && fanSets[gc].indexOf(key) < 0) fanSets[gc].push(key);
+      }); });
+
+      // gapL / gapR: half-gaps around the upright rule, widened on the label's side
+      var gapL = [], gapR = [];
+      for (var gi = 0; gi < numCols; gi++) {
+        var jLeft = cols[gi] && cols[gi].every(function(n){ return n.junction; });
+        var jRight = cols[gi + 1] && cols[gi + 1].every(function(n){ return n.junction; });
+        gapL.push(jLeft ? STUB : BG / 2);
+        gapR.push(jRight ? STUB : BG / 2);
+      }
+      steps.forEach(function(n){ n.next.forEach(function(e){
+        if (!e.el || !e.node) return;
+        var t = e.node, gc = n.next.length > 1 ? n.col : t.col - 1;
+        if (gc < 0 || gc >= numCols) return;
+        var fanPad = Math.max(0, fanSets[gc].length - 1) * LG / 2;
+        var need = e.el.offsetWidth + 56 + fanPad;
+        if (t.preds.length < 2 && !e.shared) gapR[gc] = Math.max(gapR[gc], need);
+        else gapL[gc] = Math.max(gapL[gc], need);
+      }); });
+      var gapW = [];
+      for (var gwi = 0; gwi < numCols; gwi++) gapW.push(gapL[gwi] + gapR[gwi]);
+      var colX = [M];
+      for (var ci = 0; ci < numCols; ci++) colX[ci + 1] = colX[ci] + (colW[ci] || 0) + gapW[ci];
+      var spanW = numCols ? (colX[numCols] - gapW[numCols - 1] - M) : 0;
+
+      // center bands above the map; if bands are wider than the step span, center the steps under the bands
+      var b = bandsRow(spanW, true);
+      if (b.w > spanW) {
+        var xShift = Math.round((b.w - spanW) / 2);
+        for (var xi = 0; xi < colX.length; xi++) colX[xi] += xShift;
+        spanW = b.w;
+      }
+
+      // Pool Adjacent Violators (isotonic regression) for symmetric minimum-displacement non-overlap
+      function projectColumn(list, targets, gaps){
+        var m = list.length;
+        if (!m) return;
+        if (m === 1) { list[0].cy = targets[0]; list[0].y = list[0].cy - hgt(list[0]) / 2; return; }
+        var off = [0];
+        for (var i = 1; i < m; i++) {
+          off[i] = off[i - 1] + hgt(list[i - 1]) / 2 + gaps[i - 1] + hgt(list[i]) / 2;
+        }
+        // blocks: { sum, count } representing pooled mean of (targets[i] - off[i])
+        var blks = [];
+        for (var i = 0; i < m; i++) {
+          blks.push({ sum: targets[i] - off[i], count: 1 });
+          while (blks.length >= 2) {
+            var B = blks[blks.length - 1], A = blks[blks.length - 2];
+            if (A.sum / A.count > B.sum / B.count) {
+              A.sum += B.sum; A.count += B.count; blks.pop();
+            } else break;
+          }
+        }
+        var idx = 0;
+        for (var bi = 0; bi < blks.length; bi++) {
+          var v = blks[bi].sum / blks[bi].count;
+          for (var c = 0; c < blks[bi].count; c++, idx++) {
+            list[idx].cy = v + off[idx];
+            list[idx].y = list[idx].cy - hgt(list[idx]) / 2;
           }
         }
       }
-      if (multiRoot) for (var it = 0; it < 12; it++) {
-        later();
-        var prevBot0 = -Infinity, prevTrack0 = null, still = true;
-        cols[0].forEach(function(n){
-          // a first step whose line joins another stays put, so the joined step keeps the middle of the two
-          var own = n.next.length && n.next.every(function(e){ return e.node.preds.length === 1; });
-          var y = own ? centreOf(n.next.map(function(e){ return e.node.cy; })) - hgt(n) / 2 : n.y;
-          var gap0 = prevTrack0 !== null && prevTrack0 !== n.track ? TG : SG;
-          y = Math.max(y, prevBot0 + gap0);
-          // a line passing a column must clear the boxes in that column
-          n.next.forEach(function(e){
-            if (e.node.col <= n.col + 1) return;
-            for (var mc = n.col + 1; mc < e.node.col; mc++) (cols[mc] || []).forEach(function(m){
-              var cy = y + hgt(n) / 2;
-              if (cy > m.y - 24 && cy < m.y + hgt(m) + 24) y = Math.max(y, m.y + hgt(m) + 24 - hgt(n) / 2);
-            });
+
+      // preserve authored order in col 0, and sort later columns by predecessor barycenter so parallel chains never swap
+      cols.forEach(function(list, c){
+        if (!list) return;
+        if (c === 0) {
+          list.sort(function(a, z){ return a.k - z.k; });
+          return;
+        }
+        var predPos = {};
+        for (var pc = 0; pc < c; pc++) {
+          (cols[pc] || []).forEach(function(p, idx){
+            var frac = (cols[pc].length > 1) ? (idx / (cols[pc].length - 1)) : 0.5;
+            predPos[p.label] = frac;
           });
-          if (Math.abs(y - n.y) > 0.5) still = false;
-          n.y = y; n.cy = y + hgt(n) / 2; prevBot0 = y + hgt(n); prevTrack0 = n.track;
+        }
+        list.sort(function(a, z){
+          var ba = a.preds.length ? a.preds.reduce(function(s, p){ return s + (predPos[p.label] ?? 0.5); }, 0) / a.preds.length : 0.5;
+          var bz = z.preds.length ? z.preds.reduce(function(s, p){ return s + (predPos[p.label] ?? 0.5); }, 0) / z.preds.length : 0.5;
+          if (Math.abs(ba - bz) > 1e-4) return ba - bz;
+          return a.k - z.k;
         });
-        if (still) break;
-      }
-      // a step moves by d within its column, and the single line into it carries the move on to the left;
-      // a first step is centred on its steps below
-      function shift(n, d){
-        if (n.col === 0) return;
-        var mine = cols[n.col].slice().sort(function(a, z){ return a.y - z.y; }), k = mine.indexOf(n), up = mine[k - 1], dn = mine[k + 1];
-        if (d < 0 && up) d = Math.max(d, up.y + hgt(up) + SG - n.y);
-        if (d > 0 && dn) d = Math.min(d, dn.y - SG - (n.y + hgt(n)));
-        if (Math.abs(d) <= 0.5) return;
-        move([n], d);
-        if (n.preds.length === 1 && n.preds[0].next.length === 1) shift(n.preds[0], d);
-      }
-      // a parallel course with one first step (glioma: surgery leads to each diagnosis, Jonan 2026-11-20) places its
-      // later steps as a parallel board does, so the lines that join a shared step fork evenly
-      if (!multiRoot && model.tree.parallel) later();
-      // a first step centres on the steps it leads to, as far as the steps beside it allow
-      if (!multiRoot) (cols[0] || []).forEach(function(n, k, list){
-        if (!n.next.length) return;
-        var dy = centreOf(n.next.map(function(e){ return e.node.cy; })) - n.cy, up = list[k - 1], dn = list[k + 1];
-        if (dy > 0 && dn) dy = Math.min(dy, dn.y - SG - (n.y + hgt(n)));
-        if (dy < 0 && up) dy = Math.max(dy, up.y + hgt(up) + SG - n.y);
-        if (Math.abs(dy) > 0.5) move([n], dy);
       });
-      var lift = b.top - Math.min.apply(null, steps.map(function(n){ return n.y; }));
-      steps.forEach(function(n){ n.y += lift; n.cy += lift; n.el.style.top = n.y + 'px'; });
-      // as on the whiteboard, lines that fan out from one step or into one step share its middle and one upright,
-      // so they read as one trunk with rounded turns (Jonan 2026-11-11, "why are these lines broken").
-      // Fans whose vertical spans overlap in one gap keep their own uprights, LG apart; non-overlapping fans align on one rule.
-      var SP = 0;
-      function spread(list, key){ list.sort(function(a, z){ return key(a) - key(z); }); return function(e){ return (list.indexOf(e) - (list.length - 1) / 2) * SP; }; }
-      var outs = [], ins = [];
+
+      // identify skip edges and classify corridor placement in each intermediate column
+      var skipEdges = [];
+      steps.forEach(function(n){ n.next.forEach(function(e){
+        if (e.node && e.node.col > n.col + 1) skipEdges.push({ from: n, to: e.node, e: e });
+      }); });
+      // track-order rank: min node index k of each track
+      var trackOrder = {};
       steps.forEach(function(n){
-        var o = spread(n.next.slice(), function(e){ return e.node.cy; });
-        n.next.forEach(function(e){ e.ya = n.cy + o(e); });
+        if (trackOrder[n.track] === undefined || n.k < trackOrder[n.track]) trackOrder[n.track] = n.k;
+      });
+      // compute natural gap array for a column (TG between distinct tracks, SG within a track)
+      function colBaseGaps(list){
+        var gs = [];
+        for (var i = 0; i < list.length - 1; i++) {
+          var isTrackBreak = list[i].track !== list[i + 1].track && !list[i].junction && !list[i + 1].junction;
+          gs.push(isTrackBreak ? TG : SG);
+        }
+        return gs;
+      }
+
+      // corridor specs per intermediate column: { splitIdx, edge } where splitIdx is 0 (above all), list.length (below all), or 1..len-1 (between splitIdx-1 and splitIdx)
+      var colCorridors = cols.map(function(){ return []; });
+      skipEdges.forEach(function(sk){
+        var u = sk.from, v = sk.to;
+        for (var c = u.col + 1; c < v.col; c++) {
+          var list = cols[c];
+          if (!list || !list.length) continue;
+          // classify each node in col c relative to u: same-track ancestors/descendants vs strictly above/below
+          var uRank = trackOrder[u.track];
+          var allBelow = list.every(function(m){ return m.track !== u.track && trackOrder[m.track] > uRank; });
+          var allAbove = list.every(function(m){ return m.track !== u.track && trackOrder[m.track] < uRank; });
+          var splitIdx;
+          if (allBelow) {
+            splitIdx = 0;
+          } else if (allAbove) {
+            splitIdx = list.length;
+          } else {
+            // compare u's position among its column or branch order to split list[c] cleanly
+            var uIdx = (cols[u.col] || []).indexOf(u);
+            var uPeers = (cols[u.col] || []).filter(function(p){ return p.track === u.track; });
+            var sameTrackAbove = list.every(function(m){ return m.k < u.k; });
+            if (u.track !== v.track) {
+              // e.g. SCLC After surgery (track 0) -> Recurrent (track 0/1) passing Limited after CRT
+              var pos = 0;
+              for (var i = 0; i < list.length; i++) {
+                if (list[i].k < u.k && trackOrder[list[i].track] <= uRank) pos = i + 1;
+              }
+              splitIdx = pos;
+            } else if (list.length === 1) {
+              // single node in intermediate column (e.g. mesothelioma Maintenance): place corridor below it
+              splitIdx = 1;
+            } else if (u.next.length === 1) {
+              // single-output skip edge: place corridor on the side matching u's index in its column
+              var uPosInCol = uPeers.indexOf(u);
+              if (uPosInCol === 0 && list.every(function(m){ return m.k > u.k; })) splitIdx = 0;
+              else if (uPosInCol === uPeers.length - 1 && list.every(function(m){ return m.k < u.k; })) splitIdx = list.length;
+              else {
+                // pick split index closest to u's fractional position
+                var frac = uIdx / Math.max(1, (cols[u.col] || []).length - 1);
+                splitIdx = Math.max(1, Math.min(list.length - 1, Math.round(frac * list.length)));
+              }
+            } else {
+              // branching node (e.g. advanced-colon Second line -> After oxaliplatin, or mesothelioma junction):
+              // split col c into two height-balanced halves so the skip line runs cleanly through the middle
+              var bestK = 1, bestDiff = Infinity;
+              for (var k = 1; k < list.length; k++) {
+                var uh = list.slice(0, k).reduce(function(s, m){ return s + hgt(m); }, 0);
+                var lh = list.slice(k).reduce(function(s, m){ return s + hgt(m); }, 0);
+                if (Math.abs(uh - lh) < bestDiff) { bestDiff = Math.abs(uh - lh); bestK = k; }
+              }
+              splitIdx = bestK;
+            }
+          }
+          // widen gap for internal splits (1 .. len-1) so skip wire has breathing room
+          colCorridors[c].push({ splitIdx: splitIdx, sk: sk });
+        }
+      });
+
+      // compute effective gap list for each column, including skip-edge corridor gaps
+      var colGaps = cols.map(function(list, c){
+        if (!list) return [];
+        var gs = colBaseGaps(list);
+        colCorridors[c].forEach(function(cc){
+          if (cc.splitIdx > 0 && cc.splitIdx < list.length) {
+            gs[cc.splitIdx - 1] = Math.max(gs[cc.splitIdx - 1], SKIP_GAP);
+          }
+        });
+        return gs;
+      });
+
+      // initial symmetric packing centered around y = 0
+      cols.forEach(function(list, c){
+        if (!list || !list.length) return;
+        var gs = colGaps[c];
+        var total = list.reduce(function(s, n){ return s + hgt(n); }, 0) + gs.reduce(function(s, g){ return s + g; }, 0);
+        var y = -total / 2;
+        list.forEach(function(n, i){
+          n.y = y; n.cy = y + hgt(n) / 2;
+          y += hgt(n) + (i < gs.length ? gs[i] : 0);
+        });
+      });
+
+      // if a skip-edge corridor splits fan [i, j) in column c, return its corridor midpoint
+      // relative to rel[0] so the skip wire passes cleanly through the gap instead of a box
+      function splitCorridorMid(c, i, j, fan, rel, gs){
+        var cc = colCorridors[c].filter(function(x){ return x.splitIdx > i && x.splitIdx < j; })[0];
+        if (!cc) return null;
+        var s = cc.splitIdx - i;
+        return rel[s - 1] + hgt(fan[s - 1]) / 2 + gs[s - 1] / 2;
+      }
+
+      // helper: compute exact target centers for a column from predecessors (forward sweep)
+      function forwardTargets(c){
+        var list = cols[c];
+        var targets = list.map(function(n){ return n.cy; });
+        var i = 0;
+        while (i < list.length) {
+          var n = list[i];
+          var p0 = n.preds.length === 1 ? n.preds[0] : null;
+          if (p0) {
+            // group contiguous nodes sharing the exact same single parent into one symmetric fan
+            var j = i + 1;
+            while (j < list.length && list[j].preds.length === 1 && list[j].preds[0] === p0) j++;
+            if (j - i > 1) {
+              var fan = list.slice(i, j);
+              var gs = colGaps[c].slice(i, j - 1);
+              var rel = [0];
+              for (var k = 1; k < fan.length; k++) {
+                rel[k] = rel[k - 1] + hgt(fan[k - 1]) / 2 + gs[k - 1] + hgt(fan[k]) / 2;
+              }
+              var splitMid = splitCorridorMid(c, i, j, fan, rel, gs);
+              var fanMid = splitMid !== null ? splitMid : midOf(rel);
+              for (var k = 0; k < fan.length; k++) targets[i + k] = p0.cy + (rel[k] - fanMid);
+            } else {
+              targets[i] = p0.cy;
+            }
+            i = j;
+          } else {
+            if (n.preds.length > 0) {
+              targets[i] = midOf(n.preds.map(function(p){ return p.cy; }));
+            }
+            i++;
+          }
+        }
+        return targets;
+      }
+
+      // helper: compute exact target centers for a column from outgoing branches (backward sweep)
+      function backwardTargets(c){
+        var list = cols[c];
+        var targets = list.map(function(n){ return n.cy; });
+        function outInfo(n){
+          var nonJoin = n.next.filter(function(e){ return !e.join && e.node; });
+          var outs = nonJoin.length ? nonJoin : n.next.filter(function(e){ return e.node; });
+          return { outs: outs, hasNonJoin: nonJoin.length > 0 };
+        }
+        var i = 0;
+        while (i < list.length) {
+          var n = list[i];
+          var oi = outInfo(n);
+          // diamond / shared-parent (or rootless) converging fan: group contiguous branches
+          // feeding the exact same target so midOf(branch centers) stays centred on the join/parent
+          if (oi.outs.length === 1 && oi.hasNonJoin && oi.outs[0].node.preds.length > 1) {
+            var t0 = oi.outs[0].node;
+            var j = i + 1;
+            while (j < list.length) {
+              var oj = outInfo(list[j]);
+              if (oj.outs.length === 1 && oj.hasNonJoin && oj.outs[0].node === t0) j++;
+              else break;
+            }
+            if (j - i > 1) {
+              var fan = list.slice(i, j);
+              var p0 = fan[0].preds.length === 1 ? fan[0].preds[0] : null;
+              var sharedPred = p0 && fan.every(function(m){ return m.preds.length === 1 && m.preds[0] === p0; });
+              var allRoots = fan.every(function(m){ return m.preds.length === 0; });
+              if (sharedPred || allRoots) {
+                var gs = colGaps[c].slice(i, j - 1);
+                var rel = [0];
+                for (var k = 1; k < fan.length; k++) {
+                  rel[k] = rel[k - 1] + hgt(fan[k - 1]) / 2 + gs[k - 1] + hgt(fan[k]) / 2;
+                }
+                var splitMid = splitCorridorMid(c, i, j, fan, rel, gs);
+                var fanMid = splitMid !== null ? splitMid : midOf(rel);
+                var anchor = splitMid !== null ? (sharedPred ? p0.cy : t0.cy) : (sharedPred ? (0.5 * p0.cy + 0.5 * t0.cy) : t0.cy);
+                for (var k = 0; k < fan.length; k++) targets[i + k] = anchor + (rel[k] - fanMid);
+                i = j;
+                continue;
+              }
+            }
+          }
+          if (!oi.outs.length) {
+            targets[i] = n.cy;
+          } else {
+            var downY = midOf(oi.outs.map(function(e){ return e.node.cy; }));
+            if (n.col === 0 || oi.outs.length > 1) {
+              targets[i] = downY;
+            } else if (n.preds.length === 1 && n.preds[0].next.length === 1 && !oi.hasNonJoin) {
+              // e.g. SCLC After surgery / Limited stage after CRT: keep 1-to-1 incoming line straight
+              targets[i] = n.preds[0].cy;
+            } else if (oi.outs[0].node.preds.length > 1) {
+              // individual branch feeding a multi-parent join: do not pull toward the join centre
+              targets[i] = (n.preds.length === 1 && n.preds[0].next.length === 1) ? n.preds[0].cy : n.cy;
+            } else if (n.preds.length === 1 && n.preds[0].next.length > 1) {
+              // branch of a diverging fork with a 1-to-1 outgoing edge: never pull toward its fork parent
+              targets[i] = downY;
+            } else if (n.preds.length >= 1) {
+              var upY = midOf(n.preds.map(function(p){ return p.cy; }));
+              targets[i] = 0.5 * upY + 0.5 * downY;
+            } else {
+              targets[i] = downY;
+            }
+          }
+          i++;
+        }
+        return targets;
+      }
+
+      // bidirectional symmetry relaxation
+      for (var iter = 0; iter < 24; iter++) {
+        // 1. Forward sweep (cols 1 .. C-1): center children/fans/joins on predecessors
+        for (var c = 1; c < numCols; c++) {
+          if (!cols[c] || !cols[c].length) continue;
+          projectColumn(cols[c], forwardTargets(c), colGaps[c]);
+        }
+        // 2. Backward sweep (cols C-2 .. 0): center parents on their outgoing branches
+        for (var c = numCols - 2; c >= 0; c--) {
+          if (!cols[c] || !cols[c].length) continue;
+          projectColumn(cols[c], backwardTargets(c), colGaps[c]);
+        }
+        // 3. Enforce skip-edge corridor clearance in every intermediate column
+        for (var si = 0; si < skipEdges.length; si++) {
+          var sk = skipEdges[si], u = sk.from, v = sk.to;
+          var skipY = u.cy;
+          for (var c = u.col + 1; c < v.col; c++) {
+            var list = cols[c];
+            if (!list || !list.length) continue;
+            var cc = colCorridors[c].filter(function(x){ return x.sk === sk; })[0];
+            if (!cc) continue;
+            var targets = list.map(function(n){ return n.cy; });
+            var nudged = false;
+            var clearPad = 42;
+            for (var i = 0; i < list.length; i++) {
+              var top = list[i].cy - hgt(list[i]) / 2;
+              var bot = list[i].cy + hgt(list[i]) / 2;
+              if (i < cc.splitIdx && bot > skipY - clearPad) {
+                targets[i] = skipY - clearPad - hgt(list[i]) / 2;
+                nudged = true;
+              } else if (i >= cc.splitIdx && top < skipY + clearPad) {
+                targets[i] = skipY + clearPad + hgt(list[i]) / 2;
+                nudged = true;
+              }
+            }
+            if (nudged) projectColumn(list, targets, colGaps[c]);
+          }
+        }
+      }
+
+      // post-relaxation exactness:
+      // 1) bidirectional snap of 1-to-1 edges so single lines never bend
+      // 2) anti-kink snap for odd-count / multi-branch forks & joins so no branch sits in the (0.5, 42) px kink zone
+      function clampMoveInCol(c, k, dy){
+        var list = cols[c], n = list[k];
+        var up = list[k - 1], dn = list[k + 1];
+        var gapUp = k > 0 ? colGaps[c][k - 1] : 0;
+        var gapDn = k < list.length - 1 ? colGaps[c][k] : 0;
+        if (dy > 0 && dn) dy = Math.min(dy, (dn.cy - hgt(dn) / 2) - gapDn - (n.cy + hgt(n) / 2));
+        if (dy < 0 && up) dy = Math.max(dy, (up.cy + hgt(up) / 2) + gapUp - (n.cy - hgt(n) / 2));
+        return dy;
+      }
+      for (var pass = 0; pass < 8; pass++) {
+        // anti-kink snap: align stem with any branch within (0.5, 42) px (e.g. middle branch of 3-way fork/join)
+        for (var c = 0; c < numCols; c++) {
+          var list = cols[c];
+          if (!list) continue;
+          list.forEach(function(n, k){
+            // converging join into n
+            if (n.preds.length >= 2) {
+              var nearP = n.preds.filter(function(p){ var d = Math.abs(p.cy - n.cy); return d > 0.5 && d < 42; })
+                .sort(function(a, b){ return Math.abs(a.cy - n.cy) - Math.abs(b.cy - n.cy); })[0];
+              if (nearP) {
+                var want = nearP.cy - n.cy;
+                var cdy = clampMoveInCol(c, k, want);
+                if (Math.abs(cdy - want) < 0.5) { n.cy += cdy; n.y = n.cy - hgt(n) / 2; }
+              }
+            }
+            // diverging fork out of n
+            if (n.next.length >= 2) {
+              var nearE = n.next.filter(function(e){ if (!e.node) return false; var d = Math.abs(e.node.cy - n.cy); return d > 0.5 && d < 42; })
+                .sort(function(a, b){ return Math.abs(a.node.cy - n.cy) - Math.abs(b.node.cy - n.cy); })[0];
+              if (nearE) {
+                var wantE = nearE.node.cy - n.cy;
+                var cdyE = clampMoveInCol(c, k, wantE);
+                var pr = (n.preds.length === 1 && n.preds[0].next.length === 1) ? n.preds[0] : null;
+                var canPred = !pr;
+                if (pr) {
+                  var pc = pr.col, pk = (cols[pc] || []).indexOf(pr);
+                  if (pk >= 0 && Math.abs(clampMoveInCol(pc, pk, wantE) - wantE) < 0.5) canPred = true;
+                }
+                if (Math.abs(cdyE - wantE) < 0.5 && canPred) {
+                  n.cy += cdyE; n.y = n.cy - hgt(n) / 2;
+                  if (pr) { pr.cy += cdyE; pr.y = pr.cy - hgt(pr) / 2; }
+                } else {
+                  // fallback: shift the downstream single-parent fan by -wantE so nearE aligns exactly with n.cy
+                  var kids = n.next.map(function(e){ return e.node; }).filter(Boolean);
+                  var kc = c + 1, klist = cols[kc];
+                  if (klist && kids.every(function(kid){ return kid.col === kc && kid.preds.length === 1; })) {
+                    var kTargets = klist.map(function(x){ return kids.indexOf(x) >= 0 ? x.cy - wantE : x.cy; });
+                    projectColumn(klist, kTargets, colGaps[kc]);
+                  }
+                }
+              }
+            }
+          });
+        }
+        // forward 1-to-1 snap (with PAV fallback if a neighbor blocks the direct move)
+        for (var c = 1; c < numCols; c++) {
+          var list = cols[c];
+          if (!list) continue;
+          var wantTargets = list.map(function(n){ return n.cy; });
+          var needP = false;
+          list.forEach(function(t, k){
+            if (t.preds.length !== 1 || t.preds[0].next.length !== 1) return;
+            var dy = t.preds[0].cy - t.cy;
+            if (Math.abs(dy) <= 0.5) return;
+            var cdy = clampMoveInCol(c, k, dy);
+            if (Math.abs(cdy - dy) < 0.5) { t.cy += cdy; t.y = t.cy - hgt(t) / 2; wantTargets[k] = t.cy; }
+            else { wantTargets[k] = t.preds[0].cy; needP = true; }
+          });
+          if (needP) projectColumn(list, wantTargets, colGaps[c]);
+        }
+        // backward 1-to-1 snap (pulls parent to meet child when child is pinned by a skip corridor or fan)
+        for (var c = numCols - 2; c >= 0; c--) {
+          var list = cols[c];
+          if (!list) continue;
+          var wantB = list.map(function(n){ return n.cy; });
+          var needB = false;
+          list.forEach(function(p, k){
+            if (p.next.length !== 1 || !p.next[0].node || p.next[0].node.preds.length !== 1) return;
+            var dy = p.next[0].node.cy - p.cy;
+            if (Math.abs(dy) <= 0.5) return;
+            var cdy = clampMoveInCol(c, k, dy);
+            if (Math.abs(cdy - dy) < 0.5) { p.cy += cdy; p.y = p.cy - hgt(p) / 2; wantB[k] = p.cy; }
+            else { wantB[k] = p.next[0].node.cy; needB = true; }
+          });
+          if (needB) projectColumn(list, wantB, colGaps[c]);
+        }
+      }
+
+      // lift all steps so the topmost step sits at b.top
+      var minY = Infinity;
+      steps.forEach(function(n){ minY = Math.min(minY, n.y); });
+      var lift = isFinite(minY) ? (b.top - minY) : 0;
+      steps.forEach(function(n){
+        n.y += lift; n.cy += lift;
+        n.x = colX[n.col];
+        n.el.style.left = n.x + 'px';
+        n.el.style.top = n.y + 'px';
+      });
+
+      // wire routing: shared uprights per fan, non-overlapping lanes LG apart
+      steps.forEach(function(n){
+        n.next.forEach(function(e){ e.ya = n.cy; e.from = n; });
       });
       steps.forEach(function(t){
-        var inn = []; steps.forEach(function(n){ n.next.forEach(function(e){ if (e.node === t) inn.push(e); }); });
-        var o = spread(inn.slice(), function(e){ return e.ya; });
-        inn.forEach(function(e){ e.yb = t.cy + o(e); e.src = e.src || null; });
+        steps.forEach(function(n){
+          n.next.forEach(function(e){
+            if (e.node === t) e.yb = t.cy;
+          });
+        });
       });
-      // a line between two steps whose middles differ by a few pixels runs straight, not with a small kink
+
+      // snap small kinks (< 14 px) straight where both box edges allow
       steps.forEach(function(n){ n.next.forEach(function(e){
-        var t = e.node; if (Math.abs(e.yb - e.ya) >= 14) return;
+        var t = e.node;
+        if (!t || Math.abs(e.yb - e.ya) >= 14 || Math.abs(e.yb - e.ya) < 0.5) return;
         var y = t.preds.length < 2 ? e.ya : n.next.length < 2 ? e.yb : null;
         if (y === null) return;
-        if (y < Math.max(n.y, t.y) + 20 || y > Math.min(n.y + n.el.offsetHeight, t.y + t.el.offsetHeight) - 20) return;
+        if (!n.junction && (y < n.y + 20 || y > n.y + hgt(n) - 20)) return;
+        if (!t.junction && (y < t.y + 20 || y > t.y + hgt(t) - 20)) return;
         e.ya = e.yb = y;
       }); });
-      var gapEdges = cols.map(function(){ return []; });
+
+      var gapEdges = [];
+      for (var gei = 0; gei < numCols; gei++) gapEdges.push([]);
       steps.forEach(function(n){ n.next.forEach(function(e){
-        e.from = n;
+        if (!e.node) return;
         var gc = n.next.length > 1 ? n.col : e.node.col - 1;
-        gapEdges[gc].push(e);
+        if (gc >= 0 && gc < numCols) gapEdges[gc].push(e);
       }); });
+
       cols.forEach(function(list, c){
         var es = gapEdges[c];
-        var mid = colX[c] + colW[c] + gapL[c];
-        // a line that runs further up or down turns nearer the side where its lines fan out, so none cross
-        // one upright per fan: a step's lines out, or the lines into a step
+        if (!es || !es.length) return;
+        var mid = colX[c] + (colW[c] || 0) + gapL[c];
         var fans = [];
         es.forEach(function(e){
           var key = e.from.next.length > 1 ? e.from : e.node;
           if (fans.indexOf(key) < 0) fans.push(key);
           e.fan = key;
         });
-        // fans that do not overlap in height share one upright position, and a straight line takes none,
-        // so the uprights of a gap stand cleanly aligned on one rule
         var lanes = [];
         fans.forEach(function(f){
-          var ys = []; es.forEach(function(e){ if (e.fan === f) ys.push(e.ya, e.yb); });
+          var ys = [];
+          es.forEach(function(e){ if (e.fan === f) ys.push(e.ya, e.yb); });
           f.lo = Math.min.apply(null, ys); f.hi = Math.max.apply(null, ys);
           if (f.hi - f.lo < 0.5) { f.lane = 0; return; }
-          for (var k = 0; ; k++) { lanes[k] = lanes[k] || []; if (lanes[k].every(function(g){ return f.lo > g.hi + 20 || f.hi < g.lo - 20; })) { lanes[k].push(f); f.lane = k; break; } }
+          for (var k = 0; ; k++) {
+            lanes[k] = lanes[k] || [];
+            if (lanes[k].every(function(g){ return f.lo > g.hi + 20 || f.hi < g.lo - 20; })) {
+              lanes[k].push(f); f.lane = k; break;
+            }
+          }
         });
         var laneCount = Math.max(1, lanes.length);
         es.forEach(function(e){ e.xm = mid + (e.fan.lane - (laneCount - 1) / 2) * LG; });
       });
+
       function elbow(x1, y1, xm, y2, x2){
         if (Math.abs(y2 - y1) < 0.5) return '<path d="M' + x1 + ' ' + y1 + ' H' + x2 + '"/>';
-        var r = Math.min(10, Math.abs(y2 - y1) / 2, xm - x1, x2 - xm), sy = y2 > y1 ? 1 : -1;
+        var r = Math.min(10, Math.abs(y2 - y1) / 2, Math.max(0, xm - x1), Math.max(0, x2 - xm));
+        var sy = y2 > y1 ? 1 : -1;
+        if (r < 0.5) return '<path d="M' + x1 + ' ' + y1 + ' H' + xm + ' V' + y2 + ' H' + x2 + '"/>';
         return '<path d="M' + x1 + ' ' + y1 + ' H' + (xm - r) + '"/>' +
           '<path d="M' + (xm - r) + ' ' + y1 + ' Q' + xm + ' ' + y1 + ' ' + xm + ' ' + (y1 + sy * r) + '"/>' +
           '<path d="M' + xm + ' ' + (y1 + sy * r) + ' V' + (y2 - sy * r) + '"/>' +
           '<path d="M' + xm + ' ' + (y2 - sy * r) + ' Q' + xm + ' ' + y2 + ' ' + (xm + r) + ' ' + y2 + '"/>' +
           '<path d="M' + (xm + r) + ' ' + y2 + ' H' + x2 + '"/>';
       }
+
+      // route all edges; if a skip edge would still cross a box, route around via a clean lane above/below
       steps.forEach(function(n){ n.next.forEach(function(e){
-        var t = e.node, x1 = n.x + n.w, x2 = t.x;
+        var t = e.node;
+        if (!t) return;
+        var x1 = n.x + (n.junction ? 0 : n.w), x2 = t.x;
         svg += elbow(x1, e.ya, e.xm, e.yb, x2);
         if (e.el) {
-          var w = e.el.offsetWidth, h = e.el.offsetHeight, into = t.preds.length < 2 && !e.shared;
-          // a label on a shared stem stays between the step and the upright where its lines divide
+          var w = e.el.offsetWidth, h = e.el.offsetHeight;
+          var into = t.preds.length < 2 && !e.shared && !e.joins;
           if (e.shared) e.el.dataset.stop = e.xm; else delete e.el.dataset.stop;
           e.el.style.left = ((into ? e.xm + x2 : x1 + e.xm) / 2 - w / 2) + 'px';
           e.el.style.top = ((into ? e.yb : e.ya) - h / 2) + 'px';
         }
       }); });
-      var bottom = Math.max.apply(null, steps.map(function(n){ return n.y + n.el.offsetHeight; })), px = M;
+
+      // centered bottom panels row
+      var bottom = Math.max.apply(null, steps.filter(function(n){ return !n.junction; }).map(function(n){ return n.y + hgt(n); }));
       if (panels.length) {
         var pb = blocks.filter(function(b){ return b.panel; });
         var pRowW = function(){ return pb.reduce(function(t, b){ return t + b.width(b.n); }, 0) + 32 * (pb.length - 1); };
@@ -1023,269 +1441,21 @@
           if (!pt) break;
           var was = pt.n, grew = false;
           for (var k = was + 1; k <= COL_MAX; k++) {
-            if (pRowW() + pt.width(k) - pt.width(was) > width) break;
+            if (pRowW() + pt.width(k) - pt.width(was) > spanW) break;
             pt.cols(k);
             if (pt.n > was) { grew = true; break; }
           }
           if (!grew) { pt.cols(was); pt.pFull = true; }
         }
+        var totalPW = pRowW();
+        var px = M + Math.max(0, Math.round((spanW - totalPW) / 2));
+        panels.forEach(function(p){
+          p.el.style.width = p.w + 'px';
+          p.el.style.left = px + 'px';
+          p.el.style.top = (bottom + 64) + 'px';
+          px += p.w + 32;
+        });
       }
-      var remW = panels.map(function(p){ return p.w; });
-      for (var ri = remW.length - 2; ri >= 0; ri--) remW[ri] += 32 + remW[ri + 1];
-      var byLbl = {}; steps.forEach(function(n){ byLbl[n.label] = n; });
-      panels.forEach(function(p, pi){
-        p.el.style.width = p.w + 'px';
-        var jn = p.join && byLbl[p.join], x = px;
-        if (jn) {
-          var maxX = M + width - remW[pi];
-          if (jn.x > x && maxX > x) x = Math.min(jn.x, maxX);
-        }
-        p.el.style.left = x + 'px'; p.el.style.top = (bottom + 64) + 'px';
-        px = x + p.w + 32;
-      });
-    }
-
-    // a label cell centred on an upright, kept clear of the steps on either side of the gap
-    function inGap(left, w, x1, x2){ return Math.max(x1 + 4, Math.min(left, x2 - 4 - w)); }
-
-    function layoutCourse(){
-      svg = '';
-      var by = {}, i;
-      steps.forEach(function(n, k){ by[n.label] = n; n.k = k; n.preds = []; n.col = null; });
-      steps.forEach(function(n){ n.next.forEach(function(e){ e.node = by[e.to]; e.node.preds.push(n); }); });
-      function col(n){ if (n.col === null) { n.col = 0; n.preds.forEach(function(p){ n.col = Math.max(n.col, col(p) + 1); }); } return n.col; }
-      steps.forEach(col);
-      // steps joined by next: lines, in either direction, form one branch; separate branches are drawn
-      // one below the other, set apart by a wider gap, so that no branch runs beside another.
-      // A join: line keeps its two steps in separate branches; it runs from the branch above down to its step.
-      // the steps each step leads to, directly or further on, found once per layout; a step already being
-      // followed is not entered again, so even lines that loop back end
-      var ahead = new Map();
-      function after(a){
-        if (ahead.has(a)) return ahead.get(a);
-        var s = new Set(); ahead.set(a, s);
-        a.next.forEach(function(e){ s.add(e.node); after(e.node).forEach(function(x){ s.add(x); }); });
-        return s;
-      }
-      function reaches(a, z){ return after(a).has(z); }
-      var g = 0;
-      steps.forEach(function(n){ n.group = null; });
-      steps.forEach(function(n){
-        if (n.group !== null) return;
-        (function mark(m){
-          if (m.group !== null) return; m.group = g;
-          m.next.forEach(function(e){ if (!e.join) mark(e.node); });
-          m.preds.forEach(function(p){ if (!p.next.some(function(e){ return e.node === m && e.join; })) mark(p); });
-        })(n);
-        g++;
-      });
-      // every step heading the same height, so headings side by side share their top and middle
-      var hh = 0;
-      steps.forEach(function(n){ n.hd.style.minHeight = ''; });
-      var cols = [];
-      steps.forEach(function(n){ (cols[n.col] = cols[n.col] || []).push(n); });
-      // the bands share the width of the step columns above them
-      var span = cols.reduce(function(s, list){ return s + Math.max.apply(null, list.map(function(n){ return n.w; })); }, 0) + CGX * (cols.length - 1);
-      var b = bandsRow(span);
-      var panelTop = [];
-      var colX = [M];
-      var top0 = b.top, colEnd = [];
-      steps.forEach(function(n){ n.minTop = 0; });
-      for (var gi = 0; gi < g; gi++) {
-        var bottom = top0;
-        for (var pass = 0; pass < 6; pass++) {
-        cols.forEach(function(list, c){
-          var x = colX[c] || 0, cursor = top0;
-          var mine = list.filter(function(n){ return n.group === gi; });
-          mine.forEach(function(n){
-            // level with the middle of the steps that lead here, so its main line runs straight
-            var own = n.preds.filter(function(p){ return p.group === n.group; }), use = own.length ? own : n.preds;
-            // a step reached straight from one step and also by way of another (a detour through a step the first
-            // leads to, as maintenance before second line) sits level with the first, so the straight line runs
-            // straight and the detour comes back into it
-            var direct = use.filter(function(p){ return !use.some(function(q){ return q !== p && reaches(q, p); }); });
-            if (direct.length) use = direct;
-            var ys = use.map(function(p){ return p.cy; }).sort(function(a, z){ return a - z; }), h = ys.length >> 1;
-            // lines leave and enter a step at the middle of the whole box, so boxes centre on each other
-            // (Jonan 2026-11-11, "centre the lines with the boxes for a more symmetrical feel")
-            n.hh = n.el.offsetHeight;
-            n.want = !ys.length ? Infinity : ys.length % 2 ? ys[h] : (ys[h - 1] + ys[h]) / 2;
-          });
-          mine.sort(function(a, z){ return a.want === z.want ? a.k - z.k : a.want - z.want; });
-          mine.forEach(function(n){
-            var top = Math.max(n.minTop, n.want === Infinity ? cursor : Math.max(cursor, n.want - n.hh / 2));
-            n.x = x; n.y = top; n.cy = top + n.hh / 2;
-            n.el.style.left = x + 'px'; n.el.style.top = top + 'px';
-            cursor = top + n.el.offsetHeight + CGY;
-          });
-        });
-        // a step whose line runs to a step that was pushed lower (a taller step, or one below another in its
-        // column) moves down level with it, so boxes centre on each other and the line runs straight: a step
-        // with one line, or the top branch of a step that divides. When a step below is in the way, the step
-        // keeps that floor and the group is placed again, pushing the steps below down. Right to left, so a
-        // move can carry on to the left
-        var pushed = false;
-        for (var c = cols.length - 1; c >= 0; c--) {
-          var mine = cols[c].filter(function(n){ return n.group === gi; }).sort(function(a, z){ return a.y - z.y; });
-          mine.forEach(function(n, k){
-            var own = n.next.filter(function(e){ return !e.join; });
-            if (!own.length) return;
-            // the step it centres on: the middle of three or more branches, else the top one
-            var srt = own.slice().sort(function(a, z){ return a.node.cy - z.node.cy; });
-            var t = (srt.length >= 3 && srt.length % 2 ? srt[(srt.length - 1) >> 1] : srt[0]).node;
-            if (t.preds.length !== 1) return;
-            var dy = t.cy - n.cy, below = mine[k + 1];
-            if (dy <= 0.5) return;
-            if (n.preds.some(function(p){ return p.next.length === 1 && Math.abs(p.cy - n.cy) < 1; })) return;
-            if (below && n.y + dy + n.el.offsetHeight + CGY > below.y) {
-              if (n.y + dy > n.minTop + 0.5) { n.minTop = n.y + dy; pushed = true; }
-              return;
-            }
-            n.y += dy; n.cy += dy; n.el.style.top = n.y + 'px';
-          });
-        }
-        // a line that passes a column runs straight at its step's middle; when a step in that column
-        // stands in its way, its step moves down below that step and the group is placed again
-        var moved = false;
-        steps.forEach(function(n){
-          if (n.group !== gi) return;
-          n.next.forEach(function(e){
-            if (e.join || e.node.col <= n.col + 1) return;
-            steps.forEach(function(m){
-              if (m.group !== gi || m.col <= n.col || m.col >= e.node.col) return;
-              var mb = m.y + m.el.offsetHeight;
-              if (!(n.cy > m.y - 12 && n.cy < mb + 24)) return;
-              // a step this one also leads to moves below the passing line instead, so the source keeps its place
-              // and its own steps hang below the line (Jonan 2026-11-11, early colon: resectable cancer straight to colectomy)
-              if (m.preds.indexOf(n) >= 0) { var u = n.cy + 24 + (e.el ? e.el.offsetHeight : 0); if (u > m.minTop + 0.5) { m.minTop = u; moved = true; } return; }
-              var t = mb + 24 - n.hh / 2; if (t > n.minTop + 0.5) { n.minTop = t; moved = true; }
-            });
-            // nor may it cross a line from a step beside it to the next column
-            steps.forEach(function(p){
-              if (p === n || p.group !== gi || p.col !== n.col) return;
-              p.next.forEach(function(f){
-                var lo = Math.min(p.cy, f.node.cy), hi = Math.max(p.cy, f.node.cy);
-                if (f.node.col > n.col && f.node.col < e.node.col && n.cy > lo - 12 && n.cy < hi + 12) { var t = hi + 24 - n.hh / 2; if (t > n.minTop + 0.5) { n.minTop = t; moved = true; } }
-              });
-            });
-          });
-        });
-        if (!moved && !pushed) break;
-        }
-        cols.forEach(function(list, c){
-          list.forEach(function(n){
-            if (n.group !== gi) return;
-            bottom = Math.max(bottom, n.y + n.el.offsetHeight);
-            colEnd[c] = Math.max(colEnd[c] || 0, n.y + n.el.offsetHeight + CGY);
-          });
-        });
-        top0 = bottom + BGY;
-      }
-      cols.forEach(function(list, c){
-        list.sort(function(a, z){ return a.y - z.y; });
-        panelTop[c] = (colEnd[c] || b.top) + 12;
-      });
-      // a line label is centred on its own run: on the straight run beyond the divide, on the upright of a
-      // line that divides or joins (the upright moves out from the step far enough to carry it), or on the
-      // run from a source to the turn. The gap after a column is made wide enough for the labels in it.
-      var gapW = cols.map(function(){ return CGX; });
-      steps.forEach(function(n){ n.stub = STUB; n.jstub = STUB; });
-      steps.forEach(function(n){ n.next.forEach(function(e){
-        var t = e.node;
-        e.split = n.next.length > 1 || t.preds.length < 2; e.level = Math.abs(t.cy - n.cy) < 1;
-        if (!e.el) return;
-        var w = e.el.offsetWidth;
-        if (e.split && !e.level && !e.join) n.stub = Math.max(n.stub, w / 2 + 20);
-        if (e.joins) t.jstub = Math.max(t.jstub, w / 2 + 20);
-      }); });
-      steps.forEach(function(n){ n.next.forEach(function(e){
-        var t = e.node, c = t.col - 1;
-        if (!e.el || (!e.joins && e.join) || c < 0) return;
-        var w = e.el.offsetWidth, need;
-        if (e.joins && e.split) { if (n.col !== c) return; need = n.stub + w + 56; }
-        else if (e.joins) need = t.jstub + w / 2 + 20;
-        else if (n.col !== c) return;
-        else if (e.split) need = e.level ? n.stub + w + 56 : n.stub + w / 2 + 20;
-        else need = t.jstub + w + 56;
-        gapW[c] = Math.max(gapW[c], need);
-      }); });
-      // lines meet at a junction a stub's length out from the widest step before it
-      cols.forEach(function(list, c){ if (c && list.every(function(n){ return n.junction; })) gapW[c - 1] = Math.max.apply(null, list.map(function(n){ return n.jstub; })) + STUB; });
-      colX = [M];
-      cols.forEach(function(list, c){ colX[c + 1] = colX[c] + Math.max.apply(null, list.map(function(n){ return n.w; })) + gapW[c]; });
-      steps.forEach(function(n){ n.x = colX[n.col]; n.el.style.left = n.x + 'px'; });
-      var shareX = {};
-      steps.forEach(function(n){ n.next.forEach(function(e){
-        if (!e.join || !e.split) return;
-        var key = e.to + '|' + (e.label || ''); shareX[key] = Math.max(shareX[key] || 0, n.x + n.w + n.stub);
-      }); });
-      // a step's box, for keeping lines out from under it
-      function under(y, xa, xz, not){
-        return steps.filter(function(m){ return not.indexOf(m) < 0 && m.x < xz && m.x + m.w > xa && y > m.y && y < m.y + m.el.offsetHeight; });
-      }
-      steps.forEach(function(n){
-        n.next.forEach(function(e){
-          // one source to several steps: the line divides next to the source, the label sits on the branch;
-          // several sources to one step: the lines join next to the step, the label sits on the source's own line
-          var t = e.node, x1 = n.x + n.w, x2 = t.x, split = e.split, level = e.level;
-          var xm = split ? (e.join ? shareX[e.to + '|' + (e.label || '')] : x1 + n.stub) : x2 - t.jstub;
-          // a line that would run under a step on its way in takes a lane past that step, then turns into its own
-          var block = split ? under(t.cy, xm, x2, [n, t]) : [], lane = null, xb = null;
-          if (block.length) {
-            lane = t.cy > n.cy ? Math.min.apply(null, block.map(function(m){ return m.y; })) - 24
-                               : Math.max.apply(null, block.map(function(m){ return m.y + m.el.offsetHeight; })) + 24;
-            xb = x2 - t.jstub;
-            svg += rpath([[x1, n.cy], [xm, n.cy], [xm, lane], [xb, lane], [xb, t.cy], [x2, t.cy]]);
-          } else {
-            // the course spine (a straight next: line) is drawn heavier than the lines that branch off it
-            svg += rpath([[x1, n.cy], [xm, n.cy], [xm, t.cy], [x2, t.cy]]);
-          }
-          e.xm = xm; e.cy = n.cy; e.lane = lane; e.xb = xb;
-          if (e.el && !e.join) {
-            // a label sits in a ruled cell on its own run of the line: the straight run, or the upright
-            // between the previous turn and its step, so it never stands beside another step's line
-            var h = e.el.offsetHeight, w = e.el.offsetWidth;
-            // centred along its own run: from the divide to the step on a line that divides, and from the
-            // source to the turn where it meets the other lines into its step
-            if (lane !== null) {
-              // a line routed along a lane carries its label on the lane, between the divide and the last turn
-              e.el.style.left = ((xm + xb - w) / 2) + 'px'; e.el.style.top = (lane - h / 2) + 'px';
-            } else if (level) {
-              var a = split ? xm : x1, z = split ? x2 : xm;
-              e.el.style.left = inGap((a + z - w) / 2, w, a, z) + 'px'; e.el.style.top = (t.cy - h / 2) + 'px';
-            } else if (!split) {
-              e.el.style.left = inGap((x1 + xm - w) / 2, w, x1, xm) + 'px'; e.el.style.top = (n.cy - h / 2) + 'px';
-            } else {
-              var prev = n.cy;
-              n.next.forEach(function(o){ var y = o.node.cy; if ((y - n.cy) * (t.cy - n.cy) > 0 && Math.abs(y - n.cy) < Math.abs(t.cy - n.cy) && Math.abs(y - n.cy) > Math.abs(prev - n.cy)) prev = y; });
-              e.el.style.left = inGap(xm - w / 2, w, x1, x2) + 'px'; e.el.style.top = ((prev + t.cy) / 2 - h / 2) + 'px';
-            }
-          }
-        });
-      });
-      // the label of join: lines sits beside their shared upright, halfway between the nearest source and the step
-      steps.forEach(function(n){
-        n.next.forEach(function(e){
-          if (!e.joins || !e.el) return;
-          var ty = e.node.cy, ys = e.joins.map(function(j){ return j.cy; });
-          var near = ty >= Math.max.apply(null, ys) ? Math.max.apply(null, ys) : Math.min.apply(null, ys);
-          var w = e.el.offsetWidth, x1 = Math.max.apply(null, e.node.preds.map(function(p){ return p.x + p.w; }));
-          if (e.lane !== null) { e.el.style.left = ((e.xm + e.xb - w) / 2) + 'px'; e.el.style.top = (e.lane - e.el.offsetHeight / 2) + 'px'; return; }
-          if (e.split) { e.el.style.left = ((e.xm + e.node.x - w) / 2) + 'px'; e.el.style.top = (ty - e.el.offsetHeight / 2) + 'px'; return; }
-          e.el.style.left = inGap(e.xm - w / 2, w, x1, e.node.x) + 'px'; e.el.style.top = ((near + ty) / 2 - e.el.offsetHeight / 2) + 'px';
-        });
-      });
-      var right = colX[cols.length] - CGX, loose = b.top;
-      panels.forEach(function(p){
-        var n = p.join && by[p.join];
-        if (!n) return;
-        p.el.style.left = n.x + 'px'; p.el.style.top = panelTop[n.col] + 'px'; panelTop[n.col] += p.el.offsetHeight + CGY;
-        right = Math.max(right, n.x + p.w);
-      });
-      panels.forEach(function(p){
-        if (p.join && by[p.join]) return;
-        p.el.style.left = (right + CGX) + 'px'; p.el.style.top = loose + 'px'; loose += p.el.offsetHeight + CGY;
-      });
     }
 
     function finish(trial){
@@ -1439,15 +1609,14 @@
         k.forEach(function(c){ c.off -= pc; top = Math.min(top, c.off - c.up); bot = Math.max(bot, c.off + c.down); });
         n.up = Math.max(n.h / 2, -top); n.down = Math.max(n.h / 2, bot);
       })(model.tree);
-      // the root sits level with its first branch (Jonan 2026-11-10), so the two open together;
-      // the other branches hang below on the same square lines
-      var root = model.tree, k0 = root.children[0], lift = k0 ? k0.off : 0;
+      // root sits symmetrically centred on its children (midpoint of outer branches)
+      var root = model.tree;
       (function place(n, cy){
         n.cy = cy; n.y = cy - n.h / 2;
         n.el.style.left = n.x + 'px'; n.el.style.top = n.y + 'px';
         if (n.leaf) { n.leaf.style.left = textX + 'px'; n.leaf.style.top = (cy - n.leaf.offsetHeight / 2) + 'px'; }
-        n.children.forEach(function(c){ place(c, cy + c.off - (n === root ? lift : 0)); });
-      })(root, treeTop + (k0 ? Math.max(root.h / 2, k0.up) : root.up));
+        n.children.forEach(function(c){ place(c, cy + c.off); });
+      })(root, treeTop + root.up);
 
       // wires: parent right edge to child left edge; a shallow leaf runs on to the text column
       svg = '';

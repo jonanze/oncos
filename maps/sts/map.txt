@@ -1,5 +1,5 @@
 # ONCOS board map: STS (one map for the Evidence sheet "STS")
-# Rows reviewed: bbfba7f88fd26c5ff99b2d9f0b78dc309cd806b5 (2026-12-05)
+# Rows reviewed: 21e26714bdf46fe9e398d720fe622cdf182028f3 (2026-12-22)
 # Draft 9, 2026-12-05. NCCN Uterine Neoplasms 1.2027: no change to the 〔NCCN Uterine〕 lines (UTSARC-1 to UTSARC-C).
 # Draft 8, 2026-11-21. NCCN Uterine Neoplasms 3.2026 tags on the uterine sarcoma lines (Jonan's card, 09:24 UTC).
 # Draft 7, 2026-11-20. Line layout (Jonan 07:54 "your lines are a mess"): desmoid and TGCT steps declared before the localised subtree so the advanced fan sits beside its box; angiosarcoma later lines merged into its box.
@@ -26,14 +26,14 @@
 #     2021;32:1348-1365, PMID 34303806). No eUpdate exists (esmo.org checked 2026-11-20). A bare 〔ESMO〕 marks the
 #     text, a figure or Table 1. ESMO-MCBS scores are left off. It predates DeFi, SPEARHEAD-1, the ASPS atezolizumab
 #     trial, SARC041, MANEUVER and SU2C-SARC032
-#   〔NCCN category〕 NCCN Soft Tissue Sarcoma 5.2026 (23 July 2026), algorithm pages and SARC-G. 2A unless stated.
+#   〔NCCN category〕 NCCN Soft Tissue Sarcoma 6.2026 (14 December 2026), algorithm pages and SARC-G. 2A unless stated.
 #     The preference label is printed on the systemic therapy pages. A bare 〔NCCN〕 marks a footnote, a principles
 #     page or the Discussion. NCCN STS refers uterine sarcoma to NCCN Uterine Neoplasms
 #   〔NCCN Uterine category〕 NCCN Uterine Neoplasms 1.2027 (2 December 2026), uterine sarcoma pages UTSARC-1 to UTSARC-5
 #     and UTSARC-C. 2A unless stated. Used only on lines about uterine sarcoma
 # Uterine leiomyosarcoma (Jonan 2026-11-20): localised uterine LMS is in the uterine box. Advanced uterine LMS is in
 #   the leiomyosarcoma box, as ESMO treats it as STS. LMS-04, GeDDiS, CR018004 and PALETTE enrolled uterine LMS
-# Licence notes: pimicotinib (FDA, November 2026, after NCCN 5.2026), afamitresgene autoleucel (FDA accelerated),
+# Licence notes: pimicotinib (FDA, November 2026), afamitresgene autoleucel (FDA accelerated),
 #   atezolizumab for ASPS, nab-sirolimus for PEComa, pembrolizumab for TMB-high and MSI-H/dMMR solid tumours (FDA)
 # Rule ⑦: NCCN-only options with no EU or US licence in that setting sit on ・ or ※ lines: first-line pazopanib,
 #   CDK4/6 inhibitors in dedifferentiated liposarcoma, checkpoint inhibitors by histotype, neoadjuvant pembrolizumab
@@ -51,7 +51,7 @@
 
 map: STS
 source: ESMO {url https://doi.org/10.1016/j.annonc.2021.07.006}
-source: NCCN {url https://www.nccn.org/guidelines/category_1} {ver 5.2026}
+source: NCCN {url https://www.nccn.org/guidelines/category_1} {ver 6.2026}
 branch: LOC | Localised extremity or trunk STS | blue
 branch: VIS | Retroperitoneal and uterine sarcoma | sage
 branch: ADV | Chemotherapy-sensitive STS | teal
@@ -63,8 +63,8 @@ branch: LAG | Locally aggressive tumours | sand
 
 band: Regimens
   ① Doxorubicin 75 mg/m² every 3 weeks (EORTC 62012)
-  ② Doxorubicin with ifosfamide: doxorubicin 75 mg/m² with ifosfamide 10 g/m² and mesna every 3 weeks with growth factor support (EORTC 62012), or epirubicin with ifosfamide for 3 cycles before surgery (ISG-STS 1001)
-  ③ Doxorubicin with trabectedin for leiomyosarcoma: doxorubicin 60 mg/m² with trabectedin 1.1 mg/m² every 3 weeks for up to 6 cycles, then trabectedin alone (LMS-04)
+  ② Doxorubicin 75 mg/m² with ifosfamide 10 g/m² and mesna every 3 weeks with growth factor support (EORTC 62012), or epirubicin with ifosfamide for 3 cycles before surgery (ISG-STS 1001)
+  ③ Doxorubicin 60 mg/m² with trabectedin 1.1 mg/m² every 3 weeks for up to 6 cycles, then trabectedin alone, for leiomyosarcoma (LMS-04)
   ④ Trabectedin 1.5 mg/m² over 24 hours every 3 weeks (CR018004)
   ⑤ Eribulin 1.4 mg/m² on days 1 and 8 every 3 weeks (Schöffski)
   ⑥ Pazopanib 800 mg once daily (PALETTE)
@@ -106,8 +106,7 @@ course: STS | parallel
   High-grade STS
     branch: LOC
     ① Limb-sparing wide excision with radiotherapy, 50 Gy before surgery or up to 66 Gy after surgery 〔ESMO II, B〕 〔NCCN 1〕
-      ・Radiotherapy before surgery is preferred 〔NCCN〕, or when a critical structure is to be preserved 〔ESMO〕
-      ・Radiotherapy before surgery causes more wound complications and less late fibrosis, oedema and joint stiffness 〔ESMO〕 〔NCCN〕
+      ・Radiotherapy before surgery is preferred 〔NCCN〕 or used to preserve a critical structure 〔ESMO〕, with more wound complications and less late fibrosis, oedema and joint stiffness 〔ESMO〕 〔NCCN〕
       ・Radiotherapy may be omitted after multidisciplinary review of margins, size and histotype 〔ESMO〕 〔NCCN〕
       ・36 Gy before surgery can be considered for myxoid liposarcoma 〔ESMO〕 〔NCCN〕
       ~ Rosenberg 1982 {pmid 7114936}
@@ -117,8 +116,8 @@ course: STS | parallel
       ~ DOREMY {pmid 33180100}
     ② High risk of death, a chemotherapy-sensitive histotype and fitness for treatment: 3 cycles of an anthracycline with ifosfamide, preferably before surgery 〔ESMO II, B〕 〔NCCN〕
       ・High risk is a predicted 10-year overall survival under 60% by the Sarculator nomogram 〔ESMO II, B〕
-      ・Trabectedin is an option for myxoid liposarcoma in place of an anthracycline with ifosfamide 〔ESMO〕 〔NCCN〕
-      ・Pembrolizumab with radiotherapy before surgery, then pembrolizumab after surgery, is preferred for UPS-related sarcomas of the extremity and limb girdle 〔NCCN〕
+      ・Trabectedin is an alternative for myxoid liposarcoma 〔ESMO〕 〔NCCN〕
+      ・Pembrolizumab with radiotherapy before surgery, then after surgery, is preferred for UPS-related sarcomas of the extremity and limb girdle 〔NCCN〕
       ・Regional hyperthermia with chemotherapy is an option 〔ESMO I, B〕
       ~ Frustaci 2001 {pmid 11230464}
       ~ Gronchi 2012 {pmid 22312103}
@@ -131,12 +130,12 @@ course: STS | parallel
       - EORTC 62931 {pmid 22954508}
   Retroperitoneal sarcoma
     branch: VIS
-    ① Primary retroperitoneal sarcoma: en bloc resection with adherent organs at a high-volume centre 〔ESMO III, A〕 〔NCCN〕
+    ① Primary disease: en bloc resection with adherent organs at a high-volume centre 〔ESMO III, A〕 〔NCCN〕
       ・Percutaneous core biopsy by a retroperitoneal route precedes resection 〔ESMO〕 〔NCCN〕
       ・Grossly incomplete resection is avoided 〔ESMO〕
     ② Low- or intermediate-grade liposarcoma: radiotherapy before surgery may be discussed 〔ESMO II, B〕 〔NCCN〕
-      ・Radiotherapy before surgery is not considered for leiomyosarcoma or high-grade dedifferentiated liposarcoma 〔ESMO〕
-    ※ Radiotherapy before surgery did not improve abdominal recurrence-free survival in resectable retroperitoneal sarcoma 〔ESMO I, D〕 〔NCCN〕
+      ・Not considered for leiomyosarcoma or high-grade dedifferentiated liposarcoma 〔ESMO〕
+    ※ Radiotherapy before surgery did not improve abdominal recurrence-free survival in resectable disease 〔ESMO I, D〕 〔NCCN〕
       - STRASS (EORTC-62092) {pmid 32941794}
     ③ Borderline resectable disease or a chemotherapy-sensitive histotype, such as synovial sarcoma: chemotherapy, radiotherapy or regional hyperthermia with chemotherapy before surgery 〔ESMO〕 〔NCCN〕
     ④ After resection: no routine radiotherapy 〔ESMO〕 〔NCCN〕
@@ -145,8 +144,7 @@ course: STS | parallel
     branch: VIS
     ① Uterine leiomyosarcoma, endometrial stromal sarcoma or undifferentiated uterine sarcoma: en bloc total hysterectomy without morcellation 〔ESMO IV, A〕 〔NCCN Uterine〕
       ・Systematic lymphadenectomy is not useful 〔ESMO〕
-      ・Ovarian preservation is possible 〔ESMO〕
-      ・Oophorectomy is decided individually at reproductive age, and favoured for oestrogen or progesterone receptor-positive tumours 〔NCCN Uterine〕
+      ・Ovarian preservation is possible 〔ESMO〕, with oophorectomy decided individually at reproductive age and favoured for oestrogen or progesterone receptor-positive tumours 〔NCCN Uterine〕
       ・Oestrogen and progesterone receptor testing is considered for leiomyosarcoma, endometrial stromal sarcoma and adenosarcoma 〔NCCN Uterine〕
     ② After hysterectomy: no adjuvant radiotherapy 〔ESMO I, D〕
       ・Adjuvant chemotherapy for uterine leiomyosarcoma is not standard 〔ESMO IV, C〕
@@ -156,7 +154,7 @@ course: STS | parallel
     ※ Adjuvant gemcitabine with docetaxel, then doxorubicin, did not improve overall survival over observation in uterine-limited leiomyosarcoma, in a trial closed for poor accrual
       - GOG 0277 {pmid 30289732}
     ③ Low-grade endometrial stromal sarcoma or adenosarcoma without sarcomatous overgrowth: bilateral salpingo-oophorectomy 〔NCCN Uterine〕
-      ・Stage I: observation after salpingo-oophorectomy 〔NCCN Uterine〕
+      ・Stage I: observation 〔NCCN Uterine〕
       ・Stage II to IV: endocrine therapy is an option 〔NCCN Uterine〕, and radiotherapy for stage II to IVA 〔NCCN Uterine 2B〕
       ・Adenosarcoma with sarcomatous overgrowth, stage II to IV: systemic therapy is considered, and recommended for residual measurable disease 〔NCCN Uterine〕
   Isolated lung metastases
@@ -167,10 +165,8 @@ course: STS | parallel
       ・Surgery for resectable residual lung metastases is an option after chemotherapy, especially after a response 〔ESMO〕
   Advanced STS: chemotherapy sensitivity of the histotype
     ① Unresectable lung or extrapulmonary metastatic disease: systemic treatment with palliative intent 〔ESMO I, A〕 〔NCCN〕
-      ・Histotypes insensitive to cytotoxic chemotherapy include ASPS, extraskeletal myxoid chondrosarcoma, clear cell sarcoma and extremity atypical lipomatous tumour 〔NCCN〕
-      ・ASPS and clear cell sarcoma are refractory to an anthracycline with ifosfamide 〔ESMO〕
-      ・Advanced uterine leiomyosarcoma, undifferentiated endometrial sarcoma and adenosarcoma with sarcomatous overgrowth are treated as STS 〔ESMO〕
-      ・Gemcitabine with docetaxel is a preferred first-line option for uterine sarcoma 〔NCCN Uterine, preferred〕
+      ・Histotypes insensitive to cytotoxic chemotherapy include ASPS, extraskeletal myxoid chondrosarcoma, clear cell sarcoma and extremity atypical lipomatous tumour 〔NCCN〕, with ASPS and clear cell sarcoma refractory to an anthracycline with ifosfamide 〔ESMO〕
+      ・Advanced uterine leiomyosarcoma is treated as soft tissue leiomyosarcoma, and undifferentiated endometrial sarcoma and adenosarcoma with sarcomatous overgrowth as STS 〔ESMO〕
     ② NTRK fusion screening: pan-TRK immunohistochemistry, with molecular confirmation of a positive result 〔ESMO〕
     next: Isolated lung metastases | Isolated lung metastases
     next: Actionable biomarker, any line | Actionable biomarker
@@ -185,15 +181,15 @@ course: STS | parallel
       ~ ALKA/STARTRK {pmid 31838007}
       ~ TRIDENT-1 (NTRK) {pmid 41639379}
     ② RET fusion: selpercatinib 〔NCCN〕
-      ・Selpercatinib holds an FDA licence for RET fusion-positive solid tumours
+      ・FDA-licensed across solid tumours
     ③ TMB-high or MSI-H/dMMR disease after earlier treatment: pembrolizumab 〔NCCN〕
-      ・Pembrolizumab holds FDA licences for TMB-high and MSI-H/dMMR solid tumours
+      ・FDA-licensed across solid tumours for both indications
       ~ KEYNOTE-158 (TMB) {pmid 32919526}
       ~ KEYNOTE-158 (MSI-H/dMMR) {pmid 31682550}
   Histotype-specific treatment
     branch: HIS
     ① Alveolar soft part sarcoma: atezolizumab, axitinib with pembrolizumab, pembrolizumab, pazopanib or sunitinib 〔NCCN〕
-      ・Atezolizumab holds an FDA licence for ASPS
+      ・Atezolizumab is FDA-licensed
       ・PD-1 and PD-L1 inhibitors show activity 〔ESMO〕
       ~ Atezolizumab in ASPS (Chen / Van Tine) {pmid 37672694}
       ~ Wilky 2019 {pmid 31078463}
@@ -203,7 +199,7 @@ course: STS | parallel
       ・Doxorubicin with dacarbazine is an option 〔ESMO IV, B〕 〔NCCN〕
       ~ Martin-Broto 2019 {pmid 30578023}
     ④ Malignant PEComa: nab-sirolimus 〔NCCN〕
-      ・Nab-sirolimus holds an FDA licence for malignant PEComa
+      ・Nab-sirolimus is FDA-licensed
       ・Sirolimus, everolimus and temsirolimus are options 〔ESMO〕 〔NCCN〕
       ~ AMPECT {pmid 34637337}
     ⑤ Dermatofibrosarcoma protuberans, advanced or with fibrosarcomatous change: imatinib 〔ESMO III, A〕 〔NCCN〕
@@ -219,23 +215,21 @@ course: STS | parallel
   Angiosarcoma
     branch: ANG
     ① First line: weekly paclitaxel 〔ESMO III, B〕 〔NCCN〕, an anthracycline-based regimen 〔NCCN〕, or gemcitabine with or without docetaxel 〔ESMO V, B〕 〔NCCN〕
-      ・Angiosarcoma is highly sensitive to taxanes 〔ESMO〕
+      ・Highly sensitive to taxanes 〔ESMO〕
       ~ ANGIOTAX {pmid 18809609}
-    ※ Bevacizumab added to weekly paclitaxel did not improve progression-free survival in angiosarcoma
+    ※ Bevacizumab added to weekly paclitaxel did not improve progression-free survival
       - Ray-Coquard 2015 {pmid 26215950}
     ② After first line: docetaxel, vinorelbine or pazopanib 〔NCCN〕
-      ・PD-1 and PD-L1 inhibitors show activity after first line 〔ESMO〕
-      ・Pembrolizumab is an option for cutaneous angiosarcoma 〔NCCN〕
+      ・PD-1 and PD-L1 inhibitors show activity 〔ESMO〕, with pembrolizumab an option for cutaneous angiosarcoma 〔NCCN〕
   Chemotherapy-sensitive STS: fitness for a doublet
     branch: ADV
     ① Good performance status, with tumour shrinkage the goal: an anthracycline-based doublet 〔ESMO I, B〕 〔NCCN〕
       ・A doublet improved response and progression-free survival, but not overall survival, over doxorubicin alone 〔ESMO〕
       - EORTC 62012 {pmid 24618336}
     ※ Gemcitabine with docetaxel did not improve progression-free survival over doxorubicin in the first line, including uterine leiomyosarcoma 〔ESMO I, D〕
-      ・Gemcitabine, or gemcitabine with docetaxel, is a first-line option 〔NCCN〕
+      ・Gemcitabine, or gemcitabine with docetaxel, is a first-line option 〔NCCN〕, with gemcitabine with docetaxel preferred for uterine sarcoma 〔NCCN Uterine, preferred〕
       - GeDDiS {pmid 28882536}
-    ※ Olaratumab with doxorubicin did not improve overall survival over doxorubicin
-      ・The olaratumab licence was withdrawn
+    ※ Olaratumab with doxorubicin did not improve overall survival over doxorubicin alone, and its licence was withdrawn
       - ANNOUNCE {pmid 32259228}
     next: Doxorubicin alone | Not fit, or shrinkage not needed
     next: Doxorubicin with dacarbazine or with trabectedin | Fit: leiomyosarcoma
@@ -250,15 +244,13 @@ course: STS | parallel
   Doxorubicin with dacarbazine or with trabectedin
     branch: LMS
     ① Leiomyosarcoma, soft tissue or uterine: doxorubicin with dacarbazine 〔ESMO IV, B〕 〔NCCN〕 〔NCCN Uterine, preferred〕, or doxorubicin with trabectedin 〔NCCN〕 〔NCCN Uterine, preferred〕
-      ・Advanced uterine leiomyosarcoma is treated as soft tissue leiomyosarcoma 〔ESMO〕
       ・The activity of ifosfamide in leiomyosarcoma is far less convincing 〔ESMO〕
       ~ LMS-04 {pmid 35835135}
     next: After first line: histotype
   Doxorubicin with ifosfamide
     branch: ADV
     ① Chemotherapy-sensitive histotypes other than leiomyosarcoma: doxorubicin with ifosfamide 〔ESMO I, B〕 〔NCCN〕
-      ・The combination is used particularly in histotypes sensitive to ifosfamide 〔ESMO〕
-      ・Synovial sarcoma is a chemotherapy-sensitive histotype 〔ESMO〕
+      ・Used particularly in ifosfamide-sensitive histotypes, with synovial sarcoma noted as chemotherapy-sensitive 〔ESMO〕
     next: After first line: histotype
   After first line: histotype
     ① Fit patients with progression: further-line systemic treatment 〔ESMO II, B〕 〔NCCN〕
@@ -271,14 +263,13 @@ course: STS | parallel
     branch: LMS
     ① After doxorubicin: trabectedin 〔ESMO I, B〕 〔NCCN 1〕, gemcitabine with docetaxel or with dacarbazine 〔ESMO II, B〕 〔NCCN〕, pazopanib 〔ESMO I, B〕 〔NCCN〕 or dacarbazine 〔ESMO〕 〔NCCN〕
       ・Gemcitabine alone, eribulin and regorafenib are options 〔NCCN〕
-      ・In uterine leiomyosarcoma, trabectedin is preferred after first line 〔NCCN Uterine, preferred〕, and a PARP inhibitor is considered for a BRCA-altered tumour 〔NCCN Uterine〕
+      ・In uterine leiomyosarcoma, trabectedin is preferred 〔NCCN Uterine, preferred〕, and a PARP inhibitor is considered for a BRCA-altered tumour 〔NCCN Uterine〕
       ~ CR018004 {pmid 26371143}
       + SARC002 {pmid 17602081}
   Liposarcoma after first line
     branch: LPS
     ① After an anthracycline: eribulin 〔ESMO II, A〕 〔NCCN 1〕 or trabectedin 〔ESMO I, B〕 〔NCCN 1〕
-      ・Trabectedin has high activity in myxoid liposarcoma 〔ESMO〕
-      ・The overall survival gain with eribulin was largest in pleomorphic liposarcoma 〔ESMO〕
+      ・Eribulin gave the largest overall survival gain in pleomorphic liposarcoma, and trabectedin has high activity in myxoid liposarcoma 〔ESMO〕
       + Schöffski et al. {pmid 26874885}
     ※ Pembrolizumab, or nivolumab with or without ipilimumab, is an option for dedifferentiated liposarcoma 〔NCCN〕
     ※ Abemaciclib or palbociclib is an option for dedifferentiated liposarcoma 〔NCCN〕
@@ -300,11 +291,11 @@ course: STS | parallel
   Synovial sarcoma with HLA-A*02 and MAGE-A4 expression
     branch: HIS pale
     ① After chemotherapy: afamitresgene autoleucel 〔NCCN〕
-      ・Afamitresgene autoleucel holds an FDA accelerated licence
+      ・FDA accelerated licence
       ~ SPEARHEAD-1 {pmid 38554725}
 
 panel: Desmoid tumour (locally aggressive)
-  ① Newly diagnosed desmoid tumour without a life-threatening site: active surveillance with MRI 〔ESMO III, A〕 〔NCCN〕
+  ① Newly diagnosed disease without a life-threatening site: active surveillance with MRI 〔ESMO III, A〕 〔NCCN〕
     ・Spontaneous regression occurs in up to 20% 〔NCCN〕
     ・Familial adenomatous polyposis is excluded, especially in CTNNB1 wild-type tumours 〔ESMO〕 〔NCCN〕
   ② Progressive, symptomatic or morbid disease: systemic treatment with nirogacestat 〔NCCN 1〕 or sorafenib 〔ESMO II, B〕 〔NCCN 1〕
@@ -318,9 +309,8 @@ panel: Desmoid tumour (locally aggressive)
     ・Radiotherapy is used after several failed lines or at sites where surgery would cause major morbidity 〔ESMO III, C〕
 
 panel: Tenosynovial giant cell tumour (locally aggressive)
-  ① Tenosynovial giant cell tumour needing systemic treatment: pexidartinib 〔ESMO〕 〔NCCN 1〕, vimseltinib 〔NCCN 1〕, or pimicotinib
-    ・Pexidartinib holds a US licence and no EU licence
-    ・Pimicotinib received an FDA licence in November 2026
+  ① Disease needing systemic treatment: pexidartinib 〔ESMO〕 〔NCCN 1〕, vimseltinib 〔NCCN 1〕, or pimicotinib 〔NCCN 1〕
+    ・Pexidartinib holds a US licence (no EU licence), and pimicotinib received an FDA licence in November 2026
     ・Imatinib and nilotinib are options 〔ESMO〕 〔NCCN〕
     ~ ENLIVEN {pmid 31229240}
     ~ MOTION {pmid 38843860}

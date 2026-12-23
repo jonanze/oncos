@@ -1,5 +1,5 @@
 # ONCOS board map: High Grade B-Cell Lymphoma (large B-cell lymphoma from first line to relapse, with PMBCL, primary CNS lymphoma and Burkitt lymphoma)
-# Rows reviewed: ec4789b5857a01cffcd7654ff5fab65972814ad7 (2026-12-21)
+# Rows reviewed: e44a3a4c197b2c2a0732878fa717c49dce9880e3 (2026-12-21)
 # 2026-11-13, draft 1, not approved. Structure plan: board-maps/aggressive-bcl/structure-plan.md. Changes from draft 0: draft1-changes.md
 # Format and rules: see the header of maps/early-nsclc/map.txt
 # Scope (Jonan 2026-11-13): one map for the whole sheet. DLBCL and other large B-cell lymphoma from first line through relapse
@@ -31,7 +31,7 @@
 #   〔EHA-ESMO level, grade〕 EHA-ESMO primary CNS lymphoma guideline 2024 (Ferreri, HemaSphere 2024;8:e89)
 #   〔EHA-ESMO-HIV level, grade〕 EHA-ESMO HIV-associated lymphomas guideline 2024 (Hübel, HemaSphere 2024;8:e150). The only European
 #     source for Burkitt lymphoma. It applies the regimens used in HIV-negative disease
-#   〔NCCN category, preference〕 NCCN B-Cell Lymphomas 1.2027 (14 December 2026) and NCCN CNS Cancers 4.2026 (2 November 2026), one tag.
+#   〔NCCN category, preference〕 NCCN B-Cell Lymphomas 1.2027 (14 December 2026) and NCCN CNS Cancers 5.2026 (17 December 2026), one tag.
 #     2A unless stated, with preferred, other recommended and useful in certain circumstances
 # Not read: BSH primary CNS lymphoma 2019, BSH secondary CNS lymphoma 2022, ASTCT 2023, CSCO 2026. No KSH, PAGA or Asian
 #   CAR-T guideline exists for large B-cell lymphoma
@@ -424,8 +424,10 @@ panel: Primary CNS lymphoma
   ⑨ Relapse, fit: high-dose ifosfamide or cytarabine regimen, then ASCT or whole-brain radiotherapy 〔ESMO III, B〕 〔EHA-ESMO III, B〕 〔NCCN 2B〕
     ・Late relapse: high-dose methotrexate again 〔ESMO IV, B〕 〔EHA-ESMO IV, B〕, after a response lasting 12 months or more 〔NCCN 2A〕
   ⑩ Relapse, unfit: a BTK inhibitor, lenalidomide or temozolomide 〔JSH〕 〔ESMO III, B〕 〔EHA-ESMO III, B〕 〔NCCN 2A, other recommended〕
+    ・Ibrutinib or tirabrutinib 〔NCCN 2A, other recommended〕
     ・No EU or US licence for ibrutinib, lenalidomide or temozolomide 〔EHA-ESMO〕
     ・CAR-T 〔ESMO III, B〕, including axicabtagene ciloleucel 〔NCCN 2A, other recommended〕 or tisagenlecleucel 〔NCCN 2B, other recommended〕, considered investigational 〔EHA-ESMO〕
+  ~ PROSPECT
   ⑪ HIV-associated secondary CNS lymphoma: three cycles of MATRix, three of R-ICE, then carmustine and thiotepa with ASCT, or CAR-T 〔EHA-ESMO-HIV II, B〕
     ・MARIETTA excluded people with HIV 〔EHA-ESMO-HIV〕
   ~ MARIETTA
@@ -466,7 +468,6 @@ panel: Burkitt lymphoma
     ・Rituximab is licensed in the EU and US in children, not in adults
   + Ribrag 2016 {pmid 27080498}
   ⑨ Relapse: salvage chemotherapy, then autologous or allogeneic transplant in responders 〔JSH-BL 2A〕 〔EHA-ESMO-HIV IV, C〕 〔NCCN 2A〕
-  ※ Relapsed or refractory disease: brexucabtagene autoleucel 〔NCCN 2A, useful in certain circumstances〕
   ※ Relapsed or refractory disease: brexucabtagene autoleucel 〔NCCN 2A, useful in certain circumstances〕
   ※ CHOP is not adequate treatment 〔NCCN〕
     ・One cycle to stabilise before an intensive regimen 〔JSH-BL〕 〔EHA-ESMO-HIV III, C〕
