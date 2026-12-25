@@ -158,6 +158,7 @@ course: Unresectable pleural mesothelioma
     ・Evidence for tumour-treating fields with platinum and pemetrexed is insufficient 〔ASCO Very Low, NA〕
     ・Atezolizumab added to carboplatin, pemetrexed and bevacizumab did not improve overall survival and is not licensed, with greater benefit in the prespecified non-epithelioid subgroup
       - BEAT-meso {pmid 39814199}
+    ・In CheckMate 743 and KEYNOTE-483, overall survival gain was largest in non-epithelioid disease and not significant in epithelioid disease, and the EU pembrolizumab licence covers non-epithelioid disease only
     next: Non-epithelioid, PS 0–1
     next: Epithelioid, PS 0–1
     next: PS 2 or more
@@ -167,28 +168,23 @@ course: Unresectable pleural mesothelioma
     ・Treatment continues for up to 2 years 〔ASCO Moderate, Strong〕
       + CheckMate 743 {pmid 33485464}
     ② Platinum and pemetrexed for up to 6 cycles with pembrolizumab, continuing pembrolizumab for up to 2 years 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ・The EU licence covers non-epithelioid disease only
       + KEYNOTE-483 {pmid 37931632}
     ③ Platinum and pemetrexed 〔ESMO I, A〕
     ・It is restricted to contraindications to immunotherapy 〔ASCO High, Strong〕
     ・With or without bevacizumab is an option 〔NCCN 1, other recommended〕
-    ※ The overall survival gain was largest in the non-epithelioid subgroups of CheckMate 743 and KEYNOTE-483
     join: Maintenance or observation | No progression
     join: Second line and beyond | Progression
   Epithelioid, PS 0–1
     branch: EP
-    ① Nivolumab with ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ② Platinum and pemetrexed, with or without bevacizumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ・Bevacizumab added to cisplatin and pemetrexed is an option 〔JLCS B, 2〕
-    ・Bevacizumab holds no licence for mesothelioma
-      + EMPHACIS {pmid 12860938}
-      + MAPS {pmid 26719230}
-    ③ Platinum and pemetrexed with pembrolizumab 〔ASCO High, Strong〕 〔NCCN 1, other recommended〕
-    ・Pembrolizumab holds a US licence for this setting, while the EU licence excludes epithelioid disease
-    ④ Asymptomatic, minimal disease, not for surgery: observation before chemotherapy as an option 〔ASCO Low, Conditional〕 〔NCCN 2A〕
+    ① Nivolumab with ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕, or platinum and pemetrexed with or without bevacizumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
     ・Nivolumab with ipilimumab and chemotherapy are equally reasonable options 〔ASCO〕
     ・Nivolumab with ipilimumab is strongly recommended, and chemotherapy with or without pembrolizumab weakly 〔JLCS〕
-    ・In the epithelioid subgroups of CheckMate 743 and KEYNOTE-483, the overall survival gain was not significant
+    ・Bevacizumab added to cisplatin and pemetrexed is an option 〔JLCS B, 2〕, and holds no licence for mesothelioma
+      + EMPHACIS {pmid 12860938}
+      + MAPS {pmid 26719230}
+    ② Platinum and pemetrexed with pembrolizumab 〔ASCO High, Strong〕 〔NCCN 1, other recommended〕
+    ・Holds a US licence for epithelioid disease, not an EU licence
+    ③ Asymptomatic, minimal disease, not for surgery: observation before chemotherapy as an option 〔ASCO Low, Conditional〕 〔NCCN 2A〕
     join: Maintenance or observation | No progression
     join: Second line and beyond | Progression
   PS 2 or more

@@ -171,28 +171,6 @@ course: Renal cell carcinoma | parallel
       ・When a checkpoint inhibitor is contraindicated, the alternatives are sunitinib 〔PAGA II, B〕 〔ESMO II, B〕 and pazopanib 〔PAGA V, C〕 〔ESMO V, C〕
     ⑤ Recurrence during adjuvant pembrolizumab or within 6 months of its last dose: a VEGFR TKI, without a checkpoint inhibitor 〔EAU Weak〕
       ・For recurrence more than 12 months after pembrolizumab, the benefit of a checkpoint inhibitor combination is unknown 〔EAU〕
-    ※ Axitinib with avelumab improved progression-free survival over sunitinib, without an overall survival gain 〔EAU LE 1b〕
-      ・It is an option if standard combinations are unavailable 〔PAGA I, B〕, and is also listed without that condition 〔NCCN 2A, other recommended〕
-      ・It is not recommended over a VEGFR TKI alone 〔ESMO I, D〕, and routine use is not recommended 〔EAU〕
-      ~ JAVELIN Renal 101 {pmid 30779531}
-    ※ China only: toripalimab with axitinib in intermediate- or poor-risk disease 〔PAGA I, C〕 〔ESMO I, C〕 improved progression-free survival over sunitinib 〔EAU LE 1b〕
-      ・Licensed in China only, with no EU or US licence for RCC 〔PAGA〕 〔ESMO〕
-      ~ RENOTORCH {pmid 37872020}
-    ※ China only: benmelstobart with anlotinib improved progression-free survival over sunitinib 〔EAU LE 1b〕
-      ・Licensed in China only, with no EU or US licence 〔PAGA〕
-      ~ ETER100 {pmid 40907513}
-    ※ Adding cabozantinib to ipilimumab with nivolumab improved progression-free survival 〔EAU LE 1b〕, with more toxicity and no overall survival gain at the final analysis 〔EAU〕
-      ・The triplet is not recommended 〔ESMO〕
-      ~ COSMIC-313 {pmid 37163623}
-    ※ Adding belzutifan or a CTLA-4 inhibitor to lenvatinib with pembrolizumab improved neither progression-free nor overall survival
-      - LITESPARK-012 {pmid 42927856}
-    ※ Chemotherapy is not recommended for metastatic clear-cell RCC 〔EAU Strong〕
-    ※ Stopping the checkpoint inhibitor after 2 years of treatment can be considered 〔PAGA IV, B〕 〔ESMO IV, B〕
-      ・The time to stop depends on response, toxicity and the remaining options, and is agreed with the patient 〔PAGA〕
-      ・After ipilimumab is stopped for toxicity before the fourth dose, nivolumab alone can be continued when it is safe 〔EAU Weak〕
-    ※ Breaks from VEGFR TKI treatment do not appear to reduce efficacy 〔PAGA I, C〕 〔ESMO I, C〕
-      ・Intermittent VEGFR TKI treatment can be offered after a response or stable disease lasting more than 6 months 〔EAU Weak〕
-      ~ STAR {pmid 36796394}
     ° Toxicity of note: frequent grade 3 or higher adverse events, including immune-mediated events for ipilimumab plus nivolumab, and hypertension, diarrhoea, fatigue and palmar-plantar erythrodysaesthesia for PD-1 inhibitor plus VEGFR TKI combinations 〔EAU LE 1b〕
     next: Advanced clear-cell RCC: second and later lines | Progression
   Metastatic RCC: nephrectomy and local treatment of metastases
@@ -308,6 +286,25 @@ course: Renal cell carcinoma | parallel
       ・Ipilimumab with nivolumab remains an option after an earlier checkpoint inhibitor 〔NCCN 2A, useful in certain circumstances〕
       - CONTACT-03 {pmid 37290461}
       - TiNivo-2 {pmid 39284329}
+
+panel: Clear-cell RCC: non-standard first-line regimens and treatment breaks > Advanced clear-cell RCC: first line
+  ① Non-standard, regional or negative first-line regimens
+    ・Axitinib with avelumab improved progression-free survival over sunitinib without an overall survival gain 〔EAU LE 1b〕: option if standard combinations are unavailable 〔PAGA I, B〕, or listed without that condition 〔NCCN 2A, other recommended〕, not recommended over VEGFR TKI alone 〔ESMO I, D〕 and not routine 〔EAU〕
+    ~ JAVELIN Renal 101 {pmid 30779531}
+    ・China only: toripalimab with axitinib in intermediate- or poor-risk disease 〔PAGA I, C〕 〔ESMO I, C〕 improved progression-free survival over sunitinib 〔EAU LE 1b〕, with no EU or US licence for RCC 〔PAGA〕 〔ESMO〕
+    ~ RENOTORCH {pmid 37872020}
+    ・China only: benmelstobart with anlotinib improved progression-free survival over sunitinib 〔EAU LE 1b〕, with no EU or US licence 〔PAGA〕
+    ~ ETER100 {pmid 40907513}
+    ・Cabozantinib added to ipilimumab with nivolumab improved progression-free survival 〔EAU LE 1b〕 with more toxicity and no final overall survival gain 〔EAU〕, and is not recommended 〔ESMO〕
+    ~ COSMIC-313 {pmid 37163623}
+    ・Belzutifan or a CTLA-4 inhibitor added to lenvatinib with pembrolizumab improved neither progression-free nor overall survival
+    - LITESPARK-012 {pmid 42927856}
+    ・Chemotherapy is not recommended for metastatic clear-cell RCC 〔EAU Strong〕
+  ② Checkpoint inhibitor duration and VEGFR TKI breaks
+    ・Stopping the checkpoint inhibitor after 2 years can be considered 〔PAGA IV, B〕 〔ESMO IV, B〕, depending on response, toxicity and remaining options 〔PAGA〕
+    ・After ipilimumab is stopped for toxicity before the fourth dose, nivolumab alone can be continued when safe 〔EAU Weak〕
+    ・Breaks from VEGFR TKI treatment do not appear to reduce efficacy 〔PAGA I, C〕 〔ESMO I, C〕, and intermittent dosing can be offered after response or stable disease beyond 6 months 〔EAU Weak〕
+    ~ STAR {pmid 36796394}
 
 off:
   AVOREN {pmid 18156031} | Superseded: bevacizumab with interferon is no longer a first-line option

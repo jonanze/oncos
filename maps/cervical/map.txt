@@ -145,8 +145,6 @@ course: Cervical cancer | parallel
       ・The licence in Japan covers locally advanced disease from November 2024 〔JSGO〕
       ・Carboplatin replaces cisplatin with pembrolizumab when cisplatin is contraindicated or unsuitable 〔NCCN 1, preferred〕
     + KEYNOTE-A18 {pmid 38521086}
-    ※ Durvalumab with and after chemoradiotherapy did not improve progression-free survival
-      - CALLA {pmid 38039991}
     ④ Stage IIIC with a primary tumour below IIIA extent: chemoradiotherapy 〔JSGO C, 2〕 〔ESMO I, A〕 〔NCCN 2A〕, with pembrolizumab as an option 〔JSGO B, 2〕 〔NCCN 2B〕
       ・In stage IIIC1, radical hysterectomy with lymph node dissection is an alternative 〔JSGO C, 2〕
       ・In an exploratory analysis of KEYNOTE-A18, progression-free survival gain was seen in FIGO 2014 stage III to IVA and not in node-positive stage IB2 to IIB 〔JSGO〕 〔NCCN〕
@@ -159,19 +157,6 @@ course: Cervical cancer | parallel
       ・Induction is limited to stage IB3 to IIB where IMRT, VMAT or image-guided brachytherapy is unavailable 〔ESMO II, B〕
       ・Chemotherapy before chemoradiotherapy is not suggested 〔JSGO C, 2 against〕
     + INTERLACE {pmid 39419054}
-    ※ IMRT or SBRT is not a routine substitute for brachytherapy 〔NCCN〕
-    ※ The full course of chemoradiotherapy with brachytherapy is completed within 8 weeks 〔ESMO III, A〕 〔NCCN〕
-    ※ Adjuvant chemotherapy after chemoradiotherapy is not suggested 〔JSGO C, 2 against〕
-      ・Four cycles of carboplatin with paclitaxel after chemoradiotherapy did not improve overall survival 〔ESMO〕
-      - OUTBACK {pmid 37080223}
-    ※ Neoadjuvant chemotherapy before radical hysterectomy is not suggested in stage IB to II 〔JSGO C, 2 against〕
-      ・Neoadjuvant chemotherapy followed by surgery did not improve survival over chemoradiotherapy 〔ESMO〕
-      ・Disease-free survival was worse with neoadjuvant chemotherapy followed by surgery in one trial 〔ESMO〕
-      - Gupta et al. {pmid 29432076}
-      - EORTC 55994 {pmid 37656948}
-    ※ Surgical resection is not suggested in stage IIIA to IVA, or in stage IIIC with a primary tumour of IIIA or IIIB extent 〔JSGO C, 2 against〕
-    ※ Surgical staging is not recommended 〔ESMO I, E〕
-      ・Biopsy of pelvic or para-aortic nodes is suggested before treatment when metastasis is suspected and imaging cannot confirm it 〔JSGO C, 2〕
   Recurrent or metastatic disease: local treatment
     branch: RM
     ① Pelvic recurrence without earlier radiotherapy: chemoradiotherapy, with or without brachytherapy 〔JSGO C, 2〕 〔ESMO III, A〕 〔NCCN 2A〕
@@ -287,3 +272,18 @@ panel: Risk groups after radical hysterectomy > After hysterectomy
     ・Tumour size is measured by clinical palpation 〔NCCN〕
   ※ The intermediate-risk criteria were developed mainly in squamous cell carcinoma 〔ESMO〕 〔NCCN〕
     ・In adenocarcinoma, tumour size carries more weight than depth of invasion 〔ESMO〕 〔NCCN〕
+
+panel: Locally advanced disease: radiotherapy timing and excluded strategies > Locally advanced disease, stage IB3 to IVA
+  ① Radiotherapy timing and staging
+    ・IMRT or SBRT is not a routine substitute for brachytherapy 〔NCCN〕
+    ・The full course of chemoradiotherapy with brachytherapy is completed within 8 weeks 〔ESMO III, A〕 〔NCCN〕
+    ・Surgical staging is not recommended 〔ESMO I, E〕, though biopsy of suspected pelvic or para-aortic nodes unconfirmed by imaging is suggested before treatment 〔JSGO C, 2〕
+  ② Strategies not recommended
+    ・Durvalumab with and after chemoradiotherapy did not improve progression-free survival
+    - CALLA {pmid 38039991}
+    ・Adjuvant chemotherapy after chemoradiotherapy is not suggested 〔JSGO C, 2 against〕, with no overall survival gain after four cycles of carboplatin with paclitaxel 〔ESMO〕
+    - OUTBACK {pmid 37080223}
+    ・Neoadjuvant chemotherapy before radical hysterectomy in stage IB to II is not suggested 〔JSGO C, 2 against〕 and did not improve survival over chemoradiotherapy, with worse disease-free survival in one trial 〔ESMO〕
+    - Gupta et al. {pmid 29432076}
+    - EORTC 55994 {pmid 37656948}
+    ・Surgical resection is not suggested in stage IIIA to IVA, or in stage IIIC with a primary tumour of IIIA or IIIB extent 〔JSGO C, 2 against〕

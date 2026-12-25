@@ -76,9 +76,7 @@ source: ASCO-PARP {url https://doi.org/10.1200/JCO-26-02412}
 source: ASCO-REC {url https://doi.org/10.1200/JCO-26-01591}
 branch: EARLY | Stage I–II | sage
 branch: ADV | Stage III–IV at diagnosis | blue
-branch: BRCA | Maintenance, BRCA1/2 mutation | violet
-branch: HRDP | Maintenance, HRD-positive | teal
-branch: HRDN | Maintenance, HRD-negative or unknown | sand
+branch: MAINT | First-line maintenance | violet
 branch: PS | Platinum-sensitive recurrence | apricot
 branch: PR | Platinum-resistant recurrence | rose
 
@@ -238,53 +236,26 @@ course: Ovarian cancer
     ※ Progression during first-line chemotherapy is treated as platinum-resistant disease 〔NCCN 2A〕
       ・Repeat biopsy with molecular profiling is considered 〔ASCO-NACT Moderate, Conditional〕
       ・Options are second-line chemotherapy, a clinical trial or best supportive care, with surgery reserved for palliation 〔JSGO C, 2〕 〔ASCO-NACT Moderate, Strong〕
-    ※ Adding a checkpoint inhibitor to first-line chemotherapy and maintenance is not recommended outside clinical trials 〔ASCO-PARP〕
-      ・Durvalumab or pembrolizumab with olaparib maintenance improved progression-free survival without an overall survival benefit
-      ・Neither trial included a PARP inhibitor maintenance control arm without the checkpoint inhibitor
+    ※ Checkpoint inhibitors and cytotoxic maintenance are not recommended outside clinical trials
+      ・Durvalumab or pembrolizumab with olaparib maintenance improved progression-free survival without overall survival gain, with no PARP-alone control arm 〔ASCO-PARP〕
+      ・Cytotoxic maintenance chemotherapy is not recommended 〔JSGO B, 1 against〕
       ~ DUO-O {pmid 41380962}
       ~ KEYLYNK-001 {pmid 42705254}
-    ※ Mucinous carcinoma: capecitabine or fluorouracil with oxaliplatin 〔NCCN 2A, preferred〕 〔ASCO-NACT〕
-      ・The regimen is not altered on histological subtype alone 〔JSGO B, 2 against〕
-    ※ Carcinosarcoma is treated as high-grade serous carcinoma 〔ESGO IV, A〕 〔NCCN 2A〕
-    ※ Cytotoxic maintenance chemotherapy is not recommended 〔JSGO B, 1 against〕
-    next: Maintenance, BRCA1/2 mutation
-    next: Maintenance, HRD-positive without a BRCA1/2 mutation
-    next: Maintenance, HRD-negative or unknown
-  Maintenance, BRCA1/2 mutation
-    branch: BRCA
-    ① After chemotherapy without bevacizumab: olaparib for 2 years or niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕
+    ※ Histotype notes: mucinous carcinoma uses capecitabine or fluorouracil with oxaliplatin 〔NCCN 2A, preferred〕 〔ASCO-NACT〕, though the regimen is not altered on subtype alone 〔JSGO B, 2 against〕, and carcinosarcoma is treated as high-grade serous carcinoma 〔ESGO IV, A〕 〔NCCN 2A〕
+    next: First-line maintenance
+  First-line maintenance
+    branch: MAINT
+    | Biomarker group | After chemotherapy with bevacizumab | After chemotherapy alone | Rucaparib for 2 years |
+    | BRCA1/2 mutation | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Olaparib for 2 years or niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Option (regional licence limits in band) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
+    | HRD-positive, BRCA wild-type | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 | Option (regional licence limits in band) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
+    | HRD-negative or unknown | Bevacizumab maintenance to 15 months total 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, B〕 〔NCCN 2A〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕, or observation 〔ESGO I, C〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Strong〕 | Option 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕 |
     ~ SOLO-1 {pmid 30345884}
-    ~ PRIMA {pmid 31562799}
-    ② After chemotherapy with bevacizumab: olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕
-      ・Niraparib with bevacizumab is an option when olaparib causes prohibitive toxicity or is contraindicated 〔KSGO-5.1〕 〔NCCN 2A〕
-      ・A PARP inhibitor alone is also an option after bevacizumab 〔NCCN 2A〕
     ~ PAOLA-1 {pmid 31851799}
-    ③ Rucaparib for 2 years (see band for regional licence limits) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
-    ~ ATHENA-MONO {pmid 35658487}
-    next: Recurrence | Relapse
-  Maintenance, HRD-positive without a BRCA1/2 mutation
-    branch: HRDP
-    ① After chemotherapy with bevacizumab: olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕
-    ~ PAOLA-1 {pmid 31851799}
-    ② After chemotherapy without bevacizumab: niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
     ~ PRIMA {pmid 31562799}
-    ③ Rucaparib for 2 years (see band for regional licence limits) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
     ~ ATHENA-MONO {pmid 35658487}
-    ※ Olaparib alone is an option 〔NCCN 2A〕
-      ・Randomised phase III data for olaparib monotherapy in BRCA wild-type, HRD-positive disease are lacking 〔ASCO-PARP〕
-    next: Recurrence | Relapse
-  Maintenance, HRD-negative or unknown
-    branch: HRDN
-    ① After chemotherapy with bevacizumab: bevacizumab maintenance to a total of 15 months 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, B〕 〔NCCN 2A〕
-    ② After chemotherapy without bevacizumab: niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕
-      ・Niraparib is not recommended in this group 〔ASCO-PARP High, Strong〕
-      ・PARP inhibitors provide minimal benefit in homologous recombination-proficient tumours 〔NCCN 2A〕
-      ・No overall survival benefit was seen in the final analysis of PRIMA
-    ~ PRIMA {pmid 31562799}
-    ③ Rucaparib for 2 years (see band for regional licence limits) 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕
-      ・Rucaparib is not recommended in this group 〔ASCO-PARP High, Strong〕
-    ~ ATHENA-MONO {pmid 35658487}
-    ④ Observation 〔ESGO I, C〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Strong〕
+    ※ BRCA1/2 mutation after bevacizumab: niraparib with bevacizumab if olaparib causes prohibitive toxicity or is contraindicated 〔KSGO-5.1〕 〔NCCN 2A〕, or a PARP inhibitor alone 〔NCCN 2A〕
+    ※ HRD-positive, BRCA wild-type: olaparib alone is an option 〔NCCN 2A〕, though randomised phase III monotherapy data are lacking 〔ASCO-PARP〕
+    ※ HRD-negative or unknown: niraparib and rucaparib are not recommended 〔ASCO-PARP High, Strong〕, PARP inhibitor benefit is minimal 〔NCCN 2A〕, and final PRIMA showed no overall survival benefit
     next: Recurrence | Relapse
   Recurrence
     ① Assessment of histotype, BRCA status, prior lines and response, platinum-free interval, feasibility of complete secondary cytoreduction, residual toxicity and patient preference 〔PAGA I–III, A〕 〔ESMO I–III, A〕

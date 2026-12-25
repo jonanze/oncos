@@ -195,7 +195,7 @@ course: Biliary tract cancer | parallel
     ※ Biliary obstruction is drained before systemic therapy starts 〔PAGA IV, A〕 〔ESMO IV, A〕 〔NCCN〕
     ° Toxicity of note: grade 3 to 5 immune-related adverse events are more frequent when a checkpoint inhibitor is added to gemcitabine with cisplatin, without an increase in all grade 3 to 5 adverse events 〔ASCO〕
     next: Second and later lines without a matched treatment | Progression
-  Molecular alteration: matched treatment
+  Molecular alteration: biliary-enriched targets
     branch: MOL
     ① FGFR2 fusion or rearrangement in cholangiocarcinoma, after at least one line: futibatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕, lirafugratinib 〔NCCN 2A, useful in certain circumstances〕, or pemigatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
       ・Lirafugratinib holds a US licence (September 2026) for FGFR inhibitor-naive disease
@@ -220,34 +220,36 @@ course: Biliary tract cancer | parallel
     ④ BRAF V600E mutation, after at least one line: dabrafenib with trametinib 〔PAGA III, A〕 〔ESMO I, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
     ~ ROAR {pmid 32818466}
     ~ NCI-MATCH Subprotocol H {pmid 41533998}
-    ⑤ dMMR or MSI-H, after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
+    ※ When a target is found, matched treatment is preferred over chemotherapy in the second line 〔ASCO〕
+    ° Toxicity of note: hyperphosphataemia with FGFR inhibitors 〔ASCO〕, and interstitial lung disease with trastuzumab deruxtecan (US label boxed warning)
+  Molecular alteration: tumour-agnostic and rare targets
+    branch: MOL pale
+    ① dMMR or MSI-H, after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
       ・First-line option if status known before treatment 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Very low, Conditional〕
       ・Dostarlimab is an option after earlier treatment 〔NCCN 2B, useful in certain circumstances〕
         ~ GARNET (dMMR solid tumours) {pmid 37917058}
     ~ KEYNOTE-158 (dMMR or MSI-H) {pmid 31682550}
-    ⑥ TMB-high (10 or more mutations per megabase), after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA IV, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO〕
+    ② TMB-high (10 or more mutations per megabase), after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA IV, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO〕
       ・Nivolumab with ipilimumab is an option for refractory disease 〔NCCN 2A, useful in certain circumstances〕 and first line 〔NCCN 2B, useful in certain circumstances〕
         ~ CheckMate 848 {pmid 39107131}
     ~ KEYNOTE-158 (TMB) {pmid 32919526}
-    ⑦ NTRK fusion, after earlier treatment: entrectinib, larotrectinib or repotrectinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
+    ③ NTRK fusion, after earlier treatment: entrectinib, larotrectinib or repotrectinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
       ・All three are first-line options 〔NCCN 2A, useful in certain circumstances〕
       ・Only repotrectinib is used after a prior TRK inhibitor 〔NCCN〕
     ~ Larotrectinib pooled analysis {pmid 29466156}
     ~ Entrectinib integrated analysis {pmid 35144967}
     ~ TRIDENT-1 (NTRK) {pmid 41639379}
-    ⑧ RET fusion, after earlier treatment: selpercatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
+    ④ RET fusion, after earlier treatment: selpercatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
       ・Pralsetinib is an option after earlier treatment, and either drug is a first-line option 〔NCCN 2B, useful in certain circumstances〕
         ~ ARROW {pmid 35962206}
     ~ LIBRETTO-001 {pmid 36108661}
-    ⑨ NRG1 fusion in cholangiocarcinoma, after standard chemotherapy: zenocutuzumab 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
+    ⑤ NRG1 fusion in cholangiocarcinoma, after standard chemotherapy: zenocutuzumab 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
       ・Zenocutuzumab is a first-line option 〔NCCN 2B, useful in certain circumstances〕
     ~ eNRGy {pmid 39908431}
-    ⑩ BRCA1, BRCA2 or PALB2 mutation with response to platinum: a PARP inhibitor is an option 〔PAGA V, B〕 〔ESMO V, B〕
+    ⑥ BRCA1, BRCA2 or PALB2 mutation with response to platinum: a PARP inhibitor is an option 〔PAGA V, B〕 〔ESMO V, B〕
       ・Use within a clinical trial is preferred 〔PAGA〕
     ※ KRAS G12C mutation: adagrasib is an option after earlier treatment 〔NCCN 2A, useful in certain circumstances〕
       ~ KRYSTAL-1 {pmid 37099736}
-    ※ When a target is found, matched treatment is preferred over chemotherapy in the second line 〔ASCO〕
-    ° Toxicity of note: hyperphosphataemia with FGFR inhibitors 〔ASCO〕, and interstitial lung disease with trastuzumab deruxtecan (US label boxed warning)
   After resection
     branch: RES pale
     ① Resected cholangiocarcinoma or GBC: adjuvant S-1 〔PAGA I, A〕, or capecitabine 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕
