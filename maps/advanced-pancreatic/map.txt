@@ -101,7 +101,7 @@ band: Regimens and doses
 
 band: Supportive and local treatment
   ① Primary thromboprophylaxis is considered during chemotherapy without contraindications 〔PAGA I, C〕 〔ESMO I, B〕
-    ・Low-molecular-weight heparin 〔JPS B, weak〕 and direct oral anticoagulants 〔JPS C, weak〕 are unapproved for this use in Japan 〔JPS〕
+    ・Low-molecular-weight heparin 〔JPS B, weak〕 and direct oral anticoagulants 〔JPS C, weak〕 are options for thromboprophylaxis
     ・Prophylactic low-molecular-weight heparin is not recommended due to lack of survival benefit 〔NCCN〕
     ・Grade is lower for Asian patients given lower thrombosis incidence and no survival benefit 〔PAGA〕
   ② Oligometastatic 〔ASTRO Low, Conditional〕 or oligoprogressive disease 〔ASTRO Expert Opinion, Conditional〕: definitive radiotherapy after multidisciplinary discussion
@@ -117,7 +117,6 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
   Locally advanced disease: induction therapy
     branch: LA
     ① Induction chemotherapy for up to 6 months: FOLFIRINOX, mFOLFIRINOX or gemcitabine with nab-paclitaxel 〔PAGA IV, B〕 〔JPS C, weak〕 〔ESMO I, B〕 〔NCCN 2A, preferred〕
-      ・Gemcitabine with nab-paclitaxel holds no EU or US licence in locally advanced disease 〔PAGA〕 〔ESMO〕
       ・NALIRIFOX is a further preferred regimen, extrapolated from metastatic disease 〔NCCN 2A, preferred〕
       ・With a BRCA1/2 or PALB2 variant, cisplatin with gemcitabine or FOLFIRINOX is preferred 〔NCCN 2A, preferred〕 〔JPS C, weak〕
       ・Resectability is reviewed every 2 to 3 months 〔PAGA III, A〕 〔ESMO III, A〕
@@ -151,7 +150,7 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
       - CONKO-007 {pmid 40802908}
     ③ Progression confined to the primary tumour without prior radiotherapy: chemoradiotherapy or SBRT 〔NCCN 2A〕
     ※ Germline BRCA variant without progression on platinum: olaparib maintenance 〔JPS C, weak〕
-      ・EU and US licences for olaparib cover metastatic disease 〔ESMO〕
+      ・Evidence for olaparib maintenance is from metastatic disease 〔ESMO〕
     next: Metastatic disease: second and later lines | Progression
   Metastatic disease: first line
     branch: MET
@@ -159,7 +158,7 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
       ・mFOLFIRINOX is a further option 〔PAGA III, B〕 〔NCCN 2A, preferred〕
       ・FOLFIRINOX or NALIRIFOX is favoured in fit patients
       ・Gemcitabine with nab-paclitaxel is favoured when gastrointestinal toxicity is a concern 〔ESMO〕
-      ・NALIRIFOX has no apparent advantage over FOLFIRINOX 〔NCCN〕 and is unapproved in Japan 〔JPS〕
+      ・NALIRIFOX has no apparent advantage over FOLFIRINOX 〔NCCN〕
       + PRODIGE 4/ACCORD 11 {pmid 21561347}
       + NAPOLI-3 {pmid 37708904}
       + MPACT {pmid 24131140}
@@ -177,9 +176,9 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
       + NCIC PA.3 {pmid 17452677}
       - GEM-CAP {pmid 19858379}
     ※ Untreated metastatic disease: daraxonrasib is useful in certain circumstances 〔NCCN 2B〕, and category 2A for ECOG performance status 2 to 3 〔NCCN 2A〕
-      ・The US licence covers patients unsuitable for multi-agent therapy 〔NCCN〕
+      ・Intended for patients unsuitable for multi-agent therapy 〔NCCN〕
       ・Elsewhere daraxonrasib is given after first-line chemotherapy 〔ESMO〕
-    ※ Nimotuzumab with gemcitabine is licensed in China for KRAS wild-type disease and holds no EU or US licence 〔PAGA〕
+    ※ China only: nimotuzumab with gemcitabine for KRAS wild-type disease 〔PAGA〕
     ※ Relapse 6 months or more after localised therapy: repeat the prior regimen or start another first-line regimen 〔NCCN〕
     next: Metastatic disease: maintenance | No progression
   Metastatic disease: maintenance
@@ -201,7 +200,6 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
     ① RAS G12 mutation, ECOG performance status 0 to 1, after chemotherapy: daraxonrasib 〔ESMO I, A〕 〔NCCN 1, preferred〕
       ・Preferred at performance status 0 to 2 and useful at 3 regardless of RAS status 〔NCCN 1〕
       ・Opinion is divided for RAS wild-type, G13 or Q61 tumours 〔ESMO〕
-      ・The US licence covers metastatic disease after one or more lines 〔NCCN〕, with no EU licence 〔ESMO〕
       ・Extrapolation to locally advanced disease after induction is reasonable 〔NCCN〕
       ・Relapse within 6 months of perioperative therapy is treated identically 〔ESMO I, A〕 〔NCCN 1〕
       + RASolute 302 {pmid 42223072}
@@ -217,7 +215,6 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
       - PANCREOX {pmid 27621395}
     ③ After fluoropyrimidine-based first line: gemcitabine with paclitaxel 〔PAGA III, B〕 〔ESMO I, B〕, gemcitabine with nab-paclitaxel 〔PAGA III, B〕 〔ESMO III, C〕 〔NCCN 2A, preferred〕, or gemcitabine alone 〔PAGA III, B〕 〔ESMO III, C〕 〔NCCN 2A, preferred〕 〔JPS C, weak〕
       ・Offered at ECOG performance status 0 to 2 〔PAGA〕
-      ・Gemcitabine with nab-paclitaxel holds no second-line licence 〔ESMO〕
       ・After NALIRIFOX, a gemcitabine-based regimen is an option 〔ESMO V, C〕
       ・Liposomal irinotecan with 5-FU and leucovorin is an option if irinotecan-naive 〔NCCN 2A, preferred〕
       ※ Gemcitabine with paclitaxel prolonged progression-free survival without an overall survival gain 〔PAGA〕
@@ -244,7 +241,6 @@ panel: Biomarker-directed therapy > Metastatic disease: second and later lines
   ① dMMR or MSI-H: pembrolizumab from the second line 〔PAGA II, B〕 〔JPS C, weak〕 〔ESMO II, B〕 〔NCCN 2A〕
     ・Also an option for tumour mutational burden of 10 or more mutations per megabase 〔JPS D, weak〕 (13 or more 〔NCCN 2A〕), and first line 〔NCCN 2A〕
     ・Nivolumab with ipilimumab is a first-line option for tumour mutational burden of 10 or more at ECOG performance status 0 to 2 〔NCCN 2B〕
-    ・The US licence is tumour-agnostic, whereas the EU licence excludes pancreatic cancer 〔PAGA〕 〔ESMO〕
     ~ KEYNOTE-158 (dMMR or MSI-H) {pmid 31682550}
     ~ KEYNOTE-158 (TMB) {pmid 32919526}
   ② NTRK fusion: larotrectinib or entrectinib 〔PAGA III, A〕 〔JPS C, weak〕 〔ESMO III, A〕 〔NCCN 2A〕, or repotrectinib 〔PAGA III, A〕 〔NCCN 2A〕
@@ -265,7 +261,6 @@ panel: Biomarker-directed therapy > Metastatic disease: second and later lines
   ※ NRG1 fusion: zenocutuzumab after progression on systemic therapy 〔NCCN 2A〕
     ~ eNRGy {pmid 39908431}
   ※ HER2 IHC 3+, or IHC 2+ with amplification: trastuzumab deruxtecan in later lines 〔NCCN 2A〕
-    ・The US tumour-agnostic licence is limited to IHC 3+
     ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials]
   ※ FGFR somatic alteration: futibatinib or pemigatinib in later lines 〔NCCN 2A〕
 

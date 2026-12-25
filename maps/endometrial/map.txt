@@ -87,7 +87,6 @@ band: First-line chemotherapy
     ~ GOG 209 {pmid 33078978}
   ※ Bevacizumab added to carboplatin with paclitaxel did not improve progression-free survival
     ・It is listed for stage III–IV 〔NCCN 2A, preferred〕 and for recurrence 〔NCCN 2A, other recommended〕
-    ・Bevacizumab has no EU or US licence for endometrial cancer
     ・In exploratory analyses of GOG-86P, benefit appeared greater in TP53-mutated or p53-overexpressing tumours
     - GOG-86P {pmid 29804638}
     - MITO END-2 {pmid 31677820}

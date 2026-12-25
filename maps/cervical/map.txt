@@ -141,8 +141,7 @@ course: Cervical cancer | parallel
     + GOG 120 {pmid 10202165}
     + CCCMAC {pmid 19001332}
     ③ Stage IIIA to IVA, and stage IIIC with a primary tumour of IIIA or IIIB extent: chemoradiotherapy with pembrolizumab 〔JSGO B, 2〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, or chemoradiotherapy alone 〔JSGO A, 1〕 〔ESMO I, A〕 〔NCCN 2A〕
-      ・US and EU licences and the category 1 grade cover FIGO 2014 stage III to IVA 〔ESMO〕 〔NCCN〕
-      ・The licence in Japan covers locally advanced disease from November 2024 〔JSGO〕
+      ・The category 1 grade covers FIGO 2014 stage III to IVA 〔ESMO〕 〔NCCN〕
       ・Carboplatin replaces cisplatin with pembrolizumab when cisplatin is contraindicated or unsuitable 〔NCCN 1, preferred〕
     + KEYNOTE-A18 {pmid 38521086}
     ④ Stage IIIC with a primary tumour below IIIA extent: chemoradiotherapy 〔JSGO C, 2〕 〔ESMO I, A〕 〔NCCN 2A〕, with pembrolizumab as an option 〔JSGO B, 2〕 〔NCCN 2B〕
@@ -179,13 +178,11 @@ course: Cervical cancer | parallel
     + KEYNOTE-826 {pmid 34534429}
     ② PD-L1 CPS below 1: bevacizumab with platinum and paclitaxel 〔JSGO B, 1〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, or pembrolizumab with platinum and paclitaxel, with or without bevacizumab 〔JSGO B, 1〕
       ・Platinum and paclitaxel alone are given when bevacizumab is contraindicated 〔JSGO B, 1〕 〔ESMO I, A〕 〔NCCN 1, other recommended〕
-      ・The licence in Japan covers pembrolizumab with chemotherapy whatever the PD-L1 CPS 〔JSGO〕
       ・In KEYNOTE-826, the subgroup with PD-L1 CPS below 1 was small and the benefit of pembrolizumab remains uncertain 〔JSGO〕 〔ESMO〕
     + GOG 240 {pmid 24552320}
     ※ Atezolizumab with bevacizumab, platinum and paclitaxel is an option whatever the PD-L1 status 〔NCCN 1, preferred〕
       + BEATcc {pmid 38048793}
     ※ Cadonilimab with platinum and paclitaxel, with or without bevacizumab, improved progression-free and overall survival in a trial run only in China
-      ・Cadonilimab has no EU or US licence
       + COMPASSION-16 {pmid 39426385}
     ③ Earlier platinum or impaired renal function: carboplatin in place of cisplatin 〔JSGO B, 1〕 〔NCCN 1, other recommended〕
       ・Category 1 applies after earlier cisplatin 〔NCCN〕
@@ -219,10 +216,8 @@ course: Cervical cancer | parallel
   Recurrent or metastatic disease: second and later lines
     branch: RM pale
     ① No earlier checkpoint inhibitor: tisotumab vedotin 〔ESMO I, B〕 〔NCCN 1, preferred〕, pembrolizumab 〔ESMO III, B〕 〔NCCN 2A, preferred〕, or cemiplimab 〔JSGO B, 2〕 〔ESMO I, A〕 〔NCCN 2A, other recommended〕
-      ・Tisotumab vedotin has held a licence in Japan since March 2025
-      ・Pembrolizumab is restricted to PD-L1 CPS 1 or more 〔ESMO〕 〔NCCN〕, with a US licence and no EU licence 〔ESMO〕
-      ・Cemiplimab is given regardless of PD-L1 status 〔JSGO〕 〔ESMO〕, with an EU licence and no US licence 〔ESMO〕
-      ・Cemiplimab has held a licence in Japan since March 2023 〔JSGO〕
+      ・Pembrolizumab is restricted to PD-L1 CPS 1 or more 〔ESMO〕 〔NCCN〕
+      ・Cemiplimab is given regardless of PD-L1 status 〔JSGO〕 〔ESMO〕
     + innovaTV 301 {pmid 38959480}
     ~ KEYNOTE-158 {pmid 30943124}
     + EMPOWER-Cervical 1 {pmid 35139273}
@@ -231,14 +226,13 @@ course: Cervical cancer | parallel
       ・Single agents include paclitaxel, nab-paclitaxel, docetaxel, gemcitabine, vinorelbine, irinotecan, pemetrexed, topotecan and fluorouracil 〔ESMO〕 〔NCCN〕
       ・Bevacizumab alone is also listed as a single-agent option 〔NCCN〕
     ③ HER2 IHC 3+: trastuzumab deruxtecan 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕
-      ・The US tumour-agnostic licence covers HER2 IHC 3+ only, while IHC 2+ also qualifies without that licence 〔NCCN〕
+      ・HER2 IHC 2+ also qualifies 〔NCCN〕
     ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials] {pmid 37870536}
     ④ dMMR, MSI-H or TMB-high tumours: pembrolizumab 〔JSGO C, 2〕 〔NCCN 2A, preferred〕
       ・Dostarlimab is an option for dMMR or MSI-H tumours 〔NCCN 2A, preferred〕
     ~ KEYNOTE-158 (MSI-H or dMMR) {pmid 31682550}
     ~ KEYNOTE-158 (TMB) {pmid 32919526}
     ⑤ NTRK or RET gene fusion: larotrectinib, entrectinib or repotrectinib for NTRK, or selpercatinib for RET 〔NCCN 2A, useful in certain circumstances〕
-      ・Each drug holds a tumour-agnostic US licence for its fusion
     ※ Ipilimumab with nivolumab is an option 〔NCCN 2A, other recommended〕
       ・Nivolumab alone is an option for PD-L1-expressing tumours 〔NCCN 2A, useful in certain circumstances〕
       ・Pembrolizumab with tisotumab vedotin is an option for PD-L1-expressing tumours without an earlier checkpoint inhibitor 〔NCCN 2A, useful in certain circumstances〕

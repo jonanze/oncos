@@ -87,7 +87,7 @@ course: Small-cell lung cancer
       + JCOG9511 {pmid 11784874}
       - SWOG S0124 {pmid 19349543}
     ④ Serplulimab with carboplatin and etoposide
-    ・It holds an EU licence, and the phase 3 trial ran mostly in China
+    ・The phase 3 trial ran mostly in China
       + ASTRUM-005 {pmid 36166026}
     ※ Brain metastases 〔NCCN 2A〕
     ・Symptomatic metastases receive brain radiotherapy first unless systemic treatment is urgent
@@ -105,7 +105,6 @@ course: Small-cell lung cancer
     ・Carboplatin and irinotecan did not improve overall survival over carboplatin and etoposide
       - JCOG1201/TORG1528 {pmid 37156212}
     ※ Pembrolizumab improved progression-free survival, but overall survival did not meet its significance boundary
-    ・Pembrolizumab is not licensed for this setting
       ~ KEYNOTE-604 {pmid 32468956}
     next: Extensive stage, after induction | No progression
   Surgery or SABR
@@ -179,7 +178,6 @@ course: Small-cell lung cancer
       ・No recommendation is made because two randomised trials had conflicting results 〔JLCS〕
     ② Durvalumab every 4 weeks for up to 24 months without progression after chemoradiotherapy 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS B, 1〕
     ・ADRIATIC enrolled patients with ECOG performance status 0 to 1
-    ・Durvalumab holds an EU licence for this setting
       + ADRIATIC {pmid 39268857}
     ※ Atezolizumab with and after chemoradiotherapy, or for 1 year after it, did not improve overall survival
       - NRG LU005 {pmid 41529214}
@@ -190,7 +188,6 @@ course: Small-cell lung cancer
     ① Atezolizumab or durvalumab maintenance until progression 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
     ② After induction with atezolizumab: atezolizumab with lurbinectedin 〔NCCN 1, preferred〕
     ・Eligible patients have at least stable disease after 4 cycles, ECOG performance status 0 to 1 and no brain metastases at any time
-    ・This regimen holds US and EU licences
       + IMforte {pmid 40473449}
     ③ After induction with durvalumab: tarlatamab with durvalumab 〔NCCN 1, preferred〕
       + DeLLphi-305 {pmid 42929702}
@@ -214,11 +211,10 @@ course: Small-cell lung cancer
     ※ Brain-only progression: continue systemic treatment with brain radiotherapy 〔NCCN 2A〕
     ※ Immunotherapy alone is not recommended outside a trial 〔ASCO Moderate, Strong〕, nor continued after progression on maintenance 〔ASCO Not applicable, Strong〕
     ・Nivolumab or pembrolizumab is an option without prior immunotherapy 〔NCCN 2A, other recommended〕
-    ※ Lurbinectedin: US single-agent second-line licence was withdrawn on 30 September 2026, and it was never licensed alone in the EU
-    ・In LAGOON, single-agent lurbinectedin did not improve overall survival over topotecan or irinotecan, though it remains listed without prior lurbinectedin 〔NCCN 2B, other recommended〕
+    ※ In LAGOON, single-agent lurbinectedin did not improve overall survival over topotecan or irinotecan, though it remains listed without prior lurbinectedin 〔NCCN 2B, other recommended〕
       - LAGOON {pmid 43143305}
       ~ PM1183-B-005-14 {pmid 32224306}
-    ※ B7-H3 antibody-drug conjugates: tambotatug pelitecan and risvutatug rezetecan improved overall survival over topotecan at interim phase 3 analyses in China, not licensed in the EU or US
+    ※ B7-H3 antibody-drug conjugates: tambotatug pelitecan and risvutatug rezetecan improved overall survival over topotecan at interim phase 3 analyses in China
       + TAISHAN-302 {pmid 42734213}
       + ARTEMIS-008 {pmid 43112883}
     next: Platinum-sensitive relapse | Relapse ≥ 90 days
@@ -226,7 +222,7 @@ course: Small-cell lung cancer
   Platinum-sensitive relapse
     branch: REL pale
     ① Tarlatamab 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕
-    ・Recommended at ECOG performance status 0 to 1 〔JLCS B, 1〕, holding US and EU licences
+    ・Recommended at ECOG performance status 0 to 1 〔JLCS B, 1〕
       + DeLLphi-304 {pmid 40454646}
       ~ DeLLphi-301 {pmid 37861218}
     ° Toxicity of note: cytokine release syndrome and immune effector cell-associated neurotoxicity syndrome (ICANS) require step-up dosing and post-infusion monitoring

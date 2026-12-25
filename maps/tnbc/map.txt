@@ -168,7 +168,6 @@ course: Systemic treatment of triple-negative breast cancer
     ※ Pathological complete response correlates most strongly with survival in triple-negative disease 〔NCCN〕
       * CTNeoBC {pmid 24529560}
     ※ Neoadjuvant durvalumab with chemotherapy (no adjuvant phase) improved survival without a significant rise in pathological complete response 〔St Gallen〕
-      ・Durvalumab has no licence in breast cancer
       - GeparNuevo {pmid 31095287}
     next: Early disease: after neoadjuvant therapy and surgery
   Early disease: after neoadjuvant therapy and surgery
@@ -226,7 +225,7 @@ course: Systemic treatment of triple-negative breast cancer
     + KEYNOTE-355 {pmid 33278935}
     ~ ASCENT-04/KEYNOTE-D19 {pmid 41564397}
     ※ Atezolizumab with nab-paclitaxel is an option with PD-L1 on 1% or more of immune cells, de novo or relapse 12 months or more after adjuvant treatment 〔PAGA II, A〕 〔ESMO II, A〕 〔ASCO Moderate, Strong〕 〔ABC8 II/B〕
-      ・Atezolizumab holds an EU licence and no US licence for this use 〔PAGA〕 〔ESMO〕, and is not combined with paclitaxel 〔ASCO〕
+      ・Atezolizumab is not combined with paclitaxel 〔ASCO〕
       ~ IMpassion130 {pmid 30345906}
       - IMpassion131 {pmid 34219000}
     ② CPS below 10, or immunotherapy unsuitable: sacituzumab govitecan or datopotamab deruxtecan 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or single-agent taxane or anthracycline 〔PAGA〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕 〔ABC8 I/A〕
@@ -239,7 +238,6 @@ course: Systemic treatment of triple-negative breast cancer
     + TROPION-Breast02 {pmid 41937088}
     ③ CPS below 10 with a germline BRCA1/2 variant: olaparib or talazoparib 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or platinum chemotherapy 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕
       ・PARP inhibition is offered after prior neoadjuvant, adjuvant or metastatic chemotherapy 〔ASCO〕, without requiring prior anthracycline and taxane 〔PAGA II, B〕
-      ・In Japan, olaparib is licensed only after an anthracycline and a taxane 〔PAGA〕
       ・It is used first line if unused in early disease, including germline PALB2 variants 〔ABC8〕
       ・Sacituzumab govitecan or datopotamab deruxtecan is also an option 〔ABC8〕
       ・Platinum is preferred after an anthracycline 〔ABC8 I/A〕 and has not been compared with a PARP inhibitor 〔NCCN〕 〔ABC8 II/B〕
@@ -254,7 +252,7 @@ course: Systemic treatment of triple-negative breast cancer
       ・Two or more prior lines are required, including at least one for metastatic disease 〔ABC8〕, whereas both must be metastatic 〔ASCO〕
       ・With a germline BRCA1/2 or PALB2 variant, a PARP inhibitor or carboplatin precedes it in second line 〔ESMO I, A〕
     + ASCENT {pmid 33882206}
-    ※ Sacituzumab tirumotecan improved progression-free and overall survival over chemotherapy after two or more lines in a trial run in China, and has no EU or US licence
+    ※ Sacituzumab tirumotecan improved progression-free and overall survival over chemotherapy after two or more lines in a trial run in China
       + OptiTROP-Breast01 {pmid 40217078}
     ② HER2-low: trastuzumab deruxtecan when not used previously 〔PAGA I, A〕 〔ESMO II, B〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕 〔ABC8 I/B〕
       ・It is used from the second line after metastatic chemotherapy 〔PAGA〕 〔ASCO〕 〔NCCN〕 〔ABC8〕, and from the third line 〔ESMO〕
@@ -262,7 +260,7 @@ course: Systemic treatment of triple-negative breast cancer
       ・The triple-negative cohort of DESTINY-Breast04 showed results consistent with the overall trial population 〔ASCO〕 〔ABC8〕
     + DESTINY-Breast04 {pmid 35665782}
     ③ Germline BRCA1/2 variant: olaparib or talazoparib when unused first line 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or carboplatin-based chemotherapy 〔ESMO II, A〕 〔ABC8 I/A〕
-      ・With a germline PALB2 variant, olaparib or talazoparib is an option after chemotherapy 〔ESMO II, B〕 〔NCCN 2A〕 〔ABC8 II/B〕, with no EU or US licence 〔ESMO〕 〔NCCN〕
+      ・With a germline PALB2 variant, olaparib or talazoparib is an option after chemotherapy 〔ESMO II, B〕 〔NCCN 2A〕 〔ABC8 II/B〕
       ・With a somatic BRCA1/2 variant, olaparib can be considered 〔NCCN 2B〕 〔ABC8 II/B〕
     ④ Further lines: single-agent chemotherapy with eribulin, capecitabine or vinorelbine 〔PAGA〕 〔ESMO I, B〕 〔NCCN 2A〕 〔ABC8 I/A〕
     + EMBRACE {pmid 21376385}
@@ -281,8 +279,7 @@ panel: Chemotherapy in metastatic disease > Metastatic disease: first line
   ③ Reuse of an anthracycline or taxane after a disease-free interval of 12 months or more 〔PAGA II, B〕 〔ABC8 I/B〕
     ・Rechallenge is recommended beyond the third line 〔ESMO II, B〕
   ※ Bevacizumab can be added to a taxane or capecitabine in the first or second line where available 〔PAGA I, C〕
-    ・The EU licence covers first-line use with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months)
-    ・There is no second-line EU licence and no US licence in any line
+    ・Paired first line with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months)
     ・Bevacizumab is an option in the first line only 〔ABC8 I/C〕
 
 panel: Special populations
@@ -295,7 +292,7 @@ panel: Special populations
   + CALOR {pmid 24439313}
   ⑤ Brain metastases: brain imaging without neurological symptoms may be considered when results would change systemic therapy 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕
     ・With a germline BRCA1/2 variant and stable brain metastases, a PARP inhibitor is preferred to chemotherapy 〔ESMO I, A〕
-    ・Trastuzumab deruxtecan is recommended for HER2-low disease with active brain metastases, without an EU or US licence in this setting 〔ESMO III, A〕
+    ・Trastuzumab deruxtecan is recommended for HER2-low disease with active brain metastases 〔ESMO III, A〕
 
 off:
   OptiTROP-Breast03 {pmid 43158512} | No licence or recommendation

@@ -182,7 +182,6 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
     ※ High risk for giredestrant means node-positive disease, or node-negative disease over 1 cm with grade 3, Ki-67 of 20% or more or a high-risk genomic signature 〔ESMO〕 〔NCCN〕
       ・Follow-up in lidERA is short 〔NCCN〕
       ・Giredestrant has not been studied with a CDK4/6 inhibitor 〔ESMO〕, nor in place of one in eligible patients 〔NCCN〕
-      ・Giredestrant has no EU licence 〔ESMO〕, and has held a US licence since November 2026 for stage I to III disease at intermediate or high risk
     ° Toxicity of note: fractures occur with aromatase inhibitors, and venous thromboembolism and endometrial cancer with tamoxifen 〔ASCO〕
     next: Treatment added to endocrine therapy in higher-risk disease
   Treatment added to endocrine therapy in higher-risk disease
@@ -199,7 +198,6 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
     ③ Node-positive (excluding micrometastasis) or high-risk node-negative disease: ribociclib 400 mg daily on days 1 to 21 of 28 for 3 years with an aromatase inhibitor 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
       ・High-risk node-negative means over 5 cm, or 2 to 5 cm with grade 3, or grade 2 with Ki-67 of 20% or more or high genomic risk 〔NCCN〕
       ・Both CDK4/6 inhibitors apply to high-risk stage II or III disease before or after menopause 〔ESMO I, A〕
-      ・Ribociclib is not licensed for early breast cancer in Japan or Korea 〔PAGA〕
       ・Before menopause, ribociclib is given with ovarian function suppression 〔NCCN〕 and never with tamoxifen because of QTc prolongation risk 〔ASCO〕
       ・Ribociclib is also considered after a pathological complete response 〔NCCN〕
     ~ NATALEE {pmid 38507751}

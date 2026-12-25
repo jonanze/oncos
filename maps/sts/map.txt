@@ -181,15 +181,12 @@ course: STS | parallel
       ~ ALKA/STARTRK {pmid 31838007}
       ~ TRIDENT-1 (NTRK) {pmid 41639379}
     ② RET fusion: selpercatinib 〔NCCN〕
-      ・Selpercatinib holds a US tumour-agnostic licence
     ③ TMB-high or MSI-H/dMMR disease after earlier treatment: pembrolizumab 〔NCCN〕
-      ・Pembrolizumab holds US tumour-agnostic licences for both indications
       ~ KEYNOTE-158 (TMB) {pmid 32919526}
       ~ KEYNOTE-158 (MSI-H/dMMR) {pmid 31682550}
   Histotype-specific treatment
     branch: HIS
     ① Alveolar soft part sarcoma: atezolizumab, axitinib with pembrolizumab, pembrolizumab, pazopanib or sunitinib 〔NCCN〕
-      ・Atezolizumab holds a US licence for alveolar soft part sarcoma
       ・PD-1 and PD-L1 inhibitors show activity 〔ESMO〕
       ~ Atezolizumab in ASPS (Chen / Van Tine) {pmid 37672694}
       ~ Wilky 2019 {pmid 31078463}
@@ -199,7 +196,6 @@ course: STS | parallel
       ・Doxorubicin with dacarbazine is an option 〔ESMO IV, B〕 〔NCCN〕
       ~ Martin-Broto 2019 {pmid 30578023}
     ④ Malignant PEComa: nab-sirolimus 〔NCCN〕
-      ・Holds a US licence for this indication
       ・Sirolimus, everolimus and temsirolimus are options 〔ESMO〕 〔NCCN〕
       ~ AMPECT {pmid 34637337}
     ⑤ Dermatofibrosarcoma protuberans, advanced or with fibrosarcomatous change: imatinib 〔ESMO III, A〕 〔NCCN〕
@@ -247,7 +243,7 @@ course: STS | parallel
     next: Leiomyosarcoma after first line | Leiomyosarcoma
     next: Liposarcoma after first line | Liposarcoma
     next: Other non-adipocytic STS after first line | Other non-adipocytic STS
-    ※ Synovial sarcoma with HLA-A*02 and MAGE-A4 expression after chemotherapy: afamitresgene autoleucel, US accelerated licence 〔NCCN〕
+    ※ Synovial sarcoma with HLA-A*02 and MAGE-A4 expression after chemotherapy: afamitresgene autoleucel 〔NCCN〕
       ~ SPEARHEAD-1 {pmid 38554725}
   Leiomyosarcoma after first line
     branch: LMS
@@ -294,7 +290,6 @@ panel: Desmoid tumour (locally aggressive)
 
 panel: Tenosynovial giant cell tumour (locally aggressive)
   ① Disease needing systemic treatment: pexidartinib 〔ESMO〕 〔NCCN 1〕, vimseltinib 〔NCCN 1〕, or pimicotinib 〔NCCN 1〕
-    ・Pexidartinib holds a US licence with no EU licence, and pimicotinib received a US licence in November 2026
     ・Imatinib and nilotinib are options 〔ESMO〕 〔NCCN〕
     ~ ENLIVEN {pmid 31229240}
     ~ MOTION {pmid 38843860}

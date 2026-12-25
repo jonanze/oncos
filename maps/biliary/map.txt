@@ -148,7 +148,7 @@ course: Biliary tract cancer | parallel
       ・Neoadjuvant chemoradiotherapy is not recommended in GBC 〔NCCN〕
     ※ Perioperative gemcitabine with cisplatin improved overall survival over immediate resection in a trial closed early
       ~ GAIN [t-gain]
-    ※ Neoadjuvant toripalimab, lenvatinib and gemcitabine with oxaliplatin improved event-free survival in high-risk iCCA in a trial in China (no EU or US licence)
+    ※ Neoadjuvant toripalimab, lenvatinib and gemcitabine with oxaliplatin improved event-free survival in high-risk iCCA in a trial in China
       ~ GOLP {pmid 41780001}
     next: After resection
   Unresectable disease without distant metastases: local treatment
@@ -169,7 +169,6 @@ course: Biliary tract cancer | parallel
     branch: ADV
     ① ECOG performance status 0 to 1: gemcitabine and cisplatin with durvalumab or pembrolizumab 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕, or gemcitabine and cisplatin with S-1 〔PAGA II, B〕
       ・Durvalumab regimen is an option for recurrence over 6 months after surgery and adjuvant therapy 〔NCCN〕
-      ・S-1 is available in Japan and holds no US licence 〔PAGA〕 〔ASCO〕
     + TOPAZ-1 {pmid 38319896}
     + KEYNOTE-966 {pmid 37075781}
     + KHBO1401-MITSUBA {pmid 35900311}
@@ -198,7 +197,7 @@ course: Biliary tract cancer | parallel
   Molecular alteration: biliary-enriched targets
     branch: MOL
     ① FGFR2 fusion or rearrangement in cholangiocarcinoma, after at least one line: futibatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕, lirafugratinib 〔NCCN 2A, useful in certain circumstances〕, or pemigatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
-      ・Lirafugratinib holds a US licence (September 2026) for FGFR inhibitor-naive disease
+      ・Lirafugratinib is for FGFR inhibitor-naive disease
       ・Erdafitinib is an option after the three preferred agents 〔NCCN 2A, useful in certain circumstances〕
         ~ RAGNAR {pmid 37541273}
     ~ FOENIX-CCA2 {pmid 36652354}
@@ -221,7 +220,7 @@ course: Biliary tract cancer | parallel
     ~ ROAR {pmid 32818466}
     ~ NCI-MATCH Subprotocol H {pmid 41533998}
     ※ When a target is found, matched treatment is preferred over chemotherapy in the second line 〔ASCO〕
-    ° Toxicity of note: hyperphosphataemia with FGFR inhibitors 〔ASCO〕, and interstitial lung disease with trastuzumab deruxtecan (US label boxed warning)
+    ° Toxicity of note: hyperphosphataemia with FGFR inhibitors 〔ASCO〕, and interstitial lung disease with trastuzumab deruxtecan
   Molecular alteration: tumour-agnostic and rare targets
     branch: MOL pale
     ① dMMR or MSI-H, after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
@@ -254,7 +253,6 @@ course: Biliary tract cancer | parallel
     branch: RES pale
     ① Resected cholangiocarcinoma or GBC: adjuvant S-1 〔PAGA I, A〕, or capecitabine 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕
       ・Adjuvant treatment lasts up to 6 months 〔NCCN〕
-      ・Adjuvant capecitabine is not approved in Japan 〔PAGA〕, and S-1 holds no US licence 〔NCCN〕
       ・Capecitabine did not improve overall survival in the intention-to-treat analysis of its trial, and did in the per-protocol analysis 〔PAGA〕 〔ESMO〕 〔NCCN〕
       ・Observation is an alternative after an R0, node-negative resection 〔NCCN 2A〕
     + ASCOT {pmid 36681415}

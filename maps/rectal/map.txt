@@ -72,13 +72,11 @@ course: Stage II and III rectal cancer
     ② Total neoadjuvant therapy not feasible: chemoradiotherapy or short-course radiotherapy, then total mesorectal excision 〔ESMO I, A〕
       ・If unfit for intensive treatment, chemoradiotherapy or radiotherapy alone is used 〔NCCN 2A〕
     ※ Short-course radiotherapy followed by camrelizumab with CAPOX increased the pathological complete response rate in a trial in China
-      ・Camrelizumab holds no EU or US licence
       ~ UNION {pmid 42927765}
     next: Restaging
   dMMR or MSI-H
     branch: dMMR
     ① PD-1 inhibitor for 6 months: dostarlimab 〔ESMO II, A〕, or another PD-1 inhibitor 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
-      ・Dostarlimab holds a US licence and no EU licence
       ・No PD-1 or PD-L1 inhibitor is preferred over another 〔NCCN〕
     ~ Cercek 2022 {pmid 35660797}
     ~ Cercek 2025 {pmid 40293177}

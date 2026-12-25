@@ -254,7 +254,6 @@ course: Hepatocellular carcinoma | parallel
       ・Radiotherapy is also an option when size above 3 cm or location increases recurrence risk after ablation 〔EASL〕
       ・Radiotherapy covers 1 to 3 tumours up to 5 cm in Child-Pugh A to B7 〔JSH〕, or up to 5 tumours 〔NCCN〕
       ・Radiotherapy is avoided at a Child-Pugh score of 8 or more 〔AASLD〕
-      ・Radioembolisation is not approved in Japan 〔PAGA〕
     ⑦ Child-Pugh B or portal hypertension: limited resection in Child-Pugh A or B7 with mild portal hypertension 〔PAGA III, B〕 〔KLCA 3, weak〕 〔ESMO III, B〕 〔EASL 3, weak〕
       ・Limited to Child-Pugh B without portal hypertension in some settings 〔NCCN 2A〕, and to 2 segments or fewer 〔EASL 3, strong〕
     ※ Advanced age alone does not exclude resection 〔JSH B, strong〕 〔KLCA 2, strong〕 〔EASL 3, strong〕
@@ -294,7 +293,6 @@ course: Hepatocellular carcinoma | parallel
     ③ Systemic therapy with TACE: durvalumab with bevacizumab or lenvatinib with pembrolizumab 〔PAGA I, C〕 〔JSH〕 〔ESMO I, C〕, atezolizumab with bevacizumab 〔PAGA I, C〕 〔JSH〕, or lenvatinib if immunotherapy is unfeasible 〔PAGA II, C〕 〔JSH B, weak〕
       ・Long-term survival benefit is unestablished 〔PAGA〕 〔ESMO〕, and routine systemic therapy with TACE is not recommended 〔KLCA〕 〔EASL 2, strong〕
       ・TACE with a tyrosine kinase inhibitor is not recommended 〔ESMO I, E〕 〔NCCN〕 〔EASL 2, strong〕 〔AASLD〕
-      ・No combination of TACE with systemic therapy holds an EU or US licence 〔PAGA〕 〔ESMO〕
       ~ EMERALD-1 {pmid 39798579}
       ~ LEAP-012 {pmid 39798578}
       ~ TACTICS {pmid 31801872}
@@ -327,11 +325,9 @@ course: Hepatocellular carcinoma | parallel
       + HIMALAYA {pmid 38319892}
       + CheckMate 9DW {pmid 40349714}
       ※ Camrelizumab with rivoceranib is recommended 〔PAGA I, B〕 〔ESMO I, B〕
-        ・The regimen holds no EU, US or Korean licence 〔KLCA〕
         ・CARES-310 enrolled mainly in Asia 〔EASL〕, limiting generalisability outside Asia 〔AASLD〕
         + CARES-310 {pmid 37499670}
     ② Unsuitable for an immunotherapy combination: durvalumab 〔PAGA I, A〕 〔JSH A, strong〕 〔ESMO I, A〕 〔NCCN 1〕 〔EASL〕 〔AASLD〕, tislelizumab 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕 〔EASL〕, lenvatinib or sorafenib 〔JSH A, strong〕 〔NCCN 1〕, or pembrolizumab 〔NCCN 2B〕
-      ・Durvalumab alone holds an EU licence and no US licence, and tislelizumab holds neither
       ~ RATIONALE-301 {pmid 37796513}
       ※ First-line nivolumab did not improve overall survival over sorafenib 〔KLCA〕 〔EASL〕 〔AASLD〕
         - CheckMate 459 {pmid 34914889}
@@ -350,7 +346,7 @@ course: Hepatocellular carcinoma | parallel
       - SARAH {pmid 29107679}
     ⑤ Response to systemic therapy: conversion resection 〔KLCA 3, strong〕 〔NCCN〕, resection or transplantation in prospective studies 〔EASL 3, weak〕, or added TACE or ablation 〔JSH〕
     ※ Systemic chemotherapy does not improve survival and is not recommended 〔PAGA II, D〕 〔ESMO II, D〕
-    ※ Sintilimab with a bevacizumab biosimilar and toripalimab with bevacizumab hold Chinese licences 〔PAGA〕 and no EU or US licence
+    ※ China only: sintilimab with a bevacizumab biosimilar and toripalimab with bevacizumab 〔PAGA〕
       ・ORIENT-32 enrolled in China alone, limiting generalisability elsewhere 〔KLCA〕 〔ESMO〕 〔EASL〕
     ※ Stopping immune checkpoint inhibitors after sustained response is decided with the patient 〔EASL 4, weak〕
     next: Advanced stage: second and later lines | Progression
@@ -360,7 +356,6 @@ course: Hepatocellular carcinoma | parallel
       ・A tyrosine kinase inhibitor is recommended after atezolizumab with bevacizumab 〔KLCA 3, strong〕, with STRIDE an alternative 〔KLCA 4, weak〕
       ・A tyrosine kinase inhibitor is an option after STRIDE or nivolumab with ipilimumab 〔KLCA 5, weak〕
       ・Switching requires no prior anti-CTLA-4 exposure 〔NCCN〕
-      ・Lenvatinib holds no EU or US licence for second-line use 〔PAGA〕 〔ESMO〕
       ※ Continuing atezolizumab with a tyrosine kinase inhibitor after progression did not improve survival over the kinase inhibitor alone 〔KLCA〕
         - IMbrave251 [t-imbrave251]
     ② After first-line lenvatinib: sorafenib 〔PAGA IV, C〕 〔JSH〕 〔KLCA 3, strong〕 〔ESMO IV, A〕, regorafenib 〔JSH〕 〔KLCA 4, weak〕 〔ESMO IV, A〕 〔NCCN 1〕, cabozantinib 〔JSH〕 〔ESMO IV, A〕 〔NCCN 1〕, ramucirumab 〔JSH〕 〔ESMO IV, B〕, or atezolizumab with bevacizumab 〔KLCA 3, strong〕 〔NCCN〕
@@ -370,9 +365,6 @@ course: Hepatocellular carcinoma | parallel
       + CELESTIAL {pmid 29972759}
       + REACH-2 {pmid 30665869}
     ④ After sorafenib, without prior immune checkpoint inhibitor: pembrolizumab 〔KLCA 2, strong〕 〔NCCN 2B〕 〔AASLD〕, nivolumab with or without ipilimumab 〔KLCA 3, strong〕 〔NCCN 2A〕, or atezolizumab with bevacizumab 〔KLCA 4, weak〕 〔NCCN 2A〕
-      ・Pembrolizumab 〔NCCN〕 and nivolumab with ipilimumab hold US licences after sorafenib
-      ・Nivolumab alone has held no US licence since 2021
-      ・The EU licence of nivolumab with ipilimumab covers the first line only
       + KEYNOTE-394 {pmid 36455168}
       - KEYNOTE-240 {pmid 31790344}
       ~ CheckMate 040 {pmid 28434648}

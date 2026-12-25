@@ -117,7 +117,7 @@ band: Molecular testing
   ② NRAS and KIT testing in unresectable disease 〔ESMO〕 〔NCCN〕, and NTRK fusion testing when no BRAF or RAS mutation is found 〔ESMO〕
     ・KIT testing is for mucosal or acral melanoma and melanoma on chronically sun-damaged skin 〔NCCN〕
     ・NTRK fusion testing is an option after progression on standard therapy 〔ASCO〕
-  ③ PD-L1 expression on tumour cells in unresectable stage III or IV, to select nivolumab with relatlimab under its EU licence (tumour-cell PD-L1 under 1%) 〔ESMO〕
+  ③ PD-L1 expression on tumour cells in unresectable stage III or IV, to select nivolumab with relatlimab (tumour-cell PD-L1 under 1%) 〔ESMO〕
     ・PD-L1 expression does not determine the choice of treatment 〔NCCN〕
   ④ Metastatic uveal melanoma: HLA-A*02:01 typing on blood 〔ESMO-EURACAN I, A〕 〔NCCN Uveal〕
     ・Typing can be considered in localised uveal melanoma for access to adjuvant trials 〔ESMO-EURACAN V, B〕
@@ -181,7 +181,6 @@ course: Melanoma | parallel
     ① Suspected nodal metastasis: core needle or fine-needle biopsy instead of excisional biopsy 〔NCCN〕, with baseline staging imaging 〔ESMO〕 〔NCCN〕
     ② Clinically detected nodes or resectable in-transit metastases: neoadjuvant nivolumab with ipilimumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 or pembrolizumab 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, then surgery
       ・Upfront wide excision 〔ESMO III, B〕 with complete therapeutic lymph node dissection 〔NCCN 1〕, then adjuvant therapy 〔ESMO I, A〕, is the alternative
-      ・Neither neoadjuvant regimen holds an EU or US licence 〔ESMO〕
       ・Neoadjuvant nivolumab alone or nivolumab with relatlimab is an option 〔NCCN 2A, other recommended〕
       ・Neoadjuvant dabrafenib with trametinib for 4 to 12 weeks is an option for a BRAF V600 mutation when immunotherapy is contraindicated 〔NCCN 2A, useful in certain circumstances〕
       ~ NADINA {pmid 38828984}
@@ -205,7 +204,7 @@ course: Melanoma | parallel
     ② Stage IIIA with a sentinel node deposit under 1 mm: observation in preference to adjuvant therapy 〔ESMO I, D〕 〔NCCN〕
       ・Adjuvant therapy is an option after discussion of risk and benefit 〔ASCO〕
     ③ Resected stage IV with no evidence of disease: nivolumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Weak〕 or pembrolizumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Low, Weak〕
-      ・Nivolumab with ipilimumab is an option for fit patients who accept higher toxicity 〔NCCN 2A, preferred〕 〔ASCO Low, Weak〕 〔ESMO II, C〕, with no EU or US adjuvant licence 〔ESMO〕
+      ・Nivolumab with ipilimumab is an option for fit patients who accept higher toxicity 〔NCCN 2A, preferred〕 〔ASCO Low, Weak〕 〔ESMO II, C〕
       ・BRAF and MEK inhibitors are options for a BRAF V600 mutation 〔NCCN 2B, other recommended〕, including dabrafenib with trametinib for V600E or V600K 〔ASCO Low, Weak〕
       ~ IMMUNED {pmid 32416781}
     ※ Adjuvant regimens not recommended for routine use
@@ -218,7 +217,7 @@ course: Melanoma | parallel
       ~ SWOG S1404 {pmid 34764195}
       + E1609 {pmid 31880964}
       - BRIM8 {pmid 29477665}
-    ※ Individualised neoantigen therapy with intismeran autogene, added to adjuvant pembrolizumab after resection of stage IIB to IV melanoma, prolonged recurrence-free survival over pembrolizumab alone and holds no EU or US licence
+    ※ Individualised neoantigen therapy with intismeran autogene, added to adjuvant pembrolizumab after resection of stage IIB to IV melanoma, prolonged recurrence-free survival over pembrolizumab alone
       ~ KEYNOTE-942 {pmid 38246194}
       ~ INTerpath-001 {pmid 43013837}
     ※ Radiotherapy to the nodal basin can be considered after therapeutic lymph node dissection at high risk of nodal relapse 〔ESMO III, C〕 〔NCCN 2B〕
@@ -247,7 +246,7 @@ course: Melanoma | parallel
       ・Nivolumab with ipilimumab is preferred when it can be given safely and a rapid response is not required 〔ESMO I, A〕
       ・The options are unranked 〔NCCN〕 〔ASCO〕
       ・Combination immunotherapy is for patients with a good performance status who accept greater toxicity 〔NCCN〕 〔ASCO〕
-      ・Nivolumab with relatlimab holds a US licence regardless of PD-L1 expression (EU licence: tumour-cell PD-L1 under 1%) 〔ESMO〕
+      ・Nivolumab with relatlimab is used regardless of PD-L1 expression, or restricted to tumour-cell PD-L1 under 1% 〔ESMO〕
       ・Low-dose ipilimumab with pembrolizumab is an option 〔NCCN 2B, other recommended〕
       + CheckMate 067 {pmid 26027431}
       ~ RELATIVITY-047 {pmid 34986285}
@@ -266,12 +265,11 @@ course: Melanoma | parallel
       ~ COLUMBUS {pmid 29573941}
     ③ Recurrence on or within 6 months of adjuvant or neoadjuvant anti-PD-1 therapy: BRAF and MEK inhibitors for a BRAF V600 mutation 〔ESMO I, A〕
       ・Nivolumab with ipilimumab is an option when a rapid response is not required 〔ESMO II, A〕
-      ・Nivolumab with relatlimab is an option in BRAF wild-type disease (PD-L1 under 1% under EU licence) 〔ESMO I, B〕
-    ④ Recurrence on or within 6 months of adjuvant BRAF and MEK inhibitors: nivolumab with ipilimumab 〔ESMO I, A〕, nivolumab with relatlimab (PD-L1 under 1% under EU licence) 〔ESMO I, B〕, or anti-PD-1 alone 〔ESMO I, A〕
+      ・Nivolumab with relatlimab is an option in BRAF wild-type disease (tumour-cell PD-L1 under 1%) 〔ESMO I, B〕
+    ④ Recurrence on or within 6 months of adjuvant BRAF and MEK inhibitors: nivolumab with ipilimumab 〔ESMO I, A〕, nivolumab with relatlimab (tumour-cell PD-L1 under 1%) 〔ESMO I, B〕, or anti-PD-1 alone 〔ESMO I, A〕
       ・With a contraindication to immunotherapy, the options are BRAF and MEK inhibitors given again more than 3 months after the adjuvant course 〔ESMO V, A〕 and chemotherapy 〔ESMO II, C〕
     ※ A PD-1 or PD-L1 inhibitor added to BRAF and MEK inhibitors is not recommended in the first line 〔NCCN〕 〔ASCO〕
       ・The three-drug combination is an option in later lines 〔NCCN 2A, useful in certain circumstances〕
-      ・Atezolizumab with vemurafenib and cobimetinib holds a US first-line licence 〔NCCN〕 〔ASCO〕
       ~ IMspire150 {pmid 32534646}
       - COMBI-i {pmid 35030011}
       - KEYNOTE-022 {pmid 31171878}
@@ -285,23 +283,20 @@ course: Melanoma | parallel
     ② Progression on anti-PD-1 alone: nivolumab with ipilimumab 〔ESMO II, B〕 〔NCCN 2A, preferred〕 〔ASCO Low, Weak〕, nivolumab with relatlimab 〔ESMO III, B〕 〔NCCN 2A, preferred〕, or ipilimumab alone 〔ESMO II, B〕 〔NCCN 2A, other recommended〕 〔ASCO Low, Weak〕
       ・Ipilimumab-based therapy is for BRAF wild-type disease 〔ASCO Low, Weak〕
       ・Low-dose ipilimumab with pembrolizumab is an option 〔NCCN 2A, preferred〕
-      ・Among checkpoint inhibitors, only pembrolizumab alone and ipilimumab alone hold an EU or US licence after first-line therapy 〔ESMO〕
       ~ SWOG S1616 {pmid 37592104}
       ~ RELATIVITY-020 {pmid 36780608}
       + MDX010-20 {pmid 20525992}
     ③ After anti-PD-1 therapy, and after a BRAF inhibitor for a BRAF V600 mutation: lifileucel 〔ESMO II, B〕 〔NCCN 2A, preferred〕
       ・Selection requires a performance status of 0 or 1, an LDH under twice the upper limit of normal and one to three earlier lines 〔ESMO〕, a resectable lesion for harvest and no active brain metastases 〔NCCN〕
-      ・Lifileucel holds a US licence and no EU licence 〔ESMO〕
       ~ Rohaan et al. {pmid 36477031}
       ~ C-144-01 {pmid 40454684}
     ④ Progression on first-line BRAF and MEK inhibitors: anti-PD-1-based therapy as in the first line 〔ESMO〕 〔NCCN〕 〔ASCO Low, Weak〕
     ⑤ Later lines: rechallenge with immune checkpoint inhibitors 〔ESMO IV, B〕 or BRAF and MEK inhibitors 〔ESMO IV, C〕, from the class not used in the preceding line 〔ESMO〕 〔NCCN〕, or chemotherapy 〔ESMO IV, C〕 〔NCCN 2A, useful in certain circumstances〕
       ・Re-induction with the same class is an option when disease was controlled and relapse occurred more than 3 months after that treatment stopped 〔NCCN〕
       ・Lenvatinib with pembrolizumab is an option 〔NCCN 2A, useful in certain circumstances〕
-      ・Lenvatinib with pembrolizumab holds no EU or US licence for melanoma 〔ESMO〕
       ~ LEAP-004 {pmid 35867951}
     ※ Vusolimogene oderparepvec (RP1) injected into the tumour, with nivolumab, is an option in second or later lines 〔NCCN 2A, other recommended〕
-      ・Vusolimogene oderparepvec with nivolumab holds a US accelerated licence of August 2026 for unresectable cutaneous melanoma that progressed on an anti-PD-1 regimen
+      ・Applies to unresectable cutaneous melanoma that progressed on an anti-PD-1 regimen
       ~ IGNYTE {pmid 40627813}
     ※ Imatinib or another KIT inhibitor is an option for an activating KIT mutation 〔NCCN 2A, useful in certain circumstances〕
       ・Immunotherapy, and BRAF-directed therapy for a BRAF V600 mutation, are more likely to benefit than a KIT inhibitor, whatever the KIT status 〔ASCO〕
@@ -327,7 +322,7 @@ course: Melanoma | parallel
       ・Nivolumab with ipilimumab is for fit patients with mainly extrahepatic disease 〔ESMO-EURACAN〕
       ~ GEM-1402 {pmid 33417511}
       ~ Pelster 2021 {pmid 33125309}
-      ※ Darovasertib with crizotinib prolonged progression-free survival over investigator's choice of therapy as first-line treatment of HLA-A*02:01-negative metastatic uveal melanoma, and holds no EU or US licence
+      ※ Darovasertib with crizotinib prolonged progression-free survival over investigator's choice of therapy as first-line treatment of HLA-A*02:01-negative metastatic uveal melanoma
         ~ OptimUM-02 [t-optimum-02]
     ⑥ Progression on tebentafusp: liver-directed therapy or anti-PD-1-based immunotherapy 〔ESMO-EURACAN V, B〕, or a systemic therapy used in cutaneous melanoma 〔NCCN Uveal〕
     ※ Other systemic options are ipilimumab alone 〔NCCN Uveal 2A, other recommended〕, chemotherapy or trametinib 〔NCCN Uveal 2A, useful in certain circumstances〕
@@ -340,7 +335,6 @@ course: Melanoma | parallel
       ・For HLA-A*02:01-positive patients, consider tebentafusp first 〔ESMO-EURACAN〕
     ② Multifocal liver-confined disease: percutaneous hepatic perfusion with melphalan 〔ESMO-EURACAN II, B〕 〔NCCN Uveal 2A〕, isolated hepatic perfusion 〔ESMO-EURACAN II, B〕, or chemoembolisation or radioembolisation 〔ESMO-EURACAN II, B〕 〔NCCN Uveal 2A〕
       ・Percutaneous hepatic perfusion is given at experienced centres with under 50% of the liver involved 〔NCCN Uveal〕
-      ・The melphalan hepatic delivery system holds a US licence 〔ESMO-EURACAN〕 〔NCCN Uveal〕
       ~ SCANDIUM {pmid 36940407}
       ~ FOCUS {pmid 40192993}
       ~ Hughes 2016 {pmid 26597368}

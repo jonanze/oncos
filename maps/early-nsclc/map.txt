@@ -207,10 +207,9 @@ course: Early and locally advanced NSCLC
       + CheckMate 816 {pmid 35403841}
     ② Perioperative: a PD-1 or PD-L1 antibody continued after surgery 〔JLCS A, 2〕
     ・Pembrolizumab, durvalumab or nivolumab is recommended 〔ESMO I, A〕 〔NCCN 1〕
-    ・Tislelizumab is an option based on a trial conducted in China and holds an EU licence 〔ESMO I, A〕
-    ・The EU licence for neoadjuvant and perioperative nivolumab requires PD-L1 TPS 1% or more
+    ・Tislelizumab is an option based on a trial conducted in China 〔ESMO I, A〕
     ・No preference is stated between neoadjuvant-only and perioperative treatment 〔ESMO〕
-    ・Toripalimab improved event-free survival in a trial conducted in China and holds EU and US licences for other cancers, not for NSCLC
+    ・Toripalimab improved event-free survival in a trial conducted in China
       + KEYNOTE-671 {pmid 37272513}
       ~ AEGEAN {pmid 37870974}
       ~ CheckMate 77T {pmid 38749033}
@@ -296,7 +295,6 @@ course: Early and locally advanced NSCLC
         - CALGB 9633 {pmid 18809614}
     ② Node-negative, whole tumour over 2 cm, pathological stage IA3 to IIIA (excluding T3 and T4 by invasion or nodule): tegafur-uracil for 1 to 2 years
     ・Adenocarcinoma carries a stronger recommendation 〔JLCS A, 1〕 than other histology 〔JLCS C, 2〕
-    ・Tegafur-uracil is licensed in Japan, not in the EU or US
       + Kato 2004 [t-kato-et-al]
       + Meta-analysis 2005 {pmid 16051951}
     next: No driver
@@ -315,7 +313,6 @@ course: Early and locally advanced NSCLC
     branch: ADJ pale
     ① Stage II to IIIA, after chemotherapy: a PD-1 or PD-L1 antibody for 1 year 〔ESMO I, A〕 〔NCCN 1〕
     ・Atezolizumab is used at PD-L1 TPS 1% or more, and in Japan at 50% or more for stage IIA to IIIB 〔JLCS C, 2〕
-    ・The EU licence for atezolizumab requires PD-L1 TPS 50% or more
     ・Evidence for atezolizumab at PD-L1 TPS 1 to 49% is insufficient 〔JLCS〕
     ・Pembrolizumab is used regardless of PD-L1 TPS, though its benefit is unclear below 1% 〔NCCN〕
       ~ IMpower010 {pmid 34555333}
@@ -334,7 +331,6 @@ course: Early and locally advanced NSCLC
       ~ ALINA {pmid 38598794}
       ※ Ensartinib after adjuvant chemotherapy is an option in stage IB to IIIB 〔NCCN 2A〕
       ・Ensartinib improved disease-free survival
-      ・Ensartinib holds a US licence for advanced ALK-positive NSCLC, not for adjuvant treatment
         ~ ELEVATE {pmid 42418775}
     ③ RET, stage IB to IIIA: selpercatinib for 3 years, also after radiotherapy 〔ESMO I, A〕 〔NCCN 1〕
       ~ LIBRETTO-432 {pmid 42223087}
@@ -345,9 +341,8 @@ course: Early and locally advanced NSCLC
     ・After sequential chemoradiotherapy, osimertinib is also recommended 〔ESMO I, A〕 〔NCCN 2A〕
       ~ LAURA {pmid 38828946}
     ② No driver: durvalumab for 12 months starting within 42 days of concurrent chemoradiotherapy 〔JLCS B, 1〕 〔ESMO I, A〕 〔NCCN 1〕, or sugemalimab for up to 24 months after concurrent or sequential chemoradiotherapy 〔ESMO I, A〕
-    ・The EU licence for both durvalumab and sugemalimab requires PD-L1 TPS 1% or more
     ・GEMSTONE-301 enrolled patients in China only
-    ・After sequential chemoradiotherapy, durvalumab is an option 〔ESMO II, B〕 〔NCCN 2A〕, and holds an EU licence for PD-L1 TPS 1% or more, not a US licence
+    ・After sequential chemoradiotherapy, durvalumab is an option 〔ESMO II, B〕 〔NCCN 2A〕
       + PACIFIC {pmid 28885881}
       ~ GEMSTONE-301 {pmid 35038429}
     ° Toxicity of note: radiation and immune-mediated pneumonitis with consolidation durvalumab after thoracic radiotherapy

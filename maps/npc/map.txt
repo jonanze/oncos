@@ -71,10 +71,10 @@ course: Nasopharyngeal carcinoma
     ~ Guo 2025 {pmid 40531520}
     ※ Chemoradiotherapy alone is an alternative 〔NCCN 2B〕
       ・Induction or adjuvant chemotherapy is recommended for every patient in this group 〔CSCO-ASCO〕
-    ※ A PD-1 inhibitor with induction and chemoradiotherapy is not established, and toripalimab is not licensed for this use 〔CSCO-ASCO〕
+    ※ A PD-1 inhibitor with induction and chemoradiotherapy is not established 〔CSCO-ASCO〕
       ~ DIAMOND {pmid 40839372}
       ~ Liu 2024 {pmid 39522541}
-    ※ China only: sintilimab or camrelizumab with induction and chemoradiotherapy (no licence outside China)
+    ※ China only: sintilimab or camrelizumab with induction and chemoradiotherapy
       ~ CONTINUUM {pmid 38824941}
       ~ You 2026 {pmid 41667193}
     next: Chemoradiotherapy
@@ -91,11 +91,11 @@ course: Nasopharyngeal carcinoma
       ・IMRT is delivered to 70 Gy in 33 to 35 fractions with daily image guidance 〔CSCO-ASCO High, Strong〕
     + MAC-NPC {pmid 25957714}
     ② Cisplatin contraindicated: carboplatin or nedaplatin 〔CSCO-ASCO Moderate, Strong〕
-      ・Carboplatin is an alternative 〔NCCN 2A, useful in certain circumstances〕, and nedaplatin is licensed in Japan
+      ・Carboplatin is an alternative 〔NCCN 2A, useful in certain circumstances〕
     ~ Chitapanarux 2007 {pmid 17467265}
     ~ Tang 2018 {pmid 29501366}
     ③ Platinum-ineligible: a concurrent fluoropyrimidine, or radiotherapy alone 〔CSCO-ASCO Low, Conditional〕
-    ※ China only: lobaplatin in place of cisplatin (no licence outside China) 〔CSCO-ASCO Moderate, Strong〕
+    ※ China only: lobaplatin in place of cisplatin 〔CSCO-ASCO Moderate, Strong〕
       ~ Lv 2021 {pmid 33857411}
     next: After chemoradiotherapy
   After chemoradiotherapy
@@ -110,7 +110,7 @@ course: Nasopharyngeal carcinoma
     - Chen 2012 {pmid 22154591}
     ~ Liu 2023 {pmid 37290468}
     ~ Miao 2022 {pmid 36227615}
-    ※ China only: camrelizumab for 1 year after induction and chemoradiotherapy (no licence outside China)
+    ※ China only: camrelizumab for 1 year after induction and chemoradiotherapy
       ~ DIPPER {pmid 40079940}
     next: Surgery or re-irradiation | Locoregional recurrence only
     next: First line, recurrent or metastatic | Distant metastases
@@ -144,7 +144,7 @@ course: Nasopharyngeal carcinoma
       ・Gemcitabine with cisplatin rechallenge is an option more than 6 months after curative treatment
     + GEM20110714 {pmid 27567279}
     ③ Other doublets: cisplatin with 5-FU, docetaxel, paclitaxel, nab-paclitaxel or capecitabine 〔CSCO-ASCO-RM Moderate, Conditional〕 〔NCCN 2A〕
-    ※ China only: camrelizumab with gemcitabine and cisplatin (no licence outside China) 〔CSCO-ASCO-RM High, Strong〕
+    ※ China only: camrelizumab with gemcitabine and cisplatin 〔CSCO-ASCO-RM High, Strong〕
       + CAPTAIN-1st {pmid 34174189}
     ※ PD-L1 testing is not required
     next: Maintenance | Disease control
@@ -179,7 +179,7 @@ course: Nasopharyngeal carcinoma
       ・Pembrolizumab did not improve overall survival over chemotherapy
     - KEYNOTE-122 {pmid 36535566}
     ② After platinum and a PD-1 inhibitor: capecitabine, gemcitabine or docetaxel 〔CSCO-ASCO-RM Moderate, Conditional〕 〔NCCN 2A〕
-    ※ China only: izalontamab brengitecan after two or more lines including platinum and a PD-1 inhibitor (no licence outside China) 〔CSCO-ASCO-RM High, Strong〕
+    ※ China only: izalontamab brengitecan after two or more lines including platinum and a PD-1 inhibitor 〔CSCO-ASCO-RM High, Strong〕
       ~ Yang 2025 {pmid 41125110}
     ※ TMB-high: pembrolizumab 〔NCCN 2A, useful in certain circumstances〕
 
@@ -191,7 +191,7 @@ panel: Induction regimens > Stage II–III except T3 N0
   + Sun 2016 {pmid 27686945}
   ② Cisplatin with 5-FU 〔NCCN 2A〕, docetaxel 〔NCCN 2B〕, paclitaxel or capecitabine 〔CSCO-ASCO High, Strong〕
   + Xie 2025 {pmid 40233976}
-  ※ China only: lobaplatin with 5-FU (no licence outside China) 〔CSCO-ASCO High, Strong〕
+  ※ China only: lobaplatin with 5-FU 〔CSCO-ASCO High, Strong〕
     ~ Lv 2021 {pmid 33857411}
 
 off:

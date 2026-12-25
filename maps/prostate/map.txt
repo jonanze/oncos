@@ -92,7 +92,6 @@ band: ADT, testing and bone
     ・Indicated for metastases in weight-bearing bone or a large prostate mass
   ② Relugolix maintained castration more often than leuprolide 〔NCCN 2A〕
     ・Fewer major cardiovascular events occurred than with leuprolide in a prespecified safety analysis
-    ・Relugolix holds EU and US licences
     ~ HERO {pmid 32469183}
   ③ Intermittent ADT is an option for PSA relapse after a good PSA response 〔NCCN 2A〕
     ・It was non-inferior to continuous ADT for relapse after radiotherapy
@@ -192,14 +191,13 @@ course: Advanced prostate cancer
     ③ BRCA altered: olaparib or niraparib with abiraterone, or talazoparib with enzalutamide 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, A〕
       ・For other HRR genes, talazoparib with enzalutamide is an option 〔NCCN 1, useful in certain circumstances〕
       ・Without an HRR alteration, talazoparib with enzalutamide or olaparib with abiraterone may be considered without a prior ARSI 〔ESMO II, C〕
-      ・Both combinations hold EU licences without a biomarker restriction
     + TALAPRO-2 {pmid 37285865}
     ~ PROpel {pmid 38319800}
     ~ MAGNITUDE {pmid 36952634}
     ※ Olaparib or niraparib with abiraterone prolonged radiographic progression-free survival
       ・Overall survival was not significantly longer
     ※ Sipuleucel-T is an option for asymptomatic or minimally symptomatic disease without liver metastases 〔NCCN 2A, useful in certain circumstances〕
-      ・It holds a US licence, has no EU licence, and is unavailable outside the US
+      ・Available in the US only
       + IMPACT {pmid 20818862}
 
   After ADT and docetaxel
@@ -220,11 +218,9 @@ course: Advanced prostate cancer
       ・For other HRR genes, olaparib is an option 〔NCCN 2A, useful in certain circumstances〕
       ・For PALB2 alterations, a PARP inhibitor is an option 〔ESMO II, B〕
       ・PARP inhibitors are not recommended for most men with CHEK2 or ATM alterations 〔ESMO II, D〕
-      ・Rucaparib holds a US licence, with no EU licence, for prostate cancer
     + PROfound {pmid 32343890}
     ~ TRITON3 {pmid 36795891}
     ③ PSMA PET positive, docetaxel not yet planned: Lu-177 PSMA-617 (7.4 GBq every 6 weeks) 〔NCCN 2A, useful in certain circumstances〕 〔ESMO I, B〕
-      ・It holds a US licence, with no EU licence before a taxane
     ~ PSMAfore {pmid 39293462}
     ※ Lu-177 PSMA-617 before a taxane prolonged radiographic progression-free survival
       ・Overall survival did not differ
@@ -243,7 +239,6 @@ course: Advanced prostate cancer
 
 panel: ARSI options > Metastatic, castration-sensitive
   ① Abiraterone with prednisone 5 mg once daily 〔NCCN 1, preferred〕 〔ESMO I, A〕
-    ・No EU or US licence in low-volume disease
     ・Recommended for de novo disease only 〔ESMO〕
     + LATITUDE {pmid 28578607}
     + STAMPEDE arm G {pmid 28578639}
@@ -282,7 +277,6 @@ panel: Investigational upfront triplet options > Metastatic, castration-sensitiv
   ※ Most patients in AMPLITUDE and TALAPRO-3 had high-volume disease, so benefit in low-volume disease remains uncertain 〔NCCN〕
   ③ PTEN loss: capivasertib with abiraterone 〔NCCN 2B, very select patients only〕
     ・PTEN loss is defined by immunohistochemistry
-    ・It holds a US licence
     ~ CAPItello-281 {pmid 41120017}
     ※ Overall survival was reported only in a later descriptive analysis
   ④ PSMA PET positive: Lu-177 PSMA-617 (7.4 GBq every 6 weeks) with an ARSI 〔NCCN 2A, useful in certain circumstances〕
@@ -297,6 +291,5 @@ panel: Bone metastases, no visceral disease > Metastatic, castration-resistant
     ※ Radium-223 is not recommended with abiraterone because fractures were more frequent
       - ERA 223 {pmid 30738780}
   ② Before any ARSI: radium-223 with enzalutamide and a bone-modifying agent 〔NCCN 1, useful in certain circumstances〕 〔ESMO II, C〕
-    ・No EU or US licence for the combination
     ・Fractures were more frequent than with enzalutamide alone
     + PEACE-3 {pmid 40450503}

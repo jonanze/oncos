@@ -181,7 +181,6 @@ course: Resectable and borderline resectable pancreatic cancer
     branch: BR
     Induction therapy is recommended over upfront surgery 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN〕 to reduce the high R1 resection rate 〔PAGA III, A〕 〔ESMO III, A〕
     ① Induction chemotherapy 〔JPS C, weak〕: FOLFIRINOX, mFOLFIRINOX or gemcitabine with nab-paclitaxel 〔PAGA II, B〕 〔ESMO III, B〕 〔NCCN 2A, preferred〕
-      ・Gemcitabine with nab-paclitaxel holds no EU or US licence as induction therapy 〔PAGA〕 〔ESMO〕
       ・Alternatives are gemcitabine with S-1 〔PAGA II, C〕, oxaliplatin or capecitabine 〔PAGA IV, C〕 〔ESMO II, C〕
       ・With a BRCA1/2 or PALB2 variant, cisplatin with gemcitabine or FOLFIRINOX is preferred 〔NCCN 2A, preferred〕
       - ESPAC5 {pmid 36521500}

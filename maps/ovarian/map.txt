@@ -107,13 +107,11 @@ band: Low-grade serous carcinoma
     ・An aromatase inhibitor is preferred when none was used previously 〔NCCN 2A〕
   ⑤ Recurrence after platinum chemotherapy: trametinib 〔ESGO I, A〕 〔NCCN 2A, useful in certain circumstances〕
     ・Trametinib is recommended after both platinum chemotherapy and hormonal therapy 〔PAGA I, A〕 〔ESMO I, A〕
-    ・Trametinib has no EU or US licence for this indication
     ~ GOG 281/LOGS {pmid 35123694}
     ・Binimetinib is an option 〔NCCN 2B〕
     - MILO {pmid 32822286}
   ⑥ KRAS and BRAF testing to select targeted treatment 〔ESGO IV, C〕 〔NCCN 2A〕
   ※ Avutometinib with defactinib is an option for recurrence with a KRAS mutation 〔NCCN 2A, useful in certain circumstances〕
-    ・It holds accelerated US approval based on response rate
     ・No guideline recommendation is assigned pending progression-free survival data 〔ASCO-REC〕
     ~ RAMP 201 {pmid 40644648}
 
@@ -123,8 +121,7 @@ band: PARP inhibitor maintenance, first line
   ③ Olaparib 300 mg twice daily, rucaparib 600 mg twice daily, or niraparib 200 or 300 mg once daily 〔NCCN 2A〕
     ・Niraparib starts at 200 mg daily when weight is below 77 kg or platelets are below 150,000/µL (150 × 10⁹/L) 〔NCCN 2A〕
     ・Olaparib with bevacizumab is given only when bevacizumab was started with chemotherapy 〔PAGA〕 〔ESMO〕
-  ④ Rucaparib first-line maintenance holds an EU licence only, with no US licence, no approval in Japan or Korea, and no availability in Singapore
-  ⑤ Dose interruption or reduction preferred to early discontinuation for chronic low-grade toxicity 〔ASCO-PARP Low, Strong〕
+  ④ Dose interruption or reduction preferred to early discontinuation for chronic low-grade toxicity 〔ASCO-PARP Low, Strong〕
   ° Toxicity of note: anaemia, thrombocytopenia and hypertension occur with niraparib, and myelodysplastic syndrome or acute myeloid leukaemia with PARP inhibitors
     ・Permanent discontinuation is required for myelodysplastic syndrome, acute myeloid leukaemia or pneumonitis 〔ASCO-PARP High, Strong〕
 
@@ -246,8 +243,8 @@ course: Ovarian cancer
   First-line maintenance
     branch: MAINT
     | Biomarker group | After chemotherapy with bevacizumab | After chemotherapy alone | Rucaparib for 2 years |
-    | BRCA1/2 mutation | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Olaparib for 2 years or niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Option (regional licence limits in band) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
-    | HRD-positive, BRCA wild-type | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 | Option (regional licence limits in band) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
+    | BRCA1/2 mutation | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Olaparib for 2 years or niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Option 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
+    | HRD-positive, BRCA wild-type | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 | Option 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
     | HRD-negative or unknown | Bevacizumab maintenance to 15 months total 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, B〕 〔NCCN 2A〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕, or observation 〔ESGO I, C〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Strong〕 | Option 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕 |
     ~ SOLO-1 {pmid 30345884}
     ~ PAOLA-1 {pmid 31851799}
@@ -291,20 +288,18 @@ course: Ovarian cancer
       ・After prior PARP inhibitor maintenance (without prior bevacizumab 〔ESGO I, A〕), bevacizumab is added to platinum chemotherapy 〔JSGO C, 2〕
       ・After first-line bevacizumab, repeat bevacizumab with platinum chemotherapy is an option 〔JSGO B, 2〕 〔KSGO-5.0 Conditional〕 〔ESGO I, A〕
       ・Carboplatin with pegylated liposomal doxorubicin is the preferred partner for repeat bevacizumab 〔ESGO I, A〕
-      ・Repeat bevacizumab is not licensed in Europe 〔ESMO〕
     ~ OCEANS {pmid 22529265}
     ~ GOG-0213 bevacizumab {pmid 28438473}
     ~ MITO-16b {pmid 33539744}
     + AGO-OVAR 2.21 {pmid 32305099}
     ※ Platinum contraindicated or unsuitable: trabectedin with pegylated liposomal doxorubicin can be considered 〔PAGA II, C〕 〔ESMO II, C〕 〔ESGO II, C〕
       ・Trabectedin added to pegylated liposomal doxorubicin is not recommended 〔ASCO-REC Moderate, Strong〕
-      ・Trabectedin holds an EU licence and no US licence
       ~ OVA-301 {pmid 20516432}
     next: Maintenance after platinum at recurrence | Response
   Maintenance after platinum at recurrence
     branch: PS pale
     ① BRCA1/2 mutation, no prior PARP inhibitor: olaparib, niraparib or rucaparib until progression 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕
-      ・US licences cover niraparib for germline mutations, and olaparib and rucaparib for germline or somatic mutations
+      ・Niraparib applies to germline BRCA1/2 mutations, and olaparib and rucaparib to germline or somatic mutations
       ・Caution is warranted beyond 24 months because of the risk of myelodysplastic syndrome 〔NCCN 2A〕
       ・Bevacizumab is stopped before PARP inhibitor maintenance starts 〔NCCN 2A〕
       ・Combining a PARP inhibitor with bevacizumab is not recommended after recurrence 〔NCCN 2A〕
@@ -314,19 +309,17 @@ course: Ovarian cancer
     ~ ARIEL3 {pmid 28916367}
     ② No BRCA1/2 mutation, no prior PARP inhibitor: niraparib or rucaparib 〔JSGO B, 2〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕
       ・In non-BRCA-mutated disease, maintenance PARP inhibition is not recommended 〔ASCO-PARP〕 and is restricted to BRCA1/2-mutated disease 〔NCCN 2A〕
-      ・US licences for recurrent maintenance were restricted to BRCA1/2-mutated disease after final survival analyses of NOVA and ARIEL3
-      ・EU licences remain unchanged for all three agents, including olaparib regardless of BRCA status 〔ESMO〕
+      ・Restriction to BRCA1/2-mutated disease was based on final survival analyses of NOVA and ARIEL3
+      ・Olaparib is also an option regardless of BRCA status 〔ESMO〕
     ~ NOVA {pmid 27717299}
     ~ ARIEL3 {pmid 28916367}
     ③ After prior PARP inhibitor maintenance: a repeat PARP inhibitor as an option 〔JSGO B, 2〕 〔ESGO II, B〕 〔NCCN 2A〕
       ・Eligibility is restricted to BRCA-mutated disease without progression during prior PARP inhibitor therapy 〔NCCN 2A〕
       ・Prior exposure thresholds are 18 months first line or 12 months in later lines, or 12 months with and 6 months without a BRCA1/2 mutation 〔ESGO II, B〕
       ・Data remain insufficient, and trial participation is encouraged 〔ASCO-PARP〕
-      ・No licence covers repeat PARP inhibitor maintenance 〔ESMO〕
     ~ OReO {pmid 37797734}
     ※ A PARP inhibitor alone is not recommended as treatment of recurrence 〔ASCO-PARP High, Strong〕
       ・Niraparib alone is an option for HRD-positive disease after three or more regimens when platinum is unsuitable 〔JSGO C, 2〕
-      ・US licences for PARP inhibitor monotherapy in recurrence were withdrawn in 2022 and 2023
       ~ SOLO3 {pmid 32073956}
       - ARIEL4 {pmid 35298906}
   Platinum-resistant recurrence
@@ -335,7 +328,6 @@ course: Ovarian cancer
       ・Platinum hypersensitivity or unsuitability, early symptomatic relapse after platinum, or patient preference also warrant non-platinum treatment 〔PAGA II–IV, A〕 〔ESMO II–IV, A〕
     Early palliative care is integrated alongside systemic therapy 〔PAGA I, A〕 〔ESMO I, A〕
     ① High-grade serous carcinoma with FRα in 75% or more of tumour cells at 2+ or 3+ intensity, after one to three lines: mirvetuximab soravtansine 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO-REC High, Strong〕
-      ・Mirvetuximab soravtansine holds EU and US licences
       ° Toxicity of note: blurred vision and keratopathy occur, requiring lubricating eye drops and regular eye examinations
     + MIRASOL {pmid 38055253}
     ② No prior bevacizumab and no contraindication: bevacizumab with weekly paclitaxel, pegylated liposomal doxorubicin or topotecan 〔JSGO B, 2〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A, preferred〕 〔ASCO-REC Moderate, Strong〕
@@ -343,7 +335,7 @@ course: Ovarian cancer
       ・Weekly paclitaxel is the preferred partner 〔ESGO II, A〕
     ~ AURELIA {pmid 24637997}
     ③ Weekly paclitaxel 〔ASCO-REC Moderate, Strong〕, pegylated liposomal doxorubicin 〔ASCO-REC High, Strong〕, gemcitabine 〔ASCO-REC Moderate, Conditional〕 or topotecan as a single agent 〔JSGO B, 2〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, A〕 〔NCCN 2A, preferred〕
-      ・Irinotecan is licensed in Japan for platinum-resistant disease
+      ・Irinotecan is an option in Japan for platinum-resistant disease
       ・Supportive care alone is appropriate when the expected benefit of chemotherapy is limited 〔JSGO C, 2〕 〔ESGO III, A〕
     ~ Gordon 2001 {pmid 11454878}
     - Mutch 2007 {pmid 17602086}
@@ -351,11 +343,10 @@ course: Ovarian cancer
       ・This regimen is used after up to three prior lines including bevacizumab, with no corticosteroid premedication 〔NCCN 2A〕
     + ROSELLA {pmid 40473448}
     ⑤ HER2 IHC 3+ or 2+: trastuzumab deruxtecan 〔KSGO-5.1 III, C〕 〔NCCN 2A, useful in certain circumstances〕
-      ・It holds accelerated US approval for HER2 IHC 3+ solid tumours
       ° Toxicity of note: interstitial lung disease or pneumonitis with trastuzumab deruxtecan, requiring regular monitoring including CT surveillance and prompt corticosteroid treatment for suspected cases
     ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials] {pmid 37870536}
     ※ PD-L1 combined positive score (CPS) 1 or more: pembrolizumab with weekly paclitaxel, with or without bevacizumab 〔NCCN 2A, useful in certain circumstances〕
-      ・This regimen holds a US licence from February 2026 after one or two prior lines
+      ・Given after one or two prior lines
       ・No guideline recommendation is assigned pending the full report 〔ASCO-REC〕
       + KEYNOTE-B96 {pmid 41974150}
     ※ Pembrolizumab is an option for dMMR, MSI-H or TMB of 10 or more mutations per megabase, and dostarlimab for dMMR or MSI-H 〔NCCN 2A, useful in certain circumstances〕

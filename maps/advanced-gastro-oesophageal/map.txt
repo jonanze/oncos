@@ -104,7 +104,6 @@ course: Advanced gastric and oesophageal cancer
     ① PD-L1 CPS 1 or more: zanidatamab and tislelizumab with 5-FU and platinum 〔ESMO I, A〕 〔NCCN 2A, preferred〕, or trastuzumab and pembrolizumab with 5-FU and platinum 〔KGCA High, Strong〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕
       ・Dual immunotherapy-HER2 combinations are restricted to PD-L1 CPS 1 or more 〔ASCO Moderate, Strong〕
       ・Pembrolizumab showed no survival benefit below CPS 1
-      ・Zanidatamab holds a US licence and no EU licence
       ° Toxicity of note: diarrhoea with zanidatamab, managed with antidiarrhoeal prophylaxis and omitting bolus 5-FU
     + HERIZON-GEA-01 {pmid 42202319}
     + KEYNOTE-811 {pmid 37871604}
@@ -137,7 +136,6 @@ course: Advanced gastric and oesophageal cancer
   dMMR or MSI-H
     branch: MSI
     ① First line: nivolumab, pembrolizumab or tislelizumab with chemotherapy at any PD-L1 score 〔PAGA I, A〕 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Conditional〕
-      ・No checkpoint inhibitor holds an EU or US licence specific to dMMR or MSI-H gastro-oesophageal cancer
     ※ Without chemotherapy: pembrolizumab, dostarlimab, or nivolumab with ipilimumab 〔NCCN 2A, preferred〕 〔ASCO Low, Conditional〕
       ・Covers both histologies
       ・Chemotherapy is added initially if rapid symptom control is needed 〔PAGA〕
@@ -149,8 +147,8 @@ course: Advanced gastric and oesophageal cancer
   Oesophageal squamous cell carcinoma
     branch: SCC
     ① PD-L1 1 or more: nivolumab, pembrolizumab or tislelizumab with 5-FU and platinum 〔NCCN 1, preferred〕 〔ASCO Moderate, Conditional〕, nivolumab with ipilimumab 〔JES Strong〕 〔ESMO I, B〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Conditional〕, or toripalimab with paclitaxel and cisplatin 〔ESMO I, A〕
-      ・EU licence cut-offs: nivolumab TPS 1%, pembrolizumab CPS 10, tislelizumab TAP 5% 〔ESMO I, A〕
-      ・Toripalimab holds a PD-L1-independent EU licence and no US licence
+      ・PD-L1 thresholds: nivolumab TPS 1%, pembrolizumab CPS 10, tislelizumab TAP 5% 〔ESMO I, A〕
+      ・Toripalimab applies regardless of PD-L1 status
       ・Nivolumab or pembrolizumab combines with cisplatin and 5-FU (TPS considered for nivolumab) 〔JES Strong〕
       ・Tislelizumab also pairs with platinum and paclitaxel 〔NCCN 2A, preferred〕
       ・Nivolumab with ipilimumab has a lower response rate and more early progression than chemotherapy combinations
@@ -203,7 +201,6 @@ course: Advanced gastric and oesophageal cancer
     ② Irinotecan or a taxane if unused 〔KGCA High, Strong〕 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 1, preferred〕
       ・Irinotecan is preferred over a taxane 〔JGCA recommended〕
     ③ Nivolumab if checkpoint inhibitor-naive 〔JGCA recommended〕 〔KGCA High, Strong〕 〔PAGA I, B〕
-      ・Licensed in Japan, Korea and Singapore, not in the EU or US
       ・ATTRACTION-2 enrolled Asian patients only
     + ATTRACTION-2 {pmid 28993052}
     ※ Optimal sequencing is not established 〔JGCA〕 〔PAGA〕

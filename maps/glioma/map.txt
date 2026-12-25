@@ -165,7 +165,6 @@ band: Molecular testing
   ⑦ IDH-wildtype diffuse glioma: BRAF V600E testing as an option 〔EANO IV, C〕 〔NCCN〕
   ⑧ Mismatch repair testing: age under 50, unusual features or family history 〔EANO〕, or TMB-high newly diagnosed glioblastoma 〔NCCN〕
   ※ Mismatch repair-deficient or TMB-high glioma: checkpoint inhibitor responses are rare, so trials or registries are preferred at diagnosis 〔EANO ESCAT III-A〕 and relapse 〔EANO ESCAT III-B〕
-    ・Pembrolizumab holds tumour-agnostic US licences for MSI-H, mismatch repair-deficient and TMB-high solid tumours
 
 band: Regimens
   ① Temozolomide chemoradiotherapy, 6 weeks: 60 Gy in 30 fractions with daily temozolomide 75 mg/m², then 150 to 200 mg/m² days 1 to 5 every 28 days for six cycles 〔EANO〕 〔NCCN〕 〔ASCO〕
@@ -193,7 +192,6 @@ course: Adult diffuse glioma | parallel
     ④ Eligible patients: clinical trial where available 〔NCCN 2A, preferred〕
     ※ A carmustine wafer at resection of grade 3 or 4 glioma is an option 〔NCCN 2B〕
       ・The survival difference was not significant once grade 3 tumours were excluded 〔EANO〕
-      ・It holds a US licence for newly diagnosed grade 3 or 4 glioma 〔ASCO〕 and recurrent glioblastoma
     next: Glioblastoma, IDH-wildtype: newly diagnosed
     next: Astrocytoma, IDH-mutant
     next: Oligodendroglioma, IDH-mutant and 1p/19q-codeleted
@@ -227,7 +225,6 @@ course: Adult diffuse glioma | parallel
       + CeTeG/NOA-09 {pmid 30782343}
     ※ Bevacizumab added to temozolomide chemoradiotherapy is not recommended 〔ASCO Moderate, Conditional〕 because it did not improve overall survival 〔EANO〕 〔ASCO〕
       ・It may help in large, highly symptomatic tumours threatening radiotherapy completion 〔EANO〕
-      ・Bevacizumab holds a Japanese licence for malignant glioma, including newly diagnosed glioblastoma
       ~ AVAglio {pmid 24552318}
       - RTOG 0825 {pmid 24552317}
     ° Toxicity of note: myelosuppression with temozolomide, particularly thrombocytopenia 〔EANO〕
@@ -243,7 +240,7 @@ course: Adult diffuse glioma | parallel
       ~ EORTC 22845 {pmid 16168780}
     ② Grade 2, residual disease or recurrence after surgery alone, radiotherapy and chemotherapy deferred: vorasidenib 〔EANO ESCAT I-A〕 〔NCCN 1, preferred〕 〔ASCO High, Conditional〕, or observation 〔NCCN 2A〕 〔ASCO Low, Conditional〕
       ・Ivosidenib is an alternative for IDH1-mutant tumours when vorasidenib causes intolerable toxicity 〔NCCN 2A, useful in certain circumstances〕
-      ・Vorasidenib holds a US licence from age 12 after biopsy or resection 〔ASCO〕, and an EU licence from 40 kg for predominantly non-enhancing tumours after surgery alone without immediate need for radiotherapy or chemotherapy
+      ・Vorasidenib is used from age 12 (or weight 40 kg or more) for predominantly non-enhancing tumours after biopsy or resection 〔ASCO〕
     ~ INDIGO {pmid 37272516}
     ※ Vorasidenib evidence is inadequate with measurable or nodular enhancement, uncontrolled seizures or brainstem involvement 〔ASCO〕
       ・INDIGO enrolled patients aged 12 or older, 1 to 5 years after surgery alone, with measurable non-enhancing disease 〔NCCN〕 〔ASCO〕
@@ -268,7 +265,7 @@ course: Adult diffuse glioma | parallel
     ② Grade 2, residual disease or recurrence after surgery alone, radiotherapy and chemotherapy deferred: vorasidenib 〔EANO ESCAT I-A〕 〔NCCN 1, preferred〕 〔ASCO High, Conditional〕, or observation 〔EANO〕 〔NCCN 2A〕 〔ASCO Low, Conditional〕
       ・Observation after incomplete resection is limited to patients under age 40 with seizures as the only symptom 〔EANO〕
       ・Ivosidenib is an alternative for IDH1-mutant tumours when vorasidenib causes intolerable toxicity 〔NCCN 2A, useful in certain circumstances〕
-      ・Vorasidenib holds a US licence from age 12 after biopsy or resection 〔ASCO〕, and an EU licence from 40 kg for predominantly non-enhancing tumours after surgery alone without immediate need for radiotherapy or chemotherapy
+      ・Vorasidenib is used from age 12 (or weight 40 kg or more) for predominantly non-enhancing tumours after biopsy or resection 〔ASCO〕
     ~ INDIGO {pmid 37272516}
     ※ Vorasidenib evidence is inadequate with measurable or nodular enhancement, uncontrolled seizures or brainstem involvement 〔ASCO〕
       ・INDIGO enrolled patients aged 12 or older, 1 to 5 years after surgery alone, with measurable non-enhancing disease 〔NCCN〕 〔ASCO〕
@@ -306,7 +303,6 @@ course: Adult diffuse glioma | parallel
       ・No treatment for recurrent glioblastoma has a proven overall survival benefit 〔EANO〕 〔ASCO〕
       ・Temozolomide rechallenge is limited to methylated tumours 〔EANO〕 after a long interval since prior temozolomide 〔NCCN〕 〔ASCO〕
       ・Bevacizumab provides transient symptom control with reduced steroid use 〔EANO〕 〔ASCO〕
-      ・Bevacizumab holds US 〔NCCN〕 〔ASCO〕 and Japanese licences for recurrent glioblastoma, not an EU licence 〔EANO〕
     - EORTC 26101 {pmid 29141164}
     ③ Symptomatic circumscribed recurrence at least 6 months after surgery: second surgery 〔EANO II, B〕 〔NCCN 2A〕
       ・Benefit may be limited to gross total resection of enhancing tumour 〔EANO〕
@@ -314,18 +310,16 @@ course: Adult diffuse glioma | parallel
       ・Added to bevacizumab, re-irradiation prolonged progression-free survival but not overall survival 〔EANO〕 〔NCCN〕
     - RTOG 1205 {pmid 36260832}
     ⑤ BRAF V600E: dabrafenib with trametinib, or cobimetinib with vemurafenib 〔NCCN 2A, useful in certain circumstances〕
-      ・Dabrafenib with trametinib holds a tumour-agnostic US licence after earlier treatment
     ~ ROAR glioma cohorts {pmid 34838156}
     ~ NCI-MATCH subprotocol H {pmid 41533998}
     ⑥ NTRK fusion: larotrectinib, entrectinib or repotrectinib 〔NCCN 2B, useful in certain circumstances〕
       ・Evidence of clinical benefit in adult glioma is limited 〔EANO〕
-      ・Larotrectinib, entrectinib and repotrectinib hold tumour-agnostic EU and US licences
     ~ ALKA-372-001/STARTRK {pmid 31838007}
     ⑦ Poor performance status: best supportive care 〔NCCN 2A〕
     ※ Regorafenib improved overall survival over lomustine in a randomised phase 2 trial 〔ASCO〕
       ・Control survival was shorter than expected, and larger trials are needed 〔ASCO〕
       + REGOMA {pmid 30522967}
-    ※ Tumour-treating fields are an option 〔NCCN 2B〕 with a US licence for recurrent glioblastoma 〔NCCN〕
+    ※ Tumour-treating fields are an option for recurrent glioblastoma 〔NCCN 2B〕
       ・They were not superior to chemotherapy of the physician's choice 〔EANO〕 〔ASCO〕
       - EF-11 {pmid 22608262}
     ※ Continuing any treatment, including bevacizumab, beyond confirmed progression is advised against 〔EANO〕

@@ -81,7 +81,7 @@ band: Anti-HER2 therapy at every line
   + H0648g {pmid 11248153}
   ② Continuation of anti-HER2 therapy in each further line after progression 〔PAGA〕 〔NCCN 2A〕 〔ABC8 I/A〕
     ・The regimen depends on prior anti-HER2 therapy, disease-free interval and drug availability 〔NCCN〕 〔ABC8 I/A〕
-  ③ Approved biosimilars as replacements for trastuzumab 〔NCCN〕 〔ASCO〕 〔ABC8 I/A〕
+  ③ Biosimilars as replacements for trastuzumab 〔NCCN〕 〔ASCO〕 〔ABC8 I/A〕
     ・Subcutaneous trastuzumab, alone or with pertuzumab, can replace intravenous formulations, but not trastuzumab emtansine or trastuzumab deruxtecan 〔NCCN〕
     ・Data remain insufficient to recommend the subcutaneous route 〔ASCO〕
   ④ Older patients: anti-HER2 therapy unless an absolute cardiac contraindication exists 〔ABC8 I/A〕
@@ -102,7 +102,7 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
   First line, de novo disease or relapse more than 12 months after neoadjuvant or adjuvant anti-HER2 therapy
     branch: FIRST
     ① Fit for chemotherapy: trastuzumab and pertuzumab with docetaxel 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕 〔ABC8 I/A〕 or paclitaxel 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔ASCO High, Strong〕 〔ABC8 I/B〕, or trastuzumab deruxtecan with pertuzumab 〔ESMO I, A〕 〔NCCN 2A, preferred〕 〔ABC8 I/A〕
-      ・Trastuzumab deruxtecan with pertuzumab is an option where approved, weighing progression-free survival gain against immature overall survival data, toxicity and later-line activity 〔ABC8〕
+      ・Trastuzumab deruxtecan with pertuzumab weighs progression-free survival gain against immature overall survival data, toxicity and later-line activity 〔ABC8〕
       ・The taxane runs for 4 to 6 months or to maximal response, unless limiting toxicity requires earlier discontinuation 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Intermediate, Moderate〕
       ・Nab-paclitaxel can replace docetaxel or paclitaxel 〔PAGA II, A〕 〔ESMO II, A〕 〔ABC8 II/B〕, limited to medical necessity such as hypersensitivity 〔NCCN〕
       ・Alternative chemotherapy partners for trastuzumab and pertuzumab are eribulin 〔ABC8 I/A〕, vinorelbine 〔ESMO III, A〕 〔ABC8 II/A〕 and capecitabine 〔ABC8 I/A〕
@@ -113,9 +113,9 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     ~ JBCRG-M06/EMERALD {pmid 42480197}
     ② Taxane contraindicated: trastuzumab and pertuzumab with capecitabine or vinorelbine 〔PAGA III, C〕 〔ESMO III, C〕
     ③ Chemotherapy contraindicated, HR-negative: trastuzumab with or without pertuzumab 〔PAGA III, C〕 〔ESMO III, C〕 〔ABC8 Expert opinion/C〕
-    ※ Anbenitamab with albumin-bound docetaxel (HB1801) improved progression-free survival over docetaxel with trastuzumab and pertuzumab in a trial run in China, and anbenitamab has no EU or US licence
+    ※ Anbenitamab with albumin-bound docetaxel (HB1801) improved progression-free survival over docetaxel with trastuzumab and pertuzumab in a trial run in China
       ~ HEALER {pmid 42929681}
-    ※ Pyrotinib added to trastuzumab and docetaxel improved progression-free survival in a trial run in China 〔PAGA〕, and pyrotinib has no EU or US licence
+    ※ Pyrotinib added to trastuzumab and docetaxel improved progression-free survival in a trial run in China 〔PAGA〕
       ~ PHILA {pmid 37907210}
     next: Maintenance after induction chemotherapy
   Relapse during or within 12 months of neoadjuvant or adjuvant anti-HER2 therapy
@@ -140,7 +140,6 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     ~ PATINA {pmid 41604639}
     ~ PERTAIN {pmid 30106636}
     ※ Maintenance starts after a response or stable disease on induction chemotherapy and continues until progression or unacceptable toxicity 〔PAGA I, A〕 〔ESMO〕 〔NCCN〕 〔ASCO Intermediate, Moderate〕 〔ABC8 Expert opinion/B〕
-    ※ As maintenance, palbociclib and tucatinib hold a US licence and no EU licence 〔ESMO〕
     ※ In sustained complete remission, the optimal duration of anti-HER2 therapy is unknown 〔NCCN〕 〔ASCO〕
       ・Stopping anti-HER2 therapy after several years of sustained complete remission may be considered when rechallenge is available 〔ABC8 Expert opinion/C〕
     next: Second line, after progression on first-line treatment
@@ -151,9 +150,9 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     + DESTINY-Breast03 {pmid 35320644}
     + HER2CLIMB {pmid 31825569}
     + EMILIA {pmid 23020162}
-    ※ Pyrotinib with capecitabine, tested in a trial run in China, is licensed there for second-line treatment after a taxane or an anthracycline 〔PAGA〕, and pyrotinib has no EU or US licence
+    ※ China only: pyrotinib with capecitabine for second-line treatment after a taxane or an anthracycline 〔PAGA〕
       ~ PHOEBE {pmid 33581774}
-    ※ Trastuzumab botidotin and trastuzumab rezetecan improved progression-free survival over trastuzumab emtansine and over pyrotinib with capecitabine, respectively, in trials run in China, and neither has an EU or US licence
+    ※ Trastuzumab botidotin and trastuzumab rezetecan improved progression-free survival over trastuzumab emtansine and over pyrotinib with capecitabine, respectively, in trials run in China
       ~ KL166-III-06 {pmid 42727044}
       ~ HORIZON-Breast01 {pmid 42385760}
     next: Third line and later
@@ -168,7 +167,6 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     + TH3RESA {pmid 24793816}
     ② After those three regimens: trastuzumab with a chemotherapy not previously used 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 II/A〕, lapatinib with trastuzumab 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 I/B〕 or with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, neratinib with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, or margetuximab with chemotherapy 〔PAGA I, B〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕
       ・Neratinib with capecitabine and margetuximab with chemotherapy are not recommended routinely 〔ABC8 I/D〕
-      ・Neratinib and margetuximab hold a US licence and no EU licence 〔PAGA〕 〔ESMO〕
     ~ EGF100151 {pmid 17192538}
     + EGF104900 {pmid 20124187}
     ~ NALA {pmid 32678716}

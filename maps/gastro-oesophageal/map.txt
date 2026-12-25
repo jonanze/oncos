@@ -133,7 +133,6 @@ course: Localised gastric and oesophageal cancer
     ※ Surgery-containing treatment is preferred over definitive chemoradiotherapy 〔JES Weak〕, though definitive chemoradiotherapy is an alternative 〔NCCN 2A〕
     ※ China only: preoperative camrelizumab with chemotherapy increased pathological complete response
       ・Event-free survival data are immature
-      ・Camrelizumab holds no licence outside China
       ~ ESCORT-NEO {pmid 38956195}
     next: After preoperative treatment
   After gastrectomy
@@ -221,7 +220,6 @@ panel: Investigational and regional perioperative regimens > Gastric adenocarcin
     - JCOG0501 {pmid 33200303}
   ※ China only: camrelizumab and rivoceranib with perioperative SOX increased pathological complete response
     ・Serplulimab with SOX improved event-free survival at CPS 5 or more
-    ・None of the three drugs holds a licence for gastric cancer outside China
     ~ DRAGON IV {pmid 39383487}
     ~ ASTRUM-006 {pmid 42225112}
   ※ For bulky nodal disease, preoperative S-1 with cisplatin is used in Japan

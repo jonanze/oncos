@@ -157,7 +157,6 @@ course: GIST | parallel
       ~ RIGHT {pmid 24140183}
       ~ PAZOGIST {pmid 27068858}
     ※ Pimitespib after imatinib, sunitinib and regorafenib is recommended 〔Asian〕
-      ・Pimitespib is licensed in Japan only
       ~ CHAPTER-GIST-301 {pmid 35688358}
   Imatinib-insensitive or wild-type GIST: treatment by genotype
     branch: GEN
@@ -172,7 +171,7 @@ course: GIST | parallel
       ~ Larotrectinib pooled analysis {pmid 29466156}
       ~ ALKA/STARTRK {pmid 31838007}
       ~ TRIDENT-1 (NTRK) {pmid 41639379}
-    ③ BRAF V600E: dabrafenib with trametinib, which holds a US tumour-agnostic licence 〔Asian〕 〔ESMO V, B〕 〔NCCN〕
+    ③ BRAF V600E: dabrafenib with trametinib 〔Asian〕 〔ESMO V, B〕 〔NCCN〕
       ~ ROAR {pmid 37059834}
       ~ NCI-MATCH subprotocol H {pmid 41533998}
     ④ SDH-deficient GIST: sunitinib or regorafenib 〔Asian〕 〔ESMO III, B〕 〔NCCN〕

@@ -137,7 +137,6 @@ band: Peritoneal mesothelioma
   ・This option applies to epithelioid disease without high-risk features 〔NCCN 2A〕
   ② Unresectable disease or unfit for surgery: systemic treatment as for pleural disease 〔NCCN 2A〕
   ・Every systemic regimen is category 2A, and nivolumab with ipilimumab is preferred
-  ・The EU and US immunotherapy licences cover pleural disease only
   ※ Biphasic or sarcomatoid histology, nodal disease or peritoneal cancer index over 17: systemic treatment first, then reassessment for cytoreduction 〔NCCN 2A〕
   ※ After progression without a previous checkpoint inhibitor, atezolizumab with bevacizumab is an option 〔NCCN 2A, other recommended〕
   ※ No randomised trial has tested cytoreductive surgery with HIPEC, and evidence comes from cohort studies
@@ -156,9 +155,9 @@ course: Unresectable pleural mesothelioma
     ・Bevacizumab is not recommended at ECOG performance status 2 or more, age over 75, cardiovascular disease or bleeding risk 〔ASCO Moderate, Strong〕, though it is an option in fit patients over 75 〔ASCO〕
     ・Immunotherapy benefit persists after treatment is stopped for severe toxicity 〔ASCO Moderate, Strong〕
     ・Evidence for tumour-treating fields with platinum and pemetrexed is insufficient 〔ASCO Very Low, NA〕
-    ・Atezolizumab added to carboplatin, pemetrexed and bevacizumab did not improve overall survival and is not licensed, with greater benefit in the prespecified non-epithelioid subgroup
+    ・Atezolizumab added to carboplatin, pemetrexed and bevacizumab did not improve overall survival, with greater benefit in the prespecified non-epithelioid subgroup
       - BEAT-meso {pmid 39814199}
-    ・In CheckMate 743 and KEYNOTE-483, overall survival gain was largest in non-epithelioid disease and not significant in epithelioid disease, and the EU pembrolizumab licence covers non-epithelioid disease only
+    ・In CheckMate 743 and KEYNOTE-483, overall survival gain was largest in non-epithelioid disease and not significant in epithelioid disease
     next: Non-epithelioid, PS 0–1
     next: Epithelioid, PS 0–1
     next: PS 2 or more
@@ -179,11 +178,10 @@ course: Unresectable pleural mesothelioma
     ① Nivolumab with ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕, or platinum and pemetrexed with or without bevacizumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
     ・Nivolumab with ipilimumab and chemotherapy are equally reasonable options 〔ASCO〕
     ・Nivolumab with ipilimumab is strongly recommended, and chemotherapy with or without pembrolizumab weakly 〔JLCS〕
-    ・Bevacizumab added to cisplatin and pemetrexed is an option 〔JLCS B, 2〕, and holds no licence for mesothelioma
+    ・Bevacizumab added to cisplatin and pemetrexed is an option 〔JLCS B, 2〕
       + EMPHACIS {pmid 12860938}
       + MAPS {pmid 26719230}
     ② Platinum and pemetrexed with pembrolizumab 〔ASCO High, Strong〕 〔NCCN 1, other recommended〕
-    ・Holds a US licence for epithelioid disease, not an EU licence
     ③ Asymptomatic, minimal disease, not for surgery: observation before chemotherapy as an option 〔ASCO Low, Conditional〕 〔NCCN 2A〕
     join: Maintenance or observation | No progression
     join: Second line and beyond | Progression
@@ -212,13 +210,11 @@ course: Unresectable pleural mesothelioma
     branch: SL
     After chemotherapy alone
     ① Immunotherapy: nivolumab alone 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕 〔JLCS B, 1〕, nivolumab with ipilimumab 〔ESMO II, C〕 〔ASCO Moderate, Strong〕 〔NCCN 2A, preferred〕, or pembrolizumab alone 〔ESMO II, C〕
-    ・Nivolumab alone after chemotherapy is licensed in Japan, and none of these agents is licensed for this setting in the EU or US
       ~ MAPS2 {pmid 30660609}
       ~ CONFIRM {pmid 34656227}
       - PROMISE-meso {pmid 32976938}
       ~ KEYNOTE-158 {pmid 33836153}
     ② Gemcitabine with ramucirumab 〔ESMO III, C〕 〔ASCO Moderate, Strong〕 〔NCCN 2A, other recommended〕
-    ・Ramucirumab holds no licence for mesothelioma
       + RAMES {pmid 34499874}
     ③ Vinorelbine or gemcitabine alone 〔ESMO II, B〕 〔NCCN 2A, other recommended〕
     ・Oral vinorelbine is an option 〔ASCO Moderate, Strong〕

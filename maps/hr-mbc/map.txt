@@ -98,8 +98,7 @@ band: Chemotherapy
   ※ Chemotherapy generally continues until progression or intolerable toxicity 〔PAGA I, B〕 〔ASCO〕 〔NCCN 2A〕, within the cumulative anthracycline dose limit 〔PAGA〕
     + Gennari 2011 {pmid 21464403}
   ※ Bevacizumab may be added to capecitabine or a taxane in the first chemotherapy line 〔PAGA I, C〕 〔ESMO I, C〕, and in the second 〔PAGA〕
-    ・The EU licence covers first-line use with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months)
-    ・There is no second-line EU licence and no US licence in any line
+    ・Paired first line with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months)
   ※ Dihydropyrimidine dehydrogenase testing precedes capecitabine 〔ESMO V, A〕
     ・Testing may be considered before treatment or after unexpected toxicity, and deficiency is rare in Asian countries 〔PAGA II, D〕
 
@@ -167,9 +166,9 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
     ~ SOLAR-1 {pmid 31091374}
     ③ ESR1 mutation: elacestrant 〔PAGA〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕 or imlunestrant 〔ESMO I, A〕 〔NCCN 1〕
       ・Candidates with more than 6 months on the prior CDK4/6 inhibitor are preferred 〔ESMO〕 〔ABC8 I/C〕
-      ・Imlunestrant with abemaciclib is an option in ESR1-mutated disease 〔NCCN 1〕, while only imlunestrant monotherapy is approved 〔ABC8〕
-      ・Vepdegestrant is an option after a CDK4/6 inhibitor for metastatic disease 〔NCCN 1〕, where approved 〔ABC8 I/C〕
-      ・Giredestrant with everolimus is an option after progression on or after an aromatase inhibitor with a CDK4/6 inhibitor 〔NCCN 1〕, before chemotherapy where approved 〔ABC8 I/B〕
+      ・Imlunestrant with abemaciclib is an option in ESR1-mutated disease 〔NCCN 1〕
+      ・Vepdegestrant is an option after a CDK4/6 inhibitor for metastatic disease 〔NCCN 1〕 〔ABC8 I/C〕
+      ・Giredestrant with everolimus is an option after progression on or after an aromatase inhibitor with a CDK4/6 inhibitor 〔NCCN 1〕, before chemotherapy 〔ABC8 I/B〕
       ・An oral SERD after progression on another oral SERD is not recommended 〔ABC8 NA/D〕
     ~ EMERALD {pmid 35584336}
     ~ EMBER-3 {pmid 39660834}
@@ -178,16 +177,13 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
     ④ Germline BRCA1/2 variant: olaparib or talazoparib 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Intermediate, Strong〕 〔NCCN 1, preferred〕
       ・A PARP inhibitor replaces chemotherapy from first to third line once endocrine therapy is no longer effective 〔ASCO〕 〔ABC8 Expert opinion/A〕, and appears more effective earlier 〔NCCN〕
       ・Complete endocrine resistance and prior anthracycline and taxane are not required 〔PAGA II, B〕
-      ・In Japan, olaparib is licensed only after an anthracycline and a taxane 〔PAGA〕
     ~ OlympiAD {pmid 28578601}
     ~ EMBRACA {pmid 30110579}
     ⑤ Germline PALB2 or somatic BRCA1/2 variant: olaparib 〔PAGA〕 〔ESMO II, B〕 〔ABC8 II/B〕 or talazoparib 〔ESMO II, B〕 as an option
       ・Olaparib is given after previous chemotherapy for germline PALB2 〔NCCN 2A〕 and is useful in certain circumstances for somatic BRCA1/2 〔NCCN 2B〕
-      ・Neither drug holds an EU or US licence for germline PALB2 〔ESMO〕
     ⑥ No targetable alteration: exemestane with everolimus 〔PAGA I, B〕 〔ESMO I, B〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕, fulvestrant or tamoxifen with everolimus 〔PAGA II, B〕 〔ESMO II, B〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕, fulvestrant with gedatolisib (with or without palbociclib) 〔NCCN 1, preferred〕 〔ABC8 I/B〕, a different CDK4/6 inhibitor with fulvestrant 〔ESMO II, C〕, or fulvestrant alone 〔ESMO I, C〕 〔ASCO〕 〔NCCN 2A〕
       ・Everolimus is also an option irrespective of tumour genomics 〔PAGA〕 〔ASCO〕 〔NCCN〕, and is not reused after progression on everolimus 〔NCCN〕 〔ABC8 NA/E〕
-      ・Gedatolisib applies to PIK3CA wild-type disease after a CDK4/6 inhibitor without prior chemotherapy for advanced disease, where approved 〔ABC8〕
-      ・Fulvestrant or tamoxifen with everolimus holds no EU or US licence 〔ESMO〕
+      ・Gedatolisib applies to PIK3CA wild-type disease after a CDK4/6 inhibitor without prior chemotherapy for advanced disease 〔ABC8〕
       ・CDK4/6 inhibitor rechallenge is considered after a 12-month treatment-free interval 〔PAGA〕
       ・A second CDK4/6 inhibitor is reserved for patients with no other targeted option after more than 12 months on the first, switching both drugs 〔ABC8 II/C〕
     ~ BOLERO-2 {pmid 22149876}

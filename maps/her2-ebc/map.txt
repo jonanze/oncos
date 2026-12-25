@@ -100,7 +100,7 @@ band: Chemotherapy and anti-HER2 regimens
     ~ neoCARHP {pmid 41576297}
     ~ HELEN-006 {pmid 39612919}
   ※ Docetaxel 75 mg/m² and carboplatin AUC 6 are given every 21 days for six cycles, with trastuzumab and pertuzumab every 21 days 〔NCCN〕
-  ※ A US-approved biosimilar can replace trastuzumab, and subcutaneous trastuzumab (alone or with pertuzumab) can replace the intravenous formulation 〔NCCN〕
+  ※ A trastuzumab biosimilar can replace trastuzumab, and subcutaneous trastuzumab (alone or with pertuzumab) can replace the intravenous formulation 〔NCCN〕
   ③ Older patients: geriatric assessment 〔PAGA II, A〕 〔ESMO III, A〕, and standard treatment with appropriate adaptation when fit 〔ESMO I, A〕, using a standard multidrug regimen 〔PAGA II, B〕
   ※ Men receive the same chemotherapy and anti-HER2 therapy as women 〔PAGA IV, A〕 〔ESMO V, A〕 〔NCCN〕
   ※ Fertility preservation is discussed before systemic treatment 〔PAGA V, A〕 〔ESMO V, A〕
@@ -114,7 +114,6 @@ course: Systemic treatment of stage I to III HER2-positive breast cancer | paral
     ~ NeoSphere {pmid 22153890}
     ② Node-positive, cT3 to cT4 or inflammatory disease (ECOG performance status 0 or 1, without active or steroid-treated prior interstitial lung disease): four cycles of trastuzumab deruxtecan then four cycles of paclitaxel with trastuzumab and pertuzumab 〔ESMO I, B〕 〔NCCN 2A, preferred〕
       ・This sequence is considered particularly when an anthracycline is unsuitable 〔ESMO〕
-      ・Trastuzumab deruxtecan before surgery holds a US licence and no EU licence 〔ESMO〕
     ~ DESTINY-Breast11 {pmid 41130363}
     ③ cT1c cN0: neoadjuvant therapy as an option 〔NCCN〕
       ・cT1 cN0 disease is treated with primary surgery 〔ESMO〕
@@ -128,7 +127,6 @@ course: Systemic treatment of stage I to III HER2-positive breast cancer | paral
     ① pT1a-b pN0: weekly paclitaxel for 12 weeks with trastuzumab for 1 year 〔PAGA III, B〕 〔St Gallen〕
       ・This regimen is recommended in pT1b disease 〔ESMO III, B〕 and may be considered in pT1a disease with higher-risk features 〔ESMO III, C〕
       ・It is also an option in pT1b 〔NCCN 2A〕 and pT1a disease 〔NCCN 2B〕
-      ・Paclitaxel with trastuzumab has no EU or US approval in this setting 〔ESMO〕
       ・The tumour size threshold for chemotherapy with trastuzumab is about 0.5 cm 〔St Gallen〕
     ~ APT {pmid 25564897}
     ② pT1c pN0: weekly paclitaxel with trastuzumab 〔ESMO III, B〕 〔St Gallen〕, or chemotherapy with trastuzumab 〔NCCN 1〕
@@ -149,7 +147,6 @@ course: Systemic treatment of stage I to III HER2-positive breast cancer | paral
     ~ APHINITY {pmid 28581356}
     ② Residual invasive disease in inoperable presentation (cT4, or cN2 to cN3) or operable with ypN1 to ypN3: trastuzumab deruxtecan 5.4 mg/kg every 21 days for 14 cycles 〔ESMO I, A〕 〔NCCN 1, preferred〕
       ・Trastuzumab deruxtecan after surgery is given only if it was not given before surgery 〔ESMO〕
-      ・It holds a US licence and a positive CHMP opinion in the EU 〔ESMO〕
       ・DESTINY-Breast05 required at least 9 weeks each of a neoadjuvant taxane and trastuzumab, with or without pertuzumab, and excluded current or previous interstitial lung disease or pneumonitis
     ~ DESTINY-Breast05 {pmid 41370739}
     ③ Residual invasive disease: trastuzumab emtansine 3.6 mg/kg every 21 days for 14 cycles 〔PAGA I, A〕 〔NCCN 1, preferred〕 〔St Gallen〕
@@ -179,7 +176,6 @@ panel: Endocrine therapy and neratinib > Completing 1 year of anti-HER2 therapy
   ※ Ovarian function suppression for 5 years is optimal, with at least 2 years encouraged 〔NCCN〕
   ※ In men, tamoxifen 〔ESMO III, B〕 or an aromatase inhibitor with a GnRH agonist 〔ESMO III, B〕 〔NCCN〕 is given, and an aromatase inhibitor is never given alone 〔NCCN〕
   ② HR-positive at high risk, after 1 year of trastuzumab: neratinib for 1 year as an option 〔PAGA I, B〕 〔ESMO I, B〕 〔NCCN 2A〕
-    ・Neratinib is not approved for early breast cancer in Indonesia, Japan, the Philippines and Thailand 〔PAGA〕
   ~ ExteNET {pmid 26874901}
   ※ The benefit of neratinib after pertuzumab or trastuzumab emtansine is unknown 〔NCCN〕
   ※ CDK4/6 inhibitors have not been studied in HER2-positive early breast cancer 〔NCCN〕

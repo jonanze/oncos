@@ -268,7 +268,7 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ① Conventional-dose chemotherapy: four cycles of TIP 〔JUA 2, C〕 〔ESMO II, A〕 〔EAU〕 〔NCCN 2A, preferred〕
       ・Equal four-cycle alternatives are VeIP 〔ESMO〕 〔NCCN 2A, preferred〕 and VIP 〔ESMO〕 〔EAU〕, and GIP is a further option 〔EAU〕
       ・Paclitaxel is given at 250 mg/m² over 24 hours or at 175 mg/m² over 3 hours 〔EAU〕
-      ・Paclitaxel is licensed in Japan at 210 mg/m² over 3 hours every 3 weeks 〔JUA〕
+      ・In Japan, paclitaxel is given at 210 mg/m² over 3 hours every 3 weeks 〔JUA〕
     ~ Kondagunta et al. {pmid 16170162}
     ② Resection of residual masses after salvage chemotherapy 〔ESMO III, A〕 〔EAU〕 〔NCCN 2A〕
     ※ High-dose carboplatin and etoposide with autologous stem-cell support is an equal option to conventional-dose chemotherapy 〔NCCN 2A〕

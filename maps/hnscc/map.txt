@@ -112,7 +112,6 @@ course: Head and neck squamous cell carcinoma
     ② PD-L1 CPS 1 or more: pembrolizumab before surgery, with postoperative radiotherapy and after it
       ・Oral cavity is recommended 〔NCCN 2A, other recommended〕, and p16-negative oropharynx, hypopharynx and larynx are optional 〔NCCN 2A, useful in certain circumstances〕
       ・Cisplatin is added to radiotherapy for standard postoperative high-risk indications
-      ・Pembrolizumab holds US, EU and Singapore licences for CPS 1 or more
     ~ KEYNOTE-689 {pmid 40532178}
     ※ Preoperative chemotherapy is not recommended for locally advanced tongue cancer 〔JSHNC A, Weak against〕
     next: After surgery
@@ -182,7 +181,7 @@ course: Head and neck squamous cell carcinoma
       ・Radiotherapy to 50 Gy is an option 〔NCCN 2B〕
       ~ ECOG 3311 {pmid 34699271}
     ※ Nivolumab added to postoperative cisplatin and radiotherapy improved disease-free survival
-      ・Overall survival data are immature, and nivolumab is not licensed for this use
+      ・Overall survival data are immature
       ~ NIVOPOSTOP {pmid 41448222}
     next: After curative treatment
   Chemoradiotherapy
@@ -223,7 +222,7 @@ course: Head and neck squamous cell carcinoma
     ② Unresectable recurrence without previous radiotherapy: chemoradiotherapy 〔NCCN 2A〕
     ③ Unresectable recurrence after radiotherapy: systemic treatment as for distant metastases
       ・Re-irradiation with or without systemic treatment is reserved for experienced centres 〔JSHNC D, Weak〕 〔NCCN 2A〕
-    ※ Japan only: cetuximab sarotalocan photoimmunotherapy has conditional approval for unresectable locally advanced or locally recurrent disease
+    ※ Japan only: cetuximab sarotalocan photoimmunotherapy is an option for unresectable locally advanced or locally recurrent disease
       ・No graded recommendation or randomised trial is available 〔JSHNC〕
   First line, recurrent or metastatic
     branch: RM
@@ -231,7 +230,6 @@ course: Head and neck squamous cell carcinoma
     ① Pembrolizumab with platinum and 5-FU 〔JSHNC B, Strong〕 〔NCCN 1, preferred〕
       ・At CPS 1 or more 〔PAGA I, A〕 〔ASCO-RM High, Strong〕 and when PD-L1 is untested 〔PAGA I, A〕
       ・At CPS below 1, the recommendation is weaker 〔PAGA II, C〕 〔ASCO-RM Moderate, Strong〕
-      ・The EU licence requires CPS 1 or more
       ・Docetaxel or paclitaxel may replace 5-FU 〔NCCN 2A, other recommended〕
       ~ KEYNOTE-B10 {pmid 39038265}
     + KEYNOTE-048 {pmid 31679945}
@@ -243,7 +241,6 @@ course: Head and neck squamous cell carcinoma
     + EXTREME {pmid 18784101}
     - TPExtreme {pmid 33684370}
     ※ India only: adding low-dose nivolumab or oral metronomic chemotherapy (erlotinib, celecoxib and methotrexate) to paclitaxel and carboplatin improved overall survival in trials without immunotherapy control arms
-      ・These metronomic drugs are not licensed for this use in the EU or US
       + TMC-I [t-tmc-i]
       + METRO PLUS {pmid 42308452}
     next: After platinum | Progression
@@ -256,7 +253,6 @@ course: Head and neck squamous cell carcinoma
     - KEYNOTE-040 {pmid 30509740}
     ② After platinum and a PD-1 inhibitor: a taxane, methotrexate or cetuximab 〔PAGA III, C〕 〔NCCN 2A, other recommended〕
     ※ Subcutaneous amivantamab is an option after platinum and a PD-1 inhibitor, except in p16-positive oropharyngeal cancer 〔NCCN 2A, other recommended〕
-      ・It holds a US accelerated licence with the same exclusion
       ~ OrigAMI-4 {pmid 42218660}
     ※ Enfortumab vedotin is an option after platinum and a PD-1 inhibitor 〔NCCN 2B, useful in certain circumstances〕
     ※ Pembrolizumab is an option for MSI-high, mismatch repair-deficient or TMB-high disease 〔NCCN 2A, useful in certain circumstances〕

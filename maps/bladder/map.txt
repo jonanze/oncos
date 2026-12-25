@@ -162,8 +162,8 @@ course: Urothelial carcinoma of the bladder and upper urinary tract | parallel
     ③ Enfortumab vedotin unsuitable or unavailable, cisplatin-ineligible: four to six cycles of gemcitabine with carboplatin, then avelumab maintenance 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 2A〕
     - EORTC 30986 {pmid 22162575}
     ④ Unfit for enfortumab vedotin with pembrolizumab and for platinum: pembrolizumab 〔EAU Weak〕 〔NCCN 2A〕, or atezolizumab 〔EAU Weak〕 〔NCCN 2B〕
-      ・The EU licences require PD-L1 expression: combined positive score 10 or more for pembrolizumab, and immune-cell staining 5% or more for atezolizumab 〔EAU〕
-      ・Pembrolizumab is given regardless of PD-L1 expression 〔NCCN 2A〕, and atezolizumab has no first-line US licence 〔NCCN〕
+      ・PD-L1 thresholds: combined positive score 10 or more for pembrolizumab, and immune-cell staining 5% or more for atezolizumab 〔EAU〕
+      ・Pembrolizumab is given regardless of PD-L1 expression 〔NCCN 2A〕
       ・Single-agent checkpoint inhibitors have a limited first-line role and are not routinely recommended 〔ESMO I, D〕
     ~ KEYNOTE-052 {pmid 28967485}
     ~ IMvigor210 (cohort 1) {pmid 27939400}
@@ -171,7 +171,6 @@ course: Urothelial carcinoma of the bladder and upper urinary tract | parallel
       - KEYNOTE-361 {pmid 34051178}
       - IMvigor130 {pmid 32416780}
     ※ In HER2-expressing disease, disitamab vedotin with toripalimab improved progression-free and overall survival over platinum chemotherapy in a trial run only in China
-      ・Disitamab vedotin is licensed in China, and not in the EU or US
       + RC48-C016 {pmid 41124210}
     ※ Node-positive or unresectable disease without distant metastases receives systemic treatment first, and cystectomy or radiotherapy is considered after a response 〔NCCN 2A〕
     ※ After a response to systemic treatment, resection or radiotherapy of a single metastatic site can be considered 〔EAU Strong〕 〔NCCN〕
@@ -272,7 +271,7 @@ course: Urothelial carcinoma of the bladder and upper urinary tract | parallel
     ~ POUT {pmid 32145825}
     ③ Unfit for or declining platinum, with pT3 to pT4 or node-positive disease, or ypT2 to ypT4 or node-positive disease after neoadjuvant chemotherapy: nivolumab 〔JUA Weak, C〕 〔EAU Weak〕 〔NCCN 2A〕, or pembrolizumab 〔EAU Weak〕 〔NCCN 2A〕
       ・Checkpoint inhibitors are offered as an alternative to platinum, not only after platinum is declined 〔NCCN 2A〕
-      ・Nivolumab is limited to PD-L1-positive tumours matching the EU licence, and a positive margin is a further indication for pembrolizumab 〔EAU Weak〕
+      ・Nivolumab is limited to PD-L1-positive tumours, and a positive margin is a further indication for pembrolizumab 〔EAU Weak〕
       ・Upper tract subgroup benefit appeared smaller than in bladder tumours (CheckMate 274 and AMBASSADOR, in After radical cystectomy) 〔JUA〕 〔ESMO〕 〔EAU〕
       ・Checkpoint inhibitors were not recommended for upper tract disease in 2022 〔ESMO〕
     ※ Adjuvant radiotherapy is not recommended 〔NCCN〕
@@ -293,7 +292,6 @@ course: Urothelial carcinoma of the bladder and upper urinary tract | parallel
       ・Intravesical options (unranked): nadofaragene firadenovec 〔ESMO III, C〕 〔AUA〕 〔NCCN 2A〕, BCG with nogapendekin alfa inbakicept 〔AUA〕 〔NCCN 2A〕 and TAR-200 〔AUA〕 〔NCCN 2A〕
       ・Sequential gemcitabine with docetaxel is a further intravesical option supported by retrospective series 〔EAU〕 〔AUA〕 〔NCCN 2A〕
       ・Intravenous pembrolizumab, with more systemic toxicity, is an option for CIS 〔ESMO III, C〕 〔AUA〕 〔NCCN 2A〕 and papillary disease without CIS 〔NCCN 2B〕
-      ・Nadofaragene firadenovec, nogapendekin alfa inbakicept, TAR-200 and pembrolizumab hold US licences for this use 〔EAU〕 〔AUA〕
     ~ KEYNOTE-057 {pmid 34051177}
     ~ KEYNOTE-057 cohort B {pmid 38740030}
     ~ Boorjian 2021 {pmid 33253641}
@@ -316,7 +314,7 @@ course: Urothelial carcinoma of the bladder and upper urinary tract | parallel
     ② After neoadjuvant cisplatin-based chemotherapy alone, ypT2 to ypT4a or node-positive: nivolumab for 1 year 〔EAU Strong〕 〔AUA Moderate, C〕 〔NCCN 1, preferred〕
       ・Adjuvant nivolumab was not recommended in 2022, pending overall survival results 〔ESMO I, D〕
     ~ CheckMate 274 {pmid 34077643}
-    ※ The EU licence for adjuvant nivolumab is limited to tumour-cell PD-L1 expression of 1% or more, whereas the US licence carries no PD-L1 limit 〔EAU〕
+    ※ Tumour-cell PD-L1 expression of 1% or more is required for adjuvant nivolumab in Europe, with no PD-L1 limit in the US 〔EAU〕
     ③ Circulating tumour DNA detected within 1 year of cystectomy on a tumour-informed assay, with no previous checkpoint inhibitor: atezolizumab 〔EAU LE 1b〕 〔NCCN 1〕
       ・In IMvigor011, patients who stayed negative for circulating tumour DNA received no adjuvant treatment 〔EAU〕
     + IMvigor011 {pmid 41124204}
@@ -343,18 +341,16 @@ course: Urothelial carcinoma of the bladder and upper urinary tract | parallel
       ・Erdafitinib before a checkpoint inhibitor is an alternative for FGFR3-altered tumours 〔ESMO III, B〕 〔NCCN 2A〕, whereas it is offered after a checkpoint inhibitor 〔EAU Strong〕
     + KEYNOTE-045 {pmid 28212060}
     - THOR cohort 2 {pmid 37871702}
-    ※ Atezolizumab after platinum did not improve survival over chemotherapy, and has no US licence in this setting 〔EAU〕 〔NCCN〕
+    ※ Atezolizumab after platinum did not improve survival over chemotherapy 〔EAU〕 〔NCCN〕
       ・Atezolizumab remains an option on weaker evidence 〔ESMO III, B〕
       - IMvigor211 {pmid 29268948}
     ④ HER2 immunohistochemistry 3+ after enfortumab vedotin, platinum and a checkpoint inhibitor: trastuzumab deruxtecan 〔EAU Weak〕 〔NCCN 2A〕
       ・Trastuzumab deruxtecan can be considered for immunohistochemistry 2+ 〔EAU Weak〕 〔NCCN 2A〕, and in any later line 〔NCCN〕
-      ・It holds a US tumour-agnostic accelerated licence for immunohistochemistry 3+ 〔EAU〕 〔NCCN〕
     ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials]
     ⑤ Later lines without a targeted option: docetaxel or paclitaxel 〔ESMO III, C〕 〔EAU Weak〕 〔NCCN 2A〕, or vinflunine 〔ESMO II, C〕 〔EAU Weak〕
-      ・Vinflunine holds an EU licence 〔ESMO〕
       ・In upper tract disease, vinflunine is given second line only when immunotherapy and combination chemotherapy are not feasible 〔EAU Strong〕
       ・A clinical trial or best supportive care is the alternative 〔EAU Strong〕
     - Bellmunt 2009 {pmid 19687335}
-    ※ Sacituzumab govitecan did not improve survival over chemotherapy in TROPiCS-04, and holds no US licence in this setting 〔EAU〕
+    ※ Sacituzumab govitecan did not improve survival over chemotherapy in TROPiCS-04 〔EAU〕
       ・Sacituzumab govitecan remains an option after platinum and a checkpoint inhibitor 〔NCCN 2A〕, graded in 2024 before TROPiCS-04 〔ESMO III, B〕
       - TROPiCS-04 {pmid 39934055}

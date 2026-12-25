@@ -173,7 +173,6 @@ course: Large B-cell lymphoma
       ・R-CODOX-M/R-IVAC is the sole intensive regimen endorsed here 〔BSH 2B〕
       ・Up to age 60 if fit with high CNS risk, R-CHOEP, R-CODOX-M/R-IVAC or R-ACVBP can be used 〔EHA III, B〕
     ※ IPI 3 to 5 or age-adjusted IPI 2 to 3: tafasitamab and lenalidomide with R-CHOP 〔ESMO I, A〕 〔NCCN 2A, preferred〕
-      ・No EU or US licence in first line
       ・IPI 3 or more 〔NCCN〕
       ~ frontMIND {pmid 42217458}
     ※ Regimens not superior to R-CHOP-21 in unselected DLBCL
@@ -186,7 +185,6 @@ course: Large B-cell lymphoma
       - PHOENIX {pmid 30901302}
       - ROBUST {pmid 33621109}
     ※ China only: tucidinostat with R-CHOP improved event-free survival in MYC and BCL2 double-expressor DLBCL
-      ・No EU or US licence
       ~ DEB {pmid 42018318}
     next: Consolidation and end of treatment
   Age 80 or over, frail or cardiac disease
@@ -299,7 +297,6 @@ course: Large B-cell lymphoma
     branch: NOT
     ① Glofitamab with gemcitabine and oxaliplatin 〔ESMO I, A〕 〔EHA I, A〕 〔BSH-RR 1A〕 〔NCCN 2A, preferred〕
       ・Regional inconsistency occurred in STARGLO, which enrolled mostly Asian patients 〔NCCN〕
-      ・EU licence, with no US licence 〔ESMO〕 〔NCCN〕
     + STARGLO {pmid 39550172}
     ② Polatuzumab vedotin with bendamustine and rituximab 〔JSH〕 〔ESMO II, B〕 〔EHA III, B〕 〔BSH-RR 2B〕 〔NCCN 2A, preferred〕
       ・Polatuzumab-naive patients 〔ESMO〕 〔BSH-RR〕
@@ -309,7 +306,6 @@ course: Large B-cell lymphoma
     ~ L-MIND {pmid 32511983}
     ④ R-GemOx 〔JSH〕 〔ESMO III, C〕 〔EHA III, B〕 〔BSH-RR 2B〕 〔NCCN 2A, other recommended〕
     ⑤ Epcoritamab with gemcitabine and oxaliplatin 〔EHA III, C〕 〔NCCN 2A, preferred〕
-      ・Where approved and reimbursed 〔EHA〕
     ~ EPCORE NHL-2 {pmid 39792928}
     ⑥ Bendamustine with rituximab 〔JSH〕
     ※ Relapse after 12 months, fit for CAR-T: lisocabtagene maraleucel 〔NCCN 2A, preferred〕
@@ -317,7 +313,7 @@ course: Large B-cell lymphoma
       ・Axicabtagene ciloleucel is an alternative if lisocabtagene maraleucel manufacturing fails 〔NCCN〕
       ~ PILOT {pmid 35839786}
     ※ Polatuzumab vedotin with R-GemOx 〔NCCN 2A, preferred〕
-      ・Alternative option subject to regulatory approval 〔EHA〕
+      ・Alternative option 〔EHA〕
       + POLARGO {pmid 42407012}
     ※ Mosunetuzumab with polatuzumab vedotin 〔NCCN 2A, preferred〕
       ~ SUNMO {pmid 41037766}
@@ -337,7 +333,6 @@ course: Large B-cell lymphoma
     ~ NP30179 {pmid 36507690}
     ~ EPCORE NHL-1 {pmid 36548927}
     ③ Odronextamab 〔ESMO III, A〕 〔EHA III, C〕
-      ・EU licence, with no US licence
     ~ ELM-2 {pmid 40097657}
     ④ Any unused regimen from Unsuitable for transplant, including tafasitamab with lenalidomide after CAR-T 〔ESMO〕 〔EHA〕 〔BSH-RR〕 〔NCCN 2A〕
     ⑤ Loncastuximab tesirine 〔ESMO III, B〕 〔EHA III, C〕 〔BSH-RR 2B〕 〔NCCN 2A, other recommended〕
@@ -364,11 +359,10 @@ panel: Primary mediastinal B-cell lymphoma
     ・Radiotherapy alone for limited disease 〔BSH-PM 2B〕
   ⑤ Relapse: treatment as for relapsed large B-cell lymphoma 〔NCCN 2A〕
     ・Within 12 months: lisocabtagene maraleucel 〔BSH-PM 1C〕
-    ・Axicabtagene ciloleucel is not approved in second line for PMBCL, which ZUMA-7 excluded 〔BSH-PM〕
+    ・ZUMA-7 excluded PMBCL, so axicabtagene ciloleucel is not used second line 〔BSH-PM〕
     ・Third line and later: axicabtagene ciloleucel or lisocabtagene maraleucel 〔BSH-PM 1C〕
   ⑥ Progression after CAR-T or ASCT: a PD-1 inhibitor with brentuximab vedotin 〔BSH-PM 2C〕
     ・Nivolumab with brentuximab vedotin 〔NCCN 2B〕
-    ・Not licensed in the UK 〔BSH-PM〕
   ~ CheckMate 436 {pmid 31398081}
   ※ Relapsed or refractory disease: pembrolizumab 〔NCCN 2A〕
     ~ KEYNOTE-170 {pmid 31609651}
@@ -397,7 +391,6 @@ panel: Primary CNS lymphoma
   ~ Morris 2013 {pmid 24101038}
   ④ The benefit of rituximab in induction is unclear 〔EHA-ESMO II, B〕
     ・Part of every preferred regimen 〔NCCN 2A, preferred〕
-    ・No EU or US licence 〔ESMO〕 〔EHA-ESMO〕
   - HOVON 105 {pmid 30630772}
   ⑤ Fit, with response or stable disease after induction: thiotepa-based high-dose chemotherapy with ASCT 〔ESMO I, A〕 〔EHA-ESMO I, A〕
     ・Complete response 〔NCCN 2A, preferred〕
@@ -417,7 +410,6 @@ panel: Primary CNS lymphoma
     ・Late relapse: high-dose methotrexate again 〔ESMO IV, B〕 〔EHA-ESMO IV, B〕, after a response lasting 12 months or more 〔NCCN 2A〕
   ⑩ Relapse, unfit: a BTK inhibitor, lenalidomide or temozolomide 〔JSH〕 〔ESMO III, B〕 〔EHA-ESMO III, B〕 〔NCCN 2A, other recommended〕
     ・Ibrutinib or tirabrutinib 〔NCCN 2A, other recommended〕
-    ・No EU or US licence for ibrutinib, lenalidomide or temozolomide 〔EHA-ESMO〕
     ・CAR-T is an option 〔ESMO III, B〕, considered investigational 〔EHA-ESMO〕
     ・Axicabtagene ciloleucel 〔NCCN 2A, other recommended〕 and tisagenlecleucel 〔NCCN 2B, other recommended〕 are specific options
   ~ PROSPECT
@@ -458,7 +450,6 @@ panel: Burkitt lymphoma
     ・Intrathecal methotrexate is given weekly until CSF clears 〔EHA-ESMO-HIV III, B〕
     ・Alternative schedule: twice weekly for 4 weeks, weekly for 6 weeks, then monthly for 6 months 〔NCCN〕
   ⑥ LMB, BFM or GMALL protocols with rituximab 〔JSH-BL〕 〔EHA-ESMO-HIV III, B〕
-    ・Rituximab is licensed in the EU and US in children, not in adults
   + Ribrag 2016 {pmid 27080498}
   ⑦ Relapse: salvage chemotherapy, then autologous or allogeneic transplant in responders 〔JSH-BL 2A〕 〔EHA-ESMO-HIV IV, C〕 〔NCCN 2A〕
   ※ Relapsed or refractory disease: brexucabtagene autoleucel 〔NCCN 2A, useful in certain circumstances〕

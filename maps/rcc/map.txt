@@ -134,7 +134,6 @@ course: Renal cell carcinoma | parallel
     ⑥ Von Hippel-Lindau disease: surveillance until the largest tumour reaches 3 cm 〔EAU Strong〕 〔NCCN〕, then nephron-sparing surgery 〔ESMO〕 〔EAU〕 〔NCCN〕, or belzutifan for tumours that do not need immediate surgery 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, preferred〕
       ・Belzutifan is an option for patients who are not candidates for surgery 〔EAU Weak〕
       ・Belzutifan reduces or delays the need for surgery and does not replace surgery 〔PAGA〕
-      ・Belzutifan holds a US licence and a conditional EU licence for von Hippel-Lindau disease 〔EAU〕
       ・Pazopanib is a further option 〔NCCN 2A, useful in certain circumstances〕
     ~ LITESPARK-004 {pmid 34818478}
     ⑦ FH-deficient RCC: resection without a period of surveillance 〔EAU〕 〔NCCN〕
@@ -158,7 +157,7 @@ course: Renal cell carcinoma | parallel
       ・Tivozanib is another alternative 〔PAGA II, C〕 〔ESMO II, C〕
       ・Active surveillance is an option for asymptomatic patients with indolent, low-volume disease 〔PAGA III, C〕 〔ESMO III, C〕 〔NCCN 2A, useful in certain circumstances〕
       ・PD-1 inhibitor plus VEGFR TKI combinations improve progression-free survival and response over sunitinib without an overall survival gain 〔ESMO〕 〔EAU LE 2b〕
-      ・Tivozanib holds a first-line EU licence 〔EAU〕, and is not recommended in the first line 〔EAU〕
+      ・Tivozanib is not recommended in the first line 〔EAU〕
     ~ Rini 2016 {pmid 27498080}
     ③ PD-1 inhibitor contraindicated or unavailable: sunitinib or pazopanib 〔PAGA I, A〕 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 2A, other recommended〕, cabozantinib in intermediate or poor risk 〔PAGA II, A〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 2A, preferred〕, or tivozanib 〔PAGA II, B〕 〔ESMO II, B〕
       ・Cabozantinib alone is a preferred option in intermediate or poor risk whether or not a PD-1 inhibitor can be given 〔NCCN 2A, preferred〕
@@ -205,7 +204,7 @@ course: Renal cell carcinoma | parallel
       ・Single-agent options are cabozantinib 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Weak〕 〔NCCN 2A, preferred〕, sunitinib 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A, other recommended〕 and pembrolizumab 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕
       ・A PD-1 inhibitor combination is preferred for fit patients when a higher response rate is the aim 〔PAGA〕 〔ESMO〕
       ・Superiority of these combinations over single-agent therapy has not been proven 〔PAGA〕 〔ESMO〕
-      ・Cabozantinib is the preferred single agent, and pembrolizumab alone holds no EU or US licence for papillary RCC 〔PAGA〕 〔ESMO〕
+      ・Cabozantinib is the preferred single agent 〔PAGA〕 〔ESMO〕
       ・Bevacizumab with erlotinib, lenvatinib with everolimus and nivolumab alone are further options 〔NCCN 2A, other recommended〕
       ・Second-line treatment is an agent not given before 〔PAGA IV, C〕 〔ESMO IV, C〕
     ~ KEYNOTE-B61 {pmid 37451291}
@@ -216,7 +215,6 @@ course: Renal cell carcinoma | parallel
     ③ Chromophobe: sunitinib 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, ipilimumab with nivolumab 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, or lenvatinib with everolimus 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, other recommended〕
       ・Everolimus 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, useful in certain circumstances〕, lenvatinib with pembrolizumab 〔PAGA III, C〕 〔ESMO III, C〕 〔EAU Weak〕 〔NCCN 2A, preferred〕 and pazopanib 〔PAGA IV, C〕 〔ESMO IV, C〕 are further options
       ・Cabozantinib is a further option 〔NCCN 2A, preferred〕
-      ・Lenvatinib with everolimus and everolimus alone hold no EU or US licence for first-line chromophobe RCC 〔PAGA〕 〔ESMO〕
       ・The chromophobe cohort of the phase II trial of cabozantinib with nivolumab closed early for lack of efficacy 〔NCCN〕
     ~ ASPEN {pmid 26794930}
     ④ Collecting duct carcinoma and SMARCB1-deficient medullary carcinoma: platinum-based chemotherapy 〔PAGA III, C〕 〔ESMO III, C〕 〔EAU〕 〔NCCN〕, cabozantinib 〔PAGA III, C〕 〔ESMO III, C〕, or sunitinib or pazopanib 〔PAGA V, C〕 〔ESMO V, C〕
@@ -225,7 +223,6 @@ course: Renal cell carcinoma | parallel
       ・In medullary carcinoma, checkpoint inhibitors should be avoided outside a clinical trial 〔NCCN〕
     ~ BONSAI {pmid 35420628}
     ⑤ FH-deficient RCC: bevacizumab with erlotinib 〔PAGA III, B〕 〔ESMO III, B〕 〔EAU〕 〔NCCN 2A, other recommended〕
-      ・The combination holds no EU or US licence for FH-deficient RCC 〔PAGA〕 〔ESMO〕 〔NCCN〕
       ・Cabozantinib with nivolumab is a further option 〔NCCN 2A, useful in certain circumstances〕
     ~ Srinivasan 2025 {pmid 40532152}
     ※ In TFE3-rearranged RCC, retrospective series show responses to checkpoint inhibitors, alone or with a VEGFR TKI, and to cabozantinib 〔EAU〕
@@ -291,9 +288,9 @@ panel: Clear-cell RCC: non-standard first-line regimens and treatment breaks > A
   ① Non-standard, regional or negative first-line regimens
     ・Axitinib with avelumab improved progression-free survival over sunitinib without an overall survival gain 〔EAU LE 1b〕: option if standard combinations are unavailable 〔PAGA I, B〕, or listed without that condition 〔NCCN 2A, other recommended〕, not recommended over VEGFR TKI alone 〔ESMO I, D〕 and not routine 〔EAU〕
     ~ JAVELIN Renal 101 {pmid 30779531}
-    ・China only: toripalimab with axitinib in intermediate- or poor-risk disease 〔PAGA I, C〕 〔ESMO I, C〕 improved progression-free survival over sunitinib 〔EAU LE 1b〕, with no EU or US licence for RCC 〔PAGA〕 〔ESMO〕
+    ・China only: toripalimab with axitinib in intermediate- or poor-risk disease 〔PAGA I, C〕 〔ESMO I, C〕 improved progression-free survival over sunitinib 〔EAU LE 1b〕
     ~ RENOTORCH {pmid 37872020}
-    ・China only: benmelstobart with anlotinib improved progression-free survival over sunitinib 〔EAU LE 1b〕, with no EU or US licence 〔PAGA〕
+    ・China only: benmelstobart with anlotinib improved progression-free survival over sunitinib 〔EAU LE 1b〕 〔PAGA〕
     ~ ETER100 {pmid 40907513}
     ・Cabozantinib added to ipilimumab with nivolumab improved progression-free survival 〔EAU LE 1b〕 with more toxicity and no final overall survival gain 〔EAU〕, and is not recommended 〔ESMO〕
     ~ COSMIC-313 {pmid 37163623}

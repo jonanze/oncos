@@ -158,7 +158,7 @@ course: Thyroid cancer | parallel
     ④ Preparation and scans: recombinant human TSH or thyroid hormone withdrawal (TSH over 30 mU/L) with low-iodine diet 〔ATA〕 〔NCCN〕, then whole-body scan 〔ATA Moderate, Strong〕 〔NCCN〕
       ・Recombinant human TSH is an option without distant metastases 〔JAES C, Weak〕 and preferred for ablation and adjuvant RAI 〔ATA High, Strong〕
       ・With distant metastases, recombinant human TSH is avoided 〔JAES D, Strong〕
-      ・Either preparation may be used 〔ATA Low, Conditional〕 〔NCCN〕, though recombinant human TSH lacks US and Japanese licences 〔JAES〕 〔NCCN〕
+      ・Either preparation may be used 〔ATA Low, Conditional〕 〔NCCN〕
     ⑤ No evidence of disease at low or intermediate risk, or after lobectomy: normal-range TSH without long-term suppression 〔JAES〕 〔ATA Low, Conditional〕 〔NCCN〕
       - Sugitani 2010 {pmid 20660039}
       ・After total thyroidectomy, low-normal TSH is preferred at low risk and mild suppression at intermediate risk 〔JAES〕
@@ -208,7 +208,6 @@ course: Thyroid cancer | parallel
       ・With BRAF V600E, dabrafenib with trametinib is an option if a VEGFR inhibitor is unsuitable 〔JAES〕 〔ATA Moderate, Conditional〕 〔NCCN〕
       ・It may also precede a multikinase inhibitor first line 〔ASCO Low, Conditional〕
     ⑤ RET fusion: selpercatinib or pralsetinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, or a multikinase inhibitor 〔JAES〕
-      ・Pralsetinib holds a US licence for RET-fusion thyroid cancer and no EU thyroid licence
       ~ LIBRETTO-001 (thyroid) {pmid 32846061}
       ~ ARROW (thyroid) {pmid 34118198}
     ⑥ NTRK fusion: larotrectinib or entrectinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, repotrectinib 〔NCCN 2A, preferred〕, or a multikinase inhibitor 〔JAES〕
@@ -217,12 +216,12 @@ course: Thyroid cancer | parallel
       ~ ALKA/STARTRK {pmid 31838007}
       ~ TRIDENT-1 (NTRK) {pmid 41639379}
       ・Larotrectinib may be preferred 〔ATA〕 〔ASCO〕
-    ※ In poorly differentiated or high-grade carcinoma, lenvatinib 〔ASCO Moderate, Conditional〕, sorafenib, targeted therapy or unlicensed immunotherapy 〔ASCO Low, Conditional〕 are options
+    ※ In poorly differentiated or high-grade carcinoma, lenvatinib 〔ASCO Moderate, Conditional〕, sorafenib, targeted therapy or immunotherapy 〔ASCO Low, Conditional〕 are options
     ※ Redifferentiation with a BRAF or MEK inhibitor before RAI is an option in progressive BRAF- or RAS-mutant disease, preferably in a trial 〔ATA Low, Conditional〕
       ・Redifferentiation is not recommended pending randomised trials 〔NCCN〕
       ~ Ho 2013 {pmid 23406027}
       ~ Leboulleux 2023 {pmid 37074727}
-    ※ Apatinib and donafenib prolonged progression-free survival over placebo in trials in China, with no EU or US licence
+    ※ Apatinib and donafenib prolonged progression-free survival over placebo in trials in China
       ~ REALITY {pmid 34913959}
       ~ Donafenib phase 3 {pmid 37184934}
     ° Toxicity of note: hypertension, proteinuria, diarrhoea and hand-foot skin reaction with multikinase inhibitors
@@ -234,19 +233,17 @@ course: Thyroid cancer | parallel
       ~ COSMIC-311 {pmid 34237250}
       ~ French 2024 {pmid 38922338}
       ・Pembrolizumab is added on progression after a sustained response to lenvatinib alone
-      ・Cabozantinib is category 2A in follicular and oncocytic carcinoma 〔NCCN 2A, useful in certain circumstances〕, with no Japanese thyroid licence 〔JAES〕
+      ・Cabozantinib is category 2A in follicular and oncocytic carcinoma 〔NCCN 2A, useful in certain circumstances〕
     ② BRAF V600E after a VEGFR inhibitor: dabrafenib with trametinib 〔JAES〕 〔ATA Moderate, Strong〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕, encorafenib with binimetinib 〔JAES〕 〔NCCN 2A, useful in certain circumstances〕, or dabrafenib alone 〔ATA〕 〔NCCN 2B, useful in certain circumstances〕 〔ASCO〕
       ~ Busaidy 2022 {pmid 35658604}
       ~ Tahara 2024 {pmid 38343359}
-      ・Dabrafenib with trametinib holds US and Japanese tumour-agnostic licences 〔JAES〕 〔ATA〕, and encorafenib with binimetinib a Japanese thyroid licence 〔JAES〕
-        ~ ROAR {pmid 37059834}
+      ~ ROAR {pmid 37059834}
       ※ In a phase 3 trial, dabrafenib with trametinib prolonged progression-free survival over placebo 〔ASCO〕, remaining category 2A 〔NCCN〕
         ~ Gao et al. {pmid 42442381}
     ③ RET or NTRK fusion after a selective inhibitor: biopsy with next-generation sequencing 〔ATA〕, then a multikinase inhibitor 〔JAES〕 〔ATA〕 or repotrectinib for NTRK 〔ASCO〕
     ④ TMB-high or mismatch repair-deficient after earlier treatment: pembrolizumab 〔JAES〕 〔ATA Low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕
       ~ KEYNOTE-158 (TMB) {pmid 32919526}
       ~ KEYNOTE-158 (MSI-H/dMMR) {pmid 31682550}
-      ・Pembrolizumab holds US and Japanese licences for these tumour-agnostic indications 〔JAES〕 〔ATA〕
       ・First-line immunotherapy outside a trial is not recommended 〔ASCO Moderate, Strong〕
         ~ KEYNOTE-158 (thyroid) {pmid 36748723}
     ※ Further options include ipilimumab with nivolumab (oncocytic), carboplatin with pemetrexed 〔NCCN 2A, useful in certain circumstances〕, vemurafenib for BRAF V600E 〔NCCN 2B〕, and other multikinase inhibitors when trials are unavailable 〔NCCN〕
@@ -290,15 +287,13 @@ course: Thyroid cancer | parallel
       ・Concurrent options are carboplatin with paclitaxel, docetaxel, or paclitaxel 〔ATA-ATC〕 〔NCCN 2A, other recommended〕
       ・Docetaxel with doxorubicin is another concurrent option 〔ATA-ATC〕
       ・Chemotherapy may start 1 week after surgery once the wound has healed, ahead of chemoradiotherapy 〔ATA-ATC〕
-    ※ Adjuvant pembrolizumab for 2 years, starting 4 to 6 weeks after radiotherapy, is an unlicensed option in stage IVB 〔ASCO〕
+    ※ Adjuvant pembrolizumab for 2 years, starting 4 to 6 weeks after radiotherapy, is an option in stage IVB 〔ASCO〕
       ~ Cabanillas 2025 {pmid 40609521}
   Stage IVC: distant metastases
     branch: ATC pale
     ① BRAF V600E: dabrafenib with trametinib 〔JAES B, Strong〕 〔ATA-ATC Low, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, or encorafenib with binimetinib 〔JAES B, Strong〕 〔NCCN 2A, preferred〕
       ~ Subbiah et al. {pmid 29072975}
-      ・Dabrafenib with trametinib holds a US licence for BRAF V600E anaplastic carcinoma 〔ATA-ATC〕 〔NCCN〕
-      ・Encorafenib with binimetinib holds a Japanese licence for BRAF-mutant anaplastic carcinoma, with no EU or US thyroid licence
-      ※ Pembrolizumab added to dabrafenib and trametinib is an unlicensed option first line or at progression 〔ASCO Low, Conditional〕
+      ※ Pembrolizumab added to dabrafenib and trametinib is an option first line or at progression 〔ASCO Low, Conditional〕
         * Hamidi 2024 {pmid 38226606}
         ~ Cabanillas 2024 (atezolizumab) {pmid 39446377}
     ② RET or NTRK fusion: selpercatinib or pralsetinib 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, preferred〕 〔ASCO Very low, Conditional〕, larotrectinib or entrectinib 〔JAES C, Weak〕 〔ATA-ATC Very low, Conditional〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Very low, Conditional〕, or repotrectinib 〔NCCN 2A, useful in certain circumstances〕
@@ -309,7 +304,6 @@ course: Thyroid cancer | parallel
       ~ Cabanillas 2026 {pmid 42673705}
       ・Checkpoint inhibitors require high PD-L1 or TMB 10 mutations/Mb or more 〔ATA-ATC Low, Conditional〕
       ・Pembrolizumab or nivolumab is given regardless of PD-L1 or TMB, and ipilimumab with nivolumab only without RAS mutation 〔NCCN〕
-      ・Lenvatinib holds a Japanese licence for anaplastic carcinoma, not an EU or US licence 〔JAES〕 〔ATA-ATC〕
       ・Carboplatin with paclitaxel and docetaxel with doxorubicin are category 2B 〔NCCN 2B〕
       ・Cytotoxic chemotherapy is not recommended first line if a multikinase inhibitor is suitable 〔ASCO Low, Strong〕, remaining an option after targeted and immune therapy 〔ASCO Low, Conditional〕
       ※ A US phase 2 trial of lenvatinib closed early for lack of efficacy 〔ATA-ATC〕
@@ -342,15 +336,13 @@ course: Thyroid cancer | parallel
     ⑤ Symptomatic or RECIST-progressive RET-mutant disease: selpercatinib 〔JAES B, Strong〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
       ~ LIBRETTO-531 {pmid 37870969}
       ・Pralsetinib is an option 〔NCCN 2B, useful in certain circumstances〕, not recommended without a phase 3 trial 〔ASCO〕
-      ・Pralsetinib's US medullary licence was withdrawn in 2023, and it has no EU thyroid licence 〔NCCN〕
     ⑥ Symptomatic or RECIST-progressive RET wild-type disease, or after a RET inhibitor: cabozantinib or vandetanib 〔JAES〕 〔NCCN 1, other recommended〕 〔ASCO High, Strong〕
       ~ EXAM {pmid 24002501}
       ~ ZETA {pmid 22025146}
       ・After a RET inhibitor or prior multikinase inhibitor, a clinical trial is recommended, or the unused agent between cabozantinib and vandetanib 〔ASCO Low, Conditional〕
-      ・Cabozantinib has no medullary carcinoma licence in Japan 〔JAES〕
-    ※ Anlotinib prolonged progression-free survival over placebo in a China phase 2 trial, with no EU or US licence
+    ※ Anlotinib prolonged progression-free survival over placebo in a China phase 2 trial
       ~ ALTER01031 {pmid 33832949}
     ⑦ Symptomatic distant metastases: palliative radiotherapy, resection, ablation or embolisation 〔JAES〕 〔NCCN〕, with zoledronic acid or denosumab for bone metastases 〔NCCN〕
     ※ External beam radiotherapy is rarely indicated after resection, and considered for unresectable disease unsuitable for targeted therapy 〔NCCN〕
     ※ Lutetium-177 dotatate for somatostatin receptor-positive disease 〔NCCN 2A, useful in certain circumstances〕, other multikinase inhibitors 〔NCCN〕, and dacarbazine-based chemotherapy after targeted options 〔NCCN〕 〔ASCO Low, Conditional〕 are options
-    ° Toxicity of note: QTc prolongation with vandetanib, available in the US only through a restricted distribution programme 〔NCCN〕
+    ° Toxicity of note: QTc prolongation with vandetanib 〔NCCN〕

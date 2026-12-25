@@ -220,13 +220,13 @@ course: Thymic epithelial tumours | parallel
       ~ Cho et al. (SMC) {pmid 29906252}
       ~ Thomas et al. {pmid 25592632}
       ~ Palmieri 2014 {pmid 25471029}
-      ・Lenvatinib holds a Japanese licence for thymic carcinoma, starts at 24 mg daily 〔JLCS〕 〔ESMO〕, and often requires dose reduction 〔JLCS〕 〔ESMO〕 〔NCCN〕
+      ・Lenvatinib starts at 24 mg daily 〔JLCS〕 〔ESMO〕 and often requires dose reduction 〔JLCS〕 〔ESMO〕 〔NCCN〕
       ・Lenvatinib with pembrolizumab is an option 〔ESMO III, B〕 〔NCCN 2A, useful in certain circumstances〕
         ~ PECATI {pmid 40907517}
-      ・Pembrolizumab requires excluding a mixed thymoma component 〔ESMO III, B〕, and holds a tumour-agnostic Japanese licence for MSI-high or TMB-high disease 〔JLCS〕
+      ・Pembrolizumab requires excluding a mixed thymoma component 〔ESMO III, B〕, and is an option for MSI-high or TMB-high disease 〔JLCS〕
       ・Everolimus 〔ESMO III, C〕 〔NCCN 2A, other recommended〕, pemetrexed 〔JLCS C, 2〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, and the same further agents listed for thymoma progression are options
     ※ Avelumab with axitinib is an option 〔NCCN 2A, other recommended〕
       ~ CAVEATT {pmid 40958361}
     ※ Molecular testing supports imatinib, sorafenib or sunitinib for KIT-activating mutations, or matched therapy for other actionable alterations 〔ESMO IV, A〕
-    ※ S-1 is an unlicensed later-line option 〔JLCS C, 2〕
+    ※ S-1 is a later-line option 〔JLCS C, 2〕
       ~ Okuma 2020 {pmid 32813912}

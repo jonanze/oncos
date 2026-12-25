@@ -151,13 +151,11 @@ course: Classic Hodgkin lymphoma
   Advanced stage
     branch: ADV
     ① Fit, age 60 or under: two cycles of BrECADD, then two further cycles for Deauville score 1 to 3 on interim PET, or four further cycles for Deauville score 4 to 5 〔ESMO I, A〕 〔EHA 1A〕 〔NCCN 1, preferred〕
-      ・BrECADD holds an EU licence, with no US licence 〔ESMO〕
       ・Infertility is less frequent than with escalated BEACOPP 〔EHA〕 〔NCCN〕
     ~ GHSG HD21 {pmid 38971175}
     ② Six cycles of nivolumab-AVD 〔ESMO I, A〕 〔EHA 1A〕 〔NCCN 1, preferred〕
       ・Chosen instead of BrECADD when an ABVD-based approach is preferred 〔EHA〕
       ・Response is assessed by PET at the end of six cycles, without interim PET 〔NCCN〕
-      ・Nivolumab-AVD holds a US licence, with no EU licence 〔ESMO〕
     ~ SWOG S1826 {pmid 39413375}
     ③ Six cycles of brentuximab vedotin with AVD 〔ESMO I, A〕 〔EHA〕 〔NCCN 1, useful in certain circumstances〕
       ・Used when nivolumab-AVD is unavailable and BrECADD is unsuitable 〔ESMO〕 〔EHA〕
@@ -245,7 +243,7 @@ course: Classic Hodgkin lymphoma
       ・If brentuximab vedotin was given earlier without refractoriness or neuropathy (1 to 6 cycles), complete 16 cycles total 〔EHA〕 〔EBMT〕
       ・Optimal role after prior brentuximab vedotin exposure remains undefined 〔ESMO〕 〔NCCN〕
     ~ AETHERA {pmid 25796459}
-    ※ Off-label consolidation for high-risk disease (brentuximab vedotin is the only approved agent after ASCT): pembrolizumab or nivolumab if refractory to or intolerant of brentuximab vedotin, or brentuximab vedotin with nivolumab when neither applies 〔EBMT〕
+    ※ Alternative consolidation for high-risk disease: pembrolizumab or nivolumab if refractory to or intolerant of brentuximab vedotin, or brentuximab vedotin with nivolumab when neither applies 〔EBMT〕
     ※ Lenalidomide and everolimus have no evidence of benefit after ASCT 〔EBMT〕
     next: Relapse after autologous transplant | Relapse
   Not eligible for transplant

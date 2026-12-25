@@ -111,7 +111,6 @@ course: Metastatic colorectal cancer
     branch: BRAF
     ① BRAF V600E: encorafenib and cetuximab with FOLFOX 〔ESMO I, A〕 〔NCCN 2A, preferred〕
       ・FOLFIRI is an alternative partner with encorafenib and cetuximab 〔ESMO II, A〕 〔NCCN 2A, preferred〕
-      ・Encorafenib and cetuximab with FOLFOX holds a US licence and no EU licence
       ・A doublet or FOLFOXIRI with bevacizumab is an alternative 〔JSCCR〕 〔ESMO II, B〕 〔NCCN 2A, other recommended〕
     + BREAKWATER {pmid 40444708}
     next: Maintenance or a treatment break
@@ -158,7 +157,6 @@ course: Metastatic colorectal cancer
     ① Trifluridine/tipiracil with bevacizumab 〔JSCCR A, 1〕 〔ESMO I, A〕 〔NCCN 2A〕
     + SUNLIGHT {pmid 37133585}
     ② Fruquintinib 〔ESMO I, A〕 〔NCCN 2A〕
-      ・Fruquintinib is licensed in Japan
     + FRESCO-2 {pmid 37331369}
     ③ Regorafenib 〔JSCCR A, 2〕 〔ESMO I, A〕 〔NCCN 2A〕
       ・Weekly dose escalation in cycle 1 is an option 〔NCCN 2A〕
@@ -178,7 +176,6 @@ course: Metastatic colorectal cancer
     branch: HER2
     ① RAS and BRAF wild-type: trastuzumab with tucatinib or pertuzumab 〔NCCN 2A〕
       ・Trastuzumab with tucatinib is preferred where available 〔ESMO III, B〕
-      ・Tucatinib holds a US licence and no EU licence
       ・Trastuzumab with pertuzumab is an alternative 〔ESMO III, C〕
       ・Pertuzumab with trastuzumab is given after a fluoropyrimidine, oxaliplatin and irinotecan 〔JSCCR〕
     ~ MOUNTAINEER {pmid 37142372}
@@ -188,7 +185,6 @@ course: Metastatic colorectal cancer
   KRAS G12C
     branch: G12C
     ① Sotorasib with panitumumab 〔ESMO II, B〕 〔NCCN 2A〕, or adagrasib with cetuximab 〔ESMO III, B〕 〔NCCN 2A〕
-      ・Both combinations hold US licences and no EU licence
     ~ CodeBreaK 300 {pmid 37870968}
     ~ KRYSTAL-1 {pmid 36546659}
     next: After oxaliplatin and irinotecan
