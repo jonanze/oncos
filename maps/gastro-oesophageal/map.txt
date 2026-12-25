@@ -15,6 +15,7 @@
 #     Web pages read 2026-11-12. The full Annals text was not read (endoscopic criteria, MSI-H advice)
 #   〔NCCN category, preference〕 NCCN Gastric Cancer 4.2026 and NCCN Esophageal and EGJ Cancers 4.2026. 2A unless stated. Read 2026-11-12
 # JGCA 2025 and KGCA 2024 were written before the MATTERHORN survival results
+# Historical note: KGCA places Siewert type II and III tumours within the gastric cancer guideline
 # Licensing read 2026-11-12 from news reports, labels not read: durvalumab with FLOT, FDA November 2025 and European Commission March 2026.
 #   S-1 is on the Singapore Cancer Drug List and is numbered. Camrelizumab, rivoceranib and serplulimab are not licensed for gastric or
 #   oesophageal cancer outside China and sit on ※ lines
@@ -32,41 +33,32 @@ branch: CR | Definitive chemoradiotherapy | rose
 
 band: Work-up
   ① Endoscopy with biopsy, and CT of the chest, abdomen and pelvis 〔ESMO V, A〕
-    ・Endoscopic ultrasound for T and N stage 〔ESMO V, B〕
+    ・Endoscopic ultrasound is used for T and N staging 〔ESMO V, B〕
   ② FDG-PET for candidates for oesophagectomy 〔ESMO III, B〕
-    ・FDG-PET is not routine in gastric cancer 〔JGCA C, Weak against〕 〔ESMO III, D〕
-    ・FDG-PET as an additional staging test in gastric cancer 〔KGCA Low, Conditional〕
+    ・In gastric cancer, FDG-PET is not routine 〔JGCA C, Weak against〕 〔ESMO III, D〕, though it is an optional staging test 〔KGCA Low, Conditional〕
   ③ Staging laparoscopy in gastric cancer when peritoneal disease is likely 〔JGCA B, Weak〕
-    ・Before perioperative chemotherapy for resectable gastric cancer 〔ESMO III, B〕
-    ・T3–4 junctional adenocarcinoma that extends into the cardia 〔ESMO IV, B〕
-  ④ Mismatch repair or MSI 〔ESMO II, A〕 and PD-L1 〔ESMO I, A〕 on the biopsy
-  ⑤ Nutritional assessment 〔ESMO III, A〕
-    ・Nutritional support 〔ESMO II, A〕
-  ※ Gastric cancer staging by the Japanese Classification of Gastric Carcinoma 15th edition, equivalent to UICC TNM 8th edition 〔JGCA〕
-    ・Oesophageal cancer staging by the Japanese Classification of Esophageal Cancer 12th edition 〔JES〕
+    ・Performed before perioperative chemotherapy in resectable gastric cancer 〔ESMO III, B〕, and for T3 to T4 junctional adenocarcinoma extending into the cardia 〔ESMO IV, B〕
+  ④ dMMR or MSI 〔ESMO II, A〕 and PD-L1 〔ESMO I, A〕 testing on the biopsy
+  ⑤ Nutritional assessment 〔ESMO III, A〕 and support 〔ESMO II, A〕
+  ※ Gastric cancer staging uses the Japanese Classification of Gastric Carcinoma 15th edition, equivalent to UICC TNM 8th edition 〔JGCA〕
+    ・Oesophageal cancer staging uses the Japanese Classification of Esophageal Cancer 12th edition 〔JES〕
 
 band: Early gastric cancer, cT1 N0
   ① Differentiated cT1a without ulceration, up to 2 cm: endoscopic mucosal resection or submucosal dissection 〔KGCA Moderate, Strong〕 〔NCCN 2A〕
-    ・Stage I is treated by endoscopic or surgical resection alone 〔ESMO III, B〕
-  ② Endoscopic submucosal dissection for wider groups of cT1a tumours
-    ・Differentiated without ulceration, over 2 cm 〔KGCA Moderate, Strong〕
-    ・Differentiated with ulceration, up to 3 cm 〔KGCA Moderate, Strong〕
-    ・Undifferentiated without ulceration, up to 2 cm 〔KGCA Low, Conditional〕
+    ・Stage I disease is treated by endoscopic or surgical resection alone 〔ESMO III, B〕
+  ② Expanded cT1a criteria for endoscopic submucosal dissection: differentiated over 2 cm without ulceration or up to 3 cm with ulceration 〔KGCA Moderate, Strong〕, or undifferentiated up to 2 cm without ulceration 〔KGCA Low, Conditional〕
   ③ Not suitable for endoscopic resection: gastrectomy with D1 or D1+ dissection 〔KGCA Low, Strong〕
-    ・Deeper cT1b tumours are treated by surgery 〔NCCN 2A〕
-    ・Laparoscopic distal gastrectomy for clinical stage I 〔JGCA A, Strong〕 〔KGCA High, Strong〕
+    ・Deeper cT1b tumours require surgery 〔NCCN 2A〕
+    ・Laparoscopic distal gastrectomy is performed for clinical stage I 〔JGCA A, Strong〕 〔KGCA High, Strong〕
     ~ KLASS-01 {pmid 30730546}
     ~ JCOG0912 {pmid 31757656}
   ※ A non-curative endoscopic resection (eCura C-2) is followed by gastrectomy with lymphadenectomy 〔KGCA Low, Strong〕
 
 band: Early oesophageal cancer, cT1 N0
   ① cT1a: endoscopic resection 〔NCCN 2A, preferred〕
-    ・Stage I is treated by endoscopic or surgical resection alone 〔ESMO III, B〕
-  ② After endoscopic resection, pT1a in the muscularis mucosae with vascular invasion, or pT1b: oesophagectomy or chemoradiotherapy
-    ・No preference between the two 〔JES〕
-    ・pT1b N0: oesophagectomy 〔NCCN 2A〕
+  ② After endoscopic resection, pT1a in muscularis mucosae with vascular invasion, or pT1b: oesophagectomy or chemoradiotherapy 〔JES〕 〔NCCN 2A〕
   ③ cT1b N0 squamous cell carcinoma: oesophagectomy 〔JES Weak〕 〔NCCN 2A〕
-    ・Definitive chemoradiotherapy with salvage treatment for patients who wish to preserve the oesophagus 〔JES Weak〕
+    ・Definitive chemoradiotherapy with salvage treatment is an option for organ preservation 〔JES Weak〕
 
 course: Localised gastric and oesophageal cancer
   Histology and site
@@ -74,8 +66,7 @@ course: Localised gastric and oesophageal cancer
     ① Gastric adenocarcinoma, including Siewert type III junctional tumours
     ② Oesophageal adenocarcinoma, and Siewert type I and II junctional tumours
     ③ Oesophageal squamous cell carcinoma
-    ※ Junctional cancer: tumour centre within 2 cm of the oesophagogastric junction 〔JGCA〕
-    ※ Siewert type II and III tumours are within the gastric cancer guideline 〔KGCA〕
+    ※ Junctional cancer is defined by a tumour centre within 2 cm of the oesophagogastric junction 〔JGCA〕
     next: Gastric adenocarcinoma
     next: Oesophageal and junctional adenocarcinoma
     next: Oesophageal squamous cell carcinoma
@@ -84,191 +75,170 @@ course: Localised gastric and oesophageal cancer
     branch: GA
     ① Perioperative FLOT with durvalumab, then durvalumab alone 〔ESMO I, A〕
       ・Preferred where available 〔ESMO〕
-      ・PD-L1 CPS 1 or more, or TAP 1% or more 〔NCCN 1, preferred〕
-      ・cN0, CPS below 1 or diffuse type 〔NCCN 2A, preferred〕
-      ・No overall survival benefit from durvalumab in diffuse-type tumours in MATTERHORN
-      ・JGCA 2025 and KGCA 2024 predate the MATTERHORN survival results
+      ・Category 1 preferred for PD-L1 CPS 1 or more or TAP 1% or more 〔NCCN 1, preferred〕
+      ・Category 2A preferred for cN0, CPS below 1 or diffuse type 〔NCCN 2A, preferred〕
+      ・No overall survival benefit occurred with durvalumab in diffuse-type tumours in MATTERHORN
     + MATTERHORN {pmid 40454643}
     ② Perioperative FLOT 〔ESMO I, A〕 〔NCCN 1, preferred〕
-      ・A fluoropyrimidine with oxaliplatin 〔NCCN 2A, preferred〕
-      ・Fluorouracil with cisplatin 〔NCCN 1, other recommended〕
-      ・A fluoropyrimidine with oxaliplatin when FLOT is unsuitable 〔ESMO IV, B〕
+      ・A fluoropyrimidine with oxaliplatin is an alternative when FLOT is unsuitable 〔ESMO IV, B〕 〔NCCN 2A, preferred〕
+      ・5-FU with cisplatin is another recommended option 〔NCCN 1, other recommended〕
     + FLOT4-AIO {pmid 30982686}
     + MAGIC {pmid 16822992}
     ③ Docetaxel, oxaliplatin and S-1 before gastrectomy and S-1 after it, or perioperative SOX 〔KGCA High, Conditional〕
       ・Chemotherapy before surgery is favoured over upfront surgery 〔KGCA High, Conditional〕
-      ・FLOT is not recommended in Asia pending further evidence 〔KGCA〕
+      ・FLOT lacks sufficient evidence in Asia 〔KGCA〕
     ~ PRODIGY {pmid 34133211}
     ~ RESOLVE {pmid 34252374}
     ~ RESONANCE {pmid 38589926}
-    ④ Gastrectomy with D2 dissection, then adjuvant chemotherapy for pathological stage II or III 〔KGCA High, Strong〕 〔NCCN 2A〕
-      ・Upfront surgery remains the standard in Japan 〔JGCA〕
-      ・No clear recommendation on chemotherapy before surgery 〔JGCA〕
-    ※ MSI-H or mismatch repair deficient: an immune checkpoint inhibitor before surgery 〔NCCN 2A, useful in certain circumstances〕
-      ・Dostarlimab, nivolumab with ipilimumab, pembrolizumab, or tremelimumab with durvalumab 〔NCCN〕
-      ・The benefit of adjuvant chemotherapy is unclear in MSI-H disease 〔KGCA〕
+    ④ Upfront gastrectomy with lymphadenectomy, then adjuvant chemotherapy for pathological stage II or III 〔KGCA High, Strong〕 〔NCCN 2A〕
+      ・Upfront surgery remains the standard in Japan without a clear recommendation for preoperative chemotherapy 〔JGCA〕
+    ※ dMMR or MSI-H: an immune checkpoint inhibitor before surgery is an option 〔NCCN 2A, useful in certain circumstances〕
+      ・Options are dostarlimab, nivolumab with ipilimumab, pembrolizumab, or tremelimumab with durvalumab 〔NCCN〕
+      ・The benefit of adjuvant chemotherapy is unclear in dMMR or MSI-H disease 〔KGCA〕
     next: After gastrectomy
   Oesophageal and junctional adenocarcinoma
     branch: OA
     ① Perioperative FLOT with durvalumab, then durvalumab alone 〔ESMO I, A〕
       ・Preferred where available 〔ESMO〕
-      ・Junctional tumour with CPS 1 or more, or TAP 1% or more 〔NCCN 1, preferred〕
-      ・Oesophageal tumour with CPS 1 or more, or TAP 1% or more 〔NCCN 2A, preferred〕
-    + MATTERHORN {pmid 40454643}
+      ・PD-L1 CPS 1 or more or TAP 1% or more: category 1 preferred for junctional and category 2A preferred for oesophageal tumours 〔NCCN〕
     ② Perioperative FLOT 〔ESMO I, A〕 〔NCCN 1, preferred〕
-    + FLOT4-AIO {pmid 30982686}
     + ESOPEC {pmid 39842010}
     ③ Unsuitable for FLOT: chemoradiotherapy, then oesophagectomy 〔ESMO I, B〕 〔NCCN 2A〕
-      ・Carboplatin with paclitaxel 〔NCCN 1, preferred〕
-      ・Also for borderline resectable disease 〔NCCN〕
+      ・Carboplatin with paclitaxel is preferred 〔NCCN 1, preferred〕, including for borderline resectable disease 〔NCCN〕
     + CROSS {pmid 22646630}
     - Neo-AEGIS {pmid 37734399}
-    ④ Unsuitable for FLOT and for chemoradiotherapy: oxaliplatin with a fluoropyrimidine 〔ESMO IV, B〕 〔NCCN 2A, other recommended〕
-      ・Fluorouracil with cisplatin 〔NCCN 1, other recommended〕
+    ④ Unsuitable for FLOT and chemoradiotherapy: oxaliplatin with a fluoropyrimidine 〔ESMO IV, B〕 〔NCCN 2A, other recommended〕, or 5-FU with cisplatin 〔NCCN 1, other recommended〕
     + ACCORD-07 {pmid 21444866}
-    ※ Addition of radiotherapy to preoperative chemotherapy increased the pathological complete response rate without improving survival
+    ※ Adding radiotherapy to preoperative chemotherapy increased pathological complete response without improving overall survival
       ~ POET {pmid 19139439}
       ~ NeoRes {pmid 26782957}
-    ※ Siewert type II: a transhiatal approach, not a transthoracic one 〔KGCA Moderate, Strong〕
-    ※ MSI-H or mismatch repair deficient: an immune checkpoint inhibitor before surgery, as for gastric cancer 〔NCCN 2A, useful in certain circumstances〕
-    ※ Unresectable junctional tumour, or a patient unfit for or declining surgery: definitive chemoradiotherapy 〔ESMO III, B〕
-      ・Restricted to patients who decline surgery 〔NCCN 2A〕
+    ※ dMMR or MSI-H: preoperative immune checkpoint inhibitor options match gastric cancer 〔NCCN 2A, useful in certain circumstances〕
+    ※ Unresectable junctional tumour, or unfit for or declining surgery: see Definitive chemoradiotherapy 〔ESMO III, B〕 〔NCCN 2A〕
     next: After preoperative treatment
   Oesophageal squamous cell carcinoma
     branch: SC
     Resectable clinical stage II or III
     ① Chemoradiotherapy, restaging, then oesophagectomy 〔ESMO I, A〕 〔NCCN 2A, preferred〕
-      ・Carboplatin with paclitaxel 〔NCCN 1, preferred〕
-      ・Cisplatin with vinorelbine was the regimen in NEOCRTEC5010
-      ・Radiotherapy added to cisplatin and fluorouracil did not improve survival in JCOG1109
+      ・Carboplatin with paclitaxel is preferred 〔NCCN 1, preferred〕
+      ・NEOCRTEC5010 used cisplatin with vinorelbine
+      ・Adding radiotherapy to cisplatin and 5-FU did not improve survival in JCOG1109
     + CROSS {pmid 22646630}
     + NEOCRTEC5010 {pmid 30089078}
-    ② Docetaxel, cisplatin and fluorouracil, then oesophagectomy 〔JES Strong〕
-      ・When radiotherapy is contraindicated 〔ESMO I, B〕
-      ・Cisplatin with fluorouracil remains an option for older patients and those with comorbidity
+    ② Docetaxel, cisplatin and 5-FU, then oesophagectomy 〔JES Strong〕
+      ・Used when radiotherapy is contraindicated 〔ESMO I, B〕
+      ・Cisplatin with 5-FU remains an option with comorbidity
     + JCOG1109 {pmid 38876133}
     + JCOG9907 {pmid 21879261}
-    ※ Treatment that includes surgery is preferred to definitive chemoradiotherapy 〔JES Weak〕
-      ・Definitive chemoradiotherapy is an alternative 〔NCCN 2A〕
-    ※ China only: camrelizumab with chemotherapy before surgery raised the pathological complete response rate
+    ※ Surgery-containing treatment is preferred over definitive chemoradiotherapy 〔JES Weak〕, though definitive chemoradiotherapy is an alternative 〔NCCN 2A〕
+    ※ China only: preoperative camrelizumab with chemotherapy increased pathological complete response
       ・Event-free survival data are immature
-      ・Camrelizumab is not licensed outside China
+      ・Camrelizumab holds no licence outside China
       ~ ESCORT-NEO {pmid 38956195}
     next: After preoperative treatment
   After gastrectomy
     branch: GA pale
-    ① Pathological stage II: S-1 for 1 year 〔JGCA recommended〕 〔KGCA High, Strong〕
-      ・CAPOX 〔KGCA High, Strong〕 〔NCCN 1, preferred〕
+    ① Pathological stage II: S-1 for 1 year 〔JGCA recommended〕 〔KGCA High, Strong〕, or CAPOX 〔KGCA High, Strong〕 〔NCCN 1, preferred〕
       ・Six months of S-1 was inferior to 1 year
       ・S-1 is on the Singapore Cancer Drug List
     + ACTS-GC {pmid 17978289}
     - JCOG1104 {pmid 30679107}
-    ② Pathological stage III: CAPOX, SOX, or S-1 with docetaxel 〔JGCA recommended〕
-      ・CAPOX after D2 dissection 〔KGCA High, Strong〕 〔NCCN 1, preferred〕
+    ② Pathological stage III: CAPOX, SOX, or S-1 with docetaxel 〔JGCA recommended〕 〔KGCA High, Strong〕 〔NCCN 1, preferred〕
       ・S-1 alone is a conditional option 〔JGCA conditionally recommended〕
-      ・pT2 or more, or node-positive, after surgery alone: adjuvant chemotherapy 〔ESMO V, B〕
+      ・After surgery alone for pT2 or more or node-positive disease, adjuvant chemotherapy is recommended 〔ESMO V, B〕
     ~ CLASSIC {pmid 22226517}
-    ~ ARTIST 2 {pmid 33278599}
     ~ JACCRO GC-07 {pmid 30925125}
     ~ RESOLVE {pmid 34252374}
-    ③ After preoperative chemotherapy and R0 resection: the perioperative regimen is completed 〔NCCN 1〕
+    ③ After preoperative chemotherapy and R0 resection: complete the perioperative regimen 〔NCCN 1〕
     ※ Chemoradiotherapy after D2 dissection is not recommended 〔KGCA High, Conditional against〕
-      ・It did not improve survival over chemotherapy
+      ・Chemoradiotherapy did not improve survival over chemotherapy
       - ARTIST 2 {pmid 33278599}
       - CRITICS {pmid 29650363}
-      ・After less than a D2 dissection: postoperative chemoradiotherapy 〔NCCN 1〕
+      ・Following limited lymphadenectomy (less than D2), postoperative chemoradiotherapy is recommended 〔NCCN 1〕
       + SWOG-9008 {pmid 11547741}
-    ※ Nivolumab added to adjuvant chemotherapy did not improve relapse-free survival
+    ※ Adding nivolumab to adjuvant chemotherapy did not improve relapse-free survival
       - ATTRACTION-5 {pmid 38906161}
   After preoperative treatment
     ① Restaging, then oesophagectomy 〔NCCN 2A, preferred〕
-      ・Squamous cell carcinoma: surgery even after a clinical complete response 〔ESMO I, A〕
-      ・Observation after a clinical complete response to chemoradiotherapy 〔NCCN 2B〕
-      ・Overall survival at 5 years did not differ between active surveillance and surgery in SANO
-      ・More distant metastases were found with active surveillance
+      ・In squamous cell carcinoma, surgery is recommended even after clinical complete response 〔ESMO I, A〕
+      ・Observation after clinical complete response to chemoradiotherapy is an option 〔NCCN 2B〕
+      ・Five-year overall survival did not differ between active surveillance and surgery in SANO, with more distant metastases during surveillance
     ~ SANO {pmid 42918421}
     ② After chemoradiotherapy and R0 resection with residual tumour: nivolumab for 1 year 〔JES Strong〕 〔ESMO I, A〕 〔NCCN 1, preferred〕
-      ・Any histology and any PD-L1 status 〔JES〕
-      ・Adenocarcinoma: only when PD-L1 is positive 〔ESMO I, B〕
-      ・No recommendation after chemotherapy without radiotherapy 〔JES〕
+      ・Any histology and PD-L1 status qualify 〔JES〕
+      ・Adenocarcinoma requires PD-L1 positivity 〔ESMO I, B〕
+      ・No recommendation applies after chemotherapy without radiotherapy 〔JES〕
     ~ CheckMate 577 {pmid 33789008}
-    ③ After perioperative chemotherapy: the regimen is completed after surgery 〔NCCN 1〕
-    ※ No preoperative treatment and R0 resection: observation 〔NCCN 2A〕
-      ・Adenocarcinoma, pT2 or more or node-positive: adjuvant chemotherapy 〔ESMO V, B〕
-      ・Node-positive squamous cell carcinoma: adjuvant cisplatin with fluorouracil improved disease-free survival
-      ~ JCOG9204 {pmid 14673047}
+    ③ After perioperative chemotherapy: complete the regimen postoperatively 〔NCCN 1〕
   Definitive chemoradiotherapy
     branch: CR
-    Unresectable disease, or a patient unfit for or declining surgery 〔ESMO III, B〕
-    ① Radiotherapy to 50 to 50.4 Gy with cisplatin and fluorouracil 〔NCCN 1, other recommended〕
-      ・60 Gy with standard-dose cisplatin and fluorouracil for T4b disease 〔JES〕
+    Unresectable disease, or unfit for or declining surgery 〔ESMO III, B〕
+    ① Radiotherapy 50 to 50.4 Gy with cisplatin and 5-FU 〔NCCN 1, other recommended〕, 5-FU with oxaliplatin 〔NCCN 1, preferred〕, or carboplatin with paclitaxel 〔NCCN 2A, preferred〕
+      ・60 Gy with standard-dose cisplatin and 5-FU is used for T4b disease 〔JES〕
     + RTOG 85-01 {pmid 10235156}
     - JCOG0303 {pmid 25640628}
-    ② Radiotherapy with fluorouracil and oxaliplatin 〔NCCN 1, preferred〕
     - PRODIGE5 {pmid 24556041}
-    ③ Radiotherapy with carboplatin and paclitaxel 〔NCCN 2A, preferred〕
-    ※ Unresectable T4b squamous cell carcinoma 〔JES Weak〕 〔NCCN 2A〕
-    ※ Cervical tumours where surgery would mean laryngectomy 〔ESMO III, B〕 〔NCCN 2A〕
-    ※ A dose above 50.4 Gy did not improve survival or local control
+    ※ Definitive chemoradiotherapy is an option for unresectable T4b squamous cell carcinoma 〔JES Weak〕 〔NCCN 2A〕
+    ※ Definitive chemoradiotherapy is an option for cervical tumours when surgery requires laryngectomy 〔ESMO III, B〕 〔NCCN 2A〕
+    ※ Doses above 50.4 Gy did not improve survival or local control
       - INT 0123 {pmid 11870157}
       - ARTDECO {pmid 34101496}
-    ※ Capecitabine or XELOX did not improve survival over cisplatin with fluorouracil in a trial in China
+    ※ Capecitabine or CAPOX did not improve survival over cisplatin with 5-FU in a trial in China
       - CRTCOESC {pmid 38710003}
     next: After definitive chemoradiotherapy
   After definitive chemoradiotherapy
     branch: CR pale
-    ① Complete response: endoscopy with biopsies and CT every 3 months for at least 2 years 〔ESMO IV, B〕
-      ・Observation 〔NCCN 2A〕
-      ・Additional chemotherapy after a complete response 〔JES Weak〕
-    ② Residual or recurrent local disease: salvage oesophagectomy 〔JES Weak〕 〔ESMO IV, C〕 〔NCCN 2A〕
-      ・Restricted to selected patients in experienced centres 〔ESMO〕
-    ③ T4b disease that becomes resectable: conversion surgery 〔JES Weak〕
+    ① Complete response: endoscopy with biopsies and CT every 3 months for at least 2 years 〔ESMO IV, B〕, or observation 〔NCCN 2A〕
+      ・Additional chemotherapy after complete response is an option 〔JES Weak〕
+    ② Residual or recurrent local disease: salvage oesophagectomy in experienced centres 〔JES Weak〕 〔ESMO IV, C〕 〔NCCN 2A〕
+    ③ T4b disease becoming resectable: conversion resection 〔JES Weak〕
 
 panel: Gastrectomy > Gastric adenocarcinoma
-  ① Gastrectomy with D2 dissection for cT2–4 or node-positive disease 〔ESMO II, A〕 〔NCCN 2A〕
-    ・D2 lowered gastric cancer deaths and locoregional recurrence against D1 at 15 years
-    ・At least 16 nodes examined 〔NCCN〕
+  ① Gastrectomy with D2 dissection for cT2 to cT4 or node-positive disease 〔ESMO II, A〕 〔NCCN 2A〕
+    ・D2 reduced gastric cancer deaths and locoregional recurrence versus D1 at 15 years
+    ・At least 16 lymph nodes should be examined 〔NCCN〕
   ~ Dutch D1D2 {pmid 20409751}
   ② Laparoscopic distal gastrectomy for locally advanced disease 〔JGCA A, Strong〕 〔KGCA High, Strong〕 〔ESMO II, B〕 〔NCCN 2A〕
   ~ KLASS-02 {pmid 32816629}
   ~ CLASS-01 {pmid 31135850}
   ~ JLSSG0901 {pmid 36920382}
-  ③ Siewert type II or III: a transhiatal approach, not a transthoracic one 〔KGCA Moderate, Strong〕
-    ・Proximal gastrectomy is an option 〔JGCA C, Weak〕 〔KGCA Low, Conditional〕
-    ・Lower mediastinal node dissection 〔KGCA Low, Conditional〕
+  ③ Siewert type II or III: transhiatal approach preferred over transthoracic 〔KGCA Moderate, Strong〕
+    ・Options include proximal gastrectomy 〔JGCA C, Weak〕 〔KGCA Low, Conditional〕 and lower mediastinal node dissection 〔KGCA Low, Conditional〕
   - JCOG9502 {pmid 16887481}
-  ※ Splenectomy is not recommended in total gastrectomy when the greater curvature is not involved 〔JGCA A, Strong against〕 〔KGCA High, Strong against〕 〔NCCN 2A〕
+  ※ Splenectomy is not recommended during total gastrectomy without greater-curvature involvement 〔JGCA A, Strong against〕 〔KGCA High, Strong against〕 〔NCCN 2A〕
     - JCOG0110 {pmid 27280511}
   ※ Para-aortic node dissection added to D2 did not improve survival
     - JCOG9501 {pmid 18669424}
   ※ Bursectomy did not improve survival over omentectomy alone
     - JCOG1001 {pmid 29709558}
 
-panel: Other trials before gastrectomy > Gastric adenocarcinoma
+panel: Investigational and regional perioperative regimens > Gastric adenocarcinoma
   ※ Pembrolizumab added to perioperative chemotherapy did not improve event-free survival
     - KEYNOTE-585 {pmid 38134948}
-  ※ Preoperative chemoradiotherapy added to perioperative chemotherapy did not improve survival
-    ・Preoperative radiotherapy is investigational 〔KGCA Moderate, Investigational〕
+  ※ Preoperative chemoradiotherapy added to perioperative chemotherapy did not improve survival and remains investigational 〔KGCA Moderate, Investigational〕
     - TOPGEAR {pmid 39282905}
-  ※ S-1 with cisplatin before surgery did not improve survival in type 4 or large type 3 gastric cancer
+  ※ Preoperative S-1 with cisplatin did not improve survival in type 4 or large type 3 gastric cancer
     - JCOG0501 {pmid 33200303}
-  ※ China only: camrelizumab and rivoceranib with perioperative SOX raised the pathological complete response rate
-    ・Serplulimab with SOX improved event-free survival in PD-L1 CPS 5 or more
-    ・None of the three drugs is licensed for gastric cancer outside China
+  ※ China only: camrelizumab and rivoceranib with perioperative SOX increased pathological complete response
+    ・Serplulimab with SOX improved event-free survival at CPS 5 or more
+    ・None of the three drugs holds a licence for gastric cancer outside China
     ~ DRAGON IV {pmid 39383487}
     ~ ASTRUM-006 {pmid 42225112}
-  ※ Bulky nodal disease: S-1 with cisplatin before surgery is a tentative standard in Japan
+  ※ For bulky nodal disease, preoperative S-1 with cisplatin is used in Japan
 
 panel: Oesophagectomy > After preoperative treatment
-  ① Hybrid minimally invasive Ivor-Lewis oesophagectomy 〔ESMO I, B〕
-    ・Robotic McKeown oesophagectomy 〔ESMO I, B〕
+  ① Hybrid minimally invasive Ivor-Lewis oesophagectomy, or robotic McKeown oesophagectomy 〔ESMO I, B〕
   ~ MIRO {pmid 30625052}
   ~ ROBOT {pmid 30308612}
   ② Fully minimally invasive oesophagectomy by experienced surgeons 〔ESMO I, B〕
   ~ TIME {pmid 22552194}
-  ※ Extended transthoracic resection did not significantly improve survival over transhiatal resection
-    ・Perioperative morbidity was higher
+  ※ Extended transthoracic resection did not significantly improve survival over transhiatal resection and had higher perioperative morbidity
     - Hulscher 2002 {pmid 12444180}
+
+panel: After upfront oesophagectomy > Oesophageal squamous cell carcinoma
+  ① R0 resection without preoperative treatment: observation 〔NCCN 2A〕
+    ・For adenocarcinoma (pT2 or more, or node-positive), adjuvant chemotherapy is an option 〔ESMO V, B〕
+    ・For node-positive squamous cell carcinoma, adjuvant cisplatin with 5-FU improved disease-free survival
+    ~ JCOG9204 {pmid 14673047}
 
 off:
   CALGB 80803 {pmid 34077237} | No licence or recommendation

@@ -76,6 +76,9 @@
 #   POLCAGB (neoadjuvant chemoradiotherapy in GBC, class B as NCCN advises against it) has a congress abstract only
 #   and no verified link, so it waits for its report
 
+# Historical note: PAGA FOLFOX second-line grade reflects a small survival gain in one trial without Asian patients
+# Historical note: GAIN congress abstract closed early with 68 patients
+
 map: Biliary Tract Cancer
 source: PAGA {url https://doi.org/10.1016/j.esmoop.2024.103647}
 source: ESMO {url https://doi.org/10.1016/j.annonc.2022.10.506}
@@ -88,7 +91,7 @@ branch: MOL | Matched to a molecular alteration | rose
 band: Subtypes and staging
   ① Intrahepatic cholangiocarcinoma (iCCA) arises proximal to the second-order bile ducts, perihilar (pCCA) in the right or left hepatic duct or at their junction, distal (dCCA) distal to the insertion of the cystic duct, and gallbladder cancer (GBC) in the gallbladder or cystic duct 〔ESMO〕 〔NCCN〕
     ・Extrahepatic cholangiocarcinoma (eCCA) covers pCCA and dCCA 〔PAGA〕 〔NCCN〕, and the term is discouraged as anatomically non-specific 〔ESMO〕
-  ② Staging follows the TNM 8th edition for each subtype, with the Bismuth-Corlette classification for the ductal extent of pCCA 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
+  ② Staging uses the TNM 8th edition for each subtype, with Bismuth-Corlette for perihilar ductal extent 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
   ③ A core biopsy is obtained for pathology and molecular profiling before any non-surgical treatment 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
     ・In resectable disease, percutaneous biopsy is avoided in pCCA and dCCA 〔PAGA〕 〔ESMO〕, and biopsy of a gallbladder mass is not necessary, as it risks peritoneal spread 〔NCCN〕
 
@@ -97,32 +100,32 @@ band: Molecular alterations by site
   ② iCCA: FGFR2 fusions or rearrangements in 9% to 15% and IDH1 mutations in 10% to 20%, both rare at other sites 〔NCCN〕
     ・Targetable alterations are enriched in small duct type iCCA 〔ESMO〕
   ③ GBC and eCCA: HER2 overexpression or amplification is more frequent than in iCCA 〔ESMO〕, at 15% to 30% of GBC and 5% to 20% of cholangiocarcinoma 〔NCCN〕
-  ④ All sites, each in 5% or fewer: BRAF V600E in 1% to 5%, MSI-H or dMMR in 1% to 3%, TMB-high in under 5%, KRAS G12C in 1%, and NTRK, RET and NRG1 fusions in under 1% 〔NCCN〕
+  ④ All sites (5% or fewer each): BRAF V600E 1% to 5%, dMMR or MSI-H 1% to 3%, TMB-high under 5%, KRAS G12C 1%, NTRK/RET/NRG1 fusions under 1% 〔NCCN〕
     ・FGFR2 fusions and BRAF mutations are more frequent in patients under 50 years 〔ASCO〕
   ⑤ Germline pathogenic variants are found in 9% to 11%, most often BRCA2 〔NCCN〕
 
 band: Molecular testing
-  ① Molecular profiling is recommended in unresectable or metastatic disease suitable for systemic treatment 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO〕
-    ・Profiling is performed before or during first-line treatment 〔PAGA〕 〔ESMO〕 〔NCCN〕
-    ・Profiling is performed at diagnosis, at any stage 〔ASCO〕
+  ① Molecular profiling is recommended in unresectable or metastatic disease fit for systemic therapy 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO〕
+    ・Performed at diagnosis 〔ASCO〕, and before or during first-line treatment 〔PAGA〕 〔ESMO〕 〔NCCN〕
   ② The panel covers FGFR2 fusions or rearrangements, IDH1, HER2, BRAF V600E, MSI or MMR status, TMB, NTRK, RET and NRG1 fusions, KRAS G12C, and BRCA1, BRCA2 and PALB2 〔PAGA〕 〔ESMO〕 〔NCCN〕 〔ASCO〕
     ・FGFR2, IDH1 and NRG1 testing is recommended in iCCA and eCCA, and FGFR2 and IDH1 testing is considered in GBC 〔NCCN〕
     ・PD-L1 testing is not recommended 〔NCCN〕
   ③ Next-generation sequencing of tumour tissue is the preferred method, with RNA-based sequencing for fusions and immunohistochemistry for HER2 and MMR 〔ESMO〕 〔NCCN〕 〔ASCO〕
-    ・Plasma ctDNA testing is an option when tissue is insufficient or unavailable 〔ESMO〕 〔NCCN〕 〔ASCO Moderate, Conditional〕, with lower sensitivity than tissue for FGFR2 fusions 〔NCCN〕 〔ASCO〕
+    ・Plasma circulating tumour DNA testing is an option when tissue is insufficient or unavailable 〔ESMO〕 〔NCCN〕 〔ASCO Moderate, Conditional〕, with lower sensitivity than tissue for FGFR2 fusions 〔NCCN〕 〔ASCO〕
     ・No standard criteria define HER2 positivity 〔ESMO〕 〔NCCN〕, and immunohistochemistry is scored by the criteria for gastric cancer 〔ESMO〕
   ④ Germline testing is considered for young age, a strong personal or family history, or a tumour variant suspected to be germline 〔NCCN〕
-  ⑤ DPYD genotyping is recommended before treatment with a fluoropyrimidine 〔NCCN〕 〔ASCO〕
+  ⑤ DPYD testing before fluoropyrimidine chemotherapy 〔NCCN〕 〔ASCO〕
 
 band: Regimens
-  ① Gemcitabine with cisplatin, ABC-02 schedule: gemcitabine 1000 mg/m² and cisplatin 25 mg/m² on days 1 and 8, every 3 weeks for up to eight cycles
-  ② Checkpoint inhibitor schedules: durvalumab 1500 mg every 3 weeks with up to eight cycles of gemcitabine and cisplatin, then every 4 weeks until progression (TOPAZ-1), or pembrolizumab 200 mg every 3 weeks for up to 35 cycles with cisplatin for up to eight cycles and gemcitabine until progression (KEYNOTE-966)
-  ③ Adjuvant schedules: S-1 40, 50 or 60 mg by body surface area twice daily for 4 weeks, every 6 weeks for four cycles (ASCOT), or capecitabine 1250 mg/m² twice daily on days 1 to 14, every 3 weeks for eight cycles (BILCAP)
-  ④ Adjuvant chemoradiotherapy, SWOG S0809 schedule: four 3-week cycles of gemcitabine 1000 mg/m² on days 1 and 8 with capecitabine 1500 mg/m² per day on days 1 to 14, then radiotherapy with capecitabine 1330 mg/m² per day
-    ・Radiotherapy is given with capecitabine or 5-FU, and concurrent gemcitabine is not recommended 〔NCCN〕
-  ⑤ FOLFOX, ABC-06 schedule: oxaliplatin 85 mg/m², L-folinic acid 175 mg, 5-FU 400 mg/m² as a bolus and 2400 mg/m² over 46 hours, every 2 weeks for up to 12 cycles
-  ⑥ Liposomal irinotecan, NIFTY schedule: 70 mg/m² with leucovorin 400 mg/m² and 5-FU 2400 mg/m² over 46 hours, every 2 weeks
-  ⑦ Targeted drugs at the doses of their trials: ivosidenib 500 mg once daily, zanidatamab 20 mg/kg every 2 weeks, and dabrafenib 150 mg twice daily with trametinib 2 mg once daily
+  ① Gemcitabine with cisplatin (ABC-02): gemcitabine 1000 mg/m² and cisplatin 25 mg/m² on days 1 and 8, every 3 weeks for up to eight cycles
+  ② Checkpoint inhibitor schedules: durvalumab 1500 mg every 3 weeks then every 4 weeks (TOPAZ-1), or pembrolizumab 200 mg every 3 weeks up to 35 cycles (KEYNOTE-966)
+  ③ Adjuvant S-1: 40, 50 or 60 mg by body surface area twice daily, days 1 to 28 every 6 weeks, four cycles (ASCOT)
+    ・Adjuvant capecitabine: 1250 mg/m² twice daily, days 1 to 14 every 3 weeks, eight cycles (BILCAP)
+  ④ Adjuvant chemoradiotherapy (SWOG S0809): four 3-week cycles of gemcitabine with capecitabine, then radiotherapy with capecitabine 1330 mg/m² per day
+    ・Radiotherapy uses capecitabine or 5-FU, and concurrent gemcitabine is not recommended 〔NCCN〕
+  ⑤ FOLFOX (ABC-06): oxaliplatin 85 mg/m², l-leucovorin 175 mg, 5-FU 400 mg/m² bolus and 2400 mg/m² over 46 hours, every 2 weeks (up to 12 cycles)
+  ⑥ Liposomal irinotecan (NIFTY): 70 mg/m² with leucovorin 400 mg/m² and 5-FU 2400 mg/m² over 46 hours, every 2 weeks
+  ⑦ Targeted drugs: ivosidenib 500 mg once daily, zanidatamab 20 mg/kg every 2 weeks, and dabrafenib 150 mg twice daily with trametinib 2 mg once daily
 
 course: Biliary tract cancer | parallel
   Resectable disease: surgery
@@ -135,40 +138,38 @@ course: Biliary tract cancer | parallel
     ④ dCCA: pancreaticoduodenectomy 〔NCCN 2A〕
     ⑤ GBC seen on imaging: cholecystectomy with en bloc hepatic resection and lymphadenectomy 〔NCCN 2A〕
       ・A tumour of the infundibulum requires resection of the bile duct and the duodenal bulb, and in some cases of the pancreatic head 〔PAGA III, A〕 〔ESMO III, A〕
-      ・Routine bile duct excision is not advised, as it adds morbidity without a proven survival gain, and the bile duct is excised when it is involved 〔NCCN〕
+      ・Routine bile duct excision adds morbidity without proven survival gain, and is done only when involved 〔NCCN〕
       ・Jaundice is a relative contraindication to resection 〔NCCN〕
-    ⑥ GBC found after cholecystectomy, stage T1b or higher: re-resection with radical intent in fit patients without metastases 〔PAGA IV, A〕 〔ESMO IV, A〕 〔NCCN 2A〕, removing segments IVb and V, in whole or in part, with lymphadenectomy of the hepatoduodenal ligament 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 2A〕
-      ・Stage T1a with negative margins is observed, and T1a with positive margins is managed as T1b 〔NCCN 2A〕
-      ・Port-site resection may be considered when the gallbladder was perforated or removed without a retrieval bag 〔PAGA IV, C〕 〔ESMO IV, C〕, and is not advised as it has not been shown effective 〔NCCN〕
-    ※ A neoadjuvant approach is reserved for selected cases 〔PAGA〕 〔ESMO〕
-      ・In GBC, neoadjuvant systemic therapy can be considered for locoregionally advanced disease, a positive cystic duct node, or a tumour of stage T1b or higher found after cholecystectomy 〔NCCN 2A〕, and with jaundice 〔NCCN 2B〕
-      ・The regimens are those of first-line treatment, given for 2 to 6 months with reassessment every 2 to 3 months 〔NCCN〕
+    ⑥ GBC found after cholecystectomy, stage T1b or higher: radical re-resection removing segments IVb and V with hepatoduodenal ligament lymphadenectomy 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 2A〕
+      ・Stage T1a with negative margins is observed, whereas positive margins are managed as T1b 〔NCCN 2A〕
+      ・Port-site resection is an option after perforation or no retrieval bag 〔PAGA IV, C〕 〔ESMO IV, C〕, and is not recommended for lack of proven benefit 〔NCCN〕
+    ※ Neoadjuvant systemic therapy is reserved for locoregionally advanced GBC, positive cystic duct node, stage T1b or higher post-cholecystectomy 〔NCCN 2A〕, or jaundice 〔NCCN 2B〕 〔PAGA〕 〔ESMO〕
+      ・First-line regimens are given for 2 to 6 months, reassessed every 2 to 3 months 〔NCCN〕
       ・Neoadjuvant chemoradiotherapy is not recommended in GBC 〔NCCN〕
-    ※ Three cycles of gemcitabine with cisplatin before and after resection improved overall survival over immediate resection in a randomised trial that closed early with 68 patients, reported as a congress abstract
+    ※ Perioperative gemcitabine with cisplatin improved overall survival over immediate resection in a trial closed early
       ~ GAIN [t-gain]
-    ※ Neoadjuvant toripalimab, lenvatinib and gemcitabine with oxaliplatin improved event-free survival over immediate resection of high-risk iCCA, in a trial run only in China
-      ・Toripalimab and lenvatinib hold no EU or US licence for biliary tract cancer
+    ※ Neoadjuvant toripalimab, lenvatinib and gemcitabine with oxaliplatin improved event-free survival in high-risk iCCA in a trial in China (no EU or US licence)
       ~ GOLP {pmid 41780001}
     next: After resection
   Unresectable disease without distant metastases: local treatment
     branch: ADV
     ① iCCA of 3 cm or less, unsuitable for surgery: local ablation 〔PAGA III, B〕 〔ESMO III, A〕 〔NCCN 2A〕
-      ・Ablation is an alternative to resection for a single tumour under 3 cm, particularly at high surgical risk 〔NCCN〕
+      ・Alternative to resection for a single tumour under 3 cm at high surgical risk 〔NCCN〕
     ② Liver-limited iCCA, unsuitable for surgery: SBRT 〔PAGA III, C〕 〔ESMO III, C〕 〔NCCN 2A〕, or intra-arterial therapy with systemic chemotherapy 〔PAGA III, C〕 〔ESMO III, C〕
-      ・Intra-arterial therapy can be given alone or followed by systemic chemotherapy, and with systemic therapy when extrahepatic disease is limited 〔NCCN 2A〕
-      ・Intra-arterial therapy is discussed by the multidisciplinary team according to local availability 〔PAGA〕, and hepatic arterial infusion is given in a clinical trial or at an experienced centre 〔NCCN〕
-      ・For unresectable iCCA in a cirrhotic liver, referral to a transplant centre can be considered after locoregional or systemic therapy and 6 months without new lesions or extrahepatic disease 〔NCCN 2A〕
+      ・Intra-arterial therapy is discussed by local availability 〔PAGA〕
+      ・Hepatic arterial infusion requires an experienced centre or clinical trial 〔NCCN 2A〕
+      ・In cirrhosis, transplant referral is an option after 6 months without new lesions or extrahepatic spread 〔NCCN 2A〕
     ③ Locally advanced unresectable disease: systemic therapy as for metastatic disease 〔PAGA〕 〔ESMO〕 〔NCCN 2A〕 〔ASCO〕
-      ・Definitive radiotherapy or chemoradiotherapy for locally advanced cholangiocarcinoma, and photodynamic therapy or intraductal radiofrequency ablation for pCCA, are not recommended outside a clinical trial 〔PAGA II, D〕 〔ESMO II, D〕
-      ・Chemoradiotherapy with capecitabine or 5-FU, alone or combined with chemotherapy, is an option for unresectable iCCA and eCCA 〔NCCN 2A〕
-    ④ Unresectable pCCA: liver transplantation is not a standard treatment, and trial participation is encouraged 〔PAGA III, D〕 〔ESMO III, D〕
-      ・Referral to a transplant centre can be considered for a tumour of 3 cm or less in radial diameter without nodal or distant metastases, and for pCCA in primary sclerosing cholangitis 〔NCCN 2A〕
-    ⑤ Response to systemic or locoregional treatment: reassessment for resection by the multidisciplinary team 〔PAGA IV, B〕 〔ESMO IV, B〕 〔NCCN 2A〕
+      ・Definitive radiotherapy, chemoradiotherapy, photodynamic therapy and intraductal radiofrequency ablation are not recommended outside trials 〔PAGA II, D〕 〔ESMO II, D〕
+      ・Chemoradiotherapy with capecitabine or 5-FU is an option for unresectable iCCA and eCCA 〔NCCN 2A〕
+    ④ Unresectable pCCA: liver transplantation is not standard outside trials 〔PAGA III, D〕 〔ESMO III, D〕
+      ・Transplant referral is an option for radial diameter 3 cm or less without nodal or distant metastases, or in primary sclerosing cholangitis 〔NCCN 2A〕
+    ⑤ Response to systemic or locoregional treatment: multidisciplinary reassessment for resection 〔PAGA IV, B〕 〔ESMO IV, B〕 〔NCCN 2A〕
   Unresectable or metastatic disease: first line
     branch: ADV
     ① ECOG performance status 0 to 1: gemcitabine and cisplatin with durvalumab or pembrolizumab 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕, or gemcitabine and cisplatin with S-1 〔PAGA II, B〕
-      ・The durvalumab regimen is an option for recurrence more than 6 months after surgery and after the end of adjuvant therapy 〔NCCN〕
-      ・S-1 is available in Japan and holds no FDA licence 〔PAGA〕 〔ASCO〕
+      ・Durvalumab regimen is an option for recurrence over 6 months after surgery and adjuvant therapy 〔NCCN〕
+      ・S-1 is available in Japan and holds no US licence 〔PAGA〕 〔ASCO〕
     + TOPAZ-1 {pmid 38319896}
     + KEYNOTE-966 {pmid 37075781}
     + KHBO1401-MITSUBA {pmid 35900311}
@@ -185,7 +186,7 @@ course: Biliary tract cancer | parallel
     ※ Other options are gemcitabine with nab-paclitaxel, gemcitabine with capecitabine, capecitabine with oxaliplatin, FOLFOX, capecitabine alone and 5-FU with leucovorin 〔NCCN 2A, other recommended〕
       ・Capecitabine with oxaliplatin was non-inferior to gemcitabine with oxaliplatin for 6-month progression-free survival in a trial in Korea 〔NCCN〕
         ~ Kim 2019 {pmid 30785198}
-      ・FOLFOX is an option when raised bilirubin prevents the use of gemcitabine 〔ASCO〕
+      ・FOLFOX is an option when increased bilirubin prevents gemcitabine 〔ASCO〕
     ※ Adding nab-paclitaxel to gemcitabine with cisplatin did not improve overall survival and increased toxicity 〔ESMO〕 〔ASCO〕
       - SWOG S1815 {pmid 39671534}
     ※ mFOLFIRINOX was not superior to gemcitabine with cisplatin in a randomised phase II trial 〔ESMO〕 〔NCCN〕 〔ASCO〕
@@ -197,39 +198,40 @@ course: Biliary tract cancer | parallel
   Molecular alteration: matched treatment
     branch: MOL
     ① FGFR2 fusion or rearrangement in cholangiocarcinoma, after at least one line: futibatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕, lirafugratinib 〔NCCN 2A, useful in certain circumstances〕, or pemigatinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
-      ・Lirafugratinib has held an FDA licence since September 2026, based on a trial in patients without earlier FGFR inhibitor treatment
-      ・Erdafitinib is an option, and the other three drugs are preferred over it 〔NCCN 2A, useful in certain circumstances〕
+      ・Lirafugratinib holds a US licence (September 2026) for FGFR inhibitor-naive disease
+      ・Erdafitinib is an option after the three preferred agents 〔NCCN 2A, useful in certain circumstances〕
         ~ RAGNAR {pmid 37541273}
     ~ FOENIX-CCA2 {pmid 36652354}
     ~ FIGHT-202 {pmid 32203698}
-    ※ First-line pemigatinib improved progression-free survival over gemcitabine with cisplatin, without an overall survival gain, in a trial that closed early
-      ・Pemigatinib may be discussed as a first-line option for patients who are not candidates for a checkpoint inhibitor, with 5-FU-based chemotherapy as the next line 〔ASCO〕
+    ※ First-line pemigatinib improved progression-free survival over gemcitabine with cisplatin without an overall survival gain (trial closed early)
+      ・Option for patients unsuitable for checkpoint inhibitors, followed by 5-FU-based chemotherapy 〔ASCO〕
       ~ FIGHT-302 {pmid 42223137}
     ② IDH1 mutation in cholangiocarcinoma, after at least one line: ivosidenib 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, useful in certain circumstances〕 〔ASCO High, Strong〕
     ~ ClarIDHy {pmid 32416072}
     ③ HER2 overexpression or amplification, after earlier treatment: zanidatamab 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕, or trastuzumab deruxtecan 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
       ・HER2-directed therapy is recommended without a preferred drug 〔PAGA III, A〕
-      ・Both drugs are limited to immunohistochemistry 3+ 〔NCCN〕 〔ASCO〕
-      ・Pertuzumab with trastuzumab and tucatinib with trastuzumab are options when HER2 is positive by immunohistochemistry 3+, by in situ hybridisation or by sequencing 〔NCCN 2A, useful in certain circumstances〕
+      ・Both drugs require IHC 3+ 〔NCCN〕 〔ASCO〕
+      ・Pertuzumab or tucatinib with trastuzumab is an option for IHC 3+, in situ hybridisation or sequencing positivity 〔NCCN 2A, useful in certain circumstances〕
       ・With fluctuating liver function or recent biliary sepsis, zanidatamab or pertuzumab with trastuzumab is favoured 〔NCCN〕
     ~ HERIZON-BTC-01 {pmid 37276871}
-    ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials] {pmid 37870536}
+    ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials]
     ~ MyPathway {pmid 34339623}
     ~ SGNTUC-019 {pmid 37751561}
     ④ BRAF V600E mutation, after at least one line: dabrafenib with trametinib 〔PAGA III, A〕 〔ESMO I, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
     ~ ROAR {pmid 32818466}
-    ~ NCI-MATCH subprotocol H {pmid 41533998}
-    ⑤ MSI-H or dMMR, after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
-      ・Pembrolizumab alone is a first-line option when the status is known before treatment 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Very low, Conditional〕
+    ~ NCI-MATCH Subprotocol H {pmid 41533998}
+    ⑤ dMMR or MSI-H, after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
+      ・First-line option if status known before treatment 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Very low, Conditional〕
       ・Dostarlimab is an option after earlier treatment 〔NCCN 2B, useful in certain circumstances〕
         ~ GARNET (dMMR solid tumours) {pmid 37917058}
-    ~ KEYNOTE-158 (MSI-H or dMMR) {pmid 31682550}
-    ⑥ TMB-high, 10 or more mutations per megabase, after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA IV, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO〕
-      ・Ipilimumab with nivolumab is an option for disease refractory to standard treatment 〔NCCN 2A, useful in certain circumstances〕, and in the first line 〔NCCN 2B, useful in certain circumstances〕
+    ~ KEYNOTE-158 (dMMR or MSI-H) {pmid 31682550}
+    ⑥ TMB-high (10 or more mutations per megabase), after earlier treatment without a checkpoint inhibitor: pembrolizumab 〔PAGA IV, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO〕
+      ・Nivolumab with ipilimumab is an option for refractory disease 〔NCCN 2A, useful in certain circumstances〕 and first line 〔NCCN 2B, useful in certain circumstances〕
         ~ CheckMate 848 {pmid 39107131}
     ~ KEYNOTE-158 (TMB) {pmid 32919526}
     ⑦ NTRK fusion, after earlier treatment: entrectinib, larotrectinib or repotrectinib 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
-      ・The three drugs are first-line options 〔NCCN 2A, useful in certain circumstances〕, and only repotrectinib is used after progression on a TRK inhibitor 〔NCCN〕
+      ・All three are first-line options 〔NCCN 2A, useful in certain circumstances〕
+      ・Only repotrectinib is used after a prior TRK inhibitor 〔NCCN〕
     ~ Larotrectinib pooled analysis {pmid 29466156}
     ~ Entrectinib integrated analysis {pmid 35144967}
     ~ TRIDENT-1 (NTRK) {pmid 41639379}
@@ -240,17 +242,17 @@ course: Biliary tract cancer | parallel
     ⑨ NRG1 fusion in cholangiocarcinoma, after standard chemotherapy: zenocutuzumab 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Moderate, Strong〕
       ・Zenocutuzumab is a first-line option 〔NCCN 2B, useful in certain circumstances〕
     ~ eNRGy {pmid 39908431}
-    ⑩ BRCA1, BRCA2 or PALB2 mutation with a response to platinum: a PARP inhibitor can be considered 〔PAGA V, B〕 〔ESMO V, B〕
+    ⑩ BRCA1, BRCA2 or PALB2 mutation with response to platinum: a PARP inhibitor is an option 〔PAGA V, B〕 〔ESMO V, B〕
       ・Use within a clinical trial is preferred 〔PAGA〕
     ※ KRAS G12C mutation: adagrasib is an option after earlier treatment 〔NCCN 2A, useful in certain circumstances〕
       ~ KRYSTAL-1 {pmid 37099736}
-    ※ When a target is found, the matched treatment is preferred over chemotherapy in the second line 〔ASCO〕
-    ° Toxicity of note: hyperphosphataemia with FGFR inhibitors 〔ASCO〕, and interstitial lung disease with trastuzumab deruxtecan, a boxed warning in its FDA label
+    ※ When a target is found, matched treatment is preferred over chemotherapy in the second line 〔ASCO〕
+    ° Toxicity of note: hyperphosphataemia with FGFR inhibitors 〔ASCO〕, and interstitial lung disease with trastuzumab deruxtecan (US label boxed warning)
   After resection
     branch: RES pale
     ① Resected cholangiocarcinoma or GBC: adjuvant S-1 〔PAGA I, A〕, or capecitabine 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕
       ・Adjuvant treatment lasts up to 6 months 〔NCCN〕
-      ・S-1 is available in Japan, where adjuvant capecitabine is not approved 〔PAGA〕, and S-1 is not available in the United States 〔NCCN〕
+      ・Adjuvant capecitabine is not approved in Japan 〔PAGA〕, and S-1 holds no US licence 〔NCCN〕
       ・Capecitabine did not improve overall survival in the intention-to-treat analysis of its trial, and did in the per-protocol analysis 〔PAGA〕 〔ESMO〕 〔NCCN〕
       ・Observation is an alternative after an R0, node-negative resection 〔NCCN 2A〕
     + ASCOT {pmid 36681415}
@@ -272,25 +274,23 @@ course: Biliary tract cancer | parallel
   Second and later lines without a matched treatment
     branch: ADV pale
     ① After gemcitabine and cisplatin-based treatment, ECOG performance status 0 to 1: FOLFOX 〔PAGA II, B〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Conditional〕
-      ・Active symptom control alone is the alternative, chosen by shared decision 〔ASCO Moderate, Conditional〕
-      ・The lower grade reflects a small survival gain in a single trial without Asian patients 〔PAGA〕
+      ・Active symptom control alone is the alternative by shared decision 〔ASCO Moderate, Conditional〕
     + ABC-06 {pmid 33798493}
-    ② Oxaliplatin unsuitable, or as an alternative to FOLFOX: FOLFIRI 〔PAGA III, B〕 〔NCCN 2A, other recommended〕 〔ASCO Low, Conditional〕, liposomal irinotecan with 5-FU and leucovorin 〔PAGA III, B〕 〔NCCN 2B, other recommended〕 〔ASCO Low, Conditional〕, irinotecan alone 〔PAGA III, B〕 〔ASCO Low, Conditional〕, or capecitabine with irinotecan 〔PAGA III, B〕 〔ASCO Low, Conditional〕
-      ・These regimens are reserved for patients unsuited to oxaliplatin 〔ASCO〕
+    ② Oxaliplatin unsuitable: FOLFIRI 〔PAGA III, B〕 〔NCCN 2A, other recommended〕 〔ASCO Low, Conditional〕, liposomal irinotecan with 5-FU and leucovorin 〔PAGA III, B〕 〔NCCN 2B, other recommended〕 〔ASCO Low, Conditional〕, irinotecan alone 〔PAGA III, B〕 〔ASCO Low, Conditional〕, or capecitabine with irinotecan 〔PAGA III, B〕 〔ASCO Low, Conditional〕
       ・Evidence for irinotecan-based treatment is limited 〔ESMO〕
-      ・Liposomal irinotecan with 5-FU and leucovorin improved progression-free survival over 5-FU with leucovorin in a trial in Korea, and not in a trial in Germany 〔PAGA〕 〔NCCN〕 〔ASCO〕
+      ・Liposomal irinotecan with 5-FU and leucovorin improved progression-free survival in a trial in Korea, and not in Germany 〔PAGA〕 〔NCCN〕 〔ASCO〕
         ~ NIFTY {pmid 34656226}
         - NALIRICC {pmid 38870977}
       ・FOLFIRI was not superior to FOLFOX in a trial in Korea 〔ASCO〕
         - FIREFOX {pmid 34303267}
       ・Adding capecitabine to irinotecan did not improve overall survival in GBC in a trial in India 〔ASCO〕
         - GB-SELECT {pmid 33270098}
-    ※ Other options are regorafenib 〔NCCN 2B, other recommended〕 and a first-line regimen not yet used 〔NCCN 2A〕
-      ・Regorafenib improved progression-free survival over placebo, without an overall survival gain, in a randomised phase II trial
+    ※ Other options are regorafenib 〔NCCN 2B, other recommended〕 and an unused first-line regimen 〔NCCN 2A〕
+      ・Regorafenib improved progression-free survival without an overall survival gain in a randomised phase II trial
         ~ REACHIN {pmid 32464280}
     ※ Nivolumab is an option after earlier treatment 〔NCCN 2B, useful in certain circumstances〕
-      ・A checkpoint inhibitor, alone or with gemcitabine and cisplatin, is used only when none was given earlier 〔NCCN〕
-      ・Nivolumab gave a centrally reviewed response rate of 11% in a single-arm phase II trial
+      ・Checkpoint inhibitors are used only when none was given earlier 〔NCCN〕
+      ・Nivolumab showed activity in a single-arm phase II trial
         ~ Kim 2020 (nivolumab) {pmid 32352498}
 
 off:

@@ -41,6 +41,10 @@
 #   (29462005). The PRODIGE 24 five-year paper (36048453) is an update of the PRODIGE 24 row, cited by its primary PMID
 # No single-arm row on this sheet. Every row of the sheet is placed, so there is no off: list
 
+# Historical note: grades against adjuvant chemoradiotherapy were set before publication of the RTOG 0848 radiotherapy results
+# Unresectable-only testing (somatic KRAS, tumour profiling at diagnosis, JPS germline BRCA) lives on the Advanced Pancreatic map
+# CA 19-9 threshold note: PAGA/ESMO biological criteria cite >500 IU/mL (500 kU/L)
+
 map: Resectable & BR Pancreatic
 source: PAGA {url https://doi.org/10.1016/j.esmoop.2025.105826}
 source: JPS {url https://doi.org/10.1097/MPA.0000000000002600}
@@ -52,55 +56,55 @@ branch: NEO | Resectable, neoadjuvant therapy | teal
 branch: BR | Borderline resectable | violet
 
 band: Resectability
-  ① Resectability is assessed by the NCCN anatomical criteria together with biological and conditional criteria 〔PAGA III, B〕 〔ESMO III, B〕
-    ・Biological criteria are a CA 19-9 above 500 IU/mL (500 kU/L) or regional node metastases on biopsy or PET-CT 〔PAGA〕 〔ESMO〕
-    ・The conditional criterion is an ECOG performance status of 2 or more 〔PAGA〕 〔ESMO〕
-    ・Anatomical criteria alone define resectability at diagnosis 〔NCCN 2A〕, and response criteria are added after neoadjuvant therapy 〔NCCN〕
-    ・The categories resectable, borderline resectable and unresectable follow the General Rules for the Study of Pancreatic Cancer, seventh edition 〔JPS〕
-  ② Resectable: no arterial contact, and no contact with the superior mesenteric or portal vein or contact of 180° or less without contour irregularity 〔NCCN 2A〕
-  ③ Borderline resectable, arteries: contact with the common hepatic artery without extension to the coeliac axis or the hepatic artery bifurcation, contact with the superior mesenteric artery of 180° or less, or, for a body or tail tumour, contact with the coeliac axis of 180° or less 〔NCCN 2A〕
-  ④ Borderline resectable, veins: contact with the superior mesenteric or portal vein of more than 180°, or of 180° or less with contour irregularity or thrombosis, with enough vessel for reconstruction, or solid tumour contact with the inferior vena cava 〔NCCN 2A〕
-  ⑤ Locally advanced: contact with the superior mesenteric artery or coeliac axis of more than 180°, coeliac axis contact with aortic involvement in a body or tail tumour, or a superior mesenteric or portal vein that cannot be reconstructed 〔NCCN 2A〕
-  ※ Venous contact of 90° to 180° without contour irregularity is resectable by the NCCN criteria and borderline resectable by the Dutch criteria used in PREOPANC 〔ASTRO〕
+  ① Resectability uses NCCN anatomical criteria together with biological and conditional criteria 〔PAGA III, B〕 〔ESMO III, B〕
+    ・Biological criteria are CA 19-9 above 500 IU/mL (500 kU/L) or regional node metastases on biopsy or PET-CT 〔PAGA〕 〔ESMO〕
+    ・Conditional criterion is ECOG performance status of 2 or more 〔PAGA〕 〔ESMO〕
+    ・Anatomical criteria alone define baseline resectability 〔NCCN 2A〕
+    ・Response criteria are added after neoadjuvant therapy 〔NCCN〕
+    ・Resectability categories use the General Rules for the Study of Pancreatic Cancer, seventh edition 〔JPS〕
+  ② Resectable: no arterial contact, and superior mesenteric or portal vein contact absent or 180° or less without contour irregularity 〔NCCN 2A〕
+  ③ Borderline resectable, arteries: common hepatic artery contact sparing coeliac axis and bifurcation, or superior mesenteric artery or (body/tail) coeliac axis contact 180° or less 〔NCCN 2A〕
+  ④ Borderline resectable, veins: superior mesenteric or portal vein contact over 180°, or 180° or less with irregularity or thrombosis (reconstructible), or inferior vena cava contact 〔NCCN 2A〕
+  ⑤ Locally advanced (managed on Advanced Pancreatic): superior mesenteric artery or coeliac axis contact over 180°, aortic involvement, or unreconstructible vein 〔NCCN 2A〕
+  ※ Venous contact of 90° to 180° without contour irregularity is resectable by NCCN criteria and borderline resectable by Dutch PREOPANC criteria 〔ASTRO〕
 
-band: Workup and testing
-  ① Cytology or biopsy, preferably guided by endoscopic ultrasound, confirms the diagnosis before chemotherapy 〔PAGA III, A〕 〔JPS B, weak〕 〔ESMO III, A〕 〔NCCN 2A〕
+band: Work-up and testing
+  ① Endoscopic ultrasound-guided cytology or biopsy confirms the diagnosis before chemotherapy 〔PAGA III, A〕 〔JPS B, weak〕 〔ESMO III, A〕 〔NCCN 2A〕
     ・Biopsy is not required before upfront resection 〔ESMO〕 〔NCCN〕
   ② Staging laparoscopy is suggested before curative resection 〔JPS C, weak〕 〔NCCN 2A〕
     ・Surgery is not suggested with positive peritoneal cytology 〔JPS C, weak〕, which is treated as metastatic disease 〔NCCN〕
-  ③ CA 19-9 measures disease burden and can guide treatment decisions 〔PAGA III, B〕 〔ESMO III, B〕
-    ・CA 19-9 is best measured after biliary decompression, once the bilirubin is normal 〔NCCN 3〕
-  ④ Germline testing is recommended for every patient with pancreatic adenocarcinoma, as BRCA testing 〔PAGA IV, B〕 or a comprehensive panel of hereditary cancer genes 〔NCCN 2A〕, and BRCA testing is generally recommended 〔ESMO IV, B〕
-    ・Germline BRCA testing is suggested in unresectable disease 〔JPS C, weak〕
-    ・Genetic counselling is offered when the family history suggests a hereditary syndrome 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
-  ⑤ Tumour biomarker testing is recommended for all patients who are candidates for anti-cancer therapy, preferably on tumour tissue with DNA- and RNA-based next-generation sequencing, or with circulating tumour DNA when tissue testing is not feasible 〔NCCN 2A〕
-    ・Somatic KRAS testing 〔PAGA IV, B〕 and tumour profiling at diagnosis 〔ESMO II, A〕 are recommended in unresectable disease
-  ※ No consensus recommendation exists for circulating tumour DNA as a test for residual disease 〔NCCN〕
-    ・Tumour-informed circulating tumour DNA minimal residual disease testing, together with CEA and CA-125, may be considered when CA 19-9 is normal or not secreted 〔NCCN〕
+  ③ CA 19-9 quantifies disease burden and supports treatment decisions 〔PAGA III, B〕 〔ESMO III, B〕
+    ・CA 19-9 is best measured after biliary decompression with normal bilirubin 〔NCCN 3〕
+  ④ Germline testing is recommended for every patient: BRCA testing 〔PAGA IV, B〕 〔ESMO IV, B〕 or a hereditary cancer gene panel 〔NCCN 2A〕
+    ・Genetic counselling is offered when family history suggests a hereditary syndrome 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
+  ⑤ Tumour biomarker testing (DNA and RNA sequencing preferred, or circulating tumour DNA if tissue unavailable) for systemic therapy candidates 〔NCCN 2A〕
+  ※ Circulating tumour DNA residual-disease testing has no consensus recommendation 〔NCCN〕
+    ・Tumour-informed testing with CEA and CA-125 is an option when CA 19-9 is normal or unsecreted 〔NCCN〕
 
 band: Regimens and doses
-  ① mFOLFIRINOX after resection, PRODIGE 24 schedule of 12 cycles every 14 days: oxaliplatin 85 mg/m², leucovorin 400 mg/m², irinotecan 150 mg/m² (180 mg/m² before a protocol reduction) and 5-FU 2400 mg/m² over 46 hours without a bolus 〔PAGA〕
-    ・Lower-dose schedules are in use in Asia, and the optimal dose and timing of mFOLFIRINOX are not established 〔PAGA〕
-  ② S-1 after resection, JASPAC 01 schedule: 40, 50 or 60 mg by body surface area twice daily for 28 days, every 6 weeks for four cycles
-  ③ Gemcitabine with capecitabine, ESPAC-4 schedule of six 4-week cycles: gemcitabine 1000 mg/m² weekly for 3 of 4 weeks with capecitabine 830 mg/m² twice daily (1660 mg/m² a day) for 21 of 28 days 〔NCCN〕
-  ④ Gemcitabine, CONKO-001 schedule: 1000 mg/m² on days 1, 8 and 15 every 4 weeks for six cycles
-  ⑤ 5-FU with leucovorin, ESPAC-3 schedule: folinic acid 20 mg/m² then 5-FU 425 mg/m² as boluses on 5 consecutive days every 28 days for six cycles
-  ⑥ Neoadjuvant gemcitabine with S-1, Prep-02/JSAP05 schedule: gemcitabine 1000 mg/m² on days 1 and 8 with S-1 40 to 60 mg twice daily on days 1 to 14, every 3 weeks for two cycles, then surgery 2 to 4 weeks after the last dose of S-1
-  ※ PAXG, PACT-21 CASSANDRA schedule: capecitabine 625 mg/m² twice daily with cisplatin 30 mg/m², nab-paclitaxel 150 mg/m² and gemcitabine 800 mg/m² every 14 days for 4 months 〔NCCN〕
-  ※ Systemic therapy before surgery lasts up to 6 months, and therapy before and after surgery together typically lasts 6 months 〔NCCN〕
-  ※ FOLFIRINOX and mFOLFIRINOX are limited to ECOG performance status 0 to 1 with good biliary drainage and adequate nutritional intake, and the 5-FU bolus is often omitted 〔NCCN〕
-  ° Toxicity of note: grade 3 or 4 adverse events were frequent with adjuvant mFOLFIRINOX in PRODIGE 24, a trial of mainly Caucasian patients 〔PAGA〕
+  ① Adjuvant mFOLFIRINOX (PRODIGE 24, 12 cycles every 14 days): oxaliplatin 85 mg/m², leucovorin 400 mg/m², irinotecan 150 mg/m² (originally 180 mg/m²), 5-FU 2400 mg/m² over 46 hours 〔PAGA〕
+    ・Lower-dose schedules are used in Asia, and optimal dose and timing are not established 〔PAGA〕
+  ② Adjuvant S-1 (JASPAC 01): 40, 50 or 60 mg by body surface area twice daily on days 1 to 28, every 6 weeks for four cycles
+  ③ Gemcitabine with capecitabine (ESPAC-4, six 4-week cycles): gemcitabine 1000 mg/m² weekly for 3 weeks and capecitabine 830 mg/m² twice daily (1660 mg/m² per day) on days 1 to 21 〔NCCN〕
+  ④ Gemcitabine (CONKO-001): 1000 mg/m² on days 1, 8 and 15 every 4 weeks for six cycles
+  ⑤ 5-FU with leucovorin (ESPAC-3): leucovorin 20 mg/m² then 5-FU 425 mg/m² as boluses for 5 days every 28 days for six cycles
+  ⑥ Neoadjuvant gemcitabine with S-1 (Prep-02/JSAP05): gemcitabine 1000 mg/m² days 1 and 8 with S-1 40 to 60 mg twice daily days 1 to 14, every 3 weeks for two cycles
+  ※ PAXG (PACT-21 CASSANDRA): capecitabine 625 mg/m² twice daily, cisplatin 30 mg/m², nab-paclitaxel 150 mg/m² and gemcitabine 800 mg/m² every 14 days for 4 months 〔NCCN〕
+  ※ Preoperative systemic therapy lasts up to 6 months, and total perioperative therapy typically lasts 6 months 〔NCCN〕
+  ※ FOLFIRINOX and mFOLFIRINOX require ECOG performance status 0 to 1, good biliary drainage and adequate nutrition
+    ・The 5-FU bolus is often omitted 〔NCCN〕
+  ° Toxicity of note: grade 3 or 4 adverse events (including diarrhoea, paraesthesia and fatigue) were more frequent with adjuvant mFOLFIRINOX than gemcitabine in PRODIGE 24 (France and Canada) 〔PAGA〕
 
 band: Radiotherapy dose, concurrent drug and timing
-  ① Concurrent drug: a single agent 〔ASTRO Moderate, Strong〕, with capecitabine or infusional 5-FU preferred to gemcitabine 〔NCCN 2A, preferred〕 〔ASTRO〕
+  ① Concurrent drug: single agent 〔ASTRO Moderate, Strong〕, with capecitabine or infusional 5-FU preferred over gemcitabine 〔NCCN 2A, preferred〕 〔ASTRO〕
     ・Concurrent chemotherapy is not given with SBRT 〔ASTRO〕
-  ② Preoperative chemoradiotherapy: 36 Gy in 15 fractions 〔NCCN〕 〔ASTRO Moderate, Strong〕, or conventional fractionation of 50 to 54 Gy in 25 to 30 fractions 〔ASTRO Moderate, Strong〕 or 45 to 54 Gy in fractions of 1.8 to 2.0 Gy 〔NCCN〕, with higher doses only in a trial 〔NCCN〕
+  ② Preoperative chemoradiotherapy: 36 Gy in 15 fractions 〔NCCN〕 〔ASTRO Moderate, Strong〕, or 45 to 54 Gy in 1.8 to 2.0 Gy fractions 〔NCCN〕 〔ASTRO Moderate, Strong〕
     ・In resectable disease, 36 Gy in 15 fractions is conditionally recommended 〔ASTRO Moderate, Conditional〕
-    ・Preoperative SBRT or adaptive radiotherapy, commonly 33 to 50 Gy in 5 fractions, may be considered at experienced high-volume centres 〔NCCN〕
-    ・An intraoperative radiotherapy boost may be considered in select patients at experienced high-volume centres or in a clinical trial, though the optimal dose and target volume remain unknown 〔NCCN〕
-  ③ Adjuvant chemoradiotherapy: 50 to 50.4 Gy in 25 to 28 fractions 〔ASTRO Moderate, Strong〕, or 45 to 50.4 Gy in fractions of 1.8 to 2.0 Gy to the tumour bed, the anastomoses and the nodal basins 〔NCCN〕
+    ・Preoperative SBRT (33 to 40 Gy, up to 50 Gy in 5 fractions) or adaptive radiotherapy is an option at experienced high-volume centres 〔NCCN〕 〔ASTRO Low, Conditional〕
+    ・Intraoperative radiotherapy boost is an option at experienced high-volume centres or in clinical trials 〔NCCN〕
+  ③ Adjuvant chemoradiotherapy: 45 to 50.4 Gy in 1.8 to 2.0 Gy fractions (25 to 28 fractions) to the tumour bed, anastomoses and nodal basins 〔NCCN〕 〔ASTRO Moderate, Strong〕
     ・A boost to 54 to 60 Gy is reasonable for a positive margin 〔ASTRO〕
-  ④ Surgery follows 4 to 8 weeks after preoperative chemoradiotherapy or radiotherapy 〔ASTRO Low, Strong〕, and this interval is ideal after any neoadjuvant therapy 〔NCCN〕
+  ④ Surgery is performed 4 to 8 weeks after preoperative chemoradiotherapy or radiotherapy 〔ASTRO Low, Strong〕 and ideally after any neoadjuvant therapy 〔NCCN〕
   ⑤ Restaging excludes metastatic progression after chemotherapy and before chemoradiotherapy 〔NCCN〕 〔ASTRO〕
 
 course: Resectable and borderline resectable pancreatic cancer
@@ -113,13 +117,13 @@ course: Resectable and borderline resectable pancreatic cancer
   Resectable disease: upfront surgery
     branch: UP
     ① Upfront surgery is the standard of care for resectable disease 〔PAGA〕 〔ESMO〕
-      ・Upfront surgery is for disease without high-risk features, which are equivocal imaging, a markedly elevated CA 19-9, a large primary tumour, large regional nodes, excessive weight loss and extreme pain 〔NCCN 2A〕
-      ・With a CA 19-9 of 500 IU/mL (500 kU/L) or more, the prognosis after surgery is worse and immediate surgery is considered with caution 〔ESMO〕
+      ・Upfront surgery is reserved for disease without high-risk features (equivocal imaging, markedly increased CA 19-9, large primary or nodes, severe weight loss or pain) 〔NCCN 2A〕
+      ・With markedly increased CA 19-9, postoperative prognosis is worse and upfront surgery warrants caution 〔ESMO〕
       ・Clinical stage 0 disease is treated with upfront surgery 〔JPS〕
     next: Adjuvant chemotherapy after upfront surgery
   Adjuvant chemotherapy after upfront surgery
     branch: UP pale
-    Adjuvant chemotherapy is recommended after macroscopically complete resection 〔JPS A, strong〕 〔NCCN 2A〕, is completed over 6 months 〔PAGA I, A〕 〔ESMO I, A〕 and ideally starts within 12 weeks of surgery 〔NCCN〕
+    Adjuvant chemotherapy is recommended after complete resection 〔JPS A, strong〕 〔NCCN 2A〕, given for 6 months 〔PAGA I, A〕 〔ESMO I, A〕 and ideally starting within 12 weeks 〔NCCN〕
     ① ECOG performance status 0 to 1: mFOLFIRINOX 〔PAGA I, A〕 〔JPS A, weak〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, or S-1 〔PAGA I, A〕 〔JPS A, strong〕
       ・S-1 is preferred in some regions of Asia 〔PAGA〕
       ・mFOLFIRINOX and gemcitabine with capecitabine are outside Japanese national health insurance for this use 〔JPS〕
@@ -127,8 +131,8 @@ course: Resectable and borderline resectable pancreatic cancer
       + JASPAC 01 {pmid 27265347}
     ② Not a candidate for mFOLFIRINOX: gemcitabine with capecitabine 〔PAGA II, B〕 〔JPS A, weak〕 〔ESMO I, B〕 〔NCCN 1, preferred〕, or S-1 〔PAGA II, B〕
       ・Age over 75 years, ECOG performance status 2 or a contraindication excludes mFOLFIRINOX 〔ESMO〕
-      ・In Japan, S-1 is used routinely for older patients and at ECOG performance status 2 〔PAGA〕
-      ・Gemcitabine with capecitabine is a preferred regimen whatever the fitness for mFOLFIRINOX 〔NCCN〕
+      ・In Japan, S-1 is used routinely for older patients and ECOG performance status 2 〔PAGA〕
+      ・Gemcitabine with capecitabine is preferred regardless of fitness for mFOLFIRINOX 〔NCCN〕
       + ESPAC-4 {pmid 28129987}
     ③ Not a candidate for S-1 or combination chemotherapy: gemcitabine 〔PAGA IV, B〕 〔JPS A, strong〕 〔ESMO I, B〕 〔NCCN 1〕, or 5-FU with leucovorin 〔PAGA IV, B〕 〔ESMO I, B〕 〔NCCN 1〕
       ・Single-agent treatment is limited to frail patients 〔ESMO〕
@@ -145,84 +149,73 @@ course: Resectable and borderline resectable pancreatic cancer
       - ESPAC-1 {pmid 15028824}
       - EORTC 40891 {pmid 10615932}
       + GITSG {pmid 4015380}
-    ② Node-negative (pN0) disease without preoperative radiotherapy: chemoradiotherapy after multi-agent chemotherapy is conditionally recommended 〔ASTRO Moderate, Conditional〕
-      ・Chemotherapy followed by chemoradiotherapy, with or without further chemotherapy, is an option after resection 〔NCCN 2A〕
-      ・In node-negative disease, adjuvant chemoradiotherapy may provide disease-free and survival benefit and may be considered even with negative margins 〔NCCN〕, though no patient in RTOG 0848 received FOLFIRINOX after surgery 〔ASTRO〕
+    ② Node-negative (pN0) disease without preoperative radiotherapy: chemoradiotherapy after multi-agent chemotherapy 〔ASTRO Moderate, Conditional〕 〔NCCN 2A〕
+      ・May improve local control even with negative margins 〔NCCN〕, though RTOG 0848 included no adjuvant FOLFIRINOX 〔ASTRO〕
       - RTOG 0848 {pmid 42456089}
       - RTOG 97-04 {pmid 18319412}
     ③ Positive margin (R1): chemoradiotherapy after chemotherapy 〔NCCN 2A〕 〔ASTRO〕
-      ・For positive or close resection margins without prior radiotherapy, adjuvant chemoradiotherapy after gemcitabine-based chemotherapy may be given to improve local control 〔NCCN〕
-      ・Chemoradiotherapy after chemotherapy is also reasonable for involved nodes (pN+) 〔ASTRO〕
+      ・Also reasonable for node-positive (pN+) disease 〔ASTRO〕
       ・Chemoradiotherapy gave no benefit after R1 resection in ESPAC-1 〔ESMO〕
-    ※ The grades against adjuvant chemoradiotherapy were set before the radiotherapy results of RTOG 0848 were published
   Resectable disease: neoadjuvant therapy
     branch: NEO
     Neoadjuvant therapy for resectable disease is not recommended outside a clinical trial 〔PAGA II, D〕 〔ESMO II, E〕
     ・Neoadjuvant therapy is an option with or without high-risk features 〔NCCN 2A〕
     ① Chemotherapy: gemcitabine with S-1 〔JPS D, weak〕
-      ・Neoadjuvant chemotherapy is part of standard treatment for clinical stage I and II resectable disease in Japan 〔JPS〕
+      ・Part of standard treatment for clinical stage I and II resectable disease in Japan 〔JPS〕
       + Prep-02/JSAP05 {pmid 40235447}
-      ※ Gemcitabine with nab-paclitaxel, FOLFIRINOX or mFOLFIRINOX, or NALIRIFOX, each with or without consolidation chemoradiotherapy, are the preferred regimens, and cisplatin with gemcitabine is a further choice for a known BRCA1/2 or PALB2 variant 〔NCCN 2A, preferred〕
+      ※ Gemcitabine with nab-paclitaxel, FOLFIRINOX, mFOLFIRINOX, NALIRIFOX or PAXG (with or without consolidation chemoradiotherapy) are options 〔NCCN 2A, preferred〕
+        ・Cisplatin with gemcitabine is preferred for a known BRCA1/2 or PALB2 variant 〔NCCN 2A, preferred〕
         - SWOG S1505 {pmid 33475684}
         - NORPACT-1 {pmid 38237621}
-        ・NALIRIFOX does not appear to have an advantage over FOLFIRINOX 〔NCCN〕
-        ・PAXG is useful in certain circumstances 〔NCCN 2A〕
-          ~ PACT-21 CASSANDRA {pmid 41275879}
-    ② Chemoradiotherapy is conditionally recommended once preoperative therapy is chosen 〔ASTRO Moderate, Conditional〕
-      ・Multi-agent chemotherapy with or without later chemoradiotherapy is also reasonable 〔ASTRO〕
-      + PREOPANC {pmid 32105518}
-      - PREOPANC-2 {pmid 40945523}
-      ※ The survival benefit of preoperative chemoradiotherapy in PREOPANC was confined to borderline resectable disease in an unplanned subgroup analysis 〔ASTRO〕
+    ② Preoperative chemoradiotherapy once neoadjuvant therapy is chosen 〔ASTRO Moderate, Conditional〕
     next: Resectable disease: adjuvant therapy after neoadjuvant therapy | After surgery
   Resectable disease: adjuvant therapy after neoadjuvant therapy
     branch: NEO pale
-    ① After neoadjuvant gemcitabine with S-1 and resection: adjuvant S-1 for 6 months, as in Prep-02/JSAP05 〔JPS〕
-      + Prep-02/JSAP05 {pmid 40235447}
+    ① After neoadjuvant gemcitabine with S-1 and resection: adjuvant S-1 for 6 months 〔JPS〕
     ② After other neoadjuvant therapy: additional chemotherapy is considered 〔NCCN 2A〕
-      ・The benefit of adjuvant chemotherapy after neoadjuvant therapy and resection is not established 〔ESMO〕
-      ・Chemoradiotherapy is considered only when none was given before surgery 〔NCCN 2A〕, and no published data guide it after preoperative chemotherapy 〔ASTRO〕
+      ・Benefit after neoadjuvant therapy is not established 〔ESMO〕
+      ・Chemoradiotherapy is considered only when none was given preoperatively 〔NCCN 2A〕
+      ・No published data support chemoradiotherapy after preoperative chemotherapy 〔ASTRO〕
   Borderline resectable disease: neoadjuvant therapy
     branch: BR
-    Induction therapy is recommended over upfront surgery 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN〕, given the high probability of an R1 resection with upfront surgery 〔PAGA III, A〕 〔ESMO III, A〕
-    ① Induction chemotherapy 〔JPS C, weak〕: FOLFIRINOX or mFOLFIRINOX, or gemcitabine with nab-paclitaxel 〔PAGA II, B〕 〔ESMO III, B〕 〔NCCN 2A, preferred〕
-      ・Gemcitabine with nab-paclitaxel has no EMA or FDA licence as induction therapy 〔PAGA〕 〔ESMO〕
-      ・When neither regimen is feasible, gemcitabine may be combined with S-1 〔PAGA II, C〕, or with oxaliplatin or capecitabine 〔PAGA IV, C〕 〔ESMO II, C〕
-      ・With a known BRCA1/2 or PALB2 variant, cisplatin with gemcitabine or FOLFIRINOX is preferred 〔NCCN 2A, preferred〕
-      ~ Alliance A021501 {pmid 35834226}
+    Induction therapy is recommended over upfront surgery 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN〕 to reduce the high R1 resection rate 〔PAGA III, A〕 〔ESMO III, A〕
+    ① Induction chemotherapy 〔JPS C, weak〕: FOLFIRINOX, mFOLFIRINOX or gemcitabine with nab-paclitaxel 〔PAGA II, B〕 〔ESMO III, B〕 〔NCCN 2A, preferred〕
+      ・Gemcitabine with nab-paclitaxel holds no EU or US licence as induction therapy 〔PAGA〕 〔ESMO〕
+      ・Alternatives are gemcitabine with S-1 〔PAGA II, C〕, oxaliplatin or capecitabine 〔PAGA IV, C〕 〔ESMO II, C〕
+      ・With a BRCA1/2 or PALB2 variant, cisplatin with gemcitabine or FOLFIRINOX is preferred 〔NCCN 2A, preferred〕
       - ESPAC5 {pmid 36521500}
-      ※ NALIRIFOX, with or without consolidation chemoradiotherapy, is a preferred regimen 〔NCCN 2A, preferred〕
-        ・NALIRIFOX does not appear to have an advantage over FOLFIRINOX 〔NCCN〕
+      ※ NALIRIFOX (no apparent advantage over FOLFIRINOX) is preferred 〔NCCN 2A, preferred〕
       ※ PAXG is useful in certain circumstances 〔NCCN 2A〕
         ~ PACT-21 CASSANDRA {pmid 41275879}
-    ② Chemoradiotherapy or radiotherapy before surgery 〔JPS B, weak〕 〔ASTRO Moderate, Strong〕
-      ・Chemoradiotherapy with S-1 can be considered 〔PAGA II, C〕, and chemoradiotherapy with other drugs is not recommended 〔PAGA〕
-      ・Chemoradiotherapy with capecitabine may be considered after induction chemotherapy 〔ESMO III, C〕, and consolidation chemoradiotherapy is a preferred option 〔NCCN 2A, preferred〕
-      ・Multi-agent chemotherapy first, with or without later chemoradiotherapy or radiotherapy, is also reasonable 〔ASTRO〕
-      ・No evidence supports radiotherapy alongside induction FOLFIRINOX or gemcitabine with nab-paclitaxel 〔PAGA〕
+    ② Preoperative chemoradiotherapy or radiotherapy 〔JPS B, weak〕 〔ASTRO Moderate, Strong〕
+      ・Chemoradiotherapy with S-1 is an option 〔PAGA II, C〕
+      ・Other concurrent drugs with chemoradiotherapy are not recommended 〔PAGA〕
+      ・Consolidation chemoradiotherapy with capecitabine after induction chemotherapy is an option 〔ESMO III, C〕 〔NCCN 2A, preferred〕
+      ・Radiotherapy alongside induction FOLFIRINOX or gemcitabine with nab-paclitaxel lacks supporting evidence 〔PAGA〕
       + PREOPANC {pmid 32105518}
       - PREOPANC-2 {pmid 40945523}
       ~ Jang 2018 {pmid 29462005}
-    ※ Preoperative SBRT, 33 to 40 Gy in 5 fractions, is conditionally recommended 〔ASTRO Low, Conditional〕
-      ・Dose escalation is an option, as SBRT of more than 40 Gy and up to 50 Gy in 5 fractions, or as 67.5 Gy in 15 or 75 Gy in 25 fractions 〔ASTRO〕
-      ・SBRT or adaptive radiotherapy, commonly 33 to 50 Gy in 5 fractions, may be considered at experienced high-volume centres, though further studies are still needed in borderline resectable disease 〔NCCN〕
-      ・SBRT after seven cycles of mFOLFIRINOX showed no benefit over mFOLFIRINOX alone 〔ESMO〕, in a trial whose radiotherapy arm closed early for futility on R0 resection without showing inferior survival 〔ASTRO〕
+      ※ Survival benefit in PREOPANC was confined to borderline resectable disease in an unplanned subgroup analysis 〔ASTRO〕
+    ※ Preoperative SBRT (doses in Radiotherapy dose band) is conditionally recommended 〔ASTRO Low, Conditional〕
+      ・Dose escalation is an option (67.5 Gy in 15 or 75 Gy in 25 fractions, or 40 to 50 Gy in 5 fractions) 〔ASTRO〕
+      ・SBRT after seven cycles of mFOLFIRINOX showed no benefit, and the radiotherapy arm closed early for futility on R0 resection 〔ESMO〕 〔ASTRO〕
       - Alliance A021501 {pmid 35834226}
-      ※ SBRT after induction chemotherapy reduced locoregional recurrence in high-risk localised disease, in a later randomised phase II trial that closed early
+      ※ SBRT after induction chemotherapy reduced locoregional recurrence in a randomised phase II trial closed early
         ~ MASTERPLAN {pmid 42914998}
     next: Borderline resectable disease: restaging and surgery | After induction
   Borderline resectable disease: restaging and surgery
     branch: BR pale
-    ① Medically fit, without progression and with a fall in CA 19-9: surgical exploration 〔PAGA III, A〕 〔ESMO III, A〕
-      ・Response is reassessed before surgery 〔JPS C, weak〕 〔NCCN〕
-      ・Response is judged on radiological, biochemical and metabolic criteria, and after a significant response consolidation chemoradiotherapy may be considered before resection whenever an R0 resection is feasible 〔NCCN〕
-      ・A fall in CA 19-9 of more than 50%, or its normalisation, is associated with longer survival, and persisting perivascular soft tissue is not synonymous with residual tumour 〔ESMO〕
-    ② Local progression not precluding surgery, or minimal response: a change of neoadjuvant regimen, with consolidation chemoradiotherapy (if not previously used) or radiotherapy considered before resection when there is no metastatic progression 〔NCCN 2A〕
+    ① Medically fit, no progression and falling CA 19-9: surgical exploration 〔PAGA III, A〕 〔ESMO III, A〕
+      ・Response is reassessed before surgery 〔JPS C, weak〕 〔NCCN〕 by radiological, biochemical and metabolic criteria 〔NCCN〕
+      ・Consolidation chemoradiotherapy is an option after significant response if R0 resection is feasible 〔NCCN〕
+      ・CA 19-9 decline above 50% or normalisation correlates with longer survival
+      ・Persisting perivascular soft tissue does not prove residual tumour 〔ESMO〕
+    ② Local progression not preventing surgery, or minimal response: change neoadjuvant regimen, adding consolidation chemoradiotherapy or radiotherapy if no metastases 〔NCCN 2A〕
     next: Borderline resectable disease: adjuvant therapy | After resection
   Borderline resectable disease: adjuvant therapy
     branch: BR pale
     ① Adjuvant chemotherapy is suggested after resection 〔JPS C, weak〕 〔NCCN 2A〕
-      ・The type and duration of adjuvant therapy after induction treatment are not established 〔ESMO〕
-      ・Chemoradiotherapy is considered only when none was given before surgery 〔NCCN 2A〕
+      ・Optimal regimen, duration and use of postoperative chemoradiotherapy match resectable neoadjuvant care 〔ESMO〕 〔NCCN 2A〕
 
 panel: Older, unfit or medically inoperable patients > Localised pancreatic adenocarcinoma
   ① Age alone does not exclude pancreatectomy 〔ESMO〕, and surgery is suggested at 80 years or older when curative resection is expected 〔JPS C, weak〕

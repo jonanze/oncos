@@ -58,6 +58,9 @@
 #   E4201 (21969502), JCOG1611 (40720715), PANCREOX (27621395), GEMPAX (38232341). The POLO overall survival paper
 #   (35834777) is an update of the POLO row, cited by its primary PMID
 
+# Historical note: PAGA induction chemotherapy evidence level is IV because no trial compared surgery with no surgery after induction
+# Historical note: entrectinib earlier cut (ALKA/STARTRK, PMID 31838007) superseded on this map by integrated analysis (PMID 35144967)
+
 map: Advanced Pancreatic
 source: PAGA {url https://doi.org/10.1016/j.esmoop.2025.105826}
 source: JPS {url https://doi.org/10.1097/MPA.0000000000002600}
@@ -68,188 +71,196 @@ branch: LA | Locally advanced disease | teal
 branch: MET | Metastatic disease | rose
 
 band: Testing
-  ① BRCA testing is offered to every patient with metastatic disease, to select platinum-based chemotherapy and olaparib maintenance 〔PAGA I, B〕 〔ESMO I, B〕, and germline BRCA testing is suggested in all unresectable disease 〔JPS C, weak〕
-    ・Germline testing is recommended for every patient with pancreatic cancer, as BRCA testing 〔PAGA IV, B〕 or a comprehensive panel of hereditary cancer genes 〔NCCN 2A〕
-  ② Tumour molecular profiling is recommended at diagnosis for every patient with unresectable disease 〔ESMO II, A〕 〔NCCN 2A〕
-    ・Somatic KRAS testing comes first 〔PAGA IV, B〕, a KRAS wild-type tumour is tested for MSI, NTRK fusions and other rare fusions 〔PAGA III, B〕, and somatic BRCA testing can be considered 〔PAGA IV, C〕
-    ・Next-generation sequencing with RNA sequencing for fusions is preferred 〔NCCN〕, and testing uses tissue, with a blood-based panel when tissue testing is not feasible 〔JPS〕 〔NCCN〕
-    ・A RAS G12 mutation selects daraxonrasib after chemotherapy 〔ESMO〕
-  ③ Response is assessed every 8 to 12 weeks from clinical status, the CA 19-9 trend and imaging 〔PAGA III, A〕 〔ESMO III, A〕
-  ※ Without multigene sequencing, MSI and NTRK fusions are tested by standard methods 〔PAGA IV, B〕 〔ESMO IV, B〕
-  ※ In Japan, germline BRCA testing is insured before chemotherapy and tumour panels only after standard chemotherapy, which is recommended regardless of genomic findings 〔JPS〕
+  ① Germline BRCA testing (to select platinum chemotherapy and olaparib maintenance) 〔PAGA I, B〕 〔ESMO I, B〕 〔JPS C, weak〕
+    ・Universal germline testing covers BRCA 〔PAGA IV, B〕 and hereditary cancer gene panels 〔NCCN 2A〕
+  ② Tumour molecular profiling is recommended at diagnosis for all unresectable disease 〔ESMO II, A〕 〔NCCN 2A〕
+    ・Somatic KRAS testing is performed first 〔PAGA IV, B〕
+    ・KRAS wild-type tumours undergo MSI, NTRK and rare fusion testing 〔PAGA III, B〕
+    ・Somatic BRCA testing is an option 〔PAGA IV, C〕
+    ・Tissue DNA and RNA sequencing is preferred, with plasma panels if tissue is unavailable 〔JPS〕 〔NCCN〕
+    ・A RAS G12 mutation identifies candidates for daraxonrasib after chemotherapy 〔ESMO〕
+  ③ Response is assessed every 8 to 12 weeks by clinical status, CA 19-9 trend and imaging 〔PAGA III, A〕 〔ESMO III, A〕
+  ※ Without multigene sequencing, dMMR or MSI and NTRK fusions are tested by standard methods 〔PAGA IV, B〕 〔ESMO IV, B〕
+  ※ In Japan, germline BRCA testing is insured before chemotherapy
+    ・Tumour panels are insured only after standard chemotherapy 〔JPS〕
 
 band: Regimens and doses
-  ① FOLFIRINOX, PRODIGE 4 schedule: oxaliplatin 85 mg/m², irinotecan 180 mg/m², leucovorin 400 mg/m² and 5-FU 400 mg/m² as a bolus then 2400 mg/m² over 46 hours, every 2 weeks 〔PAGA〕
-    ・mFOLFIRINOX in the Japanese trial JCOG1611 consists of oxaliplatin 85 mg/m², irinotecan 150 mg/m², l-leucovorin 200 mg/m² and 5-FU 2400 mg/m² over 46 hours without a bolus 〔PAGA〕
-  ② NALIRIFOX, NAPOLI-3 schedule: liposomal irinotecan 50 mg/m², oxaliplatin 60 mg/m², leucovorin 400 mg/m² and 5-FU 2400 mg/m² over 46 hours, on days 1 and 15 every 28 days
-  ③ Gemcitabine with nab-paclitaxel, MPACT schedule: nab-paclitaxel 125 mg/m² then gemcitabine 1000 mg/m² on days 1, 8 and 15 every 4 weeks
+  ① FOLFIRINOX (PRODIGE 4): oxaliplatin 85 mg/m², irinotecan 180 mg/m², leucovorin 400 mg/m², 5-FU 400 mg/m² bolus then 2400 mg/m² over 46 hours, every 2 weeks 〔PAGA〕
+    ・Japanese mFOLFIRINOX (JCOG1611): oxaliplatin 85 mg/m², irinotecan 150 mg/m², l-leucovorin 200 mg/m², 5-FU 2400 mg/m² over 46 hours without bolus 〔PAGA〕
+  ② NALIRIFOX (NAPOLI-3): liposomal irinotecan 50 mg/m², oxaliplatin 60 mg/m², leucovorin 400 mg/m², 5-FU 2400 mg/m² over 46 hours, days 1 and 15 every 28 days
+  ③ Gemcitabine with nab-paclitaxel (MPACT): nab-paclitaxel 125 mg/m² then gemcitabine 1000 mg/m² on days 1, 8 and 15 every 4 weeks
   ④ Gemcitabine: 1000 mg/m² over 30 minutes weekly for 3 weeks every 28 days 〔NCCN〕
-  ⑤ S-1, GEST schedule: 80, 100 or 120 mg a day by body surface area, in two divided doses, on days 1 to 28 every 42 days
-  ⑥ Liposomal irinotecan with 5-FU and leucovorin, NAPOLI-1 schedule: liposomal irinotecan 70 mg/m² as free base (80 mg/m² in the NAPOLI-1 report), folinic acid 400 mg/m² and 5-FU 2400 mg/m² over 46 hours, every 2 weeks
-  ⑦ OFF, CONKO-003 schedule: oxaliplatin 85 mg/m² on days 8 and 22, with folinic acid 200 mg/m² and 5-FU 2000 mg/m² over 24 hours on days 1, 8, 15 and 22, every 6 weeks
-  ⑧ Olaparib 300 mg twice daily, started 4 to 8 weeks after the last dose of platinum in POLO
-  ⑨ Daraxonrasib 300 mg once daily 〔ESMO〕
-  ※ The optimal dose and timing of mFOLFIRINOX are not established 〔PAGA〕, and the 5-FU bolus is often omitted 〔NCCN〕
+  ⑤ S-1 (GEST): 40, 50 or 60 mg by body surface area twice daily on days 1 to 28, every 6 weeks
+  ⑥ Liposomal irinotecan with 5-FU and leucovorin (NAPOLI-1): liposomal irinotecan 70 mg/m² free base (80 mg/m² in trial report), leucovorin 400 mg/m², 5-FU 2400 mg/m² over 46 hours, every 2 weeks
+  ⑦ OFF (CONKO-003): oxaliplatin 85 mg/m² days 8 and 22, leucovorin 200 mg/m² and 5-FU 2000 mg/m² over 24 hours days 1, 8, 15 and 22, every 6 weeks
+  ⑧ Olaparib: 300 mg twice daily, started 4 to 8 weeks after the last platinum dose (POLO)
+  ⑨ Daraxonrasib: 300 mg once daily 〔ESMO〕
+  ※ Optimal dose and timing of mFOLFIRINOX are not established 〔PAGA〕
+    ・The 5-FU bolus is often omitted 〔NCCN〕
 
 band: Supportive and local treatment
-  ① Primary thromboprophylaxis is considered for patients with advanced disease on chemotherapy, in the absence of contraindications 〔PAGA I, C〕 〔ESMO I, B〕
-    ・Low-molecular-weight heparin 〔JPS B, weak〕 or a direct oral anticoagulant 〔JPS C, weak〕 is suggested, without approval for this use in Japan 〔JPS〕
-    ・Prophylactic low-molecular-weight heparin is not recommended, for lack of evidence of a survival benefit 〔NCCN〕
-    ・Primary thromboprophylaxis carries a lower grade for Asian patients, as venous thromboembolism appears less frequent and prophylaxis has shown no survival benefit 〔PAGA〕
-  ② Oligometastatic disease 〔ASTRO Low, Conditional〕 or oligoprogressive disease 〔ASTRO Expert Opinion, Conditional〕: radiotherapy with definitive intent to the metastases and the untreated primary tumour is conditionally recommended after multidisciplinary discussion
-    ・Metastasis-directed therapy is reserved for rare cases of indolent or oligometastatic disease, in a high-volume centre 〔NCCN〕
-    ・After resection, radiotherapy is suggested for lung metastases and is not suggested for liver metastases 〔JPS D, weak〕
-  ③ Isolated locoregional recurrence without previous radiotherapy: chemoradiotherapy or radiotherapy with definitive intent 〔ASTRO Low, Strong〕
+  ① Primary thromboprophylaxis is considered during chemotherapy without contraindications 〔PAGA I, C〕 〔ESMO I, B〕
+    ・Low-molecular-weight heparin 〔JPS B, weak〕 and direct oral anticoagulants 〔JPS C, weak〕 are unapproved for this use in Japan 〔JPS〕
+    ・Prophylactic low-molecular-weight heparin is not recommended due to lack of survival benefit 〔NCCN〕
+    ・Grade is lower for Asian patients given lower thrombosis incidence and no survival benefit 〔PAGA〕
+  ② Oligometastatic 〔ASTRO Low, Conditional〕 or oligoprogressive disease 〔ASTRO Expert Opinion, Conditional〕: definitive radiotherapy after multidisciplinary discussion
+    ・Metastasis-directed therapy is reserved for rare indolent or oligometastatic cases at high-volume centres 〔NCCN〕
+    ・After resection, radiotherapy is suggested for lung metastases and not for liver metastases 〔JPS D, weak〕
+  ③ Isolated locoregional recurrence without prior radiotherapy: definitive chemoradiotherapy or radiotherapy 〔ASTRO Low, Strong〕
     ・After resection, radiotherapy is suggested for local and regional nodal recurrence 〔JPS D, weak〕
-    ・Reirradiation is conditionally recommended, preferably 6 to 12 months or more after the first course 〔ASTRO Low, Conditional〕
-  ④ Pain or bleeding from the tumour: palliative radiotherapy, 30 Gy in 10 fractions or 20 Gy in 5 fractions 〔ASTRO Moderate, Strong〕
-    ・Radiotherapy is recommended for painful bone metastases 〔JPS B, strong〕, and radiotherapy or chemoradiotherapy is suggested for a symptomatic primary tumour 〔JPS C, weak〕
+    ・Reirradiation is conditionally recommended at least 6 to 12 months after prior radiotherapy 〔ASTRO Low, Conditional〕
+  ④ Tumour pain or bleeding: palliative radiotherapy, 30 Gy in 10 fractions or 20 Gy in 5 fractions 〔ASTRO Moderate, Strong〕
+    ・Radiotherapy is recommended for painful bone metastases 〔JPS B, strong〕 and symptomatic primary tumours 〔JPS C, weak〕
 
 course: Locally advanced and metastatic pancreatic cancer | parallel
   Locally advanced disease: induction therapy
     branch: LA
-    ① Induction chemotherapy for up to 6 months: FOLFIRINOX or mFOLFIRINOX, or gemcitabine with nab-paclitaxel 〔PAGA IV, B〕 〔JPS C, weak〕 〔ESMO I, B〕 〔NCCN 2A, preferred〕
-      ・The evidence level is IV because no trial has compared surgery with no surgery after induction 〔PAGA〕
-      ・Gemcitabine with nab-paclitaxel has no EMA or FDA licence in locally advanced disease 〔PAGA〕 〔ESMO〕
-      ・NALIRIFOX is a further preferred regimen, by extrapolation from metastatic disease 〔NCCN 2A, preferred〕
-      ・With a known BRCA1/2 or PALB2 variant, cisplatin with gemcitabine or FOLFIRINOX is preferred 〔NCCN 2A, preferred〕, and with a germline BRCA variant a platinum-containing regimen is suggested 〔JPS C, weak〕
-      ・Resectability is reviewed by the multidisciplinary tumour board every 2 to 3 months 〔PAGA III, A〕 〔ESMO III, A〕, and a second opinion on unresectability is sought from a high-volume centre 〔NCCN〕
+    ① Induction chemotherapy for up to 6 months: FOLFIRINOX, mFOLFIRINOX or gemcitabine with nab-paclitaxel 〔PAGA IV, B〕 〔JPS C, weak〕 〔ESMO I, B〕 〔NCCN 2A, preferred〕
+      ・Gemcitabine with nab-paclitaxel holds no EU or US licence in locally advanced disease 〔PAGA〕 〔ESMO〕
+      ・NALIRIFOX is a further preferred regimen, extrapolated from metastatic disease 〔NCCN 2A, preferred〕
+      ・With a BRCA1/2 or PALB2 variant, cisplatin with gemcitabine or FOLFIRINOX is preferred 〔NCCN 2A, preferred〕 〔JPS C, weak〕
+      ・Resectability is reviewed every 2 to 3 months 〔PAGA III, A〕 〔ESMO III, A〕
+      ・Unresectability merits a second opinion at a high-volume centre 〔NCCN〕
       ~ NEOPAN {pmid 40378359}
       ~ FOLFIRINOX in LAPC (Suker meta-analysis) {pmid 27160474}
       * JCOG1407 {pmid 36652891}
     ② Combination chemotherapy not feasible: gemcitabine 〔JPS C, weak〕 〔NCCN 2A〕, or S-1 〔JPS C, weak〕
-      ・At ECOG performance status 3, pembrolizumab or larotrectinib 〔NCCN 2A〕, or entrectinib, repotrectinib or dabrafenib with trametinib 〔NCCN 2B〕, is an option in biomarker-selected disease alongside single-agent chemotherapy or palliative radiotherapy 〔NCCN 2A〕
-    ③ Chemoradiotherapy as the first treatment is an alternative to chemotherapy alone 〔JPS B, weak〕
-      ・Upfront chemoradiotherapy or SBRT is reserved for patients who are not candidates for induction chemotherapy, or who have poorly controlled pain or local obstruction 〔NCCN 2A〕
-      ・Gemcitabine alone is not suggested as induction chemotherapy before chemoradiotherapy 〔JPS C, weak〕
+      ・At ECOG performance status 3, matched targeted therapy or pembrolizumab is an option alongside single-agent chemotherapy or palliative radiotherapy (see Biomarker-directed therapy) 〔NCCN 2A〕
+    ③ Upfront chemoradiotherapy is an alternative to chemotherapy alone 〔JPS B, weak〕
+      ・Reserved for patients unsuitable for induction chemotherapy or with uncontrolled pain or local obstruction 〔NCCN 2A〕
+      ・Gemcitabine alone is not suggested before chemoradiotherapy 〔JPS C, weak〕
       ~ E4201 {pmid 21969502}
-    ※ Tumour treating fields with gemcitabine and nab-paclitaxel is useful in certain circumstances at ECOG performance status 0 to 2 〔NCCN 2A〕
-      ・The impact on subsequent surgical resectability is uncertain, so multidisciplinary discussion is critical when surgery may be considered 〔NCCN〕
+    ※ Tumour treating fields with gemcitabine and nab-paclitaxel at ECOG performance status 0 to 2 〔NCCN 2A〕
+      ・Resectability impact is uncertain, and multidisciplinary review is required when surgery is under consideration 〔NCCN〕
       + PANOVA-3 {pmid 40448572}
     ※ Enrolment in a clinical trial is encouraged 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
     next: Locally advanced disease: after induction | After induction
-    next: Locally advanced disease: conversion surgery | Response
+    next: Locally advanced disease: conversion resection | Response
   Locally advanced disease: after induction
     branch: LA pale
     ① No metastatic progression after multi-agent chemotherapy: chemoradiotherapy or radiotherapy 〔NCCN 2A〕 〔ASTRO Moderate, Strong〕
-      ・Induction preferably lasts 4 to 6 months before chemoradiotherapy 〔NCCN〕
-      ・The aims are local control and prevention of local morbidity, and randomised trials have shown no overall survival benefit 〔NCCN〕 〔ASTRO〕
-      ・Without downstaging, the options are continued chemotherapy 〔ESMO I, B〕, a treatment pause or chemoradiotherapy 〔ESMO〕
+      ・Induction lasts 4 to 6 months before chemoradiotherapy 〔NCCN〕
+      ・Aims are local control and symptom prevention
+      ・Randomised trials showed no overall survival benefit 〔NCCN〕 〔ASTRO〕
+      ・Without downstaging, continued chemotherapy 〔ESMO I, B〕, a pause or chemoradiotherapy 〔ESMO〕 are options
       - LAP07 {pmid 27139057}
       - CONKO-007 {pmid 40802908}
-    ② Progression confined to the primary tumour, without radiotherapy before: chemoradiotherapy or SBRT 〔NCCN 2A〕
-    ※ Germline BRCA variant without progression on a platinum-containing regimen: olaparib maintenance is suggested 〔JPS C, weak〕
-      ・The EMA and FDA licences for olaparib cover metastatic disease 〔ESMO〕
+    ② Progression confined to the primary tumour without prior radiotherapy: chemoradiotherapy or SBRT 〔NCCN 2A〕
+    ※ Germline BRCA variant without progression on platinum: olaparib maintenance 〔JPS C, weak〕
+      ・EU and US licences for olaparib cover metastatic disease 〔ESMO〕
     next: Metastatic disease: second and later lines | Progression
-  Locally advanced disease: conversion surgery
+  Locally advanced disease: conversion resection
     branch: LA pale
-    ① Marked fall in CA 19-9, clinical improvement and downstaging: exploration for resection is discussed 〔PAGA IV, B〕 〔JPS C, weak〕 〔ESMO IV, B〕
-      ・Stable imaging with clinical improvement or a falling CA 19-9 also leads to referral to a high-volume centre for resection 〔NCCN 2A〕
-      ・Surgery after chemoradiotherapy or radiotherapy is feasible for a minority of patients with a favourable radiological or CA 19-9 response 〔ASTRO〕
+    ① Marked CA 19-9 fall, clinical improvement and downstaging: exploration for resection 〔PAGA IV, B〕 〔JPS C, weak〕 〔ESMO IV, B〕
+      ・Stable imaging with clinical improvement or falling CA 19-9 prompts high-volume centre referral 〔NCCN 2A〕
+      ・Resection after chemoradiotherapy or radiotherapy is feasible in a minority with favourable response 〔ASTRO〕
       ・Adjuvant chemotherapy is suggested after resection 〔JPS C, weak〕
   Metastatic disease: first line
     branch: MET
-    ① ECOG performance status 0 to 1, bilirubin below 1.5 times the upper limit of normal and no major comorbidities: FOLFIRINOX 〔PAGA I, A〕 〔JPS A, strong〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, NALIRIFOX 〔PAGA I, A〕 〔JPS B, weak〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, or gemcitabine with nab-paclitaxel 〔PAGA I, A〕 〔JPS A, strong〕 〔ESMO I, B〕 〔NCCN 1, preferred〕
+    ① ECOG performance status 0 to 1, bilirubin below 1.5 times upper limit, no major comorbidities: FOLFIRINOX 〔PAGA I, A〕 〔JPS A, strong〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, NALIRIFOX 〔PAGA I, A〕 〔JPS B, weak〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, or gemcitabine with nab-paclitaxel 〔PAGA I, A〕 〔JPS A, strong〕 〔ESMO I, B〕 〔NCCN 1, preferred〕
       ・mFOLFIRINOX is a further option 〔PAGA III, B〕 〔NCCN 2A, preferred〕
-      ・FOLFIRINOX and NALIRIFOX may be preferred for patients able to tolerate them, and gemcitabine with nab-paclitaxel when gastrointestinal toxicity is a concern 〔ESMO〕
-      ・NALIRIFOX has no apparent advantage over FOLFIRINOX 〔NCCN〕, and is not approved in Japan 〔JPS〕
+      ・FOLFIRINOX or NALIRIFOX is favoured in fit patients
+      ・Gemcitabine with nab-paclitaxel is favoured when gastrointestinal toxicity is a concern 〔ESMO〕
+      ・NALIRIFOX has no apparent advantage over FOLFIRINOX 〔NCCN〕 and is unapproved in Japan 〔JPS〕
       + PRODIGE 4/ACCORD 11 {pmid 21561347}
       + NAPOLI-3 {pmid 37708904}
       + MPACT {pmid 24131140}
-      ※ In a Japanese randomised trial, mFOLFIRINOX and S-IROX were not superior to gemcitabine with nab-paclitaxel, and the trial stopped for futility 〔PAGA〕
+      ※ In a Japanese randomised trial stopped for futility, mFOLFIRINOX and S-IROX were not superior to gemcitabine with nab-paclitaxel 〔PAGA〕
         - JCOG1611 {pmid 40720715}
-    ② BRCA1/2 variant: platinum-based chemotherapy 〔PAGA III, A〕 〔ESMO III, A〕, as FOLFIRINOX 〔NCCN 1, preferred〕, or cisplatin with gemcitabine or mFOLFIRINOX 〔NCCN 2A, preferred〕
-      ・With a germline BRCA variant, a platinum-containing regimen is suggested 〔JPS C, weak〕
-      ・The same regimens are preferred with a PALB2 variant, at ECOG performance status 0 to 1 〔NCCN〕
-    ③ ECOG performance status 2: gemcitabine with nab-paclitaxel with a Karnofsky score of 70 or more and bilirubin up to 1.5 times the upper limit of normal 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕, and otherwise gemcitabine 〔PAGA IV, B〕 〔JPS A, weak〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕 or S-1 〔PAGA IV, B〕 〔JPS A, weak〕
-      ・Capecitabine, CAPEOX, FOLFIRI and FOLFOX are further preferred regimens at ECOG performance status 2 〔NCCN 2A, preferred〕
-      ・Gemcitabine or S-1 alone is used in poor general condition or advanced age 〔JPS〕
+    ② BRCA1/2 or PALB2 variant: platinum-based chemotherapy 〔PAGA III, A〕 〔JPS C, weak〕 〔ESMO III, A〕, specifically FOLFIRINOX 〔NCCN 1, preferred〕, cisplatin with gemcitabine, or mFOLFIRINOX 〔NCCN 2A, preferred〕
+    ③ ECOG performance status 2: gemcitabine with nab-paclitaxel (Karnofsky 70 or more, bilirubin up to 1.5 times upper limit) 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕, or gemcitabine 〔PAGA IV, B〕 〔JPS A, weak〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕 or S-1 〔PAGA IV, B〕 〔JPS A, weak〕
+      ・Capecitabine, CAPOX, FOLFIRI and FOLFOX are further preferred options at ECOG performance status 2 〔NCCN 2A, preferred〕
+      ・Single-agent gemcitabine or S-1 is used in poor general condition or advanced age 〔JPS〕
       + Burris et al. {pmid 9196156}
       ~ GEST {pmid 23547081}
-    ④ ECOG performance status 3 to 4: symptom-directed care 〔PAGA IV, A〕 〔ESMO IV, A〕 〔NCCN 2A, preferred〕, with gemcitabine as a further option at performance status 3 〔NCCN 1〕
-    ※ Gemcitabine with erlotinib 〔NCCN 1〕 and gemcitabine with capecitabine 〔NCCN 2A〕 are other recommended regimens
-      ・The benefit of erlotinib was small 〔NCCN〕, and gemcitabine combinations gave limited benefit 〔ESMO〕
+    ④ ECOG performance status 3 to 4: symptom-directed care 〔PAGA IV, A〕 〔ESMO IV, A〕 〔NCCN 2A, preferred〕
+      ・Gemcitabine is an option at performance status 3 〔NCCN 1〕
+    ※ Gemcitabine with erlotinib 〔NCCN 1〕 and gemcitabine with capecitabine 〔NCCN 2A〕 are other recommended regimens with limited benefit 〔ESMO〕 〔NCCN〕
       + NCIC PA.3 {pmid 17452677}
       - GEM-CAP {pmid 19858379}
-    ※ Daraxonrasib in untreated metastatic disease is useful in certain circumstances 〔NCCN 2B〕, at category 2A for ECOG performance status 2 to 3 〔NCCN 2A〕
-      ・The FDA licence covers patients who are not candidates for multi-agent therapy 〔NCCN〕
-      ・Daraxonrasib follows first-line chemotherapy 〔ESMO〕
-    ※ Nimotuzumab with gemcitabine is licensed in China for KRAS wild-type disease in the first line, and has no EU or US licence 〔PAGA〕
-    ※ Metastatic relapse 6 months or more after the end of treatment for localised disease: the earlier regimen is repeated or another first-line regimen is given 〔NCCN〕
+    ※ Untreated metastatic disease: daraxonrasib is useful in certain circumstances 〔NCCN 2B〕, and category 2A for ECOG performance status 2 to 3 〔NCCN 2A〕
+      ・The US licence covers patients unsuitable for multi-agent therapy 〔NCCN〕
+      ・Elsewhere daraxonrasib is given after first-line chemotherapy 〔ESMO〕
+    ※ Nimotuzumab with gemcitabine is licensed in China for KRAS wild-type disease and holds no EU or US licence 〔PAGA〕
+    ※ Relapse 6 months or more after localised therapy: repeat the prior regimen or start another first-line regimen 〔NCCN〕
     next: Metastatic disease: maintenance | No progression
   Metastatic disease: maintenance
     branch: MET pale
-    ① Germline BRCA1/2 variant, stable or responding after platinum-based chemotherapy: olaparib 〔PAGA I, B〕 〔JPS C, weak〕 〔ESMO I, B〕 〔NCCN 2A, preferred〕
-      ・Olaparib follows 4 to 6 months of first-line platinum-based chemotherapy without progression 〔NCCN〕
-      ・Olaparib prolonged progression-free survival, without a difference in overall survival 〔ESMO〕
-      ・After progression on olaparib, rechallenge with chemotherapy is considered 〔ESMO IV, C〕
+    ① Germline BRCA1/2 variant, no progression after platinum: olaparib 〔PAGA I, B〕 〔JPS C, weak〕 〔ESMO I, B〕 〔NCCN 2A, preferred〕
+      ・Started after 4 to 6 months of first-line platinum-based chemotherapy 〔NCCN〕
+      ・Prolonged progression-free survival without an overall survival difference 〔ESMO〕
+      ・Chemotherapy rechallenge is an option at progression 〔ESMO IV, C〕
       ~ POLO {pmid 31157963}
-      ※ Rucaparib is useful in certain circumstances with a germline or somatic BRCA1/2 or PALB2 variant, after platinum without progression 〔NCCN 2A〕
-    ※ Response or stable disease after 4 to 6 months of chemotherapy: a chemotherapy holiday or maintenance chemotherapy is an option 〔NCCN〕
-      ・Maintenance after FOLFIRINOX is capecitabine, or 5-FU with leucovorin or FOLFIRI when oxaliplatin is stopped for neuropathy 〔NCCN 2A〕, or FOLFOX 〔NCCN 2B〕
-      ・Maintenance after gemcitabine with nab-paclitaxel is a modified schedule or gemcitabine alone 〔NCCN 2B〕
+      ※ Rucaparib is an option for germline or somatic BRCA1/2 or PALB2 variant after platinum without progression 〔NCCN 2A〕
+    ※ Stable disease or response after 4 to 6 months: chemotherapy holiday or maintenance is an option 〔NCCN〕
+      ・After FOLFIRINOX, options are capecitabine, 5-FU with leucovorin or FOLFIRI when stopping oxaliplatin for neuropathy 〔NCCN 2A〕
+      ・FOLFOX is an alternative maintenance option 〔NCCN 2B〕
+      ・After gemcitabine with nab-paclitaxel: modified schedule or gemcitabine alone 〔NCCN 2B〕
       * PANOPTIMOX {pmid 34288696}
     next: Metastatic disease: second and later lines | Progression
   Metastatic disease: second and later lines
     branch: MET pale
-    ① RAS G12 mutation and ECOG performance status 0 to 1, after chemotherapy: daraxonrasib 〔ESMO I, A〕 〔NCCN 1, preferred〕
-      ・Daraxonrasib is preferred at performance status 0 to 2 and useful at performance status 3, whatever the RAS status 〔NCCN 1〕, and expert opinion is divided for RAS wild-type, G13 or Q61 tumours 〔ESMO〕
-      ・The FDA licence covers metastatic disease after one or more lines 〔NCCN〕, and no EMA licence exists 〔ESMO〕
-      ・Extrapolation to subsequent therapy for locally advanced disease is considered reasonable despite limited clinical data 〔NCCN〕
-      ・Metastatic relapse within 6 months of neoadjuvant or adjuvant chemotherapy is treated in the same way 〔ESMO I, A〕 〔NCCN 1〕
+    ① RAS G12 mutation, ECOG performance status 0 to 1, after chemotherapy: daraxonrasib 〔ESMO I, A〕 〔NCCN 1, preferred〕
+      ・Preferred at performance status 0 to 2 and useful at 3 regardless of RAS status 〔NCCN 1〕
+      ・Opinion is divided for RAS wild-type, G13 or Q61 tumours 〔ESMO〕
+      ・The US licence covers metastatic disease after one or more lines 〔NCCN〕, with no EU licence 〔ESMO〕
+      ・Extrapolation to locally advanced disease after induction is reasonable 〔NCCN〕
+      ・Relapse within 6 months of perioperative therapy is treated identically 〔ESMO I, A〕 〔NCCN 1〕
       + RASolute 302 {pmid 42223072}
-    ② After a gemcitabine-based first line: liposomal irinotecan with 5-FU and leucovorin 〔PAGA I, B〕 〔JPS B, strong〕 〔ESMO I, B〕 〔NCCN 1, preferred〕, mFOLFIRINOX or FOLFIRINOX 〔PAGA II, B〕 〔JPS C, weak〕 〔NCCN 2A, preferred〕, or mFOLFOX6 or OFF when oxaliplatin was not given before 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, preferred〕
-      ・Liposomal irinotecan with 5-FU and leucovorin requires ECOG performance status 0 to 1 〔PAGA〕 〔ESMO〕, and mFOLFIRINOX is not given at performance status 2 〔PAGA〕
-      ・At performance status 2, liposomal irinotecan with 5-FU and leucovorin and FOLFOX remain preferred regimens 〔NCCN〕
-      ・The benefit of oxaliplatin in the second line is disputed 〔PAGA〕 〔ESMO〕
-      ・mFOLFOX6 shortened survival compared with 5-FU and leucovorin in PANCREOX 〔ESMO〕, a trial with an imbalance in performance status 2 and with crossover 〔NCCN〕
-      ・Capecitabine, CAPEOX, FOLFIRI and infusional 5-FU are further preferred regimens 〔NCCN 2A, preferred〕
+    ② After gemcitabine-based first line: liposomal irinotecan with 5-FU and leucovorin 〔PAGA I, B〕 〔JPS B, strong〕 〔ESMO I, B〕 〔NCCN 1, preferred〕, mFOLFIRINOX or FOLFIRINOX 〔PAGA II, B〕 〔JPS C, weak〕 〔NCCN 2A, preferred〕, or mFOLFOX6 or OFF if oxaliplatin-naive 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, preferred〕
+      ・Liposomal irinotecan with 5-FU and leucovorin requires ECOG performance status 0 to 1 〔PAGA〕 〔ESMO〕
+      ・mFOLFIRINOX excludes ECOG performance status 2 〔PAGA〕
+      ・At performance status 2, liposomal irinotecan with 5-FU and leucovorin and FOLFOX remain preferred 〔NCCN〕
+      ・Oxaliplatin benefit in second line is disputed 〔PAGA〕 〔ESMO〕
+      ・PANCREOX had imbalance in performance status 2 and crossover 〔NCCN〕
+      ・Capecitabine, CAPOX, FOLFIRI and infusional 5-FU are further preferred regimens 〔NCCN 2A, preferred〕
       + NAPOLI-1 {pmid 26615328}
       + CONKO-003 {pmid 24982456}
       - PANCREOX {pmid 27621395}
-    ③ After FOLFIRINOX or another fluoropyrimidine-based first line: a gemcitabine-containing regimen 〔JPS C, weak〕, as gemcitabine with paclitaxel 〔PAGA III, B〕 〔ESMO I, B〕, gemcitabine with nab-paclitaxel 〔PAGA III, B〕 〔ESMO III, C〕 〔NCCN 2A, preferred〕, or gemcitabine alone 〔PAGA III, B〕 〔ESMO III, C〕 〔NCCN 2A, preferred〕
-      ・Gemcitabine with paclitaxel is the preferred regimen 〔ESMO〕
-      ・These regimens may be offered at ECOG performance status 0 to 2 〔PAGA〕
-      ・Gemcitabine with nab-paclitaxel has no licence as second-line therapy 〔ESMO〕
-      ・After NALIRIFOX, a gemcitabine-based regimen may be offered 〔ESMO V, C〕
-      ・Liposomal irinotecan with 5-FU and leucovorin is an option when no irinotecan was given before 〔NCCN 2A, preferred〕
-      ※ Gemcitabine with paclitaxel prolonged progression-free survival over gemcitabine alone, without a gain in overall survival 〔PAGA〕
+    ③ After fluoropyrimidine-based first line: gemcitabine with paclitaxel 〔PAGA III, B〕 〔ESMO I, B〕, gemcitabine with nab-paclitaxel 〔PAGA III, B〕 〔ESMO III, C〕 〔NCCN 2A, preferred〕, or gemcitabine alone 〔PAGA III, B〕 〔ESMO III, C〕 〔NCCN 2A, preferred〕 〔JPS C, weak〕
+      ・Offered at ECOG performance status 0 to 2 〔PAGA〕
+      ・Gemcitabine with nab-paclitaxel holds no second-line licence 〔ESMO〕
+      ・After NALIRIFOX, a gemcitabine-based regimen is an option 〔ESMO V, C〕
+      ・Liposomal irinotecan with 5-FU and leucovorin is an option if irinotecan-naive 〔NCCN 2A, preferred〕
+      ※ Gemcitabine with paclitaxel prolonged progression-free survival without an overall survival gain 〔PAGA〕
         - GEMPAX {pmid 38232341}
-    ④ ECOG performance status 3 to 4: symptom-directed care 〔PAGA IV, A〕 〔ESMO IV, A〕 〔NCCN 2A, preferred〕
-    ⑤ Third line: no standard regimen exists, and a clinical trial is the first option for patients in good condition 〔PAGA〕 〔ESMO〕
-      ・Further systemic therapy is chosen by molecular profile, with no limit on the number of lines 〔NCCN〕
+    ④ ECOG performance status 3 to 4: symptom-directed care (as in first line) 〔PAGA IV, A〕 〔ESMO IV, A〕 〔NCCN 2A, preferred〕
+    ⑤ Third line: no standard regimen exists, and clinical trial enrolment is preferred 〔PAGA〕 〔ESMO〕
+      ・Further therapy is selected by molecular profile 〔NCCN〕
 
 panel: Radiotherapy dose and technique > Locally advanced disease: after induction
-  ① Standard dose: 50 to 54 Gy in 25 to 30 fractions, or SBRT of 33 to 40 Gy in 5 fractions 〔ASTRO Moderate, Strong〕
-    ・Chemoradiotherapy uses 45 to 56 Gy in fractions of 1.8 to 2.2 Gy, and standard SBRT uses 33 to 40 Gy in 5 fractions or 30 Gy in 3 fractions 〔NCCN〕
-  ② Dose escalation with high-precision radiotherapy 〔JPS C, weak〕: 67.5 Gy in 15 fractions, 75 Gy in 25 fractions, or SBRT of more than 40 Gy and up to 50 Gy in 5 fractions 〔ASTRO Low, Strong〕
-    ・Dose escalation with these schedules or with SBRT of more than 30 to 45 Gy in 3 fractions is acceptable at experienced centres, optimally in a trial 〔NCCN〕
+  ① Standard dose: 50 to 54 Gy in 25 to 30 fractions, or SBRT 33 to 40 Gy in 5 fractions 〔ASTRO Moderate, Strong〕
+    ・Chemoradiotherapy uses 45 to 56 Gy in 1.8 to 2.2 Gy fractions
+    ・Standard SBRT also includes 30 Gy in 3 fractions 〔NCCN〕
+  ② Dose escalation with high-precision radiotherapy 〔JPS C, weak〕: 67.5 Gy in 15 fractions, 75 Gy in 25 fractions, or SBRT above 40 to 50 Gy in 5 fractions 〔ASTRO Low, Strong〕
+    ・SBRT of 30 to 45 Gy in 3 fractions is acceptable at experienced centres, optimally in trials 〔NCCN〕
     ・Dose-escalated SBRT requires adaptive radiotherapy 〔ASTRO Moderate, Strong〕
-  ③ Concurrent drug with conventional fractionation: a fluoropyrimidine or gemcitabine 〔JPS C, weak〕 〔ASTRO Moderate, Strong〕, with capecitabine or infusional 5-FU preferred to gemcitabine 〔NCCN 2A, preferred〕 〔ASTRO〕
-    ・Concurrent chemotherapy is not given with SBRT, and gemcitabine calls for caution with dose-escalated regimens 〔ASTRO〕
+  ③ Concurrent drug with conventional fractionation: capecitabine or infusional 5-FU preferred over gemcitabine 〔JPS C, weak〕 〔NCCN 2A, preferred〕 〔ASTRO Moderate, Strong〕
+    ・Concurrent chemotherapy is not given with SBRT
+    ・Gemcitabine requires caution with dose escalation 〔ASTRO〕
   ④ Elective irradiation of regional nodes and other high-risk sites 〔JPS C, weak〕 〔ASTRO Low, Strong〕
-  ※ Hyperthermia with chemoradiotherapy has insufficient evidence for a recommendation 〔JPS D, no recommendation〕
-  ° Toxicity of note: gross invasion of the stomach or bowel may substantially raise the risk of severe toxicity from SBRT 〔ASTRO〕, and SBRT is avoided with direct invasion 〔NCCN〕
+  ※ Hyperthermia with chemoradiotherapy has insufficient evidence 〔JPS D, no recommendation〕
+  ° Toxicity of note: gross invasion of the stomach or bowel increases severe SBRT toxicity, and SBRT is avoided with direct invasion 〔NCCN〕 〔ASTRO〕
 
 panel: Biomarker-directed therapy > Metastatic disease: second and later lines
-  ① MSI-H or dMMR: pembrolizumab in the second or a later line 〔PAGA II, B〕 〔JPS C, weak〕 〔ESMO II, B〕 〔NCCN 2A〕
-    ・Pembrolizumab is also an option for high tumour mutational burden, at 10 mutations per megabase or more 〔JPS D, weak〕 or 13 mutations per megabase or more 〔NCCN 2A〕, and in the first line 〔NCCN 2A〕
-    ・Ipilimumab with nivolumab is an option in the first line for a tumour mutational burden of 10 mutations per megabase or more at ECOG performance status 0 to 2 〔NCCN 2B〕
-    ・The FDA licence is tumour-agnostic, and the EMA licence excludes pancreatic cancer 〔PAGA〕 〔ESMO〕
-    ~ KEYNOTE-158 {pmid 31682550}
-    ~ KEYNOTE-158 TMB analysis {pmid 32919526}
+  ① dMMR or MSI-H: pembrolizumab from the second line 〔PAGA II, B〕 〔JPS C, weak〕 〔ESMO II, B〕 〔NCCN 2A〕
+    ・Also an option for tumour mutational burden of 10 or more mutations per megabase 〔JPS D, weak〕 (13 or more 〔NCCN 2A〕), and first line 〔NCCN 2A〕
+    ・Nivolumab with ipilimumab is a first-line option for tumour mutational burden of 10 or more at ECOG performance status 0 to 2 〔NCCN 2B〕
+    ・The US licence is tumour-agnostic, whereas the EU licence excludes pancreatic cancer 〔PAGA〕 〔ESMO〕
+    ~ KEYNOTE-158 (dMMR or MSI-H) {pmid 31682550}
+    ~ KEYNOTE-158 (TMB) {pmid 32919526}
   ② NTRK fusion: larotrectinib or entrectinib 〔PAGA III, A〕 〔JPS C, weak〕 〔ESMO III, A〕 〔NCCN 2A〕, or repotrectinib 〔PAGA III, A〕 〔NCCN 2A〕
-    ・These agents are given from the second line 〔PAGA〕 〔ESMO〕, or from the first line 〔NCCN〕
+    ・Given from the second line 〔PAGA〕 〔ESMO〕
+    ・First-line use is also an option 〔NCCN〕
     ~ Larotrectinib pooled analysis {pmid 29466156}
     ~ Entrectinib integrated analysis {pmid 35144967}
-    ~ ALKA/STARTRK {pmid 31838007}
   ③ BRAF V600E: dabrafenib with trametinib 〔JPS C, weak〕 〔NCCN 2A〕
-    ・The combination is suggested when standard options are limited 〔JPS〕, and is also a first-line option 〔NCCN〕
+    ・Suggested when standard options are limited 〔JPS〕, and also first line 〔NCCN〕
     ~ ROAR {pmid 37059834}
     ~ NCI-MATCH Subprotocol H {pmid 41533998}
   ④ RET fusion: selpercatinib 〔JPS C, weak〕 〔NCCN 2A〕, or pralsetinib 〔NCCN 2A〕
     ~ LIBRETTO-001 {pmid 36108661}
-  ※ KRAS G12C: sotorasib or adagrasib is useful in certain circumstances in later lines 〔NCCN 2A〕
+  ※ KRAS G12C: sotorasib or adagrasib in later lines 〔NCCN 2A〕
     ・Response rates were modest and progression-free survival was short in previously treated disease 〔ESMO〕
     ~ CodeBreaK 100 {pmid 36546651}
     ~ KRYSTAL-1 {pmid 37099736}
@@ -261,7 +272,6 @@ panel: Biomarker-directed therapy > Metastatic disease: second and later lines
   ※ FGFR somatic alteration: futibatinib or pemigatinib in later lines 〔NCCN 2A〕
 
 panel: Older patients > Metastatic disease: first line
-  ① Older patients, by performance status and comorbidity: gemcitabine with nab-paclitaxel, gemcitabine or S-1 〔JPS C, weak〕
-    ・Treatment is chosen by ECOG performance status at any age 〔NCCN〕
+  ① Older patients: regimen choice depends on ECOG performance status and comorbidity at any age 〔JPS C, weak〕 〔NCCN〕
   ② Geriatric assessment is suggested before treatment 〔JPS D, weak〕 〔NCCN〕
 

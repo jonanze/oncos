@@ -172,6 +172,9 @@
 #   and the XXL row has no reference PMID, so both are cited by their anchors
 # Units: AFP in ng/mL with µg/L beside it, bilirubin in mg/dL with µmol/L beside it
 
+# BCLC 2022: staging frame; ESMO and EASL define clinically significant portal hypertension as HVPG >10 mmHg, KLCA and AASLD as ≥10 mmHg
+# Historical note: ESMO and EASL grade TACE with TKI against (EASL: large tumour burden; AASLD: outside clinical trials)
+
 map: HCC
 source: PAGA {url https://doi.org/10.1016/j.esmoop.2026.107771}
 source: JSH {url https://doi.org/10.1111/hepr.13892}
@@ -186,7 +189,7 @@ branch: ADV | Advanced stage | rose
 
 band: Staging and liver function
   ① Staging: the BCLC 2022 system is used for prognosis and treatment allocation 〔PAGA IV, A〕 〔ESMO IV, A〕 〔EASL 1, strong〕 〔AASLD 5, strong〕
-    ・Other validated systems may be used in Asia 〔PAGA IV, A〕, with an algorithm by liver function, extrahepatic spread, vascular invasion, tumour number and tumour size in Japan 〔JSH〕 and modified UICC staging as the primary staging system in Korea 〔KLCA 3, strong〕
+    ・Other validated systems are used in Asia 〔PAGA IV, A〕, including Japanese algorithm staging 〔JSH〕 and Korean modified UICC staging 〔KLCA 3, strong〕
   | BCLC stage | Tumour | Liver function and performance status |
   | 0, very early | Single, 2 cm or less | Preserved, performance status 0 |
   | A, early | Single of any size, or up to 3 nodules of 3 cm or less | Preserved, performance status 0 |
@@ -194,54 +197,66 @@ band: Staging and liver function
   | C, advanced | Vascular invasion or extrahepatic spread | Preserved, performance status 0 to 2 |
   | D, end stage | Any | Performance status above 2, or impaired liver function without a transplant option |
   ② Liver function: Child-Pugh class or ALBI grade is assessed 〔PAGA III, A〕 〔ESMO III, A〕, and MELD-Na sets transplant priority 〔PAGA IV, A〕 〔ESMO IV, A〕
-    ・ALBI grade 1 is a score of −2.60 or less, grade 2 above −2.60 to −1.39, and grade 3 above −1.39 〔NCCN〕
-    ・Before resection, indocyanine green retention at 15 minutes is weighed with laboratory tests against the planned resection volume 〔JSH〕 〔EASL〕, and a retention of 14% or less allows major hepatectomy 〔KLCA〕
-    ・The minimum future liver remnant in cirrhosis is 40% 〔KLCA〕 〔AASLD〕, or 30 to 40% in Child-Pugh A 〔NCCN〕, and without cirrhosis 20% 〔NCCN〕 or 30% 〔AASLD〕
-  ③ Portal hypertension: assessment follows the Baveno VII criteria 〔PAGA III, A〕 〔ESMO III, A〕
-    ・Non-invasive assessment comes first, with invasive measurement reserved for inconclusive results or for a value that alters management 〔PAGA III, A〕
-    ・Clinically significant portal hypertension is a hepatic venous pressure gradient of 10 mmHg or more 〔KLCA〕 〔AASLD〕 or above 10 mmHg 〔ESMO〕 〔EASL〕
-    ・Indirect signs are varices or splenomegaly with a platelet count below 100 × 10⁹/L 〔KLCA〕 〔ESMO〕, and ascites 〔KLCA〕
-  ④ Histology before systemic therapy for advanced disease: confirmation is recommended 〔PAGA III, A〕 〔ESMO III, A〕, and biopsy, the preferred method, is considered when no earlier histology exists 〔NCCN 2A〕
-    ・Imaging-based diagnosis is the practice in Japan 〔PAGA〕, and non-invasive imaging criteria establish the diagnosis in cirrhosis, chronic hepatitis B or after an earlier hepatocellular carcinoma 〔EASL 1, strong〕
-  ⑤ Tumour board: multidisciplinary management is strongly recommended in early and intermediate stage disease 〔PAGA II, A〕 〔ESMO II, A〕 and is part of the initial work-up 〔NCCN〕 〔AASLD 3, strong〕
-  ⑥ Viral hepatitis: antiviral therapy is recommended for every patient with active hepatitis B 〔PAGA II, A〕 〔ESMO II, A〕, and direct-acting antivirals for active hepatitis C are timed individually 〔PAGA IV, B〕 〔ESMO IV, B〕
-    ・Treatment of hepatitis B extends below the usual HBV DNA threshold of 2000 IU/mL 〔PAGA〕, while antiviral therapy follows the standard hepatitis B and C treatment criteria 〔AASLD 2, strong〕
-    ・HBsAg is tested before any treatment 〔KLCA 2, strong〕, and HBsAg-positive patients receive entecavir or tenofovir during TACE, chemotherapy or resection 〔KLCA 2, strong〕, during tyrosine kinase inhibitor, immune checkpoint inhibitor, radiotherapy or hepatic arterial infusion treatment 〔KLCA 3, strong〕, and during radiofrequency ablation 〔KLCA 3, weak〕
+    ・ALBI grade 1 is −2.60 or less, grade 2 above −2.60 to −1.39, and grade 3 above −1.39 〔NCCN〕
+    ・Indocyanine green retention at 15 minutes is assessed with planned resection volume 〔JSH〕 〔EASL〕
+    ・Retention of 14% or less permits major hepatectomy 〔KLCA〕
+    ・Minimum future liver remnant in cirrhosis is 40% 〔KLCA〕 〔AASLD〕 (30% to 40% in Child-Pugh A 〔NCCN〕)
+    ・In a non-cirrhotic liver, the threshold is 20% 〔NCCN〕 (30% 〔AASLD〕)
+  ③ Portal hypertension: assessment uses the Baveno VII criteria 〔PAGA III, A〕 〔ESMO III, A〕
+    ・Non-invasive assessment is performed first
+    ・Invasive measurement is reserved for inconclusive results that change management 〔PAGA III, A〕
+    ・Clinically significant portal hypertension is a hepatic venous pressure gradient of 10 mmHg or more 〔KLCA〕 〔ESMO〕 〔EASL〕 〔AASLD〕
+    ・Indirect signs are varices or splenomegaly with platelets below 100 × 10⁹/L 〔KLCA〕 〔ESMO〕, and ascites 〔KLCA〕
+  ④ Histology before systemic therapy for advanced disease: confirmation is recommended 〔PAGA III, A〕 〔ESMO III, A〕, preferably by biopsy when no histology exists 〔NCCN 2A〕
+    ・Imaging-based diagnosis is standard in Japan 〔PAGA〕 and in cirrhosis, chronic hepatitis B or prior hepatocellular carcinoma 〔EASL 1, strong〕
+  ⑤ Tumour board: multidisciplinary management is recommended in early and intermediate stage disease 〔PAGA II, A〕 〔ESMO II, A〕 and during initial work-up 〔NCCN〕 〔AASLD 3, strong〕
+  ⑥ Viral hepatitis: antiviral therapy is recommended for active hepatitis B 〔PAGA II, A〕 〔ESMO II, A〕, and direct-acting antivirals for hepatitis C are timed individually 〔PAGA IV, B〕 〔ESMO IV, B〕
+    ・Hepatitis B therapy extends below HBV DNA 2000 IU/mL 〔PAGA〕 and uses standard hepatitis B and C criteria 〔AASLD 2, strong〕
+    ・HBsAg is tested before any treatment 〔KLCA 2, strong〕
+    ・HBsAg-positive patients receive entecavir or tenofovir during resection, TACE or chemotherapy 〔KLCA 2, strong〕
+    ・Prophylaxis also covers kinase inhibitors, immunotherapy, radiotherapy or hepatic arterial infusion 〔KLCA 3, strong〕, and radiofrequency ablation 〔KLCA 3, weak〕
 
 band: Regimens and doses
-  ① Atezolizumab with bevacizumab: atezolizumab 1200 mg and bevacizumab 15 mg/kg are given intravenously every 3 weeks 〔KLCA〕
-  ② STRIDE: one dose of tremelimumab 300 mg with durvalumab 1500 mg is followed by durvalumab 1500 mg every 4 weeks 〔KLCA〕 〔ESMO〕, and durvalumab alone is given at 1500 mg every 4 weeks in HIMALAYA
-  ③ Nivolumab with ipilimumab: nivolumab 1 mg/kg with ipilimumab 3 mg/kg every 3 weeks for 4 doses is followed by nivolumab 480 mg every 4 weeks 〔KLCA〕 for at most 2 years 〔EASL〕
-    ・After sorafenib, the same 4 doses are followed by nivolumab 240 mg every 2 weeks 〔KLCA〕 〔NCCN〕
-  ④ Tyrosine kinase inhibitors: lenvatinib is given at 12 mg once daily at a body weight of 60 kg or more and 8 mg once daily below 60 kg, and sorafenib at 400 mg twice daily 〔KLCA〕
-  ⑤ Other agents: regorafenib is given at 160 mg once daily for the first 3 weeks of each 4-week cycle, cabozantinib at 60 mg once daily, ramucirumab at 8 mg/kg intravenously every 2 weeks and pembrolizumab at 200 mg intravenously every 3 weeks for up to 35 cycles
-  ⑥ With TACE: durvalumab 1500 mg every 4 weeks starts 7 days after the first TACE and durvalumab 1120 mg with bevacizumab 15 mg/kg every 3 weeks starts 14 days after the last TACE in EMERALD-1, and lenvatinib at the weight-based dose with pembrolizumab 400 mg every 6 weeks is given for up to 2 years in LEAP-012
-  ⑦ Radioembolisation with yttrium-90: a tumour dose of 205 Gy or more may be associated with longer survival, and a dose above 400 Gy to 25% or less of the liver is recommended in Child-Pugh A 〔NCCN〕
-  ⑧ External beam radiotherapy: SBRT delivers 27.5 to 60 Gy in 3 to 5 fractions, and hepatic pain from a high tumour burden is treated with 8 Gy in 1 fraction 〔NCCN〕
+  ① Atezolizumab with bevacizumab: atezolizumab 1200 mg and bevacizumab 15 mg/kg intravenously every 3 weeks 〔KLCA〕
+  ② STRIDE: tremelimumab 300 mg once with durvalumab 1500 mg, then durvalumab 1500 mg every 4 weeks 〔KLCA〕 〔ESMO〕
+    ・Single-agent durvalumab is given at 1500 mg every 4 weeks
+  ③ Nivolumab with ipilimumab: nivolumab 1 mg/kg with ipilimumab 3 mg/kg every 3 weeks for 4 doses, then nivolumab 480 mg every 4 weeks 〔KLCA〕 (up to 2 years 〔EASL〕)
+    ・After sorafenib, the 4 induction doses are followed by nivolumab 240 mg every 2 weeks 〔KLCA〕 〔NCCN〕
+  ④ Tyrosine kinase inhibitors: lenvatinib 12 mg once daily (8 mg below 60 kg) and sorafenib 400 mg twice daily 〔KLCA〕
+  ⑤ Other agents: regorafenib 160 mg once daily (weeks 1 to 3 of 4), cabozantinib 60 mg once daily, and ramucirumab 8 mg/kg every 2 weeks
+    ・Pembrolizumab is given at 200 mg intravenously every 3 weeks for up to 35 cycles
+  ⑥ With TACE: durvalumab 1500 mg every 4 weeks from day 7 after first TACE, then durvalumab 1120 mg with bevacizumab 15 mg/kg every 3 weeks from day 14 after last TACE (EMERALD-1)
+    ・Lenvatinib (weight-based) with pembrolizumab 400 mg every 6 weeks is given up to 2 years (LEAP-012)
+  ⑦ Yttrium-90 radioembolisation: tumour dose 205 Gy or more is associated with longer survival
+    ・A dose above 400 Gy to 25% or less of the liver is recommended in Child-Pugh A 〔NCCN〕
+  ⑧ External beam radiotherapy: SBRT 27.5 to 60 Gy in 3 to 5 fractions, and 8 Gy in 1 fraction for hepatic pain from high tumour burden 〔NCCN〕
 
 course: Hepatocellular carcinoma | parallel
   Very early and early stage: first treatment
     branch: EARLY
     ① Single tumour of 2 cm or less: thermal ablation 〔PAGA II, A〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO II, A〕 〔NCCN 2A〕 〔EASL 2, strong〕 〔AASLD〕, or resection 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔EASL 2, strong〕
-      ・Ablation and resection are equal choices, decided by liver function, tumour location and the risk of recurrence 〔KLCA〕 〔EASL〕, and ablation is preferred when resection would need a major hepatectomy 〔EASL〕
-      ・In transplant candidates, an ablate-and-wait strategy can be recommended 〔EASL 2, strong〕
+      ・Choice depends on liver function, tumour location and recurrence risk 〔KLCA〕 〔EASL〕
+      ・Ablation is preferred when resection requires major hepatectomy 〔EASL〕
+      ・In transplant candidates, an ablate-and-wait strategy is recommended 〔EASL 2, strong〕
       - SURF {pmid 35949295}
-    ② Single tumour larger than 2 cm, with preserved liver function, no portal hypertension and a sufficient liver remnant: resection 〔PAGA II, A〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔EASL 2, strong〕 〔AASLD 2, strong〕
-      ・Ablation is an alternative to resection in BCLC stage A 〔PAGA II, A〕 〔ESMO II, A〕, and the choice between them considers technical limitations and is made by the multidisciplinary team 〔PAGA III, A〕 〔ESMO III, A〕
-      ・Up to 3 cm, ablation and resection are equal choices 〔JSH A, strong〕, while from 2 to 3 cm radiofrequency ablation is preferred only when resection is difficult 〔KLCA 2, strong〕
+    ② Single tumour larger than 2 cm, preserved liver function, no portal hypertension, sufficient liver remnant: resection 〔PAGA II, A〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔EASL 2, strong〕 〔AASLD 2, strong〕
+      ・Ablation is an alternative in BCLC stage A 〔PAGA II, A〕 〔ESMO II, A〕 after multidisciplinary review 〔PAGA III, A〕 〔ESMO III, A〕
+      ・For 2 to 3 cm tumours, ablation equals resection 〔JSH A, strong〕 and is preferred when resection is technically difficult 〔KLCA 2, strong〕
     ③ 2 or 3 tumours of 3 cm or less: resection 〔JSH A, strong〕 〔KLCA 3, weak〕 〔EASL 2, weak〕, or ablation 〔PAGA II, B〕 〔JSH A, strong〕 〔ESMO II, B〕 〔EASL 2, weak〕
       ・Resection requires preserved liver function 〔KLCA〕, and ablation is reserved for patients unsuitable for surgery 〔PAGA〕 〔ESMO〕
-    ④ Single tumour of 3 to 5 cm, not suitable for surgery: ablation combined with TACE 〔PAGA II, B〕 〔JSH〕 〔KLCA〕, or ablation alone 〔JSH〕 〔ESMO II, B〕
-      ・Local control after ablation declines from 3 cm, and ablation is not recommended above 5 cm 〔NCCN 2A〕
+    ④ Single tumour of 3 to 5 cm, unsuitable for surgery: ablation combined with TACE 〔PAGA II, B〕 〔JSH〕 〔KLCA〕, or ablation alone 〔JSH〕 〔ESMO II, B〕
+      ・Local control declines from 3 cm, and ablation is not recommended above 5 cm 〔NCCN 2A〕
     ⑤ Within the Milan criteria: liver transplantation 〔PAGA II, A〕 〔KLCA 2, strong〕 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔EASL 2, strong〕 〔AASLD 2, strong〕
-      ・Transplantation is the first choice when resection is unsuitable because of tumour location, liver dysfunction or clinically significant portal hypertension 〔KLCA〕 〔EASL〕 〔AASLD〕, and resection and transplantation are both preferred when both sets of criteria are met 〔NCCN〕
-      ・In Japan, transplantation is limited to Child-Pugh B and C 〔PAGA〕 and is recommended within the Milan criteria or the 5-5-500 rule, of up to 5 tumours of 5 cm or less with AFP of 500 ng/mL (500 µg/L) or less, in Child-Pugh C 〔JSH B, strong〕 and Child-Pugh B 〔JSH〕
-    ⑥ Resection and ablation not suitable: SBRT or proton therapy 〔PAGA II, B〕 〔JSH B, weak〕 〔KLCA 3, strong〕 〔ESMO II, B〕 〔NCCN 2A〕 〔EASL 4, weak〕, high-dose-rate brachytherapy 〔PAGA II, B〕 〔ESMO II, B〕, or radiation segmentectomy with yttrium-90 for a single tumour of 8 cm or less 〔PAGA III, B〕 〔KLCA 3, weak〕 〔ESMO III, B〕 〔NCCN 2A〕 〔EASL 3, weak〕
-      ・Radiotherapy is an option for a single tumour of 3 cm or less when resection is not feasible 〔KLCA 3, weak〕, an alternative to ablation 〔NCCN〕, and an option when a size above 3 cm or the tumour location gives a high risk of recurrence after ablation 〔EASL〕
-      ・Radiotherapy applies to 1 to 3 tumours of 5 cm or less in Child-Pugh A to B7 〔JSH〕 or to 1 to 5 tumours 〔NCCN〕, and is avoided at a Child-Pugh score of 8 or more 〔AASLD〕
+      ・Transplantation is preferred when location, liver dysfunction or clinically significant portal hypertension prevents resection 〔KLCA〕 〔EASL〕 〔AASLD〕
+      ・In Japan, transplantation is restricted to Child-Pugh B and C 〔PAGA〕, including the 5-5-500 rule (up to 5 tumours ≤5 cm, AFP ≤500 ng/mL [500 µg/L]) in Child-Pugh C 〔JSH B, strong〕 and Child-Pugh B 〔JSH〕
+    ⑥ Resection and ablation not suitable: SBRT or proton therapy 〔PAGA II, B〕 〔JSH B, weak〕 〔KLCA 3, strong〕 〔ESMO II, B〕 〔NCCN 2A〕 〔EASL 4, weak〕, high-dose-rate brachytherapy 〔PAGA II, B〕 〔ESMO II, B〕, or yttrium-90 radiation segmentectomy for a single tumour of 8 cm or less 〔PAGA III, B〕 〔KLCA 3, weak〕 〔ESMO III, B〕 〔NCCN 2A〕 〔EASL 3, weak〕
+      ・Radiotherapy is an option for a single tumour up to 3 cm when resection is unfeasible 〔KLCA 3, weak〕
+      ・Radiotherapy is also an option when size above 3 cm or location increases recurrence risk after ablation 〔EASL〕
+      ・Radiotherapy covers 1 to 3 tumours up to 5 cm in Child-Pugh A to B7 〔JSH〕, or up to 5 tumours 〔NCCN〕
+      ・Radiotherapy is avoided at a Child-Pugh score of 8 or more 〔AASLD〕
       ・Radioembolisation is not approved in Japan 〔PAGA〕
-    ⑦ Child-Pugh B or portal hypertension: limited resection can be considered in well-selected patients 〔PAGA III, B〕 〔KLCA 3, weak〕 〔ESMO III, B〕 〔EASL 3, weak〕
-      ・Resection is limited to a single tumour in Child-Pugh A or B7 with mild portal hypertension 〔KLCA〕, to highly selected patients with Child-Pugh B and no portal hypertension 〔NCCN 2A〕, and to 2 segments or fewer 〔EASL 3, strong〕
+    ⑦ Child-Pugh B or portal hypertension: limited resection in Child-Pugh A or B7 with mild portal hypertension 〔PAGA III, B〕 〔KLCA 3, weak〕 〔ESMO III, B〕 〔EASL 3, weak〕
+      ・Limited to Child-Pugh B without portal hypertension in some settings 〔NCCN 2A〕, and to 2 segments or fewer 〔EASL 3, strong〕
     ※ Advanced age alone does not exclude resection 〔JSH B, strong〕 〔KLCA 2, strong〕 〔EASL 3, strong〕
     ※ Neoadjuvant systemic therapy is not recommended outside clinical trials 〔JSH〕 〔EASL 3, strong〕 〔AASLD 1, strong〕
     next: After resection or ablation | After treatment
@@ -250,8 +265,8 @@ course: Hepatocellular carcinoma | parallel
     ① Adjuvant systemic therapy: no tyrosine kinase inhibitor or immune checkpoint inhibitor regimen is recommended 〔PAGA I, E〕 〔JSH〕 〔KLCA 2, strong〕 〔ESMO I, E〕 〔NCCN〕 〔EASL 2, strong〕 〔AASLD 1, strong〕
       ~ IMbrave050 {pmid 41580093}
       - STORM {pmid 26361969}
-    ② Viral hepatitis after curative treatment: antiviral therapy is recommended 〔JSH〕, and hepatitis B with detectable HBV DNA is treated with nucleoside or nucleotide analogues 〔KLCA 2, strong〕 〔EASL 2, strong〕
-      ・Direct-acting antivirals for hepatitis C improve survival 〔KLCA 3, strong〕 〔AASLD〕 and reduce recurrence 〔KLCA 4, strong〕, while their effect on recurrence is inconclusive 〔EASL 3, weak〕
+    ② Hepatitis C after curative treatment: direct-acting antivirals improve survival 〔KLCA 3, strong〕 〔AASLD〕 and reduce recurrence 〔KLCA 4, strong〕
+      ・Evidence on hepatitis C recurrence reduction is inconclusive 〔EASL 3, weak〕
     ③ Follow-up: contrast-enhanced CT or MRI every 3 to 6 months for 2 years, then every 6 months 〔PAGA III, A〕 〔KLCA 3, strong〕 〔ESMO III, A〕 〔NCCN 2A〕 〔AASLD 3, strong〕
     next: Recurrence after resection or ablation | Recurrence
   Recurrence after resection or ablation
@@ -263,131 +278,139 @@ course: Hepatocellular carcinoma | parallel
     ⑤ Vascular invasion, extrahepatic spread or unsuitability for locoregional therapy: systemic therapy as in advanced disease 〔AASLD〕
   Intermediate stage: first treatment
     branch: INT
-    ① Unsuitable for resection, transplantation and ablation, without vascular invasion or extrahepatic spread: TACE 〔PAGA I, B〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO I, B〕 〔NCCN 2A〕 〔EASL〕 〔AASLD〕, radioembolisation with yttrium-90 〔PAGA II, B〕 〔KLCA 3, weak〕 〔ESMO II, B〕 〔NCCN 2A〕 〔AASLD〕, or bland embolisation 〔PAGA II, C〕 〔JSH A, strong〕 〔ESMO II, C〕 〔NCCN 2A〕 〔EASL 1, strong〕
-      ・Conventional and drug-eluting bead TACE are equivalent 〔PAGA I, B〕 〔JSH B, strong〕 〔ESMO I, B〕 〔EASL 2, strong〕, while drug-eluting beads are an alternative to conventional TACE only for tumours of 3 cm or more 〔KLCA 2, weak〕
-      ・TACE applies to 4 or more tumours, or to 1 to 3 tumours larger than 3 cm, in Child-Pugh A or B 〔JSH〕
-      ・TACE is contraindicated in Child-Pugh C 〔JSH〕 〔NCCN〕, and arterial therapy is relatively contraindicated with bilirubin above 3 mg/dL (51 µmol/L) unless segmental 〔NCCN〕
-      ・For multiple tumours unsuitable for TACE or surgery, radioembolisation is not an alternative to systemic therapy and is acceptable only when systemic therapy is contraindicated 〔EASL 4, weak〕
-      ・Prognostic scores are not recommended for selecting patients for TACE 〔PAGA III, D〕 〔ESMO III, D〕 〔EASL 3, strong〕
+    ① Unsuitable for resection, transplantation and ablation, without vascular invasion or extrahepatic spread: TACE 〔PAGA I, B〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO I, B〕 〔NCCN 2A〕 〔EASL〕 〔AASLD〕, radioembolisation 〔PAGA II, B〕 〔KLCA 3, weak〕 〔ESMO II, B〕 〔NCCN 2A〕 〔AASLD〕, or bland embolisation 〔PAGA II, C〕 〔JSH A, strong〕 〔ESMO II, C〕 〔NCCN 2A〕 〔EASL 1, strong〕
+      ・Conventional and drug-eluting bead TACE are equivalent 〔PAGA I, B〕 〔JSH B, strong〕 〔ESMO I, B〕 〔EASL 2, strong〕
+      ・Drug-eluting beads are an alternative to conventional TACE only for tumours of 3 cm or more 〔KLCA 2, weak〕
+      ・TACE is used for 4 or more tumours, or 1 to 3 tumours larger than 3 cm, in Child-Pugh A or B 〔JSH〕
+      ・TACE is contraindicated in Child-Pugh C 〔JSH〕 〔NCCN〕, and arterial therapy is relatively contraindicated above bilirubin 3 mg/dL (51 µmol/L) unless segmental 〔NCCN〕
+      ・For multifocal disease unsuitable for TACE, radioembolisation is reserved for patients with contraindications to systemic therapy 〔EASL 4, weak〕
+      ・Prognostic scores are not recommended to determine eligibility for TACE 〔PAGA III, D〕 〔ESMO III, D〕 〔EASL 3, strong〕
       + Llovet et al. {pmid 12049862}
       + Lo et al. {pmid 11981766}
       ~ DOSISPHERE-01 {pmid 33166497}
-    ② Resectable multinodular disease in selected patients: resection 〔PAGA II, A〕 〔JSH B, strong〕 〔KLCA 3, weak〕 〔ESMO II, A〕 〔NCCN 2A〕
-      ・Resection is desirable for up to 3 tumours of any size and may be performed for 4 or more 〔JSH〕, while it is reserved for disease unsuitable for intra-arterial therapy 〔ESMO〕
-    ③ Systemic therapy with TACE: durvalumab with bevacizumab or lenvatinib with pembrolizumab 〔PAGA I, C〕 〔JSH〕 〔ESMO I, C〕, atezolizumab with bevacizumab 〔PAGA I, C〕 〔JSH〕, or lenvatinib when an immunotherapy combination is not feasible 〔PAGA II, C〕 〔JSH B, weak〕
-      ・The long-term benefit of an immunotherapy combination with TACE is not established 〔PAGA〕 〔ESMO〕, and the evidence is insufficient to recommend routine use of any systemic combination with TACE 〔KLCA〕 〔EASL 2, strong〕
-      ・TACE with a tyrosine kinase inhibitor is not recommended in any patient 〔ESMO I, E〕, in intermediate disease with a large tumour burden 〔EASL 2, strong〕 or outside clinical trials 〔AASLD〕, and sorafenib after TACE is not recommended 〔NCCN〕
+    ② Resectable multinodular disease: resection 〔PAGA II, A〕 〔JSH B, strong〕 〔KLCA 3, weak〕 〔ESMO II, A〕 〔NCCN 2A〕
+      ・Resection is used for up to 3 tumours of any size and is an option for 4 or more 〔JSH〕
+      ・Resection is reserved for disease unsuitable for intra-arterial therapy 〔ESMO〕
+    ③ Systemic therapy with TACE: durvalumab with bevacizumab or lenvatinib with pembrolizumab 〔PAGA I, C〕 〔JSH〕 〔ESMO I, C〕, atezolizumab with bevacizumab 〔PAGA I, C〕 〔JSH〕, or lenvatinib if immunotherapy is unfeasible 〔PAGA II, C〕 〔JSH B, weak〕
+      ・Long-term survival benefit is unestablished 〔PAGA〕 〔ESMO〕, and routine systemic therapy with TACE is not recommended 〔KLCA〕 〔EASL 2, strong〕
+      ・TACE with a tyrosine kinase inhibitor is not recommended 〔ESMO I, E〕 〔NCCN〕 〔EASL 2, strong〕 〔AASLD〕
       ・No combination of TACE with systemic therapy holds an EU or US licence 〔PAGA〕 〔ESMO〕
       ~ EMERALD-1 {pmid 39798579}
       ~ LEAP-012 {pmid 39798578}
       ~ TACTICS {pmid 31801872}
-      ※ TACE with tremelimumab, durvalumab and lenvatinib prolonged progression-free survival, without a significant overall survival gain at the interim analysis 〔KLCA〕
+      ※ TACE with tremelimumab, durvalumab and lenvatinib prolonged progression-free survival without a significant overall survival gain at interim analysis 〔KLCA〕
         ~ EMERALD-3 {pmid 42636832}
-    ④ Unsuitable for TACE: systemic therapy with the first-line regimens of advanced disease 〔JSH〕 〔ESMO〕 〔NCCN 2A〕 〔AASLD〕
-      ・Systemic therapy first may be considered for a tumour larger than 10 cm, infiltrative morphology, or a burden beyond the up-to-seven or seven-eleven criteria 〔KLCA〕
-      ・TACE is preferred to systemic therapy when a selective approach is possible, with limited tumour size and number, no infiltrative appearance and preserved portal flow 〔EASL 4, strong〕
+    ④ Unsuitable for TACE: first-line systemic therapy 〔JSH〕 〔ESMO〕 〔NCCN 2A〕 〔AASLD〕
+      ・Systemic therapy first is an option for tumours above 10 cm, infiltrative morphology or burden beyond up-to-seven criteria 〔KLCA〕
+      ・TACE is preferred when selective delivery is feasible with limited tumour burden and preserved portal flow 〔EASL 4, strong〕
     next: Intermediate stage: after TACE | After TACE
   Intermediate stage: after TACE
     branch: INT pale
-    ① No objective response or substantial necrosis after repeated sessions: TACE is stopped 〔PAGA III, A〕 〔JSH C, weak〕 〔KLCA 3, strong〕 〔ESMO III, A〕 〔EASL 3, strong〕 〔AASLD〕, and treatment changes to systemic therapy 〔JSH C, weak〕 〔KLCA 3, strong〕 〔NCCN 2A〕 or external beam radiotherapy 〔KLCA 3, strong〕
+    ① No objective response or substantial necrosis after repeated sessions: stop TACE 〔PAGA III, A〕 〔JSH C, weak〕 〔KLCA 3, strong〕 〔ESMO III, A〕 〔EASL 3, strong〕 〔AASLD〕 and switch to systemic therapy 〔JSH C, weak〕 〔KLCA 3, strong〕 〔NCCN 2A〕 or radiotherapy 〔KLCA 3, strong〕
       ・Response is assessed by mRECIST 〔PAGA III, A〕 〔ESMO III, A〕
-      ・Refractoriness also covers new vascular invasion or extrahepatic spread 〔JSH〕 〔KLCA〕, and new intrahepatic lesions or persistently raised tumour markers 〔JSH〕
-      ・Refractoriness is judged after the second session 〔PAGA〕 〔ESMO〕, after two or more consecutive on-demand sessions within 6 months 〔KLCA〕, or after one or two sessions 〔EASL〕 〔AASLD〕
-    ② Downsizing after locoregional treatment: resection 〔KLCA 3, strong〕 〔NCCN〕 〔EASL 2, strong〕 or transplantation 〔EASL 2, strong〕
+      ・Refractoriness also covers new vascular invasion or extrahepatic spread 〔JSH〕 〔KLCA〕, and new intrahepatic lesions or persistently increased tumour markers 〔JSH〕
+      ・Refractoriness is judged after the second session 〔PAGA〕 〔ESMO〕, after 1 to 2 sessions 〔EASL〕 〔AASLD〕, or after 2 or more consecutive sessions within 6 months 〔KLCA〕
+    ② Downstaging after locoregional treatment: resection 〔KLCA 3, strong〕 〔NCCN〕 〔EASL 2, strong〕 or transplantation 〔EASL 2, strong〕
   Advanced stage: first line
     branch: ADV
     ① Child-Pugh A and ECOG performance status 0 to 1: atezolizumab with bevacizumab 〔PAGA I, A〕 〔JSH A, strong〕 〔KLCA 1, strong〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔EASL 1, strong〕 〔AASLD〕, tremelimumab with durvalumab (STRIDE) 〔PAGA I, A〕 〔JSH A, strong〕 〔KLCA 1, strong〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔EASL 1, strong〕 〔AASLD〕, or nivolumab with ipilimumab 〔PAGA I, B〕 〔JSH〕 〔KLCA 1, strong〕 〔ESMO I, B〕 〔NCCN 1, preferred〕 〔EASL 1, strong〕
-      ・The three combinations are not ranked 〔KLCA〕 〔NCCN〕 〔EASL〕, and aetiology does not influence the choice 〔KLCA〕 〔EASL 1, strong〕
-      ・Overall survival curves for nivolumab with ipilimumab crossed after about 12 months 〔ESMO〕
-      ・Counselling before nivolumab with ipilimumab covers immune-mediated toxicity and an increased rate of early death in the first 6 months 〔NCCN〕
-      ・Variceal screening precedes atezolizumab with bevacizumab in portal hypertension 〔PAGA IV, A〕 〔ESMO IV, A〕 and in every patient 〔KLCA〕 〔NCCN〕 〔AASLD〕
-      ・With a risk of bleeding, atezolizumab with bevacizumab is avoided 〔ESMO〕, and STRIDE 〔KLCA〕 〔AASLD〕 or nivolumab with ipilimumab 〔KLCA〕 may be safer
-      ・STRIDE or nivolumab with ipilimumab is favoured with ALBI grade 2 or 3 〔KLCA〕
-      ・HIMALAYA and CheckMate 9DW excluded main portal vein invasion, and IMbrave150 included it 〔ESMO〕
+      ・The three combinations are unranked 〔KLCA〕 〔NCCN〕 〔EASL〕, and aetiology does not determine the choice 〔KLCA〕 〔EASL 1, strong〕
+      ・Overall survival curves for nivolumab with ipilimumab crossed near 12 months 〔ESMO〕
+      ・Counselling before nivolumab with ipilimumab covers immune-mediated toxicity and early excess mortality within 6 months 〔NCCN〕
+      ・Variceal screening precedes atezolizumab with bevacizumab in portal hypertension 〔PAGA IV, A〕 〔ESMO IV, A〕 and in all patients 〔KLCA〕 〔NCCN〕 〔AASLD〕
+      ・With bleeding risk, atezolizumab with bevacizumab is avoided 〔ESMO〕
+      ・Preferred non-anti-VEGF options are STRIDE 〔KLCA〕 〔AASLD〕 and nivolumab with ipilimumab 〔KLCA〕
+      ・STRIDE or nivolumab with ipilimumab is favoured in ALBI grade 2 or 3 〔KLCA〕
+      ・HIMALAYA and CheckMate 9DW excluded main portal vein invasion, whereas IMbrave150 included it 〔ESMO〕
+      ° Toxicity of note: upper gastrointestinal bleeding (including fatal events with macrovascular invasion), hypertension and proteinuria with atezolizumab with bevacizumab. Immune-mediated events (including fatal hepatic toxicity) occur with dual immunotherapy
       + IMbrave150 {pmid 32402160}
       + HIMALAYA {pmid 38319892}
       + CheckMate 9DW {pmid 40349714}
-      ※ Camrelizumab with rivoceranib can be recommended 〔PAGA I, B〕 〔ESMO I, B〕
-        ・The regimen has no EU or US licence and is not approved in Korea 〔KLCA〕
-        ・CARES-310 enrolled mainly in Asia 〔EASL〕, and its applicability outside Asia is unclear 〔AASLD〕
+      ※ Camrelizumab with rivoceranib is recommended 〔PAGA I, B〕 〔ESMO I, B〕
+        ・The regimen holds no EU, US or Korean licence 〔KLCA〕
+        ・CARES-310 enrolled mainly in Asia 〔EASL〕, limiting generalisability outside Asia 〔AASLD〕
         + CARES-310 {pmid 37499670}
     ② Unsuitable for an immunotherapy combination: durvalumab 〔PAGA I, A〕 〔JSH A, strong〕 〔ESMO I, A〕 〔NCCN 1〕 〔EASL〕 〔AASLD〕, tislelizumab 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕 〔EASL〕, lenvatinib or sorafenib 〔JSH A, strong〕 〔NCCN 1〕, or pembrolizumab 〔NCCN 2B〕
-      ・Durvalumab alone holds an EU licence and no US licence in this disease, and tislelizumab holds neither
+      ・Durvalumab alone holds an EU licence and no US licence, and tislelizumab holds neither
       ~ RATIONALE-301 {pmid 37796513}
       ※ First-line nivolumab did not improve overall survival over sorafenib 〔KLCA〕 〔EASL〕 〔AASLD〕
         - CheckMate 459 {pmid 34914889}
     ③ Contraindication to immune checkpoint inhibitors: lenvatinib or sorafenib 〔PAGA I, A〕 〔KLCA 1, strong〕 〔ESMO I, A〕 〔NCCN 1〕 〔EASL〕 〔AASLD〕
-      ・Lenvatinib is favoured for its higher response rate and longer progression-free survival 〔ESMO〕
-      ・The contraindications include uncontrolled or severe autoimmune disease and earlier liver transplantation 〔JSH〕 〔KLCA〕 〔AASLD〕
+      ・Lenvatinib is favoured for higher response rate and longer progression-free survival 〔ESMO〕
+      ・Contraindications include uncontrolled severe autoimmune disease and prior liver transplantation 〔JSH〕 〔KLCA〕 〔AASLD〕
       ~ REFLECT {pmid 29433850}
       + SHARP {pmid 18650514}
       + Cheng et al. {pmid 19095497}
-    ④ Portal vein invasion confined to the liver, with preserved liver function: resection 〔JSH B, strong〕 〔KLCA 3, strong〕 〔ESMO〕 〔NCCN〕, TACE with or without external beam radiotherapy 〔JSH C, weak〕 〔KLCA 3, weak〕, or hepatic arterial infusion of 5-fluorouracil with cisplatin or of FOLFOX 〔JSH B, weak〕 〔KLCA 3, weak〕
-      ・Resection applies to invasion up to the first portal branch 〔JSH〕 and to Vp1 or Vp2 invasion 〔KLCA〕 〔ESMO〕, with Vp3 decided by the multidisciplinary team 〔KLCA〕 and major vascular invasion only in highly selected patients 〔NCCN〕
-      ・Hepatic arterial infusion also applies to multiple intrahepatic tumours unsuitable for surgery or TACE 〔JSH〕, and follows failure of or ineligibility for systemic therapy 〔KLCA〕
-      ・TACE with radiotherapy is not recommended over TACE alone for lack of evidence in Western patients 〔EASL 3, strong〕
+    ④ Portal vein invasion confined to the liver, preserved liver function: resection 〔JSH B, strong〕 〔KLCA 3, strong〕 〔ESMO〕 〔NCCN〕, TACE with or without radiotherapy 〔JSH C, weak〕 〔KLCA 3, weak〕, or hepatic arterial infusion of 5-FU with cisplatin or FOLFOX 〔JSH B, weak〕 〔KLCA 3, weak〕
+      ・Resection covers invasion up to the first portal branch 〔JSH〕, Vp1 or Vp2 〔KLCA〕 〔ESMO〕, and Vp3 after multidisciplinary review 〔KLCA〕
+      ・Hepatic arterial infusion covers multifocal intrahepatic disease unsuitable for surgery or TACE 〔JSH〕 and failure of or ineligibility for systemic therapy 〔KLCA〕
+      ・TACE with radiotherapy is not recommended over TACE alone in Western populations 〔EASL 3, strong〕
       ~ START {pmid 29543938}
-      ・In segmental or lobar portal vein invasion, external beam radiotherapy is not an alternative to immune checkpoint inhibitor combinations 〔EASL 3, weak〕 and radioembolisation is not an alternative to systemic therapy 〔EASL 3, strong〕, while radioembolisation may be appropriate there but not in main portal vein invasion 〔NCCN〕
+      ・In segmental or lobar portal vein invasion, radioembolisation is not an alternative to systemic therapy 〔EASL 3, strong〕, though it is an option without main portal vein invasion 〔NCCN〕
       - SARAH {pmid 29107679}
-    ⑤ Response to systemic therapy: resection 〔KLCA 3, strong〕 〔NCCN〕, resection or transplantation within prospective studies where possible 〔EASL 3, weak〕, or the addition of TACE or ablation 〔JSH〕
-    ※ Systemic chemotherapy has not improved survival and is not recommended 〔PAGA II, D〕 〔ESMO II, D〕
-    ※ Sintilimab with a bevacizumab biosimilar and toripalimab with bevacizumab are licensed in China 〔PAGA〕 and hold no EU or US licence in this disease
-      ・The relevance of ORIENT-32, which enrolled in China alone, is unclear elsewhere 〔KLCA〕 〔ESMO〕 〔EASL〕
-    ※ Stopping immune checkpoint inhibitors during a sustained response is decided with the patient 〔EASL 4, weak〕
+    ⑤ Response to systemic therapy: conversion resection 〔KLCA 3, strong〕 〔NCCN〕, resection or transplantation in prospective studies 〔EASL 3, weak〕, or added TACE or ablation 〔JSH〕
+    ※ Systemic chemotherapy does not improve survival and is not recommended 〔PAGA II, D〕 〔ESMO II, D〕
+    ※ Sintilimab with a bevacizumab biosimilar and toripalimab with bevacizumab hold Chinese licences 〔PAGA〕 and no EU or US licence
+      ・ORIENT-32 enrolled in China alone, limiting generalisability elsewhere 〔KLCA〕 〔ESMO〕 〔EASL〕
+    ※ Stopping immune checkpoint inhibitors after sustained response is decided with the patient 〔EASL 4, weak〕
     next: Advanced stage: second and later lines | Progression
   Advanced stage: second and later lines
     branch: ADV pale
-    ① After an immunotherapy combination: lenvatinib 〔PAGA IV, A〕 〔JSH〕 〔ESMO IV, A〕 〔EASL 4, weak〕 〔AASLD〕, sorafenib 〔PAGA IV, B〕 〔JSH〕 〔ESMO IV, B〕 〔EASL 4, weak〕 〔AASLD〕, regorafenib or cabozantinib 〔JSH〕 〔ESMO IV, A〕 〔NCCN 1〕 〔EASL 4, weak〕, ramucirumab with AFP of 400 ng/mL (400 µg/L) or more 〔JSH〕 〔KLCA 4, weak〕 〔ESMO IV, B〕 〔AASLD〕, or an unused immunotherapy combination with a different mechanism 〔JSH〕 〔NCCN〕, such as STRIDE after atezolizumab with bevacizumab 〔KLCA 4, weak〕
-      ・A tyrosine kinase inhibitor is recommended after atezolizumab with bevacizumab 〔KLCA 3, strong〕 and is an option after STRIDE or nivolumab with ipilimumab 〔KLCA 5, weak〕
-      ・STRIDE and nivolumab with ipilimumab require no previous anti-CTLA-4 therapy 〔NCCN〕
-      ・Lenvatinib has no EU or US licence for second-line use 〔PAGA〕 〔ESMO〕
-      ※ Continuing atezolizumab with a tyrosine kinase inhibitor after progression on atezolizumab with bevacizumab did not improve survival over the tyrosine kinase inhibitor alone 〔KLCA〕
+    ① After an immunotherapy combination: lenvatinib 〔PAGA IV, A〕 〔JSH〕 〔ESMO IV, A〕 〔EASL 4, weak〕 〔AASLD〕, sorafenib 〔PAGA IV, B〕 〔JSH〕 〔ESMO IV, B〕 〔EASL 4, weak〕 〔AASLD〕, regorafenib or cabozantinib 〔JSH〕 〔ESMO IV, A〕 〔NCCN 1〕 〔EASL 4, weak〕, ramucirumab 〔JSH〕 〔KLCA 4, weak〕 〔ESMO IV, B〕 〔AASLD〕, or an unused dual immunotherapy regimen 〔JSH〕 〔NCCN〕
+      ・A tyrosine kinase inhibitor is recommended after atezolizumab with bevacizumab 〔KLCA 3, strong〕, with STRIDE an alternative 〔KLCA 4, weak〕
+      ・A tyrosine kinase inhibitor is an option after STRIDE or nivolumab with ipilimumab 〔KLCA 5, weak〕
+      ・Switching requires no prior anti-CTLA-4 exposure 〔NCCN〕
+      ・Lenvatinib holds no EU or US licence for second-line use 〔PAGA〕 〔ESMO〕
+      ※ Continuing atezolizumab with a tyrosine kinase inhibitor after progression did not improve survival over the kinase inhibitor alone 〔KLCA〕
         - IMbrave251 [t-imbrave251]
-    ② After first-line lenvatinib: sorafenib 〔PAGA IV, C〕 〔JSH〕 〔KLCA 3, strong〕 〔ESMO IV, A〕, regorafenib 〔JSH〕 〔KLCA 4, weak〕 〔ESMO IV, A〕 〔NCCN 1〕, cabozantinib 〔JSH〕 〔ESMO IV, A〕 〔NCCN 1〕, ramucirumab with AFP of 400 ng/mL (400 µg/L) or more 〔JSH〕 〔ESMO IV, B〕, or atezolizumab with bevacizumab without a contraindication to immune checkpoint inhibitors 〔KLCA 3, strong〕 〔NCCN〕
-    ③ After first-line sorafenib: regorafenib or cabozantinib 〔PAGA I, A〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO I, A〕 〔NCCN 1〕, ramucirumab with AFP of 400 ng/mL (400 µg/L) or more 〔PAGA I, B〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO I, B〕 〔NCCN 1〕, or lenvatinib 〔KLCA 4, weak〕
-      ・Regorafenib requires earlier tolerance of sorafenib 〔JSH〕, defined as 400 mg a day or more for at least 20 of the last 28 days 〔ESMO〕 〔NCCN〕
+    ② After first-line lenvatinib: sorafenib 〔PAGA IV, C〕 〔JSH〕 〔KLCA 3, strong〕 〔ESMO IV, A〕, regorafenib 〔JSH〕 〔KLCA 4, weak〕 〔ESMO IV, A〕 〔NCCN 1〕, cabozantinib 〔JSH〕 〔ESMO IV, A〕 〔NCCN 1〕, ramucirumab 〔JSH〕 〔ESMO IV, B〕, or atezolizumab with bevacizumab 〔KLCA 3, strong〕 〔NCCN〕
+    ③ After first-line sorafenib: regorafenib or cabozantinib 〔PAGA I, A〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO I, A〕 〔NCCN 1〕, ramucirumab 〔PAGA I, B〕 〔JSH A, strong〕 〔KLCA 2, strong〕 〔ESMO I, B〕 〔NCCN 1〕, or lenvatinib 〔KLCA 4, weak〕
+      ・Regorafenib requires prior tolerance of sorafenib at 400 mg per day or more for at least 20 of 28 days 〔JSH〕 〔ESMO〕 〔NCCN〕
       + RESORCE {pmid 27932229}
       + CELESTIAL {pmid 29972759}
       + REACH-2 {pmid 30665869}
-    ④ After sorafenib, without earlier immune checkpoint inhibitor therapy: pembrolizumab 〔KLCA 2, strong〕 〔NCCN 2B〕 〔AASLD〕, nivolumab with or without ipilimumab 〔KLCA 3, strong〕 〔NCCN 2A〕, or atezolizumab with bevacizumab 〔KLCA 4, weak〕 〔NCCN 2A〕
-      ・Pembrolizumab 〔NCCN〕 and nivolumab with ipilimumab hold US licences after sorafenib, nivolumab alone has held none since 2021, and the EU licence of nivolumab with ipilimumab covers the first line only
+    ④ After sorafenib, without prior immune checkpoint inhibitor: pembrolizumab 〔KLCA 2, strong〕 〔NCCN 2B〕 〔AASLD〕, nivolumab with or without ipilimumab 〔KLCA 3, strong〕 〔NCCN 2A〕, or atezolizumab with bevacizumab 〔KLCA 4, weak〕 〔NCCN 2A〕
+      ・Pembrolizumab 〔NCCN〕 and nivolumab with ipilimumab hold US licences after sorafenib
+      ・Nivolumab alone has held no US licence since 2021
+      ・The EU licence of nivolumab with ipilimumab covers the first line only
       + KEYNOTE-394 {pmid 36455168}
       - KEYNOTE-240 {pmid 31790344}
       ~ CheckMate 040 {pmid 28434648}
-    ⑤ Third and later lines: an agent with a mechanism of action different from earlier treatment 〔KLCA 4, strong〕, such as cabozantinib, the only agent with phase III data in this line 〔AASLD〕
-    ※ All approved drugs are used in sequence after immunotherapy combinations or lenvatinib 〔PAGA III, A〕 〔ESMO III, A〕
-    ※ When no evidence-based next treatment exists, systemic therapy may continue beyond progression while clinical benefit lasts 〔EASL 3, weak〕
+    ⑤ Third and later lines: an agent with a different mechanism 〔KLCA 4, strong〕, such as cabozantinib (phase III evidence in this line) 〔AASLD〕
+    ※ Ramucirumab in any second-line setting requires AFP of 400 ng/mL (400 µg/L) or more
+    ※ When no evidence-based next treatment exists, systemic therapy may continue while clinical benefit persists 〔EASL 3, weak〕
 
 panel: Liver transplantation > Very early and early stage: first treatment
-  ① Beyond the Milan criteria: transplantation can be considered within the UCSF criteria 〔PAGA III, B〕 〔ESMO III, B〕, is recommended over locoregional therapy when the expected 5-year survival exceeds 50% 〔PAGA II, B〕 〔ESMO II, B〕, and may follow a favourable response without vascular invasion or metastasis 〔KLCA 3, weak〕
-  ② AFP above 1000 ng/mL (1000 µg/L): transplantation is contraindicated 〔EASL 3, strong〕 〔AASLD 2, strong〕 until downstaging brings AFP to 1000 ng/mL (1000 µg/L) or less for at least 3 months 〔EASL〕 or below 500 ng/mL (500 µg/L) 〔AASLD〕
+  ① Beyond the Milan criteria: transplantation within UCSF criteria 〔PAGA III, B〕 〔ESMO III, B〕, preferred when expected 5-year survival exceeds 50% 〔PAGA II, B〕 〔ESMO II, B〕
+    ・Transplantation is an option after a favourable response without vascular invasion or metastasis 〔KLCA 3, weak〕
+  ② AFP above 1000 ng/mL (1000 µg/L): transplantation is contraindicated 〔EASL 3, strong〕 〔AASLD 2, strong〕 until downstaging lowers AFP to 1000 ng/mL (1000 µg/L) or less for 3 months 〔EASL〕 or below 500 ng/mL (500 µg/L) 〔AASLD〕
   ③ Beyond the Milan criteria and downstaged to within them: transplantation 〔KLCA 2, strong〕 〔NCCN〕 〔EASL 2, strong〕 〔AASLD 2, strong〕
-    ・Transplantation follows 3 to 6 months of observation after downstaging, and immune checkpoint inhibitors are stopped at least 3 months before it 〔AASLD〕
-    ・After downstaging with systemic therapy that includes immune checkpoint inhibitors, transplantation can be considered, with a higher risk of rejection at a shorter interval from the last dose 〔PAGA IV, C〕 〔ESMO IV, C〕, while the evidence is insufficient to recommend systemic therapy for downstaging 〔EASL 3, strong〕
+    ・Transplantation is performed after 3 to 6 months of observation, stopping immune checkpoint inhibitors at least 3 months beforehand 〔AASLD〕
+    ・After immunotherapy downstaging, transplantation is an option despite rejection risk 〔PAGA IV, C〕 〔ESMO IV, C〕, though systemic downstaging lacks sufficient evidence 〔EASL 3, strong〕
     + XXL {pmid 32615109}
-  ④ Living donor: transplantation should be considered for selected patients in experienced centres 〔EASL 3, strong〕, including beyond the usual criteria 〔KLCA〕 〔AASLD〕
+  ④ Living donor: transplantation in experienced centres 〔EASL 3, strong〕, including beyond usual criteria 〔KLCA〕 〔AASLD〕
   ⑤ Long expected wait: bridging with ablation, TACE, radioembolisation or SBRT 〔PAGA III, B〕 〔KLCA 3, strong〕 〔ESMO III, B〕 〔NCCN 2A〕 〔EASL 4, strong〕 〔AASLD 3, strong〕
-    ・Bridging starts at an expected wait beyond 3 months 〔PAGA〕 〔ESMO〕 or beyond 6 months 〔KLCA〕 〔EASL〕
-    ・Radioembolisation is recommended over TACE for small tumours 〔PAGA II, A〕 〔ESMO II, A〕, while no locoregional method is preferred 〔AASLD 3, weak〕 and systemic therapy as a bridge is not routinely recommended 〔AASLD 5, weak〕
-    ・Treatment before a scheduled transplantation is not recommended 〔JSH〕
-  ⑥ After transplantation: adjuvant anticancer therapy is not recommended 〔PAGA IV, E〕 〔ESMO IV, E〕, and a switch to an mTOR inhibitor is not routinely recommended 〔PAGA I, D〕 〔ESMO I, D〕
-    ・mTOR inhibitors are used routinely in China 〔PAGA〕, suppress recurrence 〔JSH〕 and should be considered 〔KLCA〕
-  ⑦ Recurrence after transplantation: resection of a solitary recurrence arising 1 year or more after transplantation 〔PAGA IV, A〕 〔ESMO IV, A〕 or whenever possible 〔JSH〕, locoregional therapy 〔PAGA IV, B〕 〔ESMO IV, B〕, sorafenib or lenvatinib for unresectable or multifocal recurrence 〔PAGA IV, B〕 〔JSH〕 〔KLCA〕 〔ESMO IV, B〕 〔EASL 4, weak〕 〔AASLD〕, or ramucirumab after a tyrosine kinase inhibitor with AFP of 400 ng/mL (400 µg/L) or more 〔PAGA IV, B〕 〔ESMO IV, B〕
+    ・Bridging starts at an expected wait above 3 months 〔PAGA〕 〔ESMO〕, or above 6 months 〔KLCA〕 〔EASL〕
+    ・Radioembolisation is preferred over TACE for small tumours 〔PAGA II, A〕 〔ESMO II, A〕, whereas systemic bridging is not routinely recommended 〔AASLD 5, weak〕
+    ・Pre-transplant bridging is not recommended in Japan 〔JSH〕
+  ⑥ After transplantation: adjuvant anti-cancer therapy is not recommended 〔PAGA IV, E〕 〔ESMO IV, E〕, and switching to an mTOR inhibitor is not routine 〔PAGA I, D〕 〔ESMO I, D〕
+    ・mTOR inhibitors are used routinely in China 〔PAGA〕, suppress recurrence 〔JSH〕 and are considered 〔KLCA〕
+  ⑦ Recurrence after transplantation: resection for solitary recurrence 1 year or more post-transplant 〔PAGA IV, A〕 〔ESMO IV, A〕 (whenever feasible 〔JSH〕), locoregional therapy 〔PAGA IV, B〕 〔ESMO IV, B〕, sorafenib or lenvatinib 〔PAGA IV, B〕 〔JSH〕 〔KLCA〕 〔ESMO IV, B〕 〔EASL 4, weak〕 〔AASLD〕, or ramucirumab after a kinase inhibitor 〔PAGA IV, B〕 〔ESMO IV, B〕
     ・Immune checkpoint inhibitors are not recommended after transplantation 〔KLCA〕 〔ESMO〕 〔EASL 4, weak〕 〔AASLD〕
 
 panel: Poor performance status or liver function > Advanced stage: first line
-  ① ECOG performance status 2 or more, or poor liver function: best supportive care, including SBRT for pain 〔PAGA III, A〕 〔ESMO III, A〕
+  ① ECOG performance status 2 or more, or poor liver function: best supportive care, including palliative radiotherapy for pain 〔PAGA III, A〕 〔ESMO III, A〕
     ・In BCLC 2022, performance status 2 remains stage C, and only tumour-related symptoms count towards performance status
-  ② Child-Pugh B with ECOG performance status 0 to 1: systemic therapy may be considered in selected patients 〔KLCA 3, weak〕 〔EASL 3, weak〕 〔AASLD〕, such as nivolumab 〔KLCA〕 〔AASLD〕, or pembrolizumab or durvalumab alone 〔AASLD〕
-    ・Selection favours Child-Pugh B7 〔KLCA〕 〔AASLD〕, especially without ascites 〔KLCA〕, and is limited to Child-Pugh B7 or B8 〔EASL〕
-    ・Systemic therapy is restricted to Child-Pugh A 〔JSH A, strong〕
-    ・Doses are individualised from the product information 〔NCCN〕
+  ② Child-Pugh B with ECOG performance status 0 to 1: systemic therapy 〔KLCA 3, weak〕 〔EASL 3, weak〕 〔AASLD〕, such as nivolumab 〔KLCA〕 〔AASLD〕, pembrolizumab or durvalumab 〔AASLD〕
+    ・Restricted to Child-Pugh B7 〔KLCA〕 〔AASLD〕 (especially without ascites 〔KLCA〕) or Child-Pugh B7 to B8 〔EASL〕
+    ・Systemic therapy is restricted to Child-Pugh A in Japan 〔JSH A, strong〕
+    ・Doses are adjusted from the product information 〔NCCN〕
 
 panel: Radiotherapy and oligometastatic disease > Advanced stage: first line
   ① Systemic therapy for advanced disease: external beam radiotherapy can be added 〔KLCA 3, weak〕
-    ・NRG/RTOG 1112 closed early, and its limitations preclude a formal recommendation 〔EASL〕 〔AASLD〕
+    ・NRG/RTOG 1112 closed early, preventing a formal recommendation 〔EASL〕 〔AASLD〕
     ~ NRG/RTOG 1112 {pmid 39699905}
-  ② Symptomatic disease: palliative external beam radiotherapy 〔KLCA 3, strong〕 〔NCCN 2A〕, for painful bone metastases 〔PAGA III, A〕 〔JSH A, strong〕 〔ESMO III, A〕 and for hepatic pain from a high tumour burden 〔PAGA II, A〕 〔ESMO II, A〕
-  ③ Extrahepatic oligometastases: external beam radiotherapy for up to 5 lesions 〔KLCA 3, weak〕, or resection of a few metastases when all can be treated 〔JSH〕
-    ・Radiotherapy to extrahepatic metastases with survival as its only aim is limited to clinical research 〔JSH〕
+  ② Symptomatic disease: palliative radiotherapy 〔KLCA 3, strong〕 〔NCCN 2A〕 for painful bone metastases 〔PAGA III, A〕 〔JSH A, strong〕 〔ESMO III, A〕 and hepatic pain from high tumour burden 〔PAGA II, A〕 〔ESMO II, A〕
+  ③ Extrahepatic oligometastases: external beam radiotherapy for up to 5 lesions 〔KLCA 3, weak〕, or resection when all sites can be treated 〔JSH〕
+    ・Radiotherapy to extrahepatic metastases for survival benefit alone is restricted to clinical research 〔JSH〕
   ④ Oligoprogression on systemic therapy: local treatment while systemic therapy continues 〔KLCA〕 〔EASL 5, weak〕
