@@ -242,10 +242,10 @@ course: Ovarian cancer
     next: First-line maintenance
   First-line maintenance
     branch: MAINT
-    | Biomarker group | After chemotherapy with bevacizumab | After chemotherapy alone | Rucaparib for 2 years |
-    | BRCA1/2 mutation | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Olaparib for 2 years or niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Option 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
-    | HRD-positive, BRCA wild-type | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 | Option 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
-    | HRD-negative or unknown | Bevacizumab maintenance to 15 months total 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, B〕 〔NCCN 2A〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕, or observation 〔ESGO I, C〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Strong〕 | Option 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕 |
+    | Biomarker group | After chemotherapy with bevacizumab | After chemotherapy alone |
+    | BRCA1/2 mutation | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Olaparib for 2 years, niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕, or rucaparib for 2 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
+    | HRD-positive, BRCA wild-type | Olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 or rucaparib for 2 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕 |
+    | HRD-negative or unknown | Bevacizumab maintenance to 15 months total 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, B〕 〔NCCN 2A〕 | Niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕, rucaparib for 2 years 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕, or observation 〔ESGO I, C〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Strong〕 |
     ~ SOLO-1 {pmid 30345884}
     ~ PAOLA-1 {pmid 31851799}
     ~ PRIMA {pmid 31562799}
