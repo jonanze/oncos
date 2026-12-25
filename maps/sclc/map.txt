@@ -38,6 +38,7 @@
 # Named by Jonan under maps/inclusion.txt: DeLLphi-305 on the main line before licence (③, 2026-11-09);
 #   KEYNOTE-604 and CheckMate 451 kept although negative experimental trials (⑥c: PD-1 alone, and as
 #   maintenance, does not work in extensive stage); TAISHAN-302 (2026-11-10) and ARTEMIS-008 (2026-12-02) on a ※ line (③, trials in China);
+#   Historical provenance: ASCO 2023 and rapid update 2024 predate IMforte; ACHILES is a congress abstract.
 
 map: SCLC
 source: NCCN {url https://www.nccn.org/guidelines/category_1}
@@ -50,107 +51,104 @@ branch: ES | Extensive stage | violet
 branch: REL | Relapse | rose
 
 band: Staging before treatment
-  ① TNM 8th edition with two stages 〔NCCN 2A〕
-  ・Limited: stage I–III that a tolerable radiotherapy plan can cover
-  ・Extensive: stage IV, or T3–4 with lung nodules or tumour volume too large for a radiotherapy plan
-  ② Contrast CT of chest, abdomen and pelvis, and brain MRI, or contrast CT of the brain when MRI is not possible, at every stage 〔NCCN 2A〕
-  ③ PET-CT when needed to clarify the extent of disease 〔NCCN 2A〕
+  ① TNM 8th edition with two clinical stages 〔NCCN 2A〕
+  ・Limited stage covers stage I to III encompassable within a tolerable radiotherapy plan
+  ・Extensive stage covers stage IV, or T3 to T4 with lung nodules or tumour volume exceeding a tolerable radiotherapy plan
+  ② Contrast CT of chest, abdomen and pelvis, and brain MRI (or contrast CT of the brain when MRI is not possible), at every stage 〔NCCN 2A〕
+  ③ PET-CT when needed to clarify disease extent 〔NCCN 2A〕
   ・An isolated or equivocal lesion that would change treatment is confirmed by biopsy
-  ④ Pathological mediastinal staging before surgery for clinical T1–2 N0, by EBUS first where the expertise exists 〔NCCN 2A〕
-  ⑤ Biomarker testing only in rare cases: never or light smokers, remote smoking, diagnostic doubt, or at relapse if not done before 〔NCCN 2A〕
-  ・Molecular profiling does not guide standard treatment 〔ASCO Low, Weak〕
+  ④ Pathological mediastinal staging before surgery for clinical T1 to T2 N0, by EBUS first where expertise exists 〔NCCN 2A〕
+  ⑤ Biomarker testing only in rare situations: never or light smokers, remote smoking, diagnostic doubt, or at relapse if not previously performed 〔NCCN 2A〕
+  ・Molecular profiling does not determine standard treatment 〔ASCO Low, Weak〕
 
 course: Small-cell lung cancer
   Limited stage
     branch: LS
-    Stage I–III that a tolerable radiotherapy plan can cover
+    ① Stage I to III eligible for curative radiotherapy
     next: Surgery or SABR | cT1–2 N0, pathologically N0
     next: Chemoradiotherapy | Other stage I–III, PS 0–2
-    ※ PS 3–4 due to SCLC
-    ・Chemotherapy with or without radiotherapy 〔NCCN 2A〕
-    ・Chemotherapy, with sequential radiotherapy if PS improves 〔ASCO Low, Weak〕
-    ・Drug treatment at PS 3 〔JLCS C, 2〕, with no recommendation at PS 4
-    ・Durvalumab after chemoradiotherapy if PS improves 〔ASCO Low, Conditional〕
+    ※ ECOG performance status 3 to 4 due to SCLC
+    ・Chemotherapy with or without radiotherapy is an option 〔NCCN 2A〕
+    ・Chemotherapy is given with sequential radiotherapy if ECOG performance status improves 〔ASCO Low, Weak〕
+    ・Drug treatment is an option at ECOG performance status 3 〔JLCS C, 2〕, with no recommendation at ECOG performance status 4
+    ・Durvalumab is an option after chemoradiotherapy if ECOG performance status improves 〔ASCO Low, Conditional〕
   Extensive stage, first line
     branch: ES
-    ① Platinum and etoposide for 4 cycles with a PD-L1 antibody, then the antibody as maintenance 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
-    ・Atezolizumab with carboplatin
-    ・Durvalumab with cisplatin or carboplatin
-    ・At PS 0–1 〔JLCS A, 1〕
-    ・Older patients with PS 0–1 〔ASCO Moderate, Strong〕
+    ① Platinum and etoposide for 4 cycles with a PD-L1 antibody 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
+    ・Atezolizumab is combined with carboplatin, and durvalumab with cisplatin or carboplatin
+    ・This regimen is recommended at ECOG performance status 0 to 1 〔JLCS A, 1〕, including older patients 〔ASCO Moderate, Strong〕
       + IMpower133 {pmid 30280641}
       + CASPIAN {pmid 33285097}
       ※ CASPIAN included asymptomatic untreated brain metastases
-    ② Immunotherapy contraindicated: platinum and etoposide for 4–6 cycles 〔NCCN 2A, other recommended〕
+    ② Immunotherapy contraindicated: platinum and etoposide for 4 to 6 cycles 〔NCCN 2A, other recommended〕
     ③ Cisplatin or carboplatin with irinotecan 〔NCCN 2A, useful in certain circumstances〕
-    ・Platinum doublets including cisplatin and irinotecan, at age 70 or under 〔JLCS BQ1, A〕
-    ・The survival gain in Japan was not confirmed in North America
+    ・Platinum doublets including cisplatin and irinotecan are recommended at age 70 or under 〔JLCS BQ1, A〕
+    ・The survival gain seen in Japan was not confirmed in North America
       + JCOG9511 {pmid 11784874}
       - SWOG S0124 {pmid 19349543}
     ④ Serplulimab with carboplatin and etoposide
-    ・EU licence 2025
-    ・The trial ran mostly in China
+    ・It holds an EU licence, and the phase 3 trial ran mostly in China
       + ASTRUM-005 {pmid 36166026}
     ※ Brain metastases 〔NCCN 2A〕
-    ・Symptomatic: brain radiotherapy first unless systemic treatment is urgent
-    ・Asymptomatic: systemic treatment first
-    ※ PS 2
-    ・The same regimens as for PS 0–1 〔NCCN 1, preferred〕
-    ・Carboplatin, etoposide and immunotherapy 〔ASCO Low, Weak〕
-    ・Platinum with etoposide or irinotecan, without immunotherapy 〔JLCS B, 1〕
-    ※ PS 3–4 due to SCLC
-    ・Systemic treatment 〔NCCN 2A〕
-    ・Chemotherapy 〔ASCO Low, Weak〕
-    ・At PS 3, carboplatin or split-dose cisplatin with etoposide 〔JLCS C, 2〕
-    ・Drug treatment is not recommended at PS 4 〔JLCS D, 2〕
+    ・Symptomatic metastases receive brain radiotherapy first unless systemic treatment is urgent
+    ・When asymptomatic, systemic therapy precedes radiotherapy
+    ※ ECOG performance status 2
+    ・The same regimens as at ECOG performance status 0 to 1 are recommended 〔NCCN 1, preferred〕
+    ・Carboplatin, etoposide and immunotherapy are an option 〔ASCO Low, Weak〕
+    ・Platinum with etoposide or irinotecan, without immunotherapy, is recommended 〔JLCS B, 1〕
+    ※ ECOG performance status 3 to 4 due to SCLC
+    ・Systemic treatment is an option 〔NCCN 2A〕
+    ・Cytotoxic chemotherapy is specified 〔ASCO Low, Weak〕
+    ・At ECOG performance status 3, carboplatin or split-dose cisplatin with etoposide is an option 〔JLCS C, 2〕
+    ・Drug treatment is not recommended at ECOG performance status 4 〔JLCS D, 2〕
     ※ Age 71 or over: platinum-based treatment 〔JLCS BQ2, B〕
-    ・Carboplatin and irinotecan did not improve OS over carboplatin and etoposide
+    ・Carboplatin and irinotecan did not improve overall survival over carboplatin and etoposide
       - JCOG1201/TORG1528 {pmid 37156212}
-    ※ Pembrolizumab improved PFS, but OS did not meet its significance boundary
-    ・Not licensed in this setting
+    ※ Pembrolizumab improved progression-free survival, but overall survival did not meet its significance boundary
+    ・Pembrolizumab is not licensed for this setting
       ~ KEYNOTE-604 {pmid 32468956}
     next: Extensive stage, after induction | No progression
   Surgery or SABR
     branch: SX
-    By MDT decision, after pathological mediastinal staging 〔NCCN 2A〕
-    ・Surgery 〔JLCS C, 1〕
+    By multidisciplinary team decision after pathological mediastinal staging 〔NCCN 2A〕
+    ・Surgery is recommended 〔JLCS C, 1〕
     ① Lobectomy, preferred, with mediastinal node dissection or systematic sampling of at least 3 N2 and 1 N1 stations 〔NCCN 2A〕
     ・Pneumonectomy is not recommended
-    ② Medically inoperable 〔JLCS D, 2〕 or declining surgery: SABR, then chemotherapy, or chemoradiotherapy 〔NCCN 2A〕
+    ② Medically inoperable disease 〔JLCS D, 2〕 or declined surgery: SABR followed by chemotherapy, or chemoradiotherapy 〔NCCN 2A〕
     ・Chemotherapy first is an option when SABR is delayed 〔NCCN 2A〕
     next: After surgery or SABR
   Chemoradiotherapy
     branch: CRT
-    Concurrent chemotherapy and thoracic radiotherapy, PS 0–2 〔NCCN 1〕 〔JLCS A, 1〕
-    ・PS 2 due to SCLC 〔ASCO Low, Weak〕
-    ・Older patients with PS 0–1 〔ASCO Moderate, Strong〕
+    ① Concurrent chemotherapy and thoracic radiotherapy, ECOG performance status 0 to 2 〔NCCN 1〕 〔JLCS A, 1〕
+    ・ECOG performance status 2 due to SCLC is included 〔ASCO Low, Weak〕
+    ・Older patients with ECOG performance status 0 to 1 are eligible 〔ASCO Moderate, Strong〕
     Platinum and etoposide for 4 cycles 〔JLCS C, 1〕
-    ・Cisplatin 〔NCCN 2A, preferred〕 〔ASCO High, Strong〕
-    ・Carboplatin when cisplatin is contraindicated or not tolerated 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
+    ・Cisplatin is preferred 〔NCCN 2A, preferred〕 〔ASCO High, Strong〕
+    ・Carboplatin is used when cisplatin is contraindicated or unsuitable because of comorbidity 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
       + Sundstrøm 2002 {pmid 12488411}
     ※ Myeloid growth factors
-    ・Not recommended: GM-CSF 〔NCCN 1〕, G-CSF 〔NCCN 2A〕
+    ・GM-CSF 〔NCCN 1〕 and G-CSF 〔NCCN 2A〕 are not recommended
     ・G-CSF is an option 〔ASCO Moderate, Weak〕
     next: Thoracic radiotherapy | Concurrent
   Thoracic radiotherapy
     branch: CRT pale
-    Thoracic radiotherapy with chemotherapy improves survival
+    Thoracic radiotherapy with chemotherapy improves overall survival
       + Pignon 1992 {pmid 1331787}
     ① 45 Gy in 30 fractions twice daily 〔NCCN 1〕 〔JLCS B, 1〕
-    ・Started with chemotherapy cycle 1 or 2 〔NCCN 1〕 〔JLCS B, 1〕
+    ・It starts with chemotherapy cycle 1 or 2 〔NCCN 1〕 〔JLCS B, 1〕
     ・Chemotherapy is not delayed until radiotherapy can start 〔ASCO Low, Strong〕
       + Intergroup 0096 {pmid 9920950}
-    ※ Survival was numerically longer with concurrent than with sequential radiotherapy, without statistical significance
+    ※ Overall survival was numerically longer with concurrent than with sequential radiotherapy, without statistical significance
       - JCOG 9104 {pmid 12118018}
-    ② 66–70 Gy in once-daily fractions over 6.5–7 weeks, an accepted alternative 〔NCCN 2A〕
-    ・Only when twice daily is not feasible 〔JLCS〕
+    ② 66 to 70 Gy in once-daily fractions over 6.5 to 7 weeks, as an accepted alternative 〔NCCN 2A〕
+    ・Once-daily fractionation is used only when twice-daily treatment is not feasible 〔JLCS〕
     ・Neither 66 Gy nor 70 Gy once daily was superior to 45 Gy twice daily
       - CONVERT {pmid 28642008}
       - CALGB 30610 {pmid 36623230}
     ※ Higher-dose accelerated radiotherapy
-    ・54 Gy in 30 twice-daily fractions, with a simultaneous boost to the gross tumour, improved OS in a phase III trial in China
-    ・60 Gy twice daily and 65 Gy daily were tested in randomised phase II trials
-    ・Despite an apparent advantage, doses above 45 Gy twice daily are not recommended, and the dose with durvalumab is not defined 〔NCCN〕
+    ・A regimen of 54 Gy in 30 twice-daily fractions with a simultaneous boost to the gross tumour improved overall survival in a phase 3 trial in China
+    ・Doses of 60 Gy twice daily and 65 Gy daily were tested in randomised phase 2 trials
+    ・Doses above 45 Gy twice daily are not recommended, and the dose with durvalumab is not defined 〔NCCN〕
       + Yu 2024 {pmid 39146944}
       + THORA [t-thora]
       ~ Qiu 2021 {pmid 33992717}
@@ -158,33 +156,32 @@ course: Small-cell lung cancer
   After surgery or SABR
     branch: SX pale
     ① Adjuvant chemotherapy 〔ASCO Low, Strong〕
-    ・Cisplatin or carboplatin with etoposide for 4 cycles 〔NCCN 2A〕 〔ASCO Not applicable, Weak〕
-    ・Started within 8 weeks of resection 〔ASCO Not applicable, Weak〕
-    ・Cisplatin with etoposide or irinotecan after complete resection 〔JLCS C, 1〕
-    ※ Mediastinal radiotherapy, concurrent or sequential, for pathological N2 or N3, and as an option for N1 〔NCCN 2A〕
-    ※ R1 or R2: chemotherapy with concurrent radiotherapy 〔NCCN 2A〕
-    ※ PCI: benefit unclear in pathological stage I–IIA, possible benefit in stage IIB–III after complete resection 〔NCCN 2A〕
-    ・Brain MRI surveillance when PCI is not given
+    ・Cisplatin or carboplatin with etoposide for 4 cycles is recommended 〔NCCN 2A〕 〔ASCO Not applicable, Weak〕
+    ・Treatment starts within 8 weeks of resection 〔ASCO Not applicable, Weak〕
+    ・Cisplatin with etoposide or irinotecan is recommended after complete resection 〔JLCS C, 1〕
+    ※ Mediastinal radiotherapy, concurrent or sequential, is recommended for pathological N2 or N3, and is an option for N1 〔NCCN 2A〕
+    ※ For R1 or R2 resection, chemotherapy with concurrent radiotherapy is recommended 〔NCCN 2A〕
+    ※ Benefit from PCI is unclear in pathological stage I to IIA, and possible in stage IIB to III after complete resection 〔NCCN 2A〕
+    ・Brain MRI surveillance is performed when PCI is not given
     join: Recurrent/progressive disease | Relapse
   Limited stage, after chemoradiotherapy
     branch: CRT pale
     ① PCI after response, given before durvalumab 〔NCCN 2A〕
-    ・After complete response 〔JLCS B, 1〕
-    ・25 Gy in 10 fractions 〔NCCN 2A〕 〔JLCS B, 2〕
+    ・It is recommended after complete response 〔JLCS B, 1〕
+    ・The dose is 25 Gy in 10 fractions 〔NCCN 2A〕 〔JLCS B, 2〕
       + Aupérin 1999 {pmid 10441603}
       - PCI 99-01 {pmid 19386548}
-      ※ PCI is not recommended with PS 3–4 or impaired cognition 〔NCCN 2A〕
+      ※ PCI is not recommended with ECOG performance status 3 to 4 or impaired cognition 〔NCCN 2A〕
       ・Cognitive decline is more likely from age 60
       ※ Brain MRI surveillance without PCI is also accepted 〔NCCN 2A〕
-      ・Not an accepted alternative 〔JLCS〕
+      ・Brain MRI surveillance without PCI is not an accepted alternative 〔JLCS〕
       ※ Memantine during and after PCI, and hippocampal-avoidance PCI, are options 〔NCCN 2A〕
-      ・No recommendation, given two conflicting randomised trials 〔JLCS〕
-    ② Durvalumab every 4 weeks for up to 24 months when there is no progression after chemoradiotherapy 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS B, 1〕
-    ・ADRIATIC enrolled PS 0–1
-    ・EU licence 2025
+      ・No recommendation is made because two randomised trials had conflicting results 〔JLCS〕
+    ② Durvalumab every 4 weeks for up to 24 months without progression after chemoradiotherapy 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS B, 1〕
+    ・ADRIATIC enrolled patients with ECOG performance status 0 to 1
+    ・Durvalumab holds an EU licence for this setting
       + ADRIATIC {pmid 39268857}
-    ※ Atezolizumab with and after chemoradiotherapy, or for 1 year after it, did not improve OS
-    ・ACHILES is a congress abstract
+    ※ Atezolizumab with and after chemoradiotherapy, or for 1 year after it, did not improve overall survival
       - NRG LU005 {pmid 41529214}
       - ACHILES [t-achiles]
     next: Recurrent/progressive disease | Relapse
@@ -192,45 +189,42 @@ course: Small-cell lung cancer
     branch: ES pale
     ① Atezolizumab or durvalumab maintenance until progression 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
     ② After induction with atezolizumab: atezolizumab with lurbinectedin 〔NCCN 1, preferred〕
-    ・For patients with at least stable disease after 4 cycles, PS 0–1 and no brain metastases at any time
-    ・US licence 2025, EU licence 2026
-    ・The ASCO guideline predates IMforte
+    ・Eligible patients have at least stable disease after 4 cycles, ECOG performance status 0 to 1 and no brain metastases at any time
+    ・This regimen holds US and EU licences
       + IMforte {pmid 40473449}
     ③ After induction with durvalumab: tarlatamab with durvalumab 〔NCCN 1, preferred〕
       + DeLLphi-305 {pmid 42929702}
-    ※ After induction with atezolizumab: tarlatamab with atezolizumab 〔NCCN 2B, other recommended〕
-    ※ Nivolumab with or without ipilimumab after chemotherapy alone did not improve OS
+    ※ After induction with atezolizumab, tarlatamab with atezolizumab is an option 〔NCCN 2B, other recommended〕
+    ※ Nivolumab with or without ipilimumab after chemotherapy alone did not improve overall survival
       - CheckMate 451 {pmid 33683919}
-    ※ Thoracic radiotherapy, 30 Gy in 10 fractions up to definitive doses 〔NCCN 2A〕
-    ・After complete or near-complete response with residual thoracic disease and low-bulk extrathoracic disease
-    ・Before or during maintenance
-    ・No recommendation 〔JLCS〕
+    ※ Thoracic radiotherapy, 30 Gy in 10 fractions up to definitive doses, is an option 〔NCCN 2A〕
+    ・It is considered after complete or near-complete response with residual thoracic disease and low-bulk extrathoracic disease, before or during maintenance
+    ・No recommendation is made for thoracic radiotherapy 〔JLCS〕
       - CREST {pmid 25230595}
     ※ PCI
-    ・Not recommended 〔JLCS B, 1〕
-    ・Brain MRI surveillance, with PCI as an option at 25 Gy in 10 fractions or 20 Gy in 5 〔NCCN 2A〕
+    ・PCI is not recommended 〔JLCS B, 1〕
+    ・Brain MRI surveillance is recommended, with PCI as an option at 25 Gy in 10 fractions or 20 Gy in 5 〔NCCN 2A〕
       + EORTC 22993-08993 {pmid 17699816}
       - Takahashi 2017 {pmid 28343976}
     join: Recurrent/progressive disease | Progression
   Recurrent/progressive disease
     branch: REL
     ※ Relapse interval
-    ・Cut-off at 90 days 〔ASCO〕
-    ・Relapse after about 60–90 days is sensitive 〔JLCS〕
-    ・Treatment is no longer chosen by interval, with rechallenge after a prolonged disease-free interval 〔NCCN〕
+    ・The cut-off defining sensitive relapse is 90 days 〔ASCO〕
+    ・A window of about 60 to 90 days is used 〔JLCS〕
+    ・Treatment is no longer determined by interval, with rechallenge after a prolonged disease-free interval 〔NCCN〕
     Either interval
     ※ Other single agents and regimens
-    ・Irinotecan, an option with brain metastases 〔NCCN 2A, preferred〕
-    ・CAV 〔NCCN 2A, other recommended〕
+    ・Irinotecan is an option in patients with brain metastases 〔NCCN 2A, preferred〕
+    ・CAV is an alternative 〔NCCN 2A, other recommended〕
     ※ Amrubicin
-    ・Sensitive relapse 〔JLCS A, 2〕
-    ・Refractory relapse 〔JLCS C, 2〕
-    ・Licensed in Japan
+    ・It is recommended in sensitive relapse 〔JLCS A, 2〕 and refractory relapse 〔JLCS C, 2〕
+    ・Amrubicin is licensed in Japan
     ※ Immunotherapy alone is not recommended outside a trial 〔ASCO Moderate, Strong〕
-    ・Nivolumab or pembrolizumab when no immunotherapy was given before 〔NCCN 2A, other recommended〕
+    ・Nivolumab or pembrolizumab is an option without prior immunotherapy 〔NCCN 2A, other recommended〕
     ・Continuation of immunotherapy after progression on maintenance is not recommended 〔ASCO Not applicable, Strong〕
     ※ Brain-only progression: continuation of systemic treatment with brain radiotherapy 〔NCCN 2A〕
-    ※ Two B7-H3 antibody-drug conjugates improved OS over topotecan in second line at interim analyses
+    ※ Two B7-H3 antibody-drug conjugates improved overall survival over topotecan in second line at interim analyses
     ・Tambotatug pelitecan and risvutatug rezetecan, tested in China, are not licensed in the EU or US
       + TAISHAN-302 {pmid 42734213}
       + ARTEMIS-008 {pmid 43112883}
@@ -238,7 +232,7 @@ course: Small-cell lung cancer
     ・In LAGOON, single-agent lurbinectedin did not improve overall survival against topotecan or irinotecan
       - LAGOON {pmid 43143305}
     ① Topotecan, oral or intravenous, ECOG performance status 0 to 2 〔ASCO Moderate, Strong〕 〔NCCN 2A, preferred〕 〔JLCS A, 2〕
-    ・Lurbinectedin remains listed in NCCN as category 2B if not given before, despite the US licence withdrawal 〔NCCN 2B, other recommended〕
+    ・Lurbinectedin remains listed as category 2B without prior lurbinectedin, despite the US licence withdrawal 〔NCCN 2B, other recommended〕
       + O'Brien 2006 {pmid 17135646}
       - von Pawel 1999 {pmid 10080612}
       ~ PM1183-B-005-14 {pmid 32224306}
@@ -247,13 +241,14 @@ course: Small-cell lung cancer
   Sensitive relapse
     branch: REL pale
     ① Tarlatamab 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕
-    ・At PS 0–1 〔JLCS B, 1〕
-    ・US accelerated licence 2024, full licence 2025, EU licence 2026
+    ・It is recommended at ECOG performance status 0 to 1 〔JLCS B, 1〕
+    ・Tarlatamab holds US and EU licences
       + DeLLphi-304 {pmid 40454646}
       ~ DeLLphi-301 {pmid 37861218}
-    ② Platinum and etoposide rechallenge, with or without immunotherapy, PS 0–2 〔NCCN 2A, preferred〕
-    ・Platinum rechallenge 〔ASCO Moderate, Strong〕
-    ・Carboplatin and etoposide 〔JLCS A, 2〕
+    ° Toxicity of note: cytokine release syndrome and immune effector cell-associated neurotoxicity syndrome (ICANS) with tarlatamab require step-up dosing and post-infusion monitoring
+    ② Platinum and etoposide rechallenge, with or without immunotherapy, ECOG performance status 0 to 2 〔NCCN 2A, preferred〕
+    ・Platinum rechallenge is recommended 〔ASCO Moderate, Strong〕
+    ・Carboplatin and etoposide is recommended 〔JLCS A, 2〕
       ~ GFPC 01–13 {pmid 32888454}
     ③ Cisplatin, etoposide and irinotecan 〔JLCS A, 2〕
       + JCOG0605 {pmid 27312053}
@@ -261,7 +256,7 @@ course: Small-cell lung cancer
   Refractory relapse
     branch: REL pale
     ① Tarlatamab 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS B, 1〕
-    ・DeLLphi-304 included progression during first-line platinum
+    ・DeLLphi-304 included patients with progression during first-line platinum therapy
 
 off:
   Roth 1992 {pmid 1310103} | CAV and alternating regimens no longer used, platinum and etoposide is standard
