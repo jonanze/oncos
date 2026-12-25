@@ -91,9 +91,15 @@
 #     option ("Not in NCCN"). It gives a different recommendation, cut-off or grade, never an absence
 #   No meta lines (Jonan 2026-11-13): no comment on our own reading ("no guideline read cites this analysis"). The
 #     option is stated plainly ("can be considered")
-#   node maps/prose-check.cjs fails omission and meta lines, a guideline as the subject of a sentence, semicolons
-#     and second person, and lists for review a ・ line that repeats its parent or a sibling. A draft is shown only
-#     after it passes and a line-by-line read against these rules (2026-11-14)
+#   node maps/prose-check.cjs enforces About Me/writing-rules.md and the map prose rules: it fails omission,
+#     meta and changelog lines, a guideline as the subject of a sentence, semicolons, em dashes, second person,
+#     vague relational verbs (follows, guides, informs, drives, shapes), interpretive verbs (reflects, underscores,
+#     highlights, showcases), banned AI vocabulary, vague safety wording, narrative "Emerging" headings, banned
+#     shorthand (RT, CRT, OS, PFS, DFS, rPFS, PS 0-4, 5-FU/LV, not done), US spelling residuals, toxicity lines
+#     missing "Toxicity of note:", childless untagged verbless ※ caveats, and split options. It flags adjacent ※
+#     repeats, cross-block near-duplicates, lines >= 40 words, and undefined "selected" qualifiers for review.
+#     node maps/check.cjs also fails off: entries without "| reason".
+#     A draft is shown only after it passes and a line-by-line read against these rules (2026-11-14, hardened 2026-12-25)
 #   A bare 〔ESMO〕 tag names the guideline on a sub-line whose grade sits on the line above, or on an ungraded
 #     statement. An optional recommendation keeps its strength in words: "is an option" (2026-11-13)
 #   PD-L1 and similar cut-offs: lead with the band every guideline agrees on, then one line per band where they
@@ -153,155 +159,144 @@ branch: SBRT | No surgery, SBRT | sage
 branch: CRT | Chemoradiotherapy | apricot
 
 band: Staging before treatment
-  ① CT and PET-CT before surgery, for nodal staging 〔ESMO I, A〕 〔NCCN 2A〕 〔JLCS A, 1〕
+  ① CT and PET-CT before surgery for nodal staging 〔JLCS A, 1〕 〔ESMO I, A〕 〔NCCN 2A〕
     ~ Fischer 2009 {pmid 19571281}
-  ② Nodes abnormal on CT or PET: endosonography with needle aspiration first 〔ESMO I, A〕 〔JLCS A, 1〕
+  ② Nodes abnormal on CT or PET-CT: endosonography with needle aspiration first 〔JLCS A, 1〕 〔ESMO I, A〕
     ~ ASTER
-  ③ Mediastinoscopy is optional after negative systematic endosonography
+  ③ Mediastinoscopy after negative systematic endosonography as an optional step
     ~ MEDIASTrial {pmid 37018653}
-    ※ Guidelines differ
-    ・Mediastinoscopy before resection when endosonography is negative but CT or PET is positive in the mediastinum 〔NCCN 2A〕
-    ・Insufficient evidence either way 〔JLCS〕
-  ④ Peripheral cN0 tumour of 3 cm or less: invasive staging is not required
-  ・Invasive staging, EBUS first, for cN1, central, larger than 3 cm or non-FDG-avid tumours 〔ESMO I, A〕
-  ・Invasive staging is optional for a peripheral tumour of 3 cm or less with negative CT and PET 〔NCCN 2A〕
-  ・Invasive staging for a central tumour 〔NCCN 2A〕
-  ⑤ Brain MRI in stage II–III before curative treatment 〔ESMO III, A〕 〔NCCN 2A〕
-  ・Optional in stage IB 〔NCCN 2A〕
-  ・Without a stage limit 〔JLCS A, 1〕
-  ・Except ground-glass nodules of 2 cm or less with a solid part of 25% or less
+    ※ Mediastinoscopy is recommended before resection when endosonography is negative but CT or PET-CT is positive in the mediastinum 〔NCCN 2A〕
+    ・Evidence for mediastinoscopy after negative endosonography is insufficient 〔JLCS〕
+  ④ Peripheral cN0 tumour of 3 cm or less: no routine invasive staging
+  ・Invasive staging, with EBUS first, is recommended for cN1, central, larger than 3 cm or non-FDG-avid tumours 〔ESMO I, A〕
+  ・For a peripheral tumour of 3 cm or less with negative CT and PET-CT, invasive staging is optional 〔NCCN 2A〕
+  ・For central tumours, invasive staging is recommended 〔NCCN 2A〕
+  ⑤ Brain MRI in stage II to III before curative treatment 〔ESMO III, A〕 〔NCCN 2A〕
+  ・Brain MRI is optional in stage IB 〔NCCN 2A〕
+  ・Brain MRI is recommended without a stage limit 〔JLCS A, 1〕
+  ・Ground-glass nodules of 2 cm or less with a solid component of 25% or less are excluded
 
 band: Testing before treatment
-  ① EGFR and RET from stage IB, ALK from stage II at 4 cm or more 〔ESMO I, A〕
+  ① EGFR and RET from stage IB, and ALK from stage II at 4 cm or more 〔ESMO I, A〕
   ・Testing uses tissue, preferably a multigene panel, with targeted gene testing when a panel would delay treatment 〔NCCN 2A〕
-  ② PD-L1 before neoadjuvant chemotherapy with immunotherapy 〔ESMO IV, A〕
-  ・PD-L1 in every resected stage II–IIIA tumour not treated that way 〔ESMO I, A〕
-  ・EGFR, ALK, RET and PD-L1 from stage IB, and in central stage I 〔NCCN 2A〕
-  ③ Biomarker results are required before treatment starts, with the order of systemic treatment and surgery decided by the MDT 〔ESMO V, A〕
+  ② PD-L1 TPS before neoadjuvant chemotherapy with immunotherapy 〔ESMO IV, A〕
+  ・PD-L1 TPS is tested in every resected stage II to IIIA tumour that did not receive neoadjuvant immunotherapy 〔ESMO I, A〕
+  ・EGFR, ALK, RET and PD-L1 TPS are tested from stage IB, and in central stage I 〔NCCN 2A〕
+  ③ Biomarker results before treatment starts, with the sequence of systemic treatment and surgery decided by the multidisciplinary team 〔ESMO V, A〕
   ・Rebiopsy solely to complete biomarker testing is not required when it would delay definitive treatment 〔NCCN 2A〕
-  ④ ctDNA is not used to add or withhold adjuvant treatment 〔ESMO IV, E〕
+  ④ ctDNA testing not used to add or withhold adjuvant treatment 〔ESMO IV, E〕
 
 course: Early and locally advanced NSCLC
   Surgery
     branch: SX
-    Operable, and the MDT judges complete resection possible: stage I–II 〔ESMO III, A〕 〔JLCS C, 1〕, and selected stage III
-    ※ N2 disease: surgery or definitive chemoradiotherapy, decided by the MDT 〔ESMO V, A〕 〔NCCN 2A〕 〔JLCS C, 1〕
+    ① Operable disease judged completely resectable by the multidisciplinary team: stage I to II 〔JLCS C, 1〕 〔ESMO III, A〕, and stage III deemed resectable by the multidisciplinary team
+    ※ For N2 disease, surgery or definitive chemoradiotherapy is decided by the multidisciplinary team 〔JLCS C, 1〕 〔ESMO V, A〕 〔NCCN 2A〕
     next: Neoadjuvant or perioperative
     next: Upfront resection
   No surgery
     branch: SBRT
-    Medically inoperable or declining surgery, or stage III that cannot be completely resected
-    ※ Operable stage I: surgery is preferred over SBRT 〔ACCP Low, Conditional〕 〔NCCN 2A〕
-    ・SBRT when surgery is declined 〔JLCS C, 1〕
+    ① Medically inoperable disease, declined surgery, or unresectable stage III
+    ※ In operable stage I, surgery is preferred over SBRT 〔ACCP Low, Conditional〕 〔NCCN 2A〕
+    ・If surgery is declined, SBRT is recommended 〔JLCS C, 1〕
     next: SBRT
     next: Chemoradiotherapy
   Neoadjuvant or perioperative
     branch: NEO
-    Stage II–III with no EGFR, ALK or RET alteration: platinum doublet with a PD-1 or PD-L1 antibody for 3 or 4 cycles, then surgery 〔ESMO I, A〕 〔NCCN 1〕
-    ① Neoadjuvant only: nivolumab 〔ESMO I, A〕 〔NCCN 1〕 〔JLCS B, 2〕
-    ・The EU licence requires PD-L1 1% or more
+    Stage II to III with no EGFR, ALK or RET alteration: platinum doublet with a PD-1 or PD-L1 antibody for 3 or 4 cycles, then surgery 〔ESMO I, A〕 〔NCCN 1〕
+    ① Neoadjuvant only: nivolumab 〔JLCS B, 2〕 〔ESMO I, A〕 〔NCCN 1〕
       + CheckMate 816 {pmid 35403841}
     ② Perioperative: a PD-1 or PD-L1 antibody continued after surgery 〔JLCS A, 2〕
-    ・Pembrolizumab, durvalumab or nivolumab 〔ESMO I, A〕 〔NCCN 1〕
-    ・Tislelizumab 〔ESMO I, A〕
-    ・The EU licence for nivolumab requires PD-L1 1% or more
-    ・Tislelizumab: EU licence, trial in China
+    ・Pembrolizumab, durvalumab or nivolumab is recommended 〔ESMO I, A〕 〔NCCN 1〕
+    ・Tislelizumab is an option based on a trial conducted in China and holds an EU licence 〔ESMO I, A〕
+    ・The EU licence for neoadjuvant and perioperative nivolumab requires PD-L1 TPS 1% or more
+    ・No preference is stated between neoadjuvant-only and perioperative treatment 〔ESMO〕
+    ・Toripalimab improved event-free survival in a trial conducted in China and holds EU and US licences for other cancers, not for NSCLC
       + KEYNOTE-671 {pmid 37272513}
       ~ AEGEAN {pmid 37870974}
       ~ CheckMate 77T {pmid 38749033}
       + RATIONALE-315 {pmid 39581197}
-      ※ Toripalimab improved EFS in a trial in China
-      ・Toripalimab has EU and US licences for other cancers, not for NSCLC
-        ~ Neotorch {pmid 38227033}
-    ※ No preference between neoadjuvant only and perioperative treatment 〔ESMO〕
-    ※ EGFR exon 19 or L858R, stage II–IIIB: osimertinib with or without chemotherapy before surgery, then osimertinib 〔NCCN 2A〕
-    ・Pathological response improved, with no survival data yet
-    ・Resection, then adjuvant osimertinib 〔ESMO〕 〔JLCS〕
+      ~ Neotorch {pmid 38227033}
+    ° Toxicity of note: immune-mediated pneumonitis with perioperative PD-1 or PD-L1 antibody therapy
+    ※ Driver-positive disease
+    ・EGFR exon 19 deletion or L858R, stage II to IIIB: osimertinib with or without chemotherapy before surgery, then osimertinib 〔NCCN 2A〕, though upfront resection with adjuvant osimertinib is recommended 〔JLCS〕 〔ESMO〕 and overall survival data remain immature
       ~ NeoADAURA {pmid 40454705}
-    ※ ALK, stage III: lorlatinib before surgery met its pathological complete response endpoint in a single-arm trial
+    ・ALK-positive stage III: lorlatinib before surgery met its pathological complete response endpoint in a single-arm trial
       ~ LORIN [t-lorin]
-    ※ Superior sulcus tumour, T3–4 N0–1: concurrent chemoradiotherapy, then surgery 〔ESMO III, B〕 〔NCCN 2A〕 〔JLCS C, 1〕
-    ※ Chemotherapy alone before surgery improved survival 〔JLCS BQ1, B〕 and is an option when immunotherapy or targeted therapy is not suitable 〔NCCN 2A〕
-    ・Not in stage I–IIA 〔JLCS C, 2〕
+    ※ Superior sulcus tumour, T3 to T4 N0 to N1: concurrent chemoradiotherapy, then surgery 〔JLCS C, 1〕 〔ESMO III, B〕 〔NCCN 2A〕
+    ※ Chemotherapy alone before surgery improved overall survival 〔JLCS BQ1, B〕 and is an option when immunotherapy or targeted therapy is unsuitable 〔NCCN 2A〕
+    ・Chemotherapy alone is not recommended in stage I to IIA 〔JLCS C, 2〕
       + Meta-analysis 2014 {pmid 24576776}
     next: After chemotherapy with immunotherapy and surgery
   Upfront resection
     branch: SX pale
     Extent of resection
-    ① Peripheral, node-negative, 2 cm or less: sublobar resection, segmentectomy rather than wedge 〔ESMO I, A〕
+    ① Peripheral, node-negative, 2 cm or less: sublobar resection, segmentectomy rather than wedge resection 〔ESMO I, A〕
+      ・Lobectomy, segmentectomy and wedge resection are rated equivalent here 〔ACCP Moderate, Conditional〕
+      ・Segmentectomy or wedge resection is recommended for peripheral T1a to T1b N0 disease 〔NCCN 2A〕
+      ・Resection extent depends on the solid component of the tumour 〔JLCS B, 1〕: 25% or less solid takes segmentectomy or wedge resection, over 25% to 50% takes segmentectomy, and over 50% takes segmentectomy or lobectomy
       + JCOG0802 [t-jcog-0802-wjog-4607l]
       ~ CALGB 140503 {pmid 36780674}
-      ※ Lobectomy, segmentectomy and wedge resection are rated equivalent here 〔ACCP Moderate, Conditional〕
-      ※ Segmentectomy or wedge resection for peripheral T1a–b N0 〔NCCN 2A〕
-      ※ Choice by the solid component of the tumour 〔JLCS B, 1〕
-      ・25% or less of its diameter: segmentectomy or wedge
-      ・Over 25% to 50%: segmentectomy
-      ・Over 50%: segmentectomy or lobectomy
     ② Solid on CT and larger than 2 cm: lobectomy 〔ESMO II, B〕
-    ・Lobectomy or more for stage IA3–II 〔JLCS B, 1〕
-    ※ VATS or robotic surgery in stage I–II 〔ESMO I, A〕
-    ・VATS in stage I 〔JLCS B, 1〕
-    ※ Lymph node stations
-    ・At least 3 mediastinal and 3 hilar stations 〔ESMO III, A〕
-    ・At least 3 N2 and 1 N1 stations, or complete dissection 〔NCCN 2A〕
-    ・Node dissection or sampling 〔JLCS B, 1〕
+    ・Lobectomy or greater resection is recommended for stage IA3 to II 〔JLCS B, 1〕
+    ※ VATS or robotic surgery is recommended in stage I to II 〔ESMO I, A〕
+    ・VATS is recommended in stage I 〔JLCS B, 1〕
+    ※ Lymph node assessment
+    ・At least 3 mediastinal and 3 hilar stations are sampled or dissected 〔ESMO III, A〕
+    ・At least 3 N2 and 1 N1 stations are sampled, or complete dissection is performed 〔NCCN 2A〕
+    ・Node dissection or sampling is recommended 〔JLCS B, 1〕
     next: After upfront resection
   SBRT
     branch: SBRT pale
-    Stage I, node-negative 〔ESMO II, A〕 〔NCCN 2A〕
-    ・Medically inoperable stage I–II 〔JLCS C, 1〕
-    ・By SBRT or another high-precision technique 〔JLCS B, 1〕
-    ※ Central or ultracentral tumours: more fractions
-    ・Caution with central tumours 〔JLCS〕
+    ① Stage I, node-negative: SBRT 〔ESMO II, A〕 〔NCCN 2A〕
+    ・In medically inoperable stage I to II, high-precision radiotherapy is recommended 〔JLCS B, 1〕 〔JLCS C, 1〕
+    ※ Central or ultracentral tumours require more fractions, and risk-adapted fractionation is advised for central tumours 〔JLCS〕
       + CHISEL {pmid 30770291}
-    ※ Atezolizumab added to SBRT did not improve OS or PFS
+    ※ Atezolizumab added to SBRT did not improve overall survival or progression-free survival
       - SWOG S1914 {pmid 42702214}
   Chemoradiotherapy
     branch: CRT
-    Concurrent chemoradiotherapy with 2–3 cycles of a platinum doublet 〔ESMO I, A〕 〔NCCN 1〕 〔JLCS A, 1〕
-    ・60 Gy in daily fractions
-    ・60–70 Gy 〔NCCN 2A〕
+    ① Concurrent chemoradiotherapy with 2 to 3 cycles of a platinum doublet 〔JLCS A, 1〕 〔ESMO I, A〕 〔NCCN 1〕
+    ・The radiotherapy dose is 60 Gy in daily fractions, or 60 to 70 Gy 〔NCCN 2A〕
       + Meta-analysis 2010 {pmid 20351327}
       + RTOG 9410 {pmid 21903745}
-    ※ Unfit for concurrent treatment
-    ・Sequential chemoradiotherapy 〔ESMO I, A〕 〔NCCN 2A〕
-    ・Radiotherapy alone 〔ESMO I, A〕 〔NCCN 2A〕 〔JLCS C, 1〕
-    ・Older patients unfit for cisplatin: daily carboplatin with radiotherapy 〔JLCS B, 2〕
-    ※ 74 Gy was inferior to 60 Gy and is not recommended 〔NCCN 2A〕 〔JLCS B, 1〕
+    ※ Unfit for concurrent chemoradiotherapy
+    ・Sequential chemoradiotherapy is recommended 〔ESMO I, A〕 〔NCCN 2A〕
+    ・Radiotherapy alone is an option 〔JLCS C, 1〕 〔ESMO I, A〕 〔NCCN 2A〕
+    ・In older patients unfit for cisplatin, daily carboplatin with radiotherapy is an option 〔JLCS B, 2〕
+    ※ A dose of 74 Gy was inferior to 60 Gy and is not recommended 〔JLCS B, 1〕 〔NCCN 2A〕
       - RTOG 0617 {pmid 25601342}
-    ※ With radiotherapy, cisplatin–pemetrexed was not superior to cisplatin–etoposide
-    ・Both remain preferred regimens, cisplatin–pemetrexed for non-squamous only 〔ESMO I, A〕
+    ※ With radiotherapy, cisplatin and pemetrexed was not superior to cisplatin and etoposide
+    ・Both remain preferred regimens, with cisplatin and pemetrexed limited to non-squamous disease 〔ESMO I, A〕
       - PROCLAIM {pmid 26811519}
-    ※ Durvalumab or nivolumab started during chemoradiotherapy did not improve PFS
+    ※ Durvalumab or nivolumab started during chemoradiotherapy did not improve progression-free survival
       - PACIFIC-2 {pmid 41082707}
       - CheckMate 73L {pmid 42129521}
     next: After chemoradiotherapy, no progression | No progression
   After chemotherapy with immunotherapy and surgery
     branch: NEO pale
-    ① After a perioperative regimen: the same antibody alone, for the duration used in its trial 〔ESMO I, A〕 〔NCCN 1〕 〔JLCS A, 2〕
-    ・Pembrolizumab for up to 39 weeks
-    ② After neoadjuvant nivolumab: adjuvant nivolumab is optional 〔NCCN 1〕 〔ESMO〕
+    ① After a perioperative regimen: same antibody alone for the duration used in its trial 〔JLCS A, 2〕 〔ESMO I, A〕 〔NCCN 1〕
+    ・Pembrolizumab is continued for up to 39 weeks
+    ② After neoadjuvant nivolumab: adjuvant nivolumab as an option 〔ESMO〕 〔NCCN 1〕
   After upfront resection
     branch: ADJ
-    Chosen by pathological stage
-    ※ Staging by TNM 8th edition 〔ESMO〕, or 9th edition 〔NCCN〕 〔JLCS〕
-    ① Stage II–III: cisplatin doublet for 4 cycles 〔ESMO I, A〕
-    ・Stage II–IIIB 〔JLCS A, 1〕
-    ・Stage IIB–IIIB, and IB–IIA with high-risk features 〔NCCN 2A〕
-    ・Carboplatin doublet if cisplatin is unsuitable 〔ESMO II, B〕
+    Determined by pathological stage
+    ※ Staging uses TNM 8th edition 〔ESMO〕, or 9th edition 〔JLCS〕 〔NCCN〕
+    ① Stage II to III: cisplatin doublet for 4 cycles 〔ESMO I, A〕
+    ・Stage II to IIIB is covered 〔JLCS A, 1〕
+    ・Stage IIB to IIIB, and stage IB to IIA with high-risk features, are covered 〔NCCN 2A〕
+    ・A carboplatin doublet is an option if cisplatin is unsuitable 〔ESMO II, B〕
       + LACE meta-analysis {pmid 18506026}
-        ※ The benefit was significant in stage II and III, and not in stage I
+        ※ The overall survival benefit was significant in stage II and III, and not in stage I
       + IALT {pmid 14736927}
       + JBR.10 {pmid 15972865}
       + ANITA {pmid 16945766}
-      ※ Stage I under 4 cm without EGFR or RET: no adjuvant treatment 〔ACCP Moderate, Strong〕
-      ・Tegafur-uracil for node-negative tumours over 2 cm 〔JLCS〕
-      ※ Carboplatin and paclitaxel in stage IB did not improve survival
+      ※ Stage I under 4 cm without EGFR or RET alteration: no adjuvant treatment 〔ACCP Moderate, Strong〕
+      ※ Carboplatin and paclitaxel in stage IB did not improve overall survival
       ・The benefit in tumours of 4 cm or more came from an unplanned analysis
         - CALGB 9633 {pmid 18809614}
-    ② Node-negative, whole tumour over 2 cm, pathological stage IA3–IIIA, excluding T3 and T4 by invasion or nodule: tegafur-uracil for 1–2 years
-    ・Adenocarcinoma 〔JLCS A, 1〕, other histology 〔JLCS C, 2〕
-    ・Licensed in Japan, not in the EU or US
+    ② Node-negative, whole tumour over 2 cm, pathological stage IA3 to IIIA (excluding T3 and T4 by invasion or nodule): tegafur-uracil for 1 to 2 years
+    ・Adenocarcinoma carries a stronger recommendation 〔JLCS A, 1〕 than other histology 〔JLCS C, 2〕
+    ・Tegafur-uracil is licensed in Japan, not in the EU or US
       + Kato 2004 [t-kato-et-al]
       + Meta-analysis 2005 {pmid 16051951}
     next: No driver
@@ -309,62 +304,55 @@ course: Early and locally advanced NSCLC
     next: Radiotherapy after resection
   Radiotherapy after resection
     branch: PORT
-    ① PORT is not recommended after complete resection, including N2 or extranodal extension with clear margins 〔ESMO I, D〕
-    ・In pathological stage I–II 〔JLCS A, 1〕
-      ※ PORT is an option for selected high-risk N2, such as extranodal extension or several stations involved 〔NCCN 2A〕
-      ・Insufficient evidence in N2 〔JLCS〕
+    ① Complete resection, including N2 or extranodal extension with clear margins: no routine postoperative radiotherapy 〔ESMO I, D〕
+    ・No postoperative radiotherapy is recommended in pathological stage I to II 〔JLCS A, 1〕
+      ※ Postoperative radiotherapy is an option for N2 disease with extranodal extension or multiple involved stations 〔NCCN 2A〕
+      ・Evidence for postoperative radiotherapy in N2 disease is insufficient 〔JLCS〕
       - Lung ART {pmid 34919827}
-    ② Positive margin (R1): PORT is an option, 60 Gy in 30 fractions 〔ESMO III, C〕
-    ・Re-resection is preferred in stage IA–IIA 〔NCCN 2A〕
+    ② Positive margin (R1): postoperative radiotherapy, 60 Gy in 30 fractions, as an option 〔ESMO III, C〕
+    ・Re-resection is preferred in stage IA to IIA 〔NCCN 2A〕
   No driver
     branch: ADJ pale
-    ① Stage II–IIIA, after chemotherapy: a PD-1 or PD-L1 antibody for 1 year 〔ESMO I, A〕 〔NCCN 1〕
-    ・Atezolizumab if PD-L1 is 1% or more
-    ・The EU licence for atezolizumab requires PD-L1 50% or more
-    ・Pembrolizumab regardless of PD-L1
-    ・Atezolizumab only at PD-L1 50% or more, stage IIA–IIIB 〔JLCS C, 2〕
-    ・Insufficient evidence at PD-L1 1–49% 〔JLCS〕
-    ・Benefit of pembrolizumab unclear at PD-L1 under 1% 〔NCCN〕
+    ① Stage II to IIIA, after chemotherapy: a PD-1 or PD-L1 antibody for 1 year 〔ESMO I, A〕 〔NCCN 1〕
+    ・Atezolizumab is used at PD-L1 TPS 1% or more, and in Japan at 50% or more for stage IIA to IIIB 〔JLCS C, 2〕
+    ・The EU licence for atezolizumab requires PD-L1 TPS 50% or more
+    ・Evidence for atezolizumab at PD-L1 TPS 1 to 49% is insufficient 〔JLCS〕
+    ・Pembrolizumab is used regardless of PD-L1 TPS, though its benefit is unclear below 1% 〔NCCN〕
       ~ IMpower010 {pmid 34555333}
       ~ PEARLS/KEYNOTE-091 {pmid 36108662}
-      ※ In PEARLS, DFS improved in all patients
-      ・The co-primary endpoint in TPS 50% or more was not met
-      ※ Adjuvant nivolumab for 1 year did not improve DFS
+      ※ In PEARLS, disease-free survival improved in all patients, while the co-primary endpoint in PD-L1 TPS 50% or more was not met
+      ※ Adjuvant nivolumab for 1 year did not improve disease-free survival
         - ANVIL {pmid 42224490}
   EGFR, ALK or RET
     branch: ADJ pale
-    ① EGFR exon 19 or L858R, stage IB–IIIA: osimertinib for 3 years, after chemotherapy where given 〔ESMO I, A〕 〔NCCN 1〕
-    ・Stage II–IIIB, after platinum chemotherapy 〔JLCS B, 2〕
+    ① EGFR exon 19 deletion or L858R, stage IB to IIIA: osimertinib for 3 years, after chemotherapy where given 〔ESMO I, A〕 〔NCCN 1〕
+    ・Stage II to IIIB after platinum chemotherapy is covered 〔JLCS B, 2〕
       + ADAURA {pmid 32955177}
-    ② ALK, stage II (4 cm or more) to IIIA: alectinib for 2 years in place of chemotherapy 〔ESMO I, A〕 〔NCCN 1〕 〔JLCS B, 2〕
-    ・Chemotherapy first as an option 〔ESMO II, C〕
-    ・Stage II–IIIB 〔JLCS〕
+    ② ALK, stage II (4 cm or more) to IIIA: alectinib for 2 years in place of chemotherapy 〔JLCS B, 2〕 〔ESMO I, A〕 〔NCCN 1〕
+    ・In Japan, eligibility extends to stage IIIB 〔JLCS〕
+    ・Chemotherapy before alectinib is an option 〔ESMO II, C〕
       ~ ALINA {pmid 38598794}
-      ※ Ensartinib after adjuvant chemotherapy is an option in stage IB–IIIB 〔NCCN 2A〕
-      ・Ensartinib improved DFS
-      ・Ensartinib has a US licence for advanced ALK-positive NSCLC, not for treatment after resection
+      ※ Ensartinib after adjuvant chemotherapy is an option in stage IB to IIIB 〔NCCN 2A〕
+      ・Ensartinib improved disease-free survival
+      ・Ensartinib holds a US licence for advanced ALK-positive NSCLC, not for adjuvant treatment
         ~ ELEVATE {pmid 42418775}
-    ③ RET, stage IB–IIIA: selpercatinib for 3 years, also after radiotherapy 〔ESMO I, A〕 〔NCCN 1〕
+    ③ RET, stage IB to IIIA: selpercatinib for 3 years, also after radiotherapy 〔ESMO I, A〕 〔NCCN 1〕
       ~ LIBRETTO-432 {pmid 42223087}
-      ※ The primary endpoint was in stage II–IIIA, and stage IB was a secondary analysis
+      ※ The primary endpoint was assessed in stage II to IIIA, and stage IB was a secondary analysis
   After chemoradiotherapy, no progression
     branch: CRT pale
-    ① EGFR exon 19 or L858R: osimertinib until progression 〔ESMO I, A〕 〔NCCN 1〕 〔JLCS B, 2〕
+    ① EGFR exon 19 deletion or L858R: osimertinib until progression 〔JLCS B, 2〕 〔ESMO I, A〕 〔NCCN 1〕
+    ・After sequential chemoradiotherapy, osimertinib is also recommended 〔ESMO I, A〕 〔NCCN 2A〕
       ~ LAURA {pmid 38828946}
-    ② No driver: durvalumab for 12 months, starting within 42 days of concurrent chemoradiotherapy 〔ESMO I, A〕 〔NCCN 1〕 〔JLCS B, 1〕
-    ・The EU licence requires PD-L1 1% or more
+    ② No driver: durvalumab for 12 months starting within 42 days of concurrent chemoradiotherapy 〔JLCS B, 1〕 〔ESMO I, A〕 〔NCCN 1〕, or sugemalimab for up to 24 months after concurrent or sequential chemoradiotherapy 〔ESMO I, A〕
+    ・The EU licence for both durvalumab and sugemalimab requires PD-L1 TPS 1% or more
+    ・GEMSTONE-301 enrolled patients in China only
+    ・After sequential chemoradiotherapy, durvalumab is an option 〔ESMO II, B〕 〔NCCN 2A〕, and holds an EU licence for PD-L1 TPS 1% or more, not a US licence
       + PACIFIC {pmid 28885881}
-    ③ No driver: sugemalimab for up to 24 months, after concurrent or sequential chemoradiotherapy 〔ESMO I, A〕
-    ・Trial in China
-    ・The EU licence requires PD-L1 1% or more
       ~ GEMSTONE-301 {pmid 35038429}
-    ※ After sequential chemoradiotherapy
-    ・Osimertinib with EGFR exon 19 or L858R 〔ESMO I, A〕 〔NCCN 2A〕
-    ・Durvalumab 〔ESMO II, B〕 〔NCCN 2A〕
-    ・After sequential treatment, durvalumab is licensed in the EU for PD-L1 1% or more, not in the US
-    ※ Durvalumab after sequential treatment
-    ・The PFS benefit was smaller than in PACIFIC, with no OS benefit at the interim analysis
-    ・The effect was similar after sequential and concurrent chemoradiotherapy, and neither subgroup was powered
+    ° Toxicity of note: radiation and immune-mediated pneumonitis with consolidation durvalumab after thoracic radiotherapy
+    ※ In PACIFIC-5, the progression-free survival benefit after sequential chemoradiotherapy was smaller than in PACIFIC, with no overall survival benefit at the interim analysis
+    ・The treatment effect was similar after sequential and concurrent chemoradiotherapy, and neither subgroup was powered
       ~ PACIFIC-5 {pmid 41354932}
 
 off:

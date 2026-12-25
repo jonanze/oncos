@@ -1,5 +1,5 @@
 # ONCOS board map: Advanced NSCLC
-# Rows reviewed: 58f7e5155c5df82263b8c307e650dd805616da07 (2026-12-09)
+# Rows reviewed: 01db095febc92a56cce1892e447ea27c34c720a4 (2026-12-23)
 #
 # How to read and edit this file
 #   Indent 2 spaces per level.
@@ -91,16 +91,16 @@ branch: MUT | Other mutation | teal
 branch: ND | No driver | sand
 
 band: Before first line
-  Tissue NGS, with plasma when tissue is short, before first line: EGFR, ALK, ROS1, BRAF V600E, KRAS G12C, MET exon 14, RET, HER2, NTRK, NRG1 〔NCCN 2A〕 〔ASCO High, Strong〕 〔ESMO III, A〕
-  ・RNA-based NGS for fusions 〔ESMO III, B〕
-  PD-L1 TPS (22C3), and HER2 and c-Met protein by IHC 〔ASCO High, Strong〕
-  ・PD-L1 〔NCCN 1〕 〔ESMO I, A〕
-  ・HER2 and c-Met protein by IHC when tissue allows 〔NCCN 2A〕
+  ① Tissue NGS, with plasma when tissue is short, before first line: EGFR, ALK, ROS1, BRAF V600E, KRAS G12C, MET exon 14, RET, HER2, NTRK, NRG1 〔NCCN 2A〕 〔ASCO High, Strong〕 〔ESMO III, A〕
+  ・RNA-based NGS is used for fusions 〔ESMO III, B〕
+  ② PD-L1 TPS (22C3), and HER2 and c-Met protein by immunohistochemistry 〔ASCO High, Strong〕
+  ・PD-L1 TPS testing is mandatory 〔NCCN 1〕 〔ESMO I, A〕
+  ・HER2 and c-Met immunohistochemistry is performed when tissue allows 〔NCCN 2A〕
   ※ A negative plasma test requires confirmation on tissue 〔ESMO II, A〕
-  ※ Driver found at PS 2: targeted treatment 〔JLCS C, 1〕, at PS 3–4 〔JLCS C, 2〕, at PS over 2 〔ASCO Low, Conditional〕
-  ※ A checkpoint inhibitor alone gives a low response rate in EGFR-mutant disease 〔ASCO Moderate, Strong〕 〔JLCS BQ3, C〕
-  ・The response rate is also low in ALK, RET and HER2 driven disease
-  ・Response rates in KRAS and BRAF mutant disease are similar to unselected disease
+  ※ Driver found at ECOG performance status 2: targeted treatment 〔JLCS C, 1〕, at ECOG performance status 3 to 4 〔JLCS C, 2〕, and over 2 〔ASCO Low, Conditional〕
+  ※ A checkpoint inhibitor alone produces low response rates in EGFR-mutant disease 〔JLCS BQ3, C〕 〔ASCO Moderate, Strong〕
+  ・Response rates are also low in ALK-, RET- and HER2-driven disease
+  ・Response rates in KRAS- and BRAF-mutant disease are similar to unselected disease
 
 band: Local treatment and bone
   ① Oligometastatic disease, up to 5 sites: local radical treatment added to systemic treatment 〔ESMO II, B〕
@@ -113,11 +113,11 @@ band: Local treatment and bone
     ~ Henry 2011 {pmid 21343556}
   ④ Asymptomatic bone metastases at high risk of skeletal events: prophylactic radiotherapy, stereotactic or conventional 〔NCCN 2A〕
     + Gillespie 2024 {pmid 37748124}
-    ※ It was a randomised phase 2 trial in several solid tumour types
-  ⑤ Up to 5 sites progressing on systemic therapy: radiotherapy to those sites, with continuation of systemic therapy 〔NCCN 2A〕
-  ・With a driver 〔ESMO IV, C〕
+    ※ This was a randomised phase 2 trial across several solid tumour types
+  ⑤ Up to 5 sites progressing on systemic therapy: radiotherapy to those sites with continued systemic therapy 〔NCCN 2A〕
+  ・In driver-positive disease, this approach is an option 〔ESMO IV, C〕
     ~ CURB {pmid 38104577}
-  ・With a driver, surgery or image-guided thermal ablation of those sites is an alternative to radiotherapy 〔NCCN 2A〕
+  ・In driver-positive disease, surgery or image-guided thermal ablation is an alternative to radiotherapy 〔NCCN 2A〕
 
 tree: Advanced NSCLC, first line
   Driver found
@@ -125,49 +125,46 @@ tree: Advanced NSCLC, first line
       branch: EGFR
       Exon 19 or L858R
         branch: EGFR pale
-        ① Osimertinib alone 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS A, 1〕
-        ② Osimertinib with platinum and pemetrexed, or amivantamab and lazertinib 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS B, 1〕
-        ・A third-generation TKI, alone or in combination 〔ESMO I, A〕
-        ・A combination for patients with brain metastases 〔ESMO II, B〕
-        ・Osimertinib alone for patients who decline a combination 〔ASCO〕
+        ① Osimertinib alone 〔JLCS A, 1〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕, osimertinib with platinum and pemetrexed, or amivantamab with lazertinib 〔JLCS B, 1〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕, or gefitinib with carboplatin and pemetrexed 〔JLCS BQ2, A〕 〔ESMO I, B〕
+        ・A third-generation TKI, alone or in combination, is recommended 〔ESMO I, A〕
+        ・A combination is recommended for patients with brain metastases 〔ESMO II, B〕
+        ・Osimertinib alone is used for patients who decline a combination 〔ASCO〕
         + FLAURA {pmid 29151359}
         + FLAURA2 {pmid 37937763}
         + MARIPOSA {pmid 38924756}
-        ° Toxicity of note: grade 3 or higher events were more frequent with added chemotherapy (FLAURA2)
-        ③ Gefitinib with carboplatin and pemetrexed 〔ESMO I, B〕 〔JLCS BQ2, A〕
-        ※ With a TP53 co-mutation, addition of chemotherapy to osimertinib prolonged PFS
+        ° Toxicity of note: grade 3 or higher adverse events are more frequent with added chemotherapy (FLAURA2)
+        ※ With a TP53 co-mutation, adding chemotherapy to osimertinib prolonged progression-free survival
           ~ Zhou 2026 {pmid 42574006}
         ※ Earlier-generation TKIs
-        ・Afatinib, erlotinib or gefitinib 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, B〕
-        ・Dacomitinib 〔ESMO I, B〕
-        ・Erlotinib with ramucirumab or bevacizumab 〔NCCN 2A, useful in certain circumstances〕 〔ESMO I, B〕 〔JLCS A, 2〕
-        ・Erlotinib with bevacizumab is licensed in the EU, not in the US
-        ※ Lazertinib alone where osimertinib is not available 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Low, Conditional〕
-        ・Licensed only with amivantamab in the EU and US
-        ④ PS 2–4: EGFR TKI alone 〔JLCS C, 1〕
-        ・A TKI at PS 2 or worse 〔ESMO III, A〕
+        ・Afatinib, erlotinib or gefitinib is an option 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, B〕
+        ・Dacomitinib is an option 〔ESMO I, B〕
+        ・Erlotinib with ramucirumab or bevacizumab is an option 〔JLCS A, 2〕 〔NCCN 2A, useful in certain circumstances〕 〔ESMO I, B〕
+        ・Erlotinib with bevacizumab holds an EU licence, not a US licence
+        ※ Lazertinib alone is an option where osimertinib is unavailable 〔NCCN 2A, useful in certain circumstances〕 〔ASCO Low, Conditional〕
+        ・Lazertinib is licensed only with amivantamab in the EU and US
+        ② ECOG performance status 2 to 4: EGFR TKI alone 〔JLCS C, 1〕 〔ESMO III, A〕
       Exon 20 insertion
         branch: EGFR pale
-        ① Amivantamab with carboplatin and pemetrexed 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO I, B〕 〔JLCS B, 1〕
-        ・Final OS was not significantly longer, with crossover to amivantamab in most control patients
+        ① Amivantamab with carboplatin and pemetrexed 〔JLCS B, 1〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO I, B〕
+        ・Final overall survival was not significantly longer, with crossover to amivantamab in most control patients
         ~ PAPILLON {pmid 37870976}
-        ※ Platinum doublet with or without immunotherapy is the option when amivantamab is not available 〔ESMO IV, B〕
-        ※ Sunvozertinib alone improved PFS over chemotherapy, OS immature
-        ・Recommended first line 〔ASCO Moderate, Strong〕
-        ・Only after platinum chemotherapy 〔NCCN〕 〔ESMO〕
-        ・First line not licensed in the EU or US
+        ※ A platinum doublet with or without immunotherapy is used when amivantamab is unavailable 〔ESMO IV, B〕
+        ※ Sunvozertinib alone improved progression-free survival over chemotherapy, with immature overall survival
+        ・It is recommended first line 〔ASCO Moderate, Strong〕
+        ・Use is restricted to post-platinum progression 〔NCCN〕 〔ESMO〕
+        ・First-line use holds no EU or US licence
           ~ WU-KONG28 {pmid 42212913}
         ※ An EGFR TKI alone is not recommended first line 〔JLCS C, 1〕
       Uncommon: G719X, L861Q, S768I
         branch: EGFR pale
         ① Afatinib or osimertinib 〔NCCN 2A, preferred〕
-        ・Afatinib 〔ASCO Moderate, Strong〕 〔ESMO I, B〕 〔JLCS B, 1〕
-        ・Osimertinib 〔ASCO Low, Conditional〕 〔ESMO III, B〕 〔JLCS C, 2〕
+        ・Afatinib is recommended 〔JLCS B, 1〕 〔ASCO Moderate, Strong〕 〔ESMO I, B〕
+        ・Osimertinib is an option 〔JLCS C, 2〕 〔ASCO Low, Conditional〕 〔ESMO III, B〕
         ~ ACHILLES {pmid 40239133}
         ~ LUX-Lung pooled {pmid 26051236}
         ~ UNICORN {pmid 37991747}
-        ※ Amivantamab with lazertinib 〔NCCN 2A, other recommended〕 〔ASCO Low, Conditional〕
-        ・Licensed in the EU and US for exon 19 deletion or L858R only
+        ※ Amivantamab with lazertinib is an option 〔NCCN 2A, other recommended〕 〔ASCO Low, Conditional〕
+        ・Its EU and US licences cover exon 19 deletion or L858R only
           ~ CHRYSALIS-2 Cohort C {pmid 41325571}
         ※ Grouping by protein structure predicts TKI benefit better than grouping by exon
           * Robichaux 2021 {pmid 34526717}
@@ -177,51 +174,45 @@ tree: Advanced NSCLC, first line
       ALK
         branch: FUS pale
         ① Alectinib, brigatinib, ensartinib or lorlatinib 〔NCCN 1, preferred〕
-        ・Alectinib 〔ESMO I, A〕 〔JLCS A, 1〕
-        ・Brigatinib 〔ESMO I, A〕 〔JLCS B, 2〕
-        ・Lorlatinib 〔ASCO High, Strong〕 〔ESMO I, A〕 〔JLCS B, 1〕
-        ・Ensartinib 〔ESMO I, B〕
-        ・Ensartinib is licensed in the US, not in the EU
+        ・Individual grades are alectinib 〔JLCS A, 1〕 〔ESMO I, A〕 and lorlatinib 〔JLCS B, 1〕 〔ASCO High, Strong〕 〔ESMO I, A〕
+        ・Brigatinib 〔JLCS B, 2〕 〔ESMO I, A〕 and ensartinib 〔ESMO I, B〕 are alternatives
+        ・Ensartinib holds a US licence, not an EU licence
         ~ ALEX {pmid 28586279}
         ~ ALTA-1L {pmid 30280657}
         ~ CROWN {pmid 33207094}
         ~ eXalt3 {pmid 34473194}
-        ° Toxicity of note: raised cholesterol and triglycerides with lorlatinib
-        ※ Guidelines differ on preference
-        ・Lorlatinib is preferred 〔ASCO High, Strong〕 〔ESMO II, A〕
-        ・Brain metastases are a particular reason for lorlatinib 〔ESMO〕
-        ・Alectinib, brigatinib or ensartinib is used when lorlatinib does not suit 〔ASCO〕
-        ・Alectinib is graded highest 〔JLCS〕
-        ② PS 2–4: alectinib 〔JLCS C, 1〕
+        ° Toxicity of note: hypercholesterolaemia and hypertriglyceridaemia with lorlatinib
+        ※ Lorlatinib is preferred 〔ASCO High, Strong〕 〔ESMO II, A〕, particularly with brain metastases 〔ESMO〕
+        ・Second-generation TKIs are chosen if lorlatinib is unsuitable 〔ASCO〕
+        ・Alectinib carries the highest recommendation grade in Japan 〔JLCS〕
+        ② ECOG performance status 2 to 4: alectinib 〔JLCS C, 1〕
       ROS1
         branch: FUS pale
-        ① Repotrectinib, taletrectinib, crizotinib or entrectinib 〔ASCO Moderate, Strong〕 〔ESMO III, A〕 〔JLCS C, 1〕
-        ・Repotrectinib or taletrectinib 〔NCCN 2A, preferred〕
-        ・Crizotinib or entrectinib 〔NCCN 2A, other recommended〕
-        ・Taletrectinib is licensed in the US, not in the EU
+        ① Repotrectinib, taletrectinib, crizotinib or entrectinib 〔JLCS C, 1〕 〔ASCO Moderate, Strong〕 〔ESMO III, A〕
+        ・Repotrectinib or taletrectinib is preferred 〔NCCN 2A, preferred〕
+        ・Crizotinib or entrectinib is an alternative 〔NCCN 2A, other recommended〕
+        ・Taletrectinib holds a US licence, not an EU licence
         ~ PROFILE 1001 {pmid 25264305}
         ~ STARTRK pooled {pmid 31838015}
         ~ TRIDENT-1 {pmid 38197815}
         ~ TRUST-I and II {pmid 40179330}
-        ※ Brain metastases: entrectinib rather than crizotinib 〔ESMO III, A〕
+        ※ For brain metastases, entrectinib is preferred over crizotinib 〔ESMO III, A〕
       RET
         branch: FUS pale
-        ① A RET inhibitor
-        ・Selpercatinib 〔NCCN 1, preferred〕 〔ASCO High, Strong〕 〔ESMO I, A〕 〔JLCS B, 1〕
+        ① Selpercatinib 〔JLCS B, 1〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕 〔ESMO I, A〕, or pralsetinib 〔NCCN 2A, preferred〕 〔ESMO III, A〕
           ~ LIBRETTO-431 {pmid 37870973}
-        ・Pralsetinib 〔NCCN 2A, preferred〕 〔ESMO III, A〕
-        ・Pralsetinib when selpercatinib is unavailable 〔ASCO Moderate, Strong〕
-        ・Pralsetinib has a US licence
-        ・Its EU licence was withdrawn in October 2024 at the company's request
+        ・Pralsetinib is used when selpercatinib is unavailable 〔ASCO Moderate, Strong〕
+        ・Pralsetinib holds a US licence, and its EU licence was withdrawn in October 2024 at the company's request
           ~ ARROW {pmid 34118197}
       NTRK
         branch: FUS pale
         ① Larotrectinib, entrectinib or repotrectinib 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
-        ・Larotrectinib or entrectinib 〔ESMO III, A〕 〔JLCS D, 1〕
+        ・Larotrectinib or entrectinib is recommended 〔JLCS D, 1〕 〔ESMO III, A〕
+        ・Larotrectinib, entrectinib and repotrectinib hold tumour-agnostic EU and US licences
         ~ Larotrectinib {pmid 29466156}
         ~ Entrectinib {pmid 35144967}
-        ※ First-line treatment as for disease without a driver 〔JLCS〕
-        ※ Chemotherapy first only when no NTRK inhibitor is available 〔ESMO IV, B〕
+        ※ First-line treatment proceeds as for disease without a driver 〔JLCS〕
+        ※ Chemotherapy is given first only when no NTRK inhibitor is available 〔ESMO IV, B〕
       NRG1
         branch: FUS pale
         ① Chemotherapy with or without immunotherapy, as without a driver 〔ESMO IV, B〕
@@ -229,221 +220,184 @@ tree: Advanced NSCLC, first line
       branch: MUT
       BRAF V600E
         branch: MUT pale
-        ① Dabrafenib and trametinib, or encorafenib and binimetinib 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO III, A〕, or immunotherapy with or without chemotherapy, as without a driver 〔NCCN 2A, preferred〕
-        ・Dabrafenib and trametinib 〔JLCS C, 1〕
-        ・The choice between targeted treatment and immunotherapy rests on disease burden, smoking history and PD-L1 〔NCCN〕
+        ① Dabrafenib with trametinib, or encorafenib with binimetinib 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO III, A〕, or immunotherapy with or without chemotherapy 〔NCCN 2A, preferred〕
+        ・Dabrafenib with trametinib is recommended 〔JLCS C, 1〕
+        ・The choice between targeted treatment and immunotherapy is determined by disease burden, smoking history and PD-L1 TPS 〔NCCN〕
         ~ BRF113928 {pmid 28919011}
         ~ PHAROS {pmid 37270692}
       MET exon 14
         branch: MUT pale
-        ① Capmatinib or tepotinib 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO III, A〕 〔JLCS C, 1〕, or immunotherapy with or without chemotherapy, as without a driver 〔NCCN 2A, other recommended〕
-        ・The choice between targeted treatment and immunotherapy rests on disease burden, smoking history and PD-L1 〔NCCN〕
+        ① Capmatinib or tepotinib 〔JLCS C, 1〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO III, A〕, or immunotherapy with or without chemotherapy 〔NCCN 2A, other recommended〕
+        ・The choice between targeted treatment and immunotherapy is determined by disease burden, smoking history and PD-L1 TPS 〔NCCN〕
         ~ GEOMETRY mono-1 {pmid 32877583}
         ~ VISION {pmid 32469185}
-        ※ Crizotinib 〔NCCN 2A, useful in certain circumstances〕
-        ・No EU or US licence for this mutation
-        ※ Gumarontinib 〔JLCS C, 1〕
-        ・Licensed in Japan and China, not in the EU or US
+        ※ Crizotinib is an option with no EU or US licence for this mutation 〔NCCN 2A, useful in certain circumstances〕
+        ※ Gumarontinib is licensed in Japan and China, not in the EU or US 〔JLCS C, 1〕
       HER2
         branch: MUT pale
-        ① Tyrosine kinase domain mutation: zongertinib 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, A〕 or sevabertinib 〔NCCN 2A〕 〔ESMO III, A〕
-        ・Neither drug is licensed in the EU
+        ① Tyrosine kinase domain mutation: zongertinib 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, A〕 or sevabertinib 〔NCCN 2A〕 〔ESMO III, A〕, or chemotherapy with or without immunotherapy
+        ・Neither zongertinib nor sevabertinib holds an EU licence
           ~ Beamion LUNG-1 {pmid 40293180}
           ~ SOHO-01 {pmid 41104928}
-        ② Chemotherapy with or without immunotherapy, as without a driver
-        ・It comes before a HER2 tyrosine kinase inhibitor 〔JLCS〕
-        ・It is the first-line option when neither drug is available or the mutation is outside the kinase domain 〔ESMO IV, B〕
+        ・In Japan, standard systemic therapy precedes a HER2 tyrosine kinase inhibitor 〔JLCS〕
+        ・It is used first line when neither drug is available or the mutation lies outside the kinase domain 〔ESMO IV, B〕
       KRAS G12C
         branch: MUT pale
-        ① Chemotherapy with PD-1 antibody first, as without a driver 〔ESMO III, A〕
+        ① Chemotherapy with a PD-1 or PD-L1 antibody first, as without a driver 〔ESMO III, A〕
   No driver
     branch: ND
     PS 0–1
       branch: ND pale
       PD-L1 ≥50%
-        ① A PD-1 or PD-L1 antibody alone 〔NCCN 1, preferred〕 〔ASCO High, Strong〕 〔ESMO I, A〕
-        ・Pembrolizumab 〔JLCS A, 1〕
-        ・Cemiplimab
-        ・Atezolizumab
-        ・Atezolizumab when PD-L1 SP142 is TC3 or IC3 〔JLCS A, 1〕
-        ② Platinum doublet with pembrolizumab or cemiplimab 〔NCCN 1, preferred〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
-        ・Platinum doublet with a PD-1 or PD-L1 antibody 〔JLCS B, 1〕
+        ① Pembrolizumab, cemiplimab or atezolizumab alone 〔JLCS A, 1〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕 〔ESMO I, A〕, or a platinum doublet with pembrolizumab or cemiplimab 〔JLCS B, 1〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
+        ・In Japan, atezolizumab monotherapy applies when PD-L1 SP142 is TC3 or IC3 〔JLCS〕
+        ・Tislelizumab with platinum and pemetrexed is an option in non-squamous disease and holds an EU licence only, from a trial in China 〔ESMO IV, B〕
+          ~ RATIONALE-304 {pmid 34033975}
         + KEYNOTE-024 {pmid 27718847}
         + EMPOWER-Lung 1 [t-empower-lung-1]
         + IMpower110 {pmid 32997907}
-        ※ Addition of chemotherapy to pembrolizumab prolonged PFS
-        ・OS was not significantly longer in the one direct trial
+        ※ Adding chemotherapy to pembrolizumab prolonged progression-free survival, without significantly longer overall survival in the one direct trial
           ~ PERSEE {pmid 42927854}
           * Di Federico {pmid 42240993}
-          ° Toxicity of note: grade 3 or higher treatment-related events were more frequent with added chemotherapy (PERSEE)
-        ※ Survival on pembrolizumab alone was longer with TPS 90–100% than with 50–89%, in a retrospective study
+          ° Toxicity of note: grade 3 or higher treatment-related adverse events are more frequent with added chemotherapy (PERSEE)
+        ※ Overall survival on pembrolizumab alone was longer with PD-L1 TPS 90 to 100% than with 50 to 89% in a retrospective study
           * Aguilar 2019 {pmid 31435660}
-        ※ Newer agents improved PFS over pembrolizumab alone from TPS 1%
-        ・The trials ran in China only and OS is awaited
-        ・None of these drugs is licensed in the EU or US
+        ※ Newer agents improved progression-free survival over pembrolizumab alone from PD-L1 TPS 1%
+        ・These trials ran in China only, overall survival is awaited, and none holds an EU or US licence
           ~ HARMONi-2 {pmid 40057343}
           ~ OptiTROP-Lung05 {pmid 42214392}
           ~ CAMPASS {pmid 41825453}
       PD-L1 1–49%
         ① Platinum doublet with a PD-1 or PD-L1 antibody 〔JLCS B, 1〕
-        ・Pemetrexed for non-squamous, carboplatin and paclitaxel for squamous
-        ・Pembrolizumab or cemiplimab 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO I, A〕
-        ・Cemiplimab is licensed in the US at any PD-L1, and in the EU from PD-L1 1%
+        ・Pemetrexed is used for non-squamous disease, and carboplatin with paclitaxel for squamous disease
+        ・Pembrolizumab or cemiplimab is preferred 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ESMO I, A〕
+        ・Cemiplimab holds a US licence at any PD-L1 TPS and an EU licence from 1%
           + KEYNOTE-189 {pmid 29658856}
           + KEYNOTE-407 {pmid 30280635}
           + EMPOWER-Lung 3 {pmid 36008722}
-        ・Atezolizumab with carboplatin, paclitaxel and bevacizumab, non-squamous, any PD-L1 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
-        ・Atezolizumab with carboplatin and nab-paclitaxel, non-squamous, any PD-L1 〔NCCN 2A, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
-        ・Atezolizumab or nivolumab with a platinum doublet, including nivolumab with carboplatin, paclitaxel and bevacizumab 〔JLCS B, 1〕
+        ・In non-squamous disease regardless of PD-L1 TPS, atezolizumab with carboplatin, paclitaxel and bevacizumab is an option 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
+        ・Atezolizumab with carboplatin and nab-paclitaxel is another non-squamous option 〔NCCN 2A, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
+        ・In Japan, atezolizumab or nivolumab (including with carboplatin, paclitaxel and bevacizumab) is an option 〔JLCS B, 1〕
           + IMpower130 {pmid 31122901}
-        ・Sugemalimab, either histology, any PD-L1 〔ESMO I, A〕
-        ・Tislelizumab, squamous, any PD-L1 〔ESMO I, A〕
-        ・Tislelizumab, non-squamous, only with PD-L1 50% or more 〔ESMO IV, B〕
-        ・Sugemalimab and tislelizumab were tested in China
-        ・Both are licensed in the EU, not in the US, for NSCLC
-          ~ RATIONALE-304 {pmid 34033975}
+        ・Sugemalimab (either histology) or tislelizumab (squamous), tested in China, holds an EU licence but no US licence 〔ESMO I, A〕
           ~ RATIONALE-307 {pmid 33792623}
           ~ GEMSTONE-302 {pmid 35038432}
-        ※ Pembrolizumab alone is an option for patients unable to have a combination 〔NCCN 2B, useful in certain circumstances〕 〔ASCO Moderate, Conditional〕
-        ・Not recommended below PD-L1 50% 〔ESMO I, D〕
-        ・Insufficient evidence for a recommendation 〔JLCS〕
-        ・KEYNOTE-042 tested it from TPS 1%, and the 1–49% group was not a primary analysis
-        ・US licence from TPS 1%, EU licence from TPS 50%
+        ※ Pembrolizumab alone is an option when a combination is unsuitable 〔NCCN 2B, useful in certain circumstances〕 〔ASCO Moderate, Conditional〕
+        ・It is not recommended below PD-L1 TPS 50% 〔ESMO I, D〕, and evidence is insufficient 〔JLCS〕
+        ・KEYNOTE-042 tested it from TPS 1%, with the 1 to 49% subgroup not a primary analysis
+        ・Its US licence begins at TPS 1% and its EU licence at TPS 50%
           + KEYNOTE-042 {pmid 30955977}
-        ※ Atezolizumab with platinum and pemetrexed improved PFS but not OS in non-squamous disease
-        ・This regimen is not licensed
+        ※ Atezolizumab with platinum and pemetrexed improved progression-free survival but not overall survival in non-squamous disease, and is not licensed
           ~ IMpower132 {pmid 33333328}
-        ※ In squamous disease at any PD-L1, ivonescimab with chemotherapy improved OS over tislelizumab with chemotherapy
-        ・The trial ran in China only
-        ・Ivonescimab is not licensed in the EU or US
+        ※ In squamous disease at any PD-L1 TPS, ivonescimab with chemotherapy improved overall survival over tislelizumab with chemotherapy
+        ・The trial ran in China only, and ivonescimab holds no EU or US licence
           + HARMONi-6 {pmid 41125109}
       PD-L1 <1%
         ① Platinum doublet with pembrolizumab 〔NCCN 1, preferred〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
-        ・Platinum doublet with a PD-1 or PD-L1 antibody 〔JLCS B, 1〕
-        ・Cemiplimab in place of pembrolizumab is licensed in the US only at this PD-L1 level
-        ※ In non-squamous disease, sacituzumab tirumotecan with pembrolizumab improved PFS over platinum and pemetrexed with pembrolizumab
-        ・The trial ran in China only and OS is immature
-        ・Sacituzumab tirumotecan is not licensed in the EU or US
+        ・Cemiplimab in place of pembrolizumab holds a US licence only at this PD-L1 level
+        ※ In non-squamous disease, sacituzumab tirumotecan with pembrolizumab improved progression-free survival over platinum and pemetrexed with pembrolizumab
+        ・The trial ran in China only, overall survival is immature, and sacituzumab tirumotecan holds no EU or US licence
           ~ OptiTROP-Lung06 {pmid 42929694}
     PS 2 or frail
       branch: ND pale
-      ① Carboplatin doublet 〔ESMO I, A〕 〔JLCS B, 2〕
-      ② One drug alone 〔ESMO I, B〕 〔JLCS A, 2〕
-      ③ A PD-1 or PD-L1 antibody alone 〔JLCS B, 2〕
-      ・Within its Japanese licence
-      ・Only with PD-L1 50% or more 〔ESMO II, B〕
-      ④ Platinum doublet unsuitable, any PD-L1: atezolizumab alone 〔ESMO I, B〕
-      ・Licensed in the EU, not in the US
-      ・Not licensed in Japan outside PD-L1 TC3 or IC3
+      ① Carboplatin doublet 〔JLCS B, 2〕 〔ESMO I, A〕, single-agent chemotherapy 〔JLCS A, 2〕 〔ESMO I, B〕, or a PD-1 or PD-L1 antibody alone 〔JLCS B, 2〕 〔ESMO II, B〕
+      ・In Japan, PD-1 or PD-L1 antibody monotherapy is restricted to its Japanese licence 〔JLCS〕, and elsewhere to PD-L1 TPS 50% or more 〔ESMO II, B〕
+      ② Unsuitable for a platinum doublet, any PD-L1 TPS: atezolizumab alone 〔ESMO I, B〕
+      ・Atezolizumab holds an EU licence but no US licence, and in Japan applies only to PD-L1 TC3 or IC3
       + IPSOS {pmid 37423228}
-      ※ Chemotherapy with immunotherapy is not recommended at PS 2, as it is untested 〔ESMO〕
-      ※ The PS 0–1 options apply at PS 2 〔NCCN〕
+      ※ Chemotherapy with immunotherapy is not recommended at ECOG performance status 2 because it is untested 〔ESMO〕
+      ※ The ECOG performance status 0 to 1 options apply at ECOG performance status 2 〔NCCN〕
       ※ Age 75 or over: carboplatin doublet 〔JLCS BQ6, A〕
-      ・Benefit of chemotherapy with a checkpoint inhibitor unclear 〔ESMO III, A〕
-      ※ Atezolizumab is an option at PS 3 〔NCCN 2A〕
-      ※ PS 3–4: best supportive care, without drug treatment 〔JLCS D, 1〕 〔ESMO III, A〕
+      ・The benefit of chemotherapy with a checkpoint inhibitor is unclear in older patients 〔ESMO III, A〕
+      ※ Atezolizumab is an option at ECOG performance status 3 〔NCCN 2A〕
+      ※ ECOG performance status 3 to 4: best supportive care without drug treatment 〔JLCS D, 1〕 〔ESMO III, A〕
 
 panel: Progression, EGFR exon 19 or L858R > Exon 19 or L858R
-  ※ Tissue rebiopsy for small-cell transformation, and NGS on tissue or plasma followed by tissue when plasma finds no target 〔ESMO III, C〕
-  ① T790M after an earlier-generation TKI: osimertinib 〔NCCN 1〕 〔ASCO High, Strong〕 〔ESMO I, A〕 〔JLCS B, 1〕
+  ※ Tissue rebiopsy for small-cell transformation, and NGS on tissue or plasma (with tissue confirmation if plasma is negative) 〔ESMO III, C〕
+  ① T790M after an earlier-generation TKI: osimertinib 〔JLCS B, 1〕 〔NCCN 1〕 〔ASCO High, Strong〕 〔ESMO I, A〕
     ~ AURA3 {pmid 27959700}
-  ② After osimertinib: amivantamab added to carboplatin and pemetrexed 〔NCCN 1〕 〔ASCO Moderate, Strong〕 〔ESMO I, A〕 〔JLCS B, 2〕
+  ② After osimertinib: amivantamab added to carboplatin and pemetrexed 〔JLCS B, 2〕 〔NCCN 1〕 〔ASCO Moderate, Strong〕 〔ESMO I, A〕
     ~ MARIPOSA-2 {pmid 37879444}
-    ※ Ivonescimab with chemotherapy improved OS in a trial in China
-    ・Ivonescimab is licensed in China only
-    ・In the global trial PFS improved and OS did not
+    ※ Ivonescimab with chemotherapy improved overall survival in a trial in China and is licensed in China only
+    ・In the global trial, progression-free survival improved and overall survival did not
       + HARMONi-A {pmid 38820549}
       ~ HARMONi {pmid 42636833}
   ※ After osimertinib, amivantamab with lazertinib is an option 〔NCCN 2A, useful in certain circumstances〕
-  ・Licensed in the EU and US for first line only
-  ※ MET amplification or overexpression after an EGFR TKI: osimertinib with savolitinib improved PFS over platinum and pemetrexed
-  ・SAFFRON enrolled after osimertinib
-  ・SACHI enrolled after any EGFR TKI, in China only
-  ・Osimertinib with savolitinib or tepotinib for acquired MET amplification 〔ASCO Low, Conditional〕
-  ・This grade predates the SAFFRON report
-  ・Not licensed in the EU or US
+  ・It holds EU and US licences for first line only
+  ※ MET amplification or overexpression after an EGFR TKI: osimertinib with savolitinib improved progression-free survival over platinum and pemetrexed
+  ・SAFFRON enrolled after osimertinib, and SACHI enrolled after any EGFR TKI in China only
+  ・Osimertinib with savolitinib or tepotinib is an option for acquired MET amplification without EU or US licence 〔ASCO Low, Conditional〕
     + SAFFRON {pmid 42929693}
     ~ SACHI {pmid 41544643}
     ~ SAVANNAH {pmid 40461383}
     ~ INSIGHT 2 {pmid 39089305}
   ③ After first-line amivantamab with lazertinib: platinum-based chemotherapy, or the first-line options for disease without a driver 〔NCCN 2A〕
   ④ After a TKI and platinum chemotherapy: datopotamab deruxtecan 〔NCCN 2A, preferred〕 〔ASCO Low, Conditional〕 〔ESMO III, B〕
-  ・It is recommended in non-squamous disease only 〔NCCN〕
-  ・US licence, not EU
+  ・It is recommended in non-squamous disease only 〔NCCN〕 and holds a US licence, not an EU licence
     ~ TROPION-Lung05 {pmid 39761483}
-    ※ Unselected non-squamous disease after chemotherapy and immunotherapy: datopotamab deruxtecan improved PFS, not OS, against docetaxel
-    ・US and EU applications withdrawn
-      ~ TROPION-Lung01 {pmid 39250535}
-    ※ After a TKI and before chemotherapy, three antibody–drug conjugates improved PFS over platinum and pemetrexed
-    ・Sacituzumab tirumotecan also improved OS
-    ・The trials ran in China only
-    ・None of the three drugs is licensed in the EU or US
+    ※ After a TKI and before chemotherapy, three antibody-drug conjugates improved progression-free survival over platinum and pemetrexed
+    ・Sacituzumab tirumotecan also improved overall survival, and all three trials ran in China with no EU or US licence
       + OptiTROP-Lung04 {pmid 41124220}
       ~ HERON-Lung01 {pmid 42933457}
       ~ PANKU-Lung01 {pmid 42933461}
   ⑤ Transformation to small cell: platinum with etoposide
-  ・Rebiopsy at progression to detect transformation
     * Marcoux 2018 {pmid 30550363}
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, EGFR exon 20 > Exon 20 insertion
-  ① After prior platinum chemotherapy without amivantamab: amivantamab alone 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, B〕, or sunvozertinib 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, B〕
-  ・Sunvozertinib is licensed in the US, not in the EU
+  ① After prior platinum chemotherapy without amivantamab: amivantamab alone or sunvozertinib 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, B〕
+  ・Sunvozertinib holds a US licence, not an EU licence
     ~ WU-KONG1B {pmid 40923280}
   ② After first-line amivantamab with platinum and pemetrexed: sunvozertinib 〔ASCO Low, Strong〕
   ③ After first-line sunvozertinib alone: platinum-based doublet chemotherapy, with or without amivantamab
-  ※ First-line amivantamab with carboplatin and pemetrexed already includes platinum, so later progression moves to second-line chemotherapy
+  ※ First-line amivantamab with carboplatin and pemetrexed already includes platinum, so subsequent progression proceeds directly to second-line chemotherapy
 
 panel: Progression, uncommon EGFR > Uncommon: G719X, L861Q, S768I
   ① T790M after afatinib: osimertinib 〔NCCN 1〕 〔ASCO High, Strong〕 〔ESMO I, A〕
-  ② T790M-negative or after osimertinib: platinum-based doublet chemotherapy 〔ESMO III, A〕
-  ※ Tissue rebiopsy or plasma NGS at progression for resistance mechanisms and small-cell transformation 〔ESMO III, C〕
+  ② T790M-negative or after osimertinib: platinum-based doublet chemotherapy, as detailed in the Platinum-based chemotherapy panel
+  ※ Tissue rebiopsy or plasma NGS at progression identifies resistance mechanisms and small-cell transformation 〔ESMO III, C〕
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, ALK > ALK
   ① After a second-generation TKI: lorlatinib 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, A〕
-  ・After alectinib: brigatinib, lorlatinib or ceritinib 〔JLCS C, 2〕
-  ・After crizotinib: alectinib 〔ESMO I, A〕, brigatinib, lorlatinib or ceritinib 〔ASCO Moderate, Strong〕
-  ・After any ALK TKI, including lorlatinib: neladalkib 〔NCCN 2A, preferred〕
-  ・US licence after alectinib, or after two or more ALK TKIs and platinum chemotherapy, not EU
-  ② After lorlatinib or all suitable ALK TKIs: platinum-based doublet chemotherapy, pemetrexed-based for adenocarcinoma 〔ESMO III, A〕
-  ・Atezolizumab with bevacizumab, carboplatin and paclitaxel is an option after lorlatinib 〔ESMO III, C〕
-  ※ Tissue or plasma NGS at progression can identify ALK resistance mutations and transformation
-  ・G1202R or L1196M: lorlatinib or neladalkib, and compound L1196M/G1202R: neladalkib 〔NCCN〕
+  ・After alectinib, brigatinib, lorlatinib or ceritinib is an option 〔JLCS C, 2〕
+  ・Following crizotinib, alectinib is standard 〔ESMO I, A〕, and brigatinib, lorlatinib or ceritinib are alternatives 〔ASCO Moderate, Strong〕
+  ・After any ALK TKI including lorlatinib, neladalkib is preferred 〔NCCN 2A, preferred〕
+  ・Neladalkib holds a US licence after alectinib, or after two or more ALK TKIs and platinum chemotherapy, not an EU licence
+  ② After lorlatinib or all suitable ALK TKIs: platinum-based doublet chemotherapy, as detailed in the Platinum-based chemotherapy panel
+  ※ Tissue or plasma NGS at progression identifies ALK resistance mutations and transformation
+  ・For G1202R or L1196M, lorlatinib or neladalkib is used, and for compound L1196M/G1202R, neladalkib 〔NCCN〕
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, ROS1 > ROS1
   ① After crizotinib or entrectinib: repotrectinib or taletrectinib 〔NCCN 2A〕 〔ASCO Moderate, Strong〕
-  ・Repotrectinib after crizotinib 〔ESMO III, A〕
-  ・Taletrectinib or zidesamtinib after any ROS1 TKI 〔ESMO III, A〕
-  ・Zidesamtinib or lorlatinib is a further option 〔NCCN〕
-  ・Zidesamtinib is licensed in the US, not in the EU
-  ② After all suitable ROS1 TKIs: platinum-based doublet chemotherapy, pemetrexed-based for adenocarcinoma 〔ESMO IV, A〕
+  ・Repotrectinib is recommended after crizotinib 〔ESMO III, A〕, and taletrectinib or zidesamtinib after any ROS1 TKI 〔ESMO III, A〕
+  ・Zidesamtinib or lorlatinib is a further option 〔NCCN〕, and zidesamtinib holds a US licence, not an EU licence
+  ② After all suitable ROS1 TKIs: platinum-based doublet chemotherapy, as detailed in the Platinum-based chemotherapy panel
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, RET > RET
-  ① After a RET inhibitor: platinum doublet chemotherapy
-  ・Checkpoint inhibitor response rates are low in RET-driven disease
-  ② If no RET inhibitor was given first line: selpercatinib or pralsetinib 〔ASCO Moderate, Strong〕
+  ① After a RET inhibitor: platinum-based doublet chemotherapy, as detailed in the Platinum-based chemotherapy panel
+  ② Without a prior RET inhibitor: selpercatinib or pralsetinib 〔ASCO Moderate, Strong〕
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, NTRK > NTRK
-  ① After an earlier NTRK inhibitor: repotrectinib 〔ESMO III, A〕 〔ASCO Low, Conditional〕
-  ・If no NTRK inhibitor was given first line: larotrectinib or entrectinib 〔ESMO III, A〕, or repotrectinib 〔ASCO Low, Strong〕
-  ② After NTRK inhibitors: platinum doublet chemotherapy
+  ① After an earlier NTRK inhibitor: repotrectinib 〔ASCO Low, Conditional〕 〔ESMO III, A〕
+  ② Without a prior NTRK inhibitor: larotrectinib or entrectinib 〔ESMO III, A〕, or repotrectinib 〔ASCO Low, Strong〕
+  ③ After NTRK inhibitors: platinum-based doublet chemotherapy, as detailed in the Platinum-based chemotherapy panel
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, NRG1 > NRG1
   ① After first-line systemic therapy: zenocutuzumab 〔NCCN 2A〕 〔ASCO Low, Strong〕 〔ESMO III, B〕
-  ・US licence, not EU
+  ・Zenocutuzumab holds a US licence, not an EU licence
     ~ eNRGy {pmid 39908431}
-  ※ First-line therapy already includes platinum, so later progression moves to second-line chemotherapy
+  ※ First-line therapy already includes platinum, so subsequent progression proceeds directly to second-line chemotherapy
 
 panel: Progression, BRAF V600E > BRAF V600E
   ① After first-line BRAF and MEK inhibitors: platinum-based doublet chemotherapy or immunotherapy
-  ・Never smoked: platinum doublet with or without immunotherapy 〔ESMO IV, A〕
-  ・Smoking history: immunotherapy with or without chemotherapy, as without a driver 〔ESMO IV, B〕
-  ② If no BRAF and MEK inhibitor was given first line: dabrafenib and trametinib, or encorafenib and binimetinib 〔ASCO Moderate, Strong〕 〔ESMO III, A〕
+  ・Never-smokers receive a platinum doublet with or without immunotherapy 〔ESMO IV, A〕
+  ・Patients with a smoking history receive immunotherapy with or without chemotherapy, as without a driver 〔ESMO IV, B〕
+  ② Without a prior BRAF and MEK inhibitor: dabrafenib with trametinib, or encorafenib with binimetinib 〔ASCO Moderate, Strong〕 〔ESMO III, A〕
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, MET exon 14 > MET exon 14
@@ -453,106 +407,101 @@ panel: Progression, MET exon 14 > MET exon 14
 
 panel: Progression, HER2 > HER2
   ① After first-line chemotherapy with or without immunotherapy: trastuzumab deruxtecan 5.4 mg/kg, zongertinib or sevabertinib 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
-  ・Trastuzumab deruxtecan 〔ESMO III, B〕 〔JLCS C, 1〕
-  ・Zongertinib 〔JLCS C, 1〕
+  ・Trastuzumab deruxtecan 〔JLCS C, 1〕 〔ESMO III, B〕 and zongertinib 〔JLCS C, 1〕 are recommended
   ・Zongertinib or sevabertinib after first line is limited to non-squamous disease with a kinase domain mutation 〔ESMO III, B〕
-  ・After earlier treatment, zongertinib and sevabertinib are licensed in the US, not in the EU
+  ・In previously treated disease, zongertinib and sevabertinib hold US licences, not EU licences
     ~ DESTINY-Lung02 {pmid 37694347}
   ② After trastuzumab deruxtecan: zongertinib or sevabertinib 〔ASCO Very Low, Conditional〕
-  ③ After a first-line HER2 tyrosine kinase inhibitor: platinum-based doublet chemotherapy, or trastuzumab deruxtecan
+  ③ After a first-line HER2 tyrosine kinase inhibitor: platinum-based doublet chemotherapy or trastuzumab deruxtecan
   next: Platinum-based chemotherapy | After targeted therapy
 
 panel: Progression, KRAS G12C > KRAS G12C
-  ① After chemotherapy with PD-1 antibody: sotorasib or adagrasib 〔NCCN 1〕 〔ASCO Moderate, Strong〕 〔ESMO I, B〕
-  ・Sotorasib 〔JLCS B, 1〕
+  ① After chemotherapy with a PD-1 or PD-L1 antibody: sotorasib or adagrasib 〔NCCN 1〕 〔ASCO Moderate, Strong〕 〔ESMO I, B〕
+  ・Sotorasib is recommended 〔JLCS B, 1〕
     ~ CodeBreaK 200 {pmid 36764316}
     ~ KRYSTAL-12 {pmid 40783289}
-    ※ Divarasib improved OS over sotorasib or adagrasib
-    ・Divarasib is not licensed
+    ※ Divarasib improved overall survival over sotorasib or adagrasib and holds no licence
       + Krascendo 1 {pmid 42929675}
-    ※ Hepatotoxicity is common when sotorasib follows a PD-1 antibody
-  ② After a first-line checkpoint inhibitor alone: platinum-based doublet chemotherapy 〔ESMO III, A〕
+    ° Toxicity of note: hepatotoxicity when sotorasib is started after a PD-1 or PD-L1 antibody
+  ② After a first-line checkpoint inhibitor alone: platinum-based doublet chemotherapy, as detailed in the Platinum-based chemotherapy panel
   next: Second line | At progression
 
 panel: Course of treatment > No driver
   Immunotherapy contraindicated: platinum doublet alone 〔NCCN 1, useful in certain circumstances〕 〔ASCO High, Strong〕 〔ESMO I, A〕
-  Platinum doublet with PD-1 antibody for 4 cycles, then the PD-1 antibody alone or with pemetrexed for up to 35 cycles, about 2 years 〔NCCN 2A〕
-  ・Stopping at 2 years 〔ESMO I, B〕
+  Platinum doublet with a PD-1 or PD-L1 antibody for 4 cycles, then the antibody alone or with pemetrexed for up to 35 cycles, about 2 years 〔NCCN 2A〕
+  ・Treatment stops at 2 years 〔ESMO I, B〕
     + KEYNOTE-189 {pmid 29658856}
-  ※ Most patients who finished 35 cycles were alive at 5 years, in an exploratory analysis
+  ※ Most patients who finished 35 cycles were alive at 5 years in an exploratory analysis
     * KEYNOTE-024 {pmid 27718847}
   Pemetrexed is for non-squamous disease only 〔ESMO I, A〕
-  ・Superior to gemcitabine in adenocarcinoma and inferior in squamous disease
+  ・It was superior to gemcitabine in adenocarcinoma and inferior in squamous disease
     + Scagliotti 2008 {pmid 18506025}
-  Non-squamous: pemetrexed continued with the PD-1 antibody 〔NCCN 1〕
-  ・Pemetrexed maintenance after platinum and pemetrexed 〔JLCS BQ9, B〕
+  Non-squamous: pemetrexed continued with the PD-1 or PD-L1 antibody 〔NCCN 1〕
+  ・Pemetrexed maintenance is recommended after platinum and pemetrexed 〔JLCS BQ9, B〕
   next: Second line | At progression
 
 panel: Dual checkpoint blockade, PS 0–1 > No driver
-  ① Nivolumab and ipilimumab with 2 cycles of chemotherapy 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕 〔JLCS C, 2〕
+  ① Nivolumab and ipilimumab with 2 cycles of chemotherapy, or durvalumab and tremelimumab with chemotherapy 〔JLCS C, 2〕 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
     + CheckMate 9LA {pmid 33476593}
-  ② Durvalumab and tremelimumab with chemotherapy 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕 〔JLCS C, 2〕
     + POSEIDON {pmid 36327426}
-  ③ Nivolumab and ipilimumab without chemotherapy 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕 〔JLCS C, 2〕
-  ・From PD-L1 1% only for ESMO and the US licence, not licensed in the EU
+  ② Nivolumab and ipilimumab without chemotherapy 〔JLCS C, 2〕 〔NCCN 1, other recommended〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
+  ・It applies from PD-L1 TPS 1% for ESMO and the US licence, and holds no EU licence
     ~ CheckMate 227 {pmid 29658845}
-  ※ Comparator in all three trials was chemotherapy alone, not chemotherapy with pembrolizumab
-  ※ At PD-L1 50% or more, dual blockade with chemotherapy is downgraded 〔ESMO IV, B〕, and evidence is insufficient 〔JLCS〕
+  ※ The comparator in all three trials was chemotherapy alone, not chemotherapy with pembrolizumab
+  ※ At PD-L1 TPS 50% or more, dual blockade with chemotherapy is downgraded 〔ESMO IV, B〕, with insufficient evidence for a recommendation 〔JLCS〕
 
 panel: Platinum-based chemotherapy
-  ① Platinum doublet after all suitable targeted therapies, pemetrexed-based for non-squamous disease 〔ESMO III, A〕
-  ・EGFR after TKI resistance 〔ESMO III, A〕, ALK after lorlatinib 〔ESMO III, A〕, ROS1 after TKIs 〔ESMO IV, A〕
-  ※ Continuation of osimertinib with chemotherapy delayed progression
-  ・Platinum and pemetrexed with continued osimertinib, in non-squamous disease not already on pemetrexed 〔NCCN 2A〕
-  ・Platinum chemotherapy, given alone or with osimertinib 〔ASCO Moderate, Conditional〕
+  ① Platinum doublet after all suitable targeted therapies, pemetrexed-based for non-squamous disease (EGFR after TKI resistance, ALK after lorlatinib) 〔ESMO III, A〕
+  ・After ROS1 TKIs, the same rule applies 〔ESMO IV, A〕
+  ※ Continuing osimertinib with chemotherapy delayed progression
+  ・Platinum and pemetrexed with continued osimertinib is an option in non-squamous disease without prior pemetrexed 〔NCCN 2A〕
+  ・Platinum chemotherapy alone or with osimertinib is an option 〔ASCO Moderate, Conditional〕
     ~ COMPEL {pmid 41139117}
-  ② Atezolizumab with bevacizumab, carboplatin and paclitaxel after an EGFR TKI 〔ESMO III, B〕 〔JLCS B, 2〕, or after lorlatinib for ALK 〔ESMO III, C〕
-  ・Licensed in the EU after targeted therapy, not in the US
-  ・Immunotherapy after an EGFR TKI is not recommended 〔ASCO〕
-  ・PFS improved and OS did not
+  ② Atezolizumab with bevacizumab, carboplatin and paclitaxel after an EGFR TKI 〔JLCS B, 2〕 〔ESMO III, B〕, or after lorlatinib for ALK 〔ESMO III, C〕
+  ・This regimen holds an EU licence after targeted therapy, not a US licence
+  ・Progression-free survival improved, whereas overall survival did not
     ~ IMpower150 {pmid 29863955}
     ~ ATTLAS {pmid 37861993}
     ※ The IMpower150 result comes from an exploratory EGFR or ALK subgroup
-    ※ OS did not differ in ATTLAS
-  ※ After an EGFR TKI, a PD-1 or PD-L1 antibody, with or without chemotherapy, is not recommended 〔ASCO High, Strong〕
-  ・A PD-1 or PD-L1 antibody alone only after TKIs and chemotherapy 〔ESMO IV, C〕
-  ・Pembrolizumab added to chemotherapy did not improve PFS or OS
+  ※ After an EGFR TKI, a PD-1 or PD-L1 antibody with or without chemotherapy is not recommended 〔ASCO High, Strong〕
+  ・Monotherapy is considered only after TKIs and chemotherapy 〔ESMO IV, C〕
+  ・Pembrolizumab added to chemotherapy did not improve progression-free or overall survival
     - KEYNOTE-789 {pmid 39173098}
-  ※ BRAF V600E, MET exon 14 and smoking-associated disease: immunotherapy may be added to platinum doublet
+  ※ In BRAF V600E, MET exon 14 and smoking-associated disease, immunotherapy may be added to a platinum doublet
   next: Second line | After platinum chemotherapy
 
 panel: Second line
-  ① After chemotherapy with PD-1 antibody: docetaxel, with ramucirumab if fit 〔NCCN 2A, other recommended〕 〔ASCO Low, Strong〕
-  ・Docetaxel alone 〔JLCS A, 1〕
-  ・Docetaxel with ramucirumab 〔JLCS B, 2〕
-  ・Ramucirumab with docetaxel, graded after chemotherapy alone 〔ESMO I, B〕
+  ① After chemotherapy with a PD-1 or PD-L1 antibody: docetaxel, with ramucirumab if fit 〔NCCN 2A, other recommended〕 〔ASCO Low, Strong〕
+  ・Docetaxel monotherapy is strongly recommended 〔JLCS A, 1〕
+  ・Adding ramucirumab is a weaker option 〔JLCS B, 2〕
+  ・Ramucirumab with docetaxel is graded after chemotherapy alone 〔ESMO I, B〕
     + REVEL {pmid 24933332}
-    ※ Addition of ramucirumab is not recommended at age 75 or over, or at PS 2 〔JLCS D, 2〕
-    ※ Docetaxel improved OS over supportive care
+    ※ Adding ramucirumab is not recommended at age 75 or over, or ECOG performance status 2 〔JLCS D, 2〕
+    ※ Docetaxel improved overall survival over supportive care
       + Shepherd 2000 [t-shepherd-et-al]
-  ② Adenocarcinoma: nintedanib with docetaxel 〔ESMO II, B〕
-  ・EU licence
-  ③ After platinum chemotherapy, PS 0–2: S-1 〔JLCS A, 1〕
-  ・Licensed for NSCLC in Japan, not in the EU or US
+  ② Adenocarcinoma: nintedanib with docetaxel, holding an EU licence 〔ESMO II, B〕
+  ③ After platinum chemotherapy, ECOG performance status 0 to 2: S-1 〔JLCS A, 1〕
+  ・S-1 is licensed for NSCLC in Japan, not in the EU or US
     - EAST-LC {pmid 29045553}
-    ※ Non-inferior to docetaxel for OS, in a trial in East Asia before PD-1 antibodies
-  ④ Pemetrexed for non-squamous, or nab-paclitaxel 〔JLCS A, 1〕
-  ・Pemetrexed, nab-paclitaxel or gemcitabine 〔NCCN 2A〕 〔ASCO Low, Conditional〕
-  ⑤ After chemotherapy without a PD-1 antibody: nivolumab, pembrolizumab if TPS ≥1%, or atezolizumab 〔NCCN 1, preferred〕 〔ESMO I, A〕 〔JLCS BQ10, A〕
-  ・Tislelizumab 〔ESMO I, A〕
-  ・Tislelizumab has an EU licence
+    ※ It was non-inferior to docetaxel for overall survival in a trial in East Asia before PD-1 antibodies
+  ④ Pemetrexed for non-squamous disease, or nab-paclitaxel 〔JLCS A, 1〕
+  ・Pemetrexed, nab-paclitaxel or gemcitabine is an option 〔NCCN 2A〕 〔ASCO Low, Conditional〕
+  ⑤ After chemotherapy without a PD-1 or PD-L1 antibody: nivolumab, pembrolizumab if PD-L1 TPS 1% or more, or atezolizumab 〔JLCS BQ10, A〕 〔NCCN 1, preferred〕 〔ESMO I, A〕
+  ・Tislelizumab is also recommended and holds an EU licence 〔ESMO I, A〕
     + CheckMate 017 {pmid 26028407}
     + CheckMate 057 {pmid 26412456}
     + KEYNOTE-010 {pmid 26712084}
     + OAK {pmid 27979383}
     + RATIONALE-303 {pmid 36184068}
-  ⑥ After a PD-1 antibody alone: platinum doublet 〔ASCO Low, Strong〕
-  ⑦ KRAS G12C: sotorasib or adagrasib, as in the KRAS G12C progression box
+  ⑥ After a PD-1 or PD-L1 antibody alone: platinum doublet 〔ASCO Low, Strong〕
+  ⑦ KRAS G12C: targeted treatment as detailed in the KRAS G12C progression panel
   ⑧ HER2 IHC 3+: trastuzumab deruxtecan 〔NCCN 2A, other recommended〕 〔ASCO Very Low, Conditional〕
   ⑨ c-Met IHC 3+ in 50% or more of cells, non-squamous, EGFR wild-type: telisotuzumab vedotin 〔NCCN 2A, other recommended〕 〔ASCO Low, Conditional〕
-  ・Trastuzumab deruxtecan and telisotuzumab vedotin 〔ESMO III, B〕
-  ・Both are licensed in the US, not in the EU
+  ・Trastuzumab deruxtecan and telisotuzumab vedotin are recommended 〔ESMO III, B〕, holding US licences but no EU licences
     ~ LUMINOSITY {pmid 38843488}
+  ※ In unselected non-squamous disease after chemotherapy and immunotherapy, datopotamab deruxtecan improved progression-free survival but not overall survival against docetaxel
+    ・US and EU applications were withdrawn
+      ~ TROPION-Lung01 {pmid 39250535}
 
 off:
   PROFILE 1014 {pmid 25470694} | Crizotinib vs chemotherapy for ALK, replaced by ALEX and CROWN

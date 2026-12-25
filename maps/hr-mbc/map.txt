@@ -1,5 +1,5 @@
 # ONCOS board map: HR+ HER2- MBC (systemic course of hormone receptor-positive, HER2-negative metastatic breast cancer)
-# Rows reviewed: 84a6118054eeded50a45e99e61ff71247ffa098e (2026-11-15)
+# Rows reviewed: 06524211286e526d5c8f3df269ced88ff6f289a9 (2026-12-23)
 # Draft 2.2, approved by Jonan for publication 2026-11-15. Intake chips linked to filed rows 2026-11-15 (ASCENT-07 awaits a PMID). Draft 0 by the structure planner, reviewed by independent QA
 #   (board-maps/hr-mbc/independent-review.md, 40 findings). Draft 1 changed: HER2-ultralow on its own line with
 #   chemotherapy first, licence and grade attachments corrected, ABC8 conditions written in, seven chips added, ・ lines
@@ -21,6 +21,8 @@
 #   (a cut-off, a line of treatment, a grade), a condition or a licence. One numbered line per population
 # Guideline set (Jonan 2026-11-14): PAGA 2023, ESMO 2026 with Living Guideline v2.0, ASCO 2021 with rapid updates to
 #   2024, NCCN 10.2026, and ABC8 2026 tagged only where it adds a point. JBCS is out. Tag order PAGA, ESMO, ASCO, NCCN, ABC8
+# Provenance moved from body (2026-12-25): in 2023 ribociclib was unavailable or limited in China and Japan (PAGA 2023);
+#   in March 2023 trastuzumab deruxtecan was unavailable in most of the ten countries of the PAGA panel
 # Tags give the grade as printed, evidence first and strength second, on the statement the guideline graded:
 #   〔PAGA level, grade〕 Pan-Asian adapted ESMO guideline for metastatic breast cancer 2023 (Im, ESMO Open 2023;8:101541),
 #     adapted from ESMO 2021. A bare 〔PAGA〕 marks body text, a figure footnote or an ungraded Table 1 row
@@ -36,8 +38,7 @@
 #     the consensus percentage. The two SERENA-6 grades were placed from the row image on PDF page 15
 # Trial marks: + overall survival benefit, ~ surrogate endpoint or non-inferiority, - no benefit from the tested change,
 #   * no comparison for the statement. Single-arm trials are not chips (Jonan), so TBCRC 048 and BYLieve stay off the map.
-#   MF07-01 is marked - because its 36-month survival analysis was not improved (inclusion.txt, Result), with the later
-#   survival gain left to Jonan
+#   MF07-01 is marked + below (updated overall survival analysis); the 36-month primary analysis showed no survival gain
 # Giredestrant with everolimus was a ※ line after first progression while ABC8 alone listed it (Jonan 2026-11-14). NCCN
 #   10.2026 lists it in the ESR1 class (category 1), so it moves there as a ・ line (Jonan 2026-12-10).
 #   Gedatolisib is in ⑥ after first progression (Jonan 2026-11-14)
@@ -57,103 +58,98 @@ branch: SEC | After first progression | violet
 branch: CYT | Chemotherapy and antibody-drug conjugates | teal
 
 band: Biopsy and testing
-  ① A metastatic lesion is biopsied at the first diagnosis of metastatic disease, to confirm histology and reassess ER, PgR and HER2 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕
-    ・With discordant receptor results, treatment follows the biopsy of the recurrence 〔PAGA〕 〔ESMO V, B〕
+  ① Biopsy of a metastatic lesion at first diagnosis of metastatic disease, to confirm histology and reassess ER, PgR and HER2 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕
+    ・With discordant receptor results, treatment is based on the receptor status of the metastasis 〔PAGA〕 〔ESMO V, B〕
     ・Endocrine therapy is considered when ER is positive in at least one biopsy 〔ABC8 Expert opinion/B〕
     ・When a biopsy cannot be obtained safely, treatment starts on the receptor status of the primary tumour 〔NCCN〕
-  ※ ER-low disease (1 to 10%) is eligible for endocrine therapy 〔NCCN〕
-    ・ER-low disease is not treated with endocrine therapy alone 〔ABC8 III/B〕
-  ② HER2 is reassessed as low, ultralow or 0 before treatment that is not endocrine-based 〔ESMO I, A〕
+  ※ ER-low disease (1 to 10%) is eligible for endocrine therapy 〔NCCN〕, but not endocrine therapy alone 〔ABC8 III/B〕
+  ② Reassessment of HER2 as low, ultralow or 0 before non-endocrine treatment 〔ESMO I, A〕
     ・HER2-low is IHC 1+, or IHC 2+ with negative in situ hybridisation 〔PAGA〕 〔ASCO〕 〔NCCN〕
     ・HER2-ultralow is IHC 0 with faint, incomplete membrane staining in 10% of tumour cells or fewer 〔NCCN〕
     ・HER2-low status on one sample, from any stage of the disease, is sufficient for trastuzumab deruxtecan 〔ABC8 I/A〕
-  ③ Germline BRCA1/2 status is tested in HER2-negative metastatic disease 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN〕
+  ③ Germline BRCA1/2 testing in HER2-negative metastatic disease 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN〕
     ・Where treatment is available, germline PALB2 〔ESMO I, A〕 and somatic BRCA1/2 〔ESMO III, A〕 are also tested
-  ④ PIK3CA 〔PAGA I, A〕, AKT1 and PTEN alterations are tested on tumour tissue or ctDNA, mainly in endocrine-resistant disease 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN〕
-    ・When ctDNA shows no alteration, tumour tissue is tested 〔ASCO High, Strong〕 〔NCCN〕
-    ・Tissue is preferred to ctDNA for homozygous loss of PTEN 〔NCCN〕
-  ⑤ ESR1 mutations are tested at progression on endocrine therapy, with or without a CDK4/6 inhibitor 〔PAGA〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN〕
+  ④ PIK3CA 〔PAGA I, A〕, AKT1 and PTEN testing on tumour tissue or ctDNA, mainly in endocrine-resistant disease 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN〕
+    ・When ctDNA shows no alteration, tumour tissue is tested 〔ASCO High, Strong〕 〔NCCN〕, and tissue is preferred for homozygous PTEN loss 〔NCCN〕
+  ⑤ ESR1 mutation testing at progression on endocrine therapy, with or without a CDK4/6 inhibitor 〔PAGA〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN〕
     ・ctDNA is the preferred sample 〔ASCO High, Strong〕 〔NCCN〕, with tissue testing when no mutation is detected 〔NCCN〕 〔ABC8 I/B〕
-    ・ESR1 wild-type disease is tested again at later progression 〔ASCO High, Strong〕
+    ・ESR1 wild-type disease is retested at later progression 〔ASCO High, Strong〕
   ※ Broader genomic profiling is limited to results that change treatment or give access to a trial 〔PAGA V, B〕 〔ESMO III, B〕
 
 band: Endocrine-based therapy at every line
   ① Pre- and perimenopausal women: ovarian function suppression or ablation with every endocrine-based therapy 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO〕 〔NCCN〕
     ・Suppression starts with or before endocrine therapy 〔NCCN〕
-    ・Tamoxifen alone is an option 〔PAGA〕 〔ASCO〕
-    ・Tamoxifen alone is limited to women who decline ovarian suppression 〔ABC8 I/C〕
+    ・Tamoxifen alone is an option 〔PAGA〕 〔ASCO〕, limited to women who decline ovarian suppression 〔ABC8 I/C〕
     ・On an aromatase inhibitor, oestradiol is measured serially, even with amenorrhoea 〔ABC8 Expert opinion/B〕
-  ② Men: the same treatment as for women 〔NCCN〕, with a GnRH analogue when an aromatase inhibitor is given 〔ASCO High, Strong〕 〔NCCN〕
-    ・An aromatase inhibitor without a GnRH analogue may be considered, with close monitoring of response 〔ABC8 IV/B〕
+  ② Men: same treatment as for women 〔NCCN〕, with a GnRH agonist when an aromatase inhibitor is given 〔ASCO High, Strong〕 〔NCCN〕
+    ・An aromatase inhibitor without a GnRH agonist may be considered with close monitoring of response 〔ABC8 IV/B〕
     ・Tamoxifen is a preferred agent for untreated disease or relapse after more than 12 months, and can be combined with abemaciclib or palbociclib 〔ABC8 IV/B〕
-  ※ CDK4/6 inhibitors are as effective at 70 or older as in younger patients, and cause more fatigue, diarrhoea, neutropenia and hepatotoxicity at 75 or older 〔ASCO〕
+  ※ CDK4/6 inhibitors are as effective at age 70 or older as in younger patients, and cause more fatigue, diarrhoea, neutropenia and hepatotoxicity at 75 or older 〔ASCO〕
     ・A G8 screen comes first, with a full geriatric assessment when the score is low 〔ABC8 I/A〕
 
 band: Chemotherapy
   ① No need for a rapid response: single agents in sequence 〔PAGA II, A〕 〔ESMO II, A〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕
-    ・The agents are an anthracycline, a taxane, capecitabine, eribulin, vinorelbine, gemcitabine or a platinum 〔PAGA〕 〔NCCN〕
-    ・As the first chemotherapy, capecitabine or a taxane may be considered 〔ESMO I, C〕, and oral chemotherapy is generally preferred 〔NCCN〕
-    ・An anthracycline or a taxane is the usual first chemotherapy when neither was given for early disease 〔ABC8 I/A〕
-    ・An anthracycline or a taxane can be given again after a disease-free interval of 12 months or more 〔PAGA II, B〕 〔ESMO II, B〕
-    ・Metronomic chemotherapy is an option when no rapid response is needed 〔ABC8 I/B〕
+    ・Agents include an anthracycline, a taxane, capecitabine, eribulin, vinorelbine, gemcitabine or a platinum 〔PAGA〕 〔NCCN〕
+    ・Capecitabine or a taxane may be considered first 〔ESMO I, C〕, and oral chemotherapy is generally preferred 〔NCCN〕
+    ・An anthracycline or a taxane is the usual first chemotherapy when neither was given for early disease 〔ABC8 I/A〕, and can be reused after a disease-free interval of 12 months or more 〔PAGA II, B〕 〔ESMO II, B〕
+    ・Metronomic chemotherapy is an option 〔ABC8 I/B〕
     + EMBRACE {pmid 21376385}
-  ② Imminent organ failure: combination chemotherapy 〔PAGA II, A〕 〔ESMO V, A〕
-    ・Combinations are also used for symptomatic, rapidly progressing or immediately life-threatening disease 〔ASCO Moderate, Strong〕 〔NCCN〕
-  ※ Chemotherapy generally continues until progression or intolerable toxicity 〔PAGA I, B〕 〔ASCO〕 〔NCCN 2A〕, within the cumulative dose limit for anthracyclines 〔PAGA〕
+  ② Imminent organ failure, or symptomatic rapidly progressing disease: combination chemotherapy 〔PAGA II, A〕 〔ESMO V, A〕 〔ASCO Moderate, Strong〕 〔NCCN〕
+  ※ Chemotherapy generally continues until progression or intolerable toxicity 〔PAGA I, B〕 〔ASCO〕 〔NCCN 2A〕, within the cumulative anthracycline dose limit 〔PAGA〕
     + Gennari 2011 {pmid 21464403}
   ※ Bevacizumab may be added to capecitabine or a taxane in the first chemotherapy line 〔PAGA I, C〕 〔ESMO I, C〕, and in the second 〔PAGA〕
-    ・Bevacizumab has no EMA or FDA licence in this line 〔ESMO〕
+    ・The EU licence covers first-line use with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months)
+    ・There is no second-line EU licence and no US licence in any line
   ※ Dihydropyrimidine dehydrogenase testing precedes capecitabine 〔ESMO V, A〕
-    ・Testing may be considered before treatment or after unexpected toxicity, since the deficiency is rare in Asian countries 〔PAGA II, D〕
+    ・Testing may be considered before treatment or after unexpected toxicity, and deficiency is rare in Asian countries 〔PAGA II, D〕
 
 course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
   First line, de novo disease or relapse more than 12 months after adjuvant endocrine therapy
     branch: SENS
-    ① An aromatase inhibitor with a CDK4/6 inhibitor 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕, as ribociclib 〔NCCN 1, preferred〕, abemaciclib or palbociclib 〔NCCN 2A, preferred〕
+    ① Aromatase inhibitor with a CDK4/6 inhibitor 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕: ribociclib 〔NCCN 1, preferred〕, abemaciclib or palbociclib 〔NCCN 2A, preferred〕
       ・The order of preference is ribociclib, abemaciclib, then palbociclib 〔ESMO〕
       ・Ribociclib has improved overall survival and palbociclib has not 〔PAGA〕 〔NCCN〕
-      ・Fulvestrant with a CDK4/6 inhibitor is also an option at first line 〔ASCO High, Strong〕 〔ABC8 I/A〕, particularly with intolerance of aromatase inhibitors 〔ASCO〕
-      ・In 2023 ribociclib was unavailable or limited in China and Japan 〔PAGA〕
+      ・Fulvestrant with a CDK4/6 inhibitor is also an option 〔ASCO High, Strong〕 〔ABC8 I/A〕, particularly with contraindication or prohibitive toxicity from aromatase inhibitors 〔ASCO〕
     + MONALEESA-2 {pmid 27717303}
     + MONALEESA-7 {pmid 29804902}
     ~ MONARCH 3 {pmid 28968163}
     ~ PALOMA-2 {pmid 27959613}
-    ② Comorbidity or a performance status that precludes a CDK4/6 inhibitor: endocrine therapy alone 〔PAGA V, A〕 〔ESMO V, B〕 〔NCCN〕
-      ・Endocrine therapy alone is also acceptable for selected postmenopausal women with a low disease burden or a long disease-free interval, with the CDK4/6 inhibitor given at second line 〔ASCO〕 〔NCCN〕 〔ABC8 I/A〕
+    ② Comorbidity or performance status precluding a CDK4/6 inhibitor: endocrine therapy alone 〔PAGA V, A〕 〔ESMO V, B〕 〔NCCN〕
+      ・Endocrine therapy alone is also acceptable for postmenopausal women with low disease burden or a long disease-free interval, deferring the CDK4/6 inhibitor to second line 〔ASCO〕 〔NCCN〕 〔ABC8 I/A〕
     ~ FALCON {pmid 27908454}
     - SONIA {pmid 39604725}
     ※ Fulvestrant with anastrozole or letrozole is an option when no CDK4/6 inhibitor is given and no adjuvant endocrine therapy was received 〔ASCO〕 〔NCCN 1〕 〔ABC8 II/D〕
       + SWOG S0226 {pmid 22853014}
       - FACT {pmid 22370325}
       - SoFEA {pmid 23902874}
-    ※ When an ESR1 mutation appears in ctDNA after at least 6 months of treatment, without radiological progression, a switch of the aromatase inhibitor to camizestrant, with the same CDK4/6 inhibitor, can be considered 〔NCCN 2B〕
-      ・ESR1 testing without symptoms of progression is not recommended 〔NCCN〕, and the clinical utility of serial ctDNA testing to change treatment before progression is not yet established 〔ABC8 I/D〕
+    ※ If an ESR1 mutation appears in ctDNA after at least 6 months without radiological progression, switching the aromatase inhibitor to camizestrant with the same CDK4/6 inhibitor can be considered 〔NCCN 2B〕
+      ・ESR1 testing without symptoms of progression is not recommended 〔NCCN〕, and the clinical utility of serial ctDNA testing before progression is unproven 〔ABC8 I/D〕
       ~ SERENA-6 {pmid 40454637}
-    ※ After an adjuvant CDK4/6 inhibitor, a CDK4/6 inhibitor is used again when relapse comes 12 months or more after its completion, in ER-positive disease without visceral crisis 〔ABC8 Expert opinion/B〕
+    ※ After an adjuvant CDK4/6 inhibitor, a CDK4/6 inhibitor is reused when relapse occurs 12 months or more after completion, in ER-positive disease without visceral crisis 〔ABC8 Expert opinion/B〕
     next: After progression on first-line therapy
   First line, relapse during or within 12 months of adjuvant endocrine therapy
     branch: RES
     ① PIK3CA wild type: fulvestrant with a CDK4/6 inhibitor 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕, as ribociclib or abemaciclib 〔NCCN 1, preferred〕 or palbociclib 〔NCCN 2A, preferred〕
-      ・The 12-month cut-off counts from the end of an adjuvant aromatase inhibitor 〔PAGA〕 〔ASCO〕
+      ・The 12-month interval is measured from the end of an adjuvant aromatase inhibitor 〔PAGA〕 〔ASCO〕
       ・Ribociclib and abemaciclib with fulvestrant have improved overall survival 〔PAGA〕 〔NCCN〕
     + MONALEESA-3 {pmid 29860922}
     + MONARCH 2 {pmid 28580882}
     ~ PALOMA-3 {pmid 26030518}
-    ② PIK3CA mutation: fulvestrant with palbociclib and inavolisib 〔ESMO I, A〕 〔NCCN 1, preferred〕, with controlled glycaemia 〔ABC8 I/A〕, or fulvestrant with a CDK4/6 inhibitor 〔ESMO I, B〕
+    ② PIK3CA mutation: fulvestrant with palbociclib and inavolisib 〔ESMO I, A〕 〔NCCN 1, preferred〕 with controlled glycaemia 〔ABC8 I/A〕, or fulvestrant with a CDK4/6 inhibitor 〔ESMO I, B〕
     + INAVO120 {pmid 39476340}
     ※ With an ESR1 mutation after an adjuvant aromatase inhibitor, imlunestrant alone is an option 〔NCCN 1〕 〔ABC8 I/B〕
-    ※ After relapse during or within 12 months of an adjuvant CDK4/6 inhibitor, another endocrine-based treatment is chosen by biomarker, and a CDK4/6 inhibitor is not preferred 〔ABC8 Expert opinion/B〕
+    ※ After relapse during or within 12 months of an adjuvant CDK4/6 inhibitor, another endocrine-based option is chosen by biomarker rather than a CDK4/6 inhibitor 〔ABC8 Expert opinion/B〕
     ※ Primary endocrine resistance is relapse in the first 2 years of adjuvant endocrine therapy, or progression in the first 6 months of first-line endocrine-based therapy 〔ABC8 III/B〕
-    ° Toxicity of note: hyperglycaemia, rash, diarrhoea and stomatitis with inavolisib, which need careful monitoring and early management 〔ABC8 I/A〕
+    ° Toxicity of note: hyperglycaemia, rash, diarrhoea and stomatitis occur with inavolisib and require close monitoring and early management 〔ABC8 I/A〕
     next: After progression on first-line therapy
   Visceral crisis at presentation
     branch: VC
     ① Chemotherapy 〔PAGA III, B〕 〔ESMO V, B〕 〔ASCO〕 〔NCCN 2A〕, or endocrine therapy with a CDK4/6 inhibitor in certain circumstances 〔NCCN〕 〔ABC8 II/B〕
-      ・In liver visceral crisis, weekly chemotherapy at lower doses is recommended 〔ABC8 IV/B〕
-      ・With bone marrow infiltration, weekly reduced-dose paclitaxel, capecitabine, or endocrine therapy with a CDK4/6 inhibitor are among the best options 〔ABC8 IV/B〕
-      ・After response or stabilisation, treatment can change to endocrine therapy 〔PAGA〕 〔NCCN〕, with a CDK4/6 inhibitor when none was given 〔PAGA〕 〔ABC8 Expert opinion/B〕
-    ※ Visceral crisis is severe organ dysfunction with rapid progression, and not the presence of visceral metastases alone 〔NCCN〕
-      ・Examples are bilirubin rising rapidly above 1.5 times the upper limit of normal without biliary obstruction, and dyspnoea at rest that pleural drainage does not relieve 〔ABC8 Expert opinion/NA〕
+      ・In liver visceral crisis, weekly reduced-dose chemotherapy is recommended 〔ABC8 IV/B〕
+      ・With bone marrow infiltration, weekly reduced-dose paclitaxel, capecitabine or endocrine therapy with a CDK4/6 inhibitor are preferred options 〔ABC8 IV/B〕
+      ・After response or stabilisation, treatment can switch to endocrine therapy 〔PAGA〕 〔NCCN〕, with a CDK4/6 inhibitor if none was given 〔PAGA〕 〔ABC8 Expert opinion/B〕
+    ※ Visceral crisis is severe organ dysfunction with rapid progression, not visceral metastases alone 〔NCCN〕
+      ・Examples include bilirubin rising rapidly above 1.5 times the upper limit of normal without biliary obstruction, and dyspnoea at rest unrelieved by pleural drainage 〔ABC8 Expert opinion/NA〕
     ※ Extensive or symptomatic visceral disease without organ failure is treated with endocrine therapy and a CDK4/6 inhibitor in preference to chemotherapy 〔NCCN〕 〔ABC8 I/A〕
       ~ RIGHT Choice {pmid 38771995}
       ~ PADMA {pmid 42275799}
@@ -163,42 +159,37 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
   After progression on first-line therapy
     branch: SEC
     ① No previous CDK4/6 inhibitor: fulvestrant with a CDK4/6 inhibitor 〔PAGA〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ② PIK3CA, AKT1 or PTEN alteration: fulvestrant with capivasertib 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕, or with alpelisib for a PIK3CA mutation after an aromatase inhibitor and with an appropriate HbA1c 〔PAGA I, B〕 〔ESMO I, B〕 〔ASCO High, Moderate〕 〔NCCN 1, preferred〕
-      ・Both combinations are for patients who have not received fulvestrant 〔ESMO〕
-      ・The choice between them rests on the risks of hyperglycaemia, diarrhoea and discontinuation for adverse events 〔ASCO Low, Weak〕
-      ・Alpelisib is the less preferred agent where capivasertib is available 〔ABC8 I/B〕
+    ② PIK3CA, AKT1 or PTEN alteration: fulvestrant with capivasertib 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕, or with alpelisib for a PIK3CA mutation after an aromatase inhibitor with controlled HbA1c 〔PAGA I, B〕 〔ESMO I, B〕 〔ASCO High, Moderate〕 〔NCCN 1, preferred〕
+      ・Both combinations require no prior fulvestrant 〔ESMO〕
+      ・Selection depends on risks of hyperglycaemia, diarrhoea and toxicity-related discontinuation 〔ASCO Low, Weak〕, with alpelisib less preferred where capivasertib is available 〔ABC8 I/B〕
       ・After progression on a PI3K pathway inhibitor, another has limited data 〔NCCN〕 and is not recommended 〔ABC8 NA/D〕
     ~ CAPItello-291 {pmid 37256976}
     ~ SOLAR-1 {pmid 31091374}
     ③ ESR1 mutation: elacestrant 〔PAGA〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕 or imlunestrant 〔ESMO I, A〕 〔NCCN 1〕
-      ・Patients whose response to the previous CDK4/6 inhibitor lasted more than 6 months are the preferred candidates 〔ESMO〕 〔ABC8 I/C〕
-      ・Imlunestrant with abemaciclib is a further option 〔NCCN 1〕
-      ・The combination is approved in ESR1-mutated disease 〔NCCN〕, while only imlunestrant monotherapy is approved 〔ABC8〕
-      ・Vepdegestrant is a further option after endocrine therapy with a CDK4/6 inhibitor for metastatic disease 〔NCCN 1〕, where approved 〔ABC8 I/C〕
-      ・Giredestrant with everolimus is a further option after progression during or after an aromatase inhibitor with a CDK4/6 inhibitor, adjuvant or metastatic 〔NCCN 1〕, and in the second or third line after a CDK4/6 inhibitor and before chemotherapy for advanced disease, where approved 〔ABC8 I/B〕
+      ・Candidates with more than 6 months on the prior CDK4/6 inhibitor are preferred 〔ESMO〕 〔ABC8 I/C〕
+      ・Imlunestrant with abemaciclib is an option in ESR1-mutated disease 〔NCCN 1〕, while only imlunestrant monotherapy is approved 〔ABC8〕
+      ・Vepdegestrant is an option after a CDK4/6 inhibitor for metastatic disease 〔NCCN 1〕, where approved 〔ABC8 I/C〕
+      ・Giredestrant with everolimus is an option after progression on or after an aromatase inhibitor with a CDK4/6 inhibitor 〔NCCN 1〕, before chemotherapy where approved 〔ABC8 I/B〕
       ・An oral SERD after progression on another oral SERD is not recommended 〔ABC8 NA/D〕
     ~ EMERALD {pmid 35584336}
     ~ EMBER-3 {pmid 39660834}
     ~ VERITAC-2 {pmid 40454645}
     ~ evERA Breast Cancer {pmid 42814929}
     ④ Germline BRCA1/2 variant: olaparib or talazoparib 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Intermediate, Strong〕 〔NCCN 1, preferred〕
-      ・A PARP inhibitor replaces chemotherapy from the first to the third line once endocrine therapy no longer gives benefit, after endocrine therapy with a CDK4/6 inhibitor 〔ASCO〕 〔ABC8 Expert opinion/A〕
-      ・Complete endocrine resistance and previous anthracycline and taxane treatment are not required 〔PAGA II, B〕
-      ・A PARP inhibitor appears more effective when used earlier 〔NCCN〕
-      ・In Japan olaparib is licensed only after an anthracycline and a taxane 〔PAGA〕
+      ・A PARP inhibitor replaces chemotherapy from first to third line once endocrine therapy is no longer effective 〔ASCO〕 〔ABC8 Expert opinion/A〕, and appears more effective earlier 〔NCCN〕
+      ・Complete endocrine resistance and prior anthracycline and taxane are not required 〔PAGA II, B〕
+      ・In Japan, olaparib is licensed only after an anthracycline and a taxane 〔PAGA〕
     ~ OlympiAD {pmid 28578601}
     ~ EMBRACA {pmid 30110579}
-    ⑤ Germline PALB2 or somatic BRCA1/2 variant: olaparib 〔PAGA〕 〔ESMO II, B〕 〔ABC8 II/B〕 or talazoparib 〔ESMO II, B〕 can be considered
-      ・For germline PALB2, olaparib follows previous chemotherapy 〔NCCN 2A〕
-      ・For a somatic BRCA1/2 variant, olaparib is useful in certain circumstances 〔NCCN 2B〕
-      ・Neither drug has an EMA or FDA licence for germline PALB2 〔ESMO〕
-    ⑥ No targetable alteration: exemestane with everolimus 〔PAGA I, B〕 〔ESMO I, B〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕, fulvestrant or tamoxifen with everolimus 〔PAGA II, B〕 〔ESMO II, B〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕, fulvestrant with gedatolisib, with or without palbociclib 〔NCCN 1, preferred〕 〔ABC8 I/B〕, a change of CDK4/6 inhibitor with fulvestrant 〔ESMO II, C〕, or fulvestrant alone 〔ESMO I, C〕 〔ASCO〕 〔NCCN 2A〕
-      ・Everolimus is also an option irrespective of tumour genomics 〔PAGA〕 〔ASCO〕 〔NCCN〕
-      ・Gedatolisib is for PIK3CA wild-type disease after endocrine therapy with a CDK4/6 inhibitor and no chemotherapy for advanced disease, where approved 〔ABC8〕
-      ・Fulvestrant or tamoxifen with everolimus has no EMA or FDA licence 〔ESMO〕
-      ・Everolimus is not given again after progression on an everolimus regimen 〔NCCN〕 〔ABC8 NA/E〕
-      ・CDK4/6 inhibitor rechallenge may be possible after a treatment-free interval of 12 months 〔PAGA〕
-      ・A second CDK4/6 inhibitor is less preferred, and is reserved for patients with no other targeted option who had more than 12 months on the first, with both drugs changed 〔ABC8 II/C〕
+    ⑤ Germline PALB2 or somatic BRCA1/2 variant: olaparib 〔PAGA〕 〔ESMO II, B〕 〔ABC8 II/B〕 or talazoparib 〔ESMO II, B〕 as an option
+      ・Olaparib is given after previous chemotherapy for germline PALB2 〔NCCN 2A〕 and is useful in certain circumstances for somatic BRCA1/2 〔NCCN 2B〕
+      ・Neither drug holds an EU or US licence for germline PALB2 〔ESMO〕
+    ⑥ No targetable alteration: exemestane with everolimus 〔PAGA I, B〕 〔ESMO I, B〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕, fulvestrant or tamoxifen with everolimus 〔PAGA II, B〕 〔ESMO II, B〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕, fulvestrant with gedatolisib (with or without palbociclib) 〔NCCN 1, preferred〕 〔ABC8 I/B〕, a different CDK4/6 inhibitor with fulvestrant 〔ESMO II, C〕, or fulvestrant alone 〔ESMO I, C〕 〔ASCO〕 〔NCCN 2A〕
+      ・Everolimus is also an option irrespective of tumour genomics 〔PAGA〕 〔ASCO〕 〔NCCN〕, and is not reused after progression on everolimus 〔NCCN〕 〔ABC8 NA/E〕
+      ・Gedatolisib applies to PIK3CA wild-type disease after a CDK4/6 inhibitor without prior chemotherapy for advanced disease, where approved 〔ABC8〕
+      ・Fulvestrant or tamoxifen with everolimus holds no EU or US licence 〔ESMO〕
+      ・CDK4/6 inhibitor rechallenge is considered after a 12-month treatment-free interval 〔PAGA〕
+      ・A second CDK4/6 inhibitor is reserved for patients with no other targeted option after more than 12 months on the first, switching both drugs 〔ABC8 II/C〕
     ~ BOLERO-2 {pmid 22149876}
     ~ TAMRAD {pmid 22565002}
     ~ MAINTAIN {pmid 37207300}
@@ -206,81 +197,79 @@ course: Systemic treatment of HR+ HER2- metastatic breast cancer | parallel
     - PACE {pmid 38513188}
     - PALMIRA {pmid 40294349}
     ~ VIKTORIA-1 {pmid 41802242}
-    ※ In endocrine-sensitive disease, endocrine therapy continues with agents not yet received for metastatic disease 〔PAGA III, B〕 〔ESMO III, B〕, including tamoxifen, megestrol acetate or oestradiol in indolent disease 〔ASCO〕 〔NCCN 2A〕
-    ※ The choice between endocrine-based and other treatment rests on disease aggressiveness and extent, organ function, the response to previous endocrine therapy, mutation status and toxicity 〔PAGA〕 〔ESMO V, B〕
-      ・With both a PI3K pathway alteration and an ESR1 mutation, either targeted treatment can come first 〔ABC8 Expert opinion/C〕
-    ° Toxicity of note: hyperglycaemia with PI3K pathway and mTOR inhibitors, monitored with glycaemia and lipids from baseline 〔ABC8 II/A〕, and weekly in the first 4 weeks of alpelisib, which is withheld in uncontrolled diabetes 〔ASCO〕
-    ° Toxicity of note: stomatitis with everolimus, prevented by a steroid mouthwash 〔PAGA〕 〔ESMO V, A〕
+    ※ In endocrine-sensitive disease, endocrine therapy continues with agents not previously used for metastatic disease 〔PAGA III, B〕 〔ESMO III, B〕, including tamoxifen, megestrol acetate or oestradiol in indolent disease 〔ASCO〕 〔NCCN 2A〕
+    ※ Choice between endocrine-based and other therapy depends on disease burden, organ function, prior endocrine response, mutation status and toxicity 〔PAGA〕 〔ESMO V, B〕
+      ・With both a PI3K pathway alteration and an ESR1 mutation, either targeted treatment may be used first 〔ABC8 Expert opinion/C〕
+    ° Toxicity of note: hyperglycaemia occurs with PI3K pathway and mTOR inhibitors, monitored with glycaemia and lipids from baseline 〔ABC8 II/A〕
+      ・With alpelisib, glycaemia is checked weekly for 4 weeks, and treatment is withheld in uncontrolled diabetes 〔ASCO〕
+      ・Stomatitis with everolimus is prevented using a steroid mouthwash 〔PAGA〕 〔ESMO V, A〕
     next: First cytotoxic line in endocrine-resistant disease
   First cytotoxic line in endocrine-resistant disease
     branch: CYT
-    ① HER2-low: trastuzumab deruxtecan after two or more lines of endocrine therapy for metastatic disease, or after one line with progression within 6 months of endocrine therapy and a CDK4/6 inhibitor or within 24 months of adjuvant endocrine therapy 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/A〕, or single-agent chemotherapy 〔PAGA V, B〕 〔ESMO I, B〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
-      ・One previous endocrine-based line for metastatic disease is sufficient for trastuzumab deruxtecan 〔NCCN〕
+    ① HER2-low: trastuzumab deruxtecan 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/A〕, or single-agent chemotherapy 〔PAGA V, B〕 〔ESMO I, B〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
+      ・Trastuzumab deruxtecan is given after two or more metastatic endocrine lines, or one line with progression within 6 months of a CDK4/6 inhibitor or 24 months of adjuvant endocrine therapy 〔ESMO I, A〕 〔ABC8 I/A〕
+      ・One prior metastatic endocrine-based line is sufficient 〔NCCN〕
     ~ DESTINY-Breast06 {pmid 39282896}
-    ② HER2-ultralow: single-agent chemotherapy 〔PAGA V, B〕 〔ESMO I, B〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕, or trastuzumab deruxtecan after the same endocrine therapy as in HER2-low disease 〔ESMO I, A〕 〔NCCN 2A〕
-      ・More data are needed before trastuzumab deruxtecan can be recommended in HER2-ultralow disease 〔ABC8 I/C〕
-    ③ HER2 0 without membrane staining: single-agent chemotherapy 〔PAGA V, B〕 〔ESMO I, B〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
-    ※ At least two lines of endocrine-based therapy precede chemotherapy in endocrine-sensitive disease 〔PAGA V, A〕 〔ESMO V, B〕
-      ・Cytotoxic therapy follows up to three endocrine regimens without clinical benefit, or symptomatic visceral disease 〔NCCN 2A〕
-      ・After progression within 3 months on any endocrine-based line, the next line is usually not endocrine-based unless a targetable alteration is found 〔ABC8 Expert opinion/NA〕
-    ※ In endocrine-resistant disease, chemotherapy or an antibody-drug conjugate follows once targeted agents have been used or ruled out 〔ESMO V, B〕
-    ※ Sacituzumab govitecan is not recommended as the first cytotoxic treatment 〔ABC8 I/E〕
+    ② HER2-ultralow: single-agent chemotherapy (ratings as above), or trastuzumab deruxtecan under the same endocrine-therapy criteria as HER2-low disease 〔ESMO I, A〕 〔NCCN 2A〕
+      ・Evidence remains insufficient to recommend trastuzumab deruxtecan in HER2-ultralow disease 〔ABC8 I/C〕
+    ③ HER2 0 without membrane staining: single-agent chemotherapy (ratings as above)
+    ※ In endocrine-sensitive disease, at least two endocrine-based lines precede chemotherapy 〔PAGA V, A〕 〔ESMO V, B〕
+      ・Up to three endocrine regimens without clinical benefit, or symptomatic visceral disease, prompt cytotoxic therapy 〔NCCN 2A〕
+      ・After progression within 3 months on any endocrine-based line, non-endocrine therapy is usual unless a targetable alteration is found 〔ABC8 Expert opinion/NA〕
+    ※ In endocrine-resistant disease, chemotherapy or an antibody-drug conjugate is started once targeted agents are used or excluded 〔ESMO V, B〕
+    ※ Sacituzumab govitecan is not recommended as first cytotoxic treatment 〔ABC8 I/E〕
       - ASCENT-07 {url https://doi.org/10.1158/1557-3265.SABCS25-GS1-09}
-    ※ Progression is declared on unequivocal evidence, and a rise in tumour markers alone does not define it 〔ASCO〕 〔NCCN〕
-    ° Toxicity of note: interstitial lung disease with trastuzumab deruxtecan, with regular monitoring that includes CT surveillance 〔NCCN〕 〔ABC8 I/A〕
+    ※ Progression is declared on unequivocal evidence, and rising tumour markers alone do not define progression 〔ASCO〕 〔NCCN〕
+    ° Toxicity of note: interstitial lung disease occurs with trastuzumab deruxtecan and requires regular monitoring including CT surveillance 〔NCCN〕 〔ABC8 I/A〕
     next: After at least one line of chemotherapy for metastatic disease
   After at least one line of chemotherapy for metastatic disease
     branch: CYT pale
-    ① HER2-low: trastuzumab deruxtecan, when not given before 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
-      ・Trastuzumab deruxtecan is also an option in HER2-ultralow disease 〔NCCN 2A〕
-      ・In March 2023 trastuzumab deruxtecan was unavailable in most of the ten countries of the PAGA panel 〔PAGA〕
+    ① HER2-low or HER2-ultralow: trastuzumab deruxtecan when not used previously 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
+      ・In HER2-ultralow disease, trastuzumab deruxtecan is a category 2A option 〔NCCN 2A〕
     + DESTINY-Breast04 {pmid 35665782}
     ② Any HER2-negative status: sacituzumab govitecan 〔ESMO I, B〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕, datopotamab deruxtecan 〔ESMO I, B〕 〔NCCN 2A〕, or further single-agent chemotherapy 〔ESMO I, B〕 〔NCCN 2A〕
-      ・Sacituzumab govitecan follows at least two lines of chemotherapy 〔PAGA〕 〔ASCO〕 〔NCCN〕, one of them a taxane 〔PAGA〕 〔NCCN〕
-      ・Sacituzumab govitecan is for patients who are not candidates for trastuzumab deruxtecan 〔NCCN〕
-      ・Datopotamab deruxtecan is not a preferred option, since it did not improve overall survival 〔NCCN〕 〔ABC8 I/C〕
+      ・Sacituzumab govitecan is given after at least two chemotherapy lines 〔PAGA〕 〔ASCO〕 〔NCCN〕, including a taxane 〔PAGA〕 〔NCCN〕, when trastuzumab deruxtecan is unsuitable 〔NCCN〕
+      ・Datopotamab deruxtecan is not preferred because it did not improve overall survival 〔NCCN〕 〔ABC8 I/C〕
     + TROPiCS-02 {pmid 36027558}
     ~ TROPION-Breast01 {pmid 39265124}
-    ※ After progression on one antibody-drug conjugate, another not yet given can follow 〔ESMO〕
-      ・Routine sequencing of antibody-drug conjugates is not recommended 〔ABC8 Expert opinion/C〕
+    ※ After progression on one antibody-drug conjugate, another not previously used can be considered 〔ESMO〕
+      ・Routine antibody-drug conjugate sequencing is not recommended 〔ABC8 Expert opinion/C〕, and the benefit of datopotamab deruxtecan after another is unknown 〔NCCN〕
       ・Trastuzumab deruxtecan is the preferred antibody-drug conjugate when one is given 〔ABC8 I/A〕
-      ・The benefit of datopotamab deruxtecan after another antibody-drug conjugate is unknown 〔NCCN〕
-    ° Toxicity of note: diarrhoea and nausea with sacituzumab govitecan, which need patient education and prophylaxis 〔ABC8 I/B〕, and with datopotamab deruxtecan, mouthwashes for stomatitis and ophthalmological surveillance 〔ABC8〕
+    ° Toxicity of note: diarrhoea and nausea occur with sacituzumab govitecan and require prophylaxis 〔ABC8 I/B〕
+      ・With datopotamab deruxtecan, mouthwashes for stomatitis and ophthalmological surveillance are required 〔ABC8〕
 
 panel: Bone-modifying agents
-  ① Bone metastases, with or without symptoms: denosumab or a bisphosphonate, with systemic therapy 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕
+  ① Bone metastases, with or without symptoms: denosumab or a bisphosphonate with systemic therapy 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕
     ・Denosumab every 4 weeks delays skeletal events more than zoledronic acid 〔PAGA I, B〕 〔ESMO I, A〕
-    ・Denosumab, zoledronic acid and pamidronate are equal options, for an expected survival of 3 months or more and adequate renal function 〔NCCN 1〕
-    ・Zoledronic acid is given every 12 weeks in stable disease after 3 to 6 monthly doses 〔PAGA I, B〕, after 9 months or more 〔ESMO I, B〕, or from the start 〔NCCN 1〕
-    ・Treatment can be interrupted after 2 years in patients in remission 〔PAGA II, B〕 〔ESMO II, B〕
-    ・Treatment can continue beyond 2 years, with limited safety data 〔NCCN〕
+    ・Denosumab, zoledronic acid and pamidronate are equal options with expected survival of 3 months or more and adequate renal function 〔NCCN 1〕
+    ・Zoledronic acid is given every 12 weeks from the start 〔NCCN 1〕, whereas in stable disease it steps down after 3 to 6 monthly doses 〔PAGA I, B〕 or 9 months or more 〔ESMO I, B〕
+    ・Interruption after 2 years is an option in remission 〔PAGA II, B〕 〔ESMO II, B〕
+    ・Continuation beyond 2 years has limited safety data 〔NCCN〕
   ~ Stopeck 2010 {pmid 21060033}
   ~ ZOOM {pmid 23684411}
   ~ OPTIMIZE-2 {pmid 28125763}
   ~ CALGB 70604 {pmid 28030702}
-  ※ A dental examination with any dental treatment needed precedes the first dose, and calcium and vitamin D are given 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 1〕
-    ・With a bisphosphonate, calcium is 1200 to 1500 mg and vitamin D3 400 to 800 IU daily, and serum creatinine is measured before each dose 〔NCCN〕
-    ・With denosumab, supplements start before the first dose 〔NCCN〕
-  ° Toxicity of note: osteonecrosis of the jaw with both classes, and hypocalcaemia with denosumab 〔NCCN〕
+  ※ Dental examination and treatment precede the first dose, with calcium and vitamin D supplementation 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 1〕
+    ・With a bisphosphonate, calcium 1200 to 1500 mg and vitamin D3 400 to 800 IU daily are given with serum creatinine checked before each dose, and supplements start before denosumab 〔NCCN〕
+  ° Toxicity of note: osteonecrosis of the jaw occurs with both classes, and hypocalcaemia with denosumab 〔NCCN〕
 
 panel: De novo stage IV disease, surgery of the primary tumour
-  ① No local symptoms: systemic therapy, without routine locoregional treatment of the primary tumour 〔PAGA II, D〕 〔ESMO II, D〕 〔NCCN〕
-    ・Surgery may be considered for patients with bone-only metastases, a good response to systemic therapy, age under 55 or oligometastatic disease 〔PAGA II, B〕
-    ・Surgery can be considered after multidisciplinary discussion by patient preference, in disease responding to systemic therapy, or to improve quality of life 〔ESMO V, C〕 〔NCCN〕 〔ABC8 I/C〕
+  ① No local symptoms: systemic therapy without routine locoregional treatment of the primary tumour 〔PAGA II, D〕 〔ESMO II, D〕 〔NCCN〕
+    ・Surgery may be considered for bone-only metastases, good systemic response, age under 55 or oligometastatic disease 〔PAGA II, B〕
+    ・It may also be considered by patient preference in responding disease or to improve quality of life 〔ESMO V, C〕 〔NCCN〕 〔ABC8 I/C〕
   - Tata Memorial trial {pmid 26363985}
   - ABCSG-28 POSYTIVE {pmid 31082916}
   + MF07-01 {pmid 29777404}
   - ECOG-ACRIN E2108 {pmid 34995128}
-  ② Local symptoms from the primary tumour: locoregional treatment is considered 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN〕
+  ② Local symptoms from the primary tumour: locoregional treatment considered 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN〕
     ・Surgery requires complete local clearance and no immediately life-threatening disease elsewhere, and radiotherapy is an alternative 〔NCCN〕
   ※ The decision is made in a multidisciplinary team 〔PAGA II, B〕 〔ESMO II, B〕
 
 panel: Oligometastatic disease
-  ① Systemic therapy first, with local treatment decided by the response 〔PAGA V, C〕 〔ESMO V, B〕, as multimodality treatment planned in a multidisciplinary team 〔PAGA V, B〕 〔ESMO V, B〕
+  ① Systemic therapy first, with multimodality local treatment decided by response in a multidisciplinary team 〔PAGA V, B〕 〔ESMO V, B〕
     ・Ablation of metastases may be considered 〔PAGA II, C〕 〔ESMO II, C〕
-    ・Routine ablation of asymptomatic lesions is not recommended outside a trial, since it has not prolonged progression-free or overall survival 〔NCCN〕 〔ABC8 II/D〕
-    ・In de novo disease with favourable features, locoregional treatment of the primary tumour with ablation of all metastases may be considered 〔NCCN〕
+    ・Routine ablation of asymptomatic lesions is not recommended outside a trial because it has not prolonged progression-free or overall survival 〔NCCN〕 〔ABC8 II/D〕
+    ・De novo presentation with favourable features is an exception where combining metastasis ablation with primary-tumour treatment may be considered 〔NCCN〕
   - NRG BR002 {pmid 42842849}
   + SABR-COMET {pmid 30982687}
-  ※ Oligometastatic disease is up to five lesions, not necessarily in one organ, that local treatment can bring to complete remission 〔ABC8 Expert opinion/NA〕
-
+  ※ Oligometastatic disease is up to five lesions, not necessarily in one organ, amenable to complete remission with local treatment 〔ABC8 Expert opinion/NA〕

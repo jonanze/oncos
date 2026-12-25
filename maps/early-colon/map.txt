@@ -29,43 +29,42 @@ branch: AF | After resection | sage
 
 course: Localised colon cancer
   Clinical stage I to III
-    MMR or MSI on the biopsy of every tumour 〔NCCN 2A〕 〔JSCCR A, 1〕
-    Non-obstructing T1–3: upfront colectomy
-    ※ DPYD testing before a fluoropyrimidine is an option
+    ① MMR or MSI testing on the biopsy of every tumour 〔JSCCR A, 1〕 〔NCCN 2A〕
+    ② Non-obstructing cT1–3 tumour: upfront colectomy
+    ※ DPYD testing before fluoropyrimidine chemotherapy is an option
     next: Obstructing cancer
-    next: cT4b or bulky nodes, pMMR
-    next: T4 or bulky, dMMR
+    next: cT4b or bulky nodes, pMMR or MSS
+    next: cT4 or bulky nodes, dMMR or MSI-H
   Obstructing cancer
     branch: OB
-    ① Colectomy or diversion 〔NCCN 2A〕
-    ② Stent as a bridge to colectomy 〔NCCN 2A〕 〔JSCCR B, 2〕 〔ESMO II〕
+    ① Obstructing cancer: colectomy or diversion 〔NCCN 2A〕, or stenting as a bridge to colectomy 〔JSCCR B, 2〕 〔ESMO II〕 〔NCCN 2A〕
       ・Stenting is not recommended when systemic therapy is planned 〔JSCCR B, 2〕
     ~ ESCO {pmid 27924392}
     next: Colectomy
-  cT4b or bulky nodes, pMMR
+  cT4b or bulky nodes, pMMR or MSS
     branch: pMMR pale
     ① FOLFOX or CAPOX, then colectomy 〔NCCN 2A〕
     ~ FOxTROT {pmid 36657089}
     - NeoCol {pmid 41779406}
     next: Colectomy
-  T4 or bulky, dMMR
+  cT4 or bulky nodes, dMMR or MSI-H
     branch: dMMR pale
     ① Checkpoint inhibitor, then colectomy 〔NCCN 2A, preferred〕
     ~ NICHE-2 {pmid 38838311}
-    ※ Less tumour regression with chemotherapy first
+    ※ Less tumour regression occurs with chemotherapy before surgery
       ~ FOxTROT {pmid 36657089}
     next: Colectomy
   Colectomy
-    ① En bloc regional nodes, at least 12 〔NCCN 2A〕 〔ESMO I, A〕
-      ・D2 for cT1, D2 or D3 for cT2, D3 for cT3–T4a or node-positive 〔JSCCR〕
-    ② Laparoscopic or robotic colectomy by an experienced surgeon 〔NCCN 2A〕 〔ESMO I, C〕
-      ・Robotic colectomy 〔JSCCR C, 2〕
+    ① En bloc regional lymph node dissection, at least 12 nodes examined 〔ESMO I, A〕 〔NCCN 2A〕
+      ・D2 dissection is performed for cT1, D2 or D3 for cT2, and D3 for cT3 to T4a or node-positive disease 〔JSCCR〕
+    ② Laparoscopic or robotic colectomy by an experienced surgeon 〔ESMO I, C〕 〔NCCN 2A〕
+      ・Robotic colectomy is an option 〔JSCCR C, 2〕
     ~ JCOG0404 {pmid 28404155}
     ~ COLOR {pmid 19071061}
     ~ CLASICC {pmid 17634484}
     ~ COST [t-laparoscopic-colectomy-trial]
     ※ Tis or cT1 with slight submucosal invasion: endoscopic resection 〔JSCCR〕
-      ・Colectomy afterwards for T1b, LVI, poor differentiation or BD2–3 〔JSCCR B, 2〕
+      ・Colectomy is recommended afterwards for pT1b, lymphovascular invasion, poor differentiation or tumour budding grade 2 or 3 〔JSCCR B, 2〕
     next: Stage I and II, pMMR
     next: Stage III, pMMR
     next: Stage 0 to II, dMMR
@@ -73,27 +72,26 @@ course: Localised colon cancer
   Stage I and II, pMMR
     branch: pMMR pale
     ① Stage I: observation 〔NCCN 2A〕
-    ② Low-risk II: observation 〔NCCN 2A, preferred〕 〔ESMO I, A〕 〔JSCCR A, 2〕
-    ③ High-risk II: fluoropyrimidine, CAPOX or FOLFOX, or observation 〔NCCN 2A〕 〔ESMO I, C〕 〔JSCCR B, 2〕
+    ② Low-risk stage II: observation 〔JSCCR A, 2〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕
+    ③ High-risk stage II: fluoropyrimidine, CAPOX or FOLFOX, or observation 〔JSCCR B, 2〕 〔ESMO I, C〕 〔NCCN 2A〕
     + QUASAR {pmid 18083404}
     - MOSAIC {pmid 15175436}
-    ※ Stage II: ctDNA-guided treatment was non-inferior in one randomised phase 2 trial
-      ・Not for treatment decisions outside a trial 〔NCCN 2A〕
+    ※ Stage II: circulating tumour DNA-guided treatment was non-inferior in one randomised phase II trial
+      ・Circulating tumour DNA is not used for treatment decisions outside a trial 〔NCCN 2A〕
       ~ DYNAMIC {pmid 35657320}
       * GALAXY {pmid 36646802}
     next: Exercise and aspirin after resection
   Stage III, pMMR
     branch: pMMR
-    ① CAPOX or FOLFOX 〔NCCN 2A, preferred〕 〔ESMO I, A〕 〔JSCCR A, 1〕
-    ② Capecitabine or 5-FU/LV for 6 months 〔JSCCR A, 2〕
-    ※ Japan only: S-1 or UFT with LV 〔JSCCR A, 2〕
+    ① Stage III: CAPOX or FOLFOX 〔JSCCR A, 1〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕, or capecitabine or 5-FU with leucovorin for 6 months 〔JSCCR A, 2〕
+    ※ Japan only: S-1 or UFT with leucovorin 〔JSCCR A, 2〕
       ~ ACTS-CC {pmid 24942277}
       - JCOG0910 {pmid 29079411}
     ※ FLOX is not recommended
       ~ NSABP C-07 {pmid 17470851}
-    ※ Age 70 or over
+    ※ Age 70 years or older: adding oxaliplatin to a fluoropyrimidine showed no significant disease-free or overall survival benefit in pooled adjuvant trials
       - ACCENT 2013 {pmid 23733765}
-    ※ Age 80 or over: no oxaliplatin 〔JSCCR C, 2〕
+    ※ Age 80 years or older: oxaliplatin is not recommended 〔JSCCR C, 2〕
     + MOSAIC {pmid 15175436}
     + NO16968 {pmid 21383294}
     ~ X-ACT {pmid 15987918}
@@ -102,15 +100,14 @@ course: Localised colon cancer
     next: Exercise and aspirin after resection
   Stage 0 to II, dMMR
     branch: dMMR pale
-    ① 0–IIB: observation 〔NCCN 2A〕
-    ② IIC: observation, or treatment as for low-risk stage III 〔NCCN 2A〕
-    ※ A fluoropyrimidine alone is not effective
+    ① Stage 0 to IIB: observation 〔NCCN 2A〕
+    ② Stage IIC: observation, or treatment as for low-risk stage III 〔NCCN 2A〕
+    ※ A fluoropyrimidine alone is not effective in dMMR or MSI-H stage II disease
       - Sargent 2010 {pmid 20498393}
     next: Exercise and aspirin after resection
   Stage III, dMMR
     branch: dMMR
-    ① FOLFOX or CAPOX with atezolizumab 〔NCCN 2A, preferred〕
-    ② CAPOX or FOLFOX 〔NCCN 2A〕
+    ① Stage III dMMR or MSI-H: FOLFOX or CAPOX with atezolizumab 〔NCCN 2A, preferred〕, or CAPOX or FOLFOX alone 〔NCCN 2A〕
     ~ ATOMIC {pmid 41880612}
     next: Exercise and aspirin after resection
   Exercise and aspirin after resection
@@ -131,8 +128,8 @@ panel: High-risk stage II > Stage I and II, pMMR
   | Close or positive margins | ✓ | - | - |
   | High-grade tumour budding | ✓ | - | - |
   | CEA above 5 ng/mL (5 µg/L) before surgery | - | Minor | - |
-  | High risk | Any one | Any major, or several minor | Not defined |
-  ※ One minor feature alone is intermediate risk 〔ESMO〕
+  | High risk | Any one feature | Any major, or several minor features | Not defined |
+  ※ One minor feature alone indicates intermediate risk 〔ESMO〕
 
 panel: High-risk stage III > Stage III, pMMR
   | Risk group | T and N |

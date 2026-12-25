@@ -27,6 +27,8 @@
 #     〔STS statement〕 STS 2026 expert consensus on multimodal treatment (Velotta); statements are ungraded (Delphi, at least 75% agreement), so the tag gives the statement number
 #     〔JLCS evidence, strength〕 Japan Lung Cancer Society guideline 2025 (web edition), part 2 pleural mesothelioma:
 #       diagnosis CQ1–14, treatment CQ1–15; strength 1 strong or 2 weak, evidence A to D (Jonan 2026-11-11)
+#   Historical provenance: ESMO 2022 predates MARS 2 and KEYNOTE-483; bevacizumab maintenance is graded in the ESMO
+#     algorithm only; JLCS 2025 retains surgery recommendation after reviewing MARS and MARS 2.
 #   Independent review 2026-11-10; accepted items applied
 
 map: Mesothelioma
@@ -38,199 +40,170 @@ source: STS {url https://doi.org/10.1016/j.athoracsur.2026.03.074}
 source: JLCS {url https://www.haigan.gr.jp/publication/guideline/examination/2025/}
 branch: NE | Non-epithelioid | violet
 branch: EP | Epithelioid | blue
-branch: PS | PS 2 or more | sand
+branch: PS | ECOG PS 2 or more | sand
 branch: MT | Maintenance | sage
 branch: SL | Second line | rose
 
 band: Diagnosis and staging
   ① Thoracoscopic biopsy when treatment is planned 〔ESMO III, B〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕 〔STS 1.1〕
-  ・Surgical pleural biopsy under general anaesthesia, with adequate tissue 〔JLCS C, 1〕
-  ・As few incisions as possible, placed in line with any later thoracotomy 〔STS 1.2〕
-  ・Biopsy even when pleural fluid cytology is negative 〔STS 1.4〕
-  ・Core needle biopsy when surgical biopsy is not possible 〔ASCO Moderate, Strong〕
-  ・CT-guided needle biopsy for a mass when surgical biopsy is not suitable 〔JLCS C, 1〕
-  ・Blood markers and effusion markers, including hyaluronic acid, do not establish the diagnosis 〔JLCS D, 1〕
-  ② Histological subtype reported: epithelioid, sarcomatoid or biphasic 〔ESMO IV, A〕 〔ASCO High, Strong〕
-  ・The sarcomatoid percentage in biphasic tumours 〔ASCO Moderate, Strong〕
-  ・BAP1 and MTAP immunohistochemistry when the diagnosis is uncertain, including suspected mesothelioma in situ 〔ESMO IV, A〕 〔ASCO Moderate, Conditional〕
-  ・BAP1 and MTAP immunohistochemistry with CDKN2A FISH to separate epithelioid mesothelioma from reactive proliferation 〔JLCS B, 1〕
-  ・BAP1 and MTAP immunohistochemistry on effusion cytology 〔JLCS B, 1〕
-  ・An immunohistochemistry panel of at least two positive and two negative markers to separate epithelioid mesothelioma from lung adenocarcinoma 〔JLCS B, 1〕
-  ・Grade reported for epithelioid tumours 〔JLCS C, 2〕
+  ・Surgical pleural biopsy under general anaesthesia with adequate tissue is recommended 〔JLCS C, 1〕
+  ・Incisions should be as few as possible and placed in line with any later thoracotomy 〔STS 1.2〕
+  ・Biopsy is recommended even when pleural fluid cytology is negative 〔STS 1.4〕
+  ・Core needle biopsy is recommended when surgical biopsy is not possible 〔ASCO Moderate, Strong〕
+  ・CT-guided needle biopsy is recommended for a mass when surgical biopsy is unsuitable 〔JLCS C, 1〕
+  ・Blood and effusion markers, including hyaluronic acid, do not establish the diagnosis 〔JLCS D, 1〕
+  ② Histological subtype reporting: epithelioid, sarcomatoid or biphasic 〔ESMO IV, A〕 〔ASCO High, Strong〕
+  ・The sarcomatoid percentage is reported in biphasic tumours 〔ASCO Moderate, Strong〕
+  ・BAP1 and MTAP immunohistochemistry is used when diagnosis is uncertain, including suspected mesothelioma in situ 〔ESMO IV, A〕 〔ASCO Moderate, Conditional〕, on effusion cytology, and with CDKN2A FISH to separate epithelioid mesothelioma from reactive proliferation 〔JLCS B, 1〕
+  ・An immunohistochemistry panel of at least two positive and two negative markers distinguishes epithelioid mesothelioma from lung adenocarcinoma 〔JLCS B, 1〕
+  ・Tumour grade is reported for epithelioid tumours 〔JLCS C, 2〕
   ③ Contrast CT of chest and upper abdomen 〔ESMO III, B〕 〔ASCO Moderate, Strong〕 〔JLCS C, 1〕
-  ・PET-CT for staging 〔JLCS C, 1〕, in every patient 〔STS 2.1〕
+  ・PET-CT is recommended for staging in every patient 〔STS 2.1〕 〔JLCS C, 1〕, is required when surgery is considered 〔ESMO III, B〕, and is optional otherwise 〔ASCO Moderate, Strong〕
   ・MRI is not added to CT 〔JLCS D, 1〕
-  ・PET-CT is required when surgery is considered 〔ESMO III, B〕
-  ・PET-CT at staging, optional when surgery is not considered 〔ASCO Moderate, Strong〕
-  ④ EBUS or mediastinoscopy when imaging suggests nodal disease, laparoscopy when abdominal disease is suspected 〔ASCO Moderate, Strong〕 〔STS 2.2, 11.1〕
-  ⑤ Response by modified RECIST 1.1 for mesothelioma 〔ASCO Moderate, Strong〕
-  ⑥ PD-L1 and tumour mutational burden do not select patients for immunotherapy 〔ESMO I, D〕 〔ASCO Moderate, Conditional〕
-  ・MSI also does not select patients 〔ASCO Moderate, Conditional〕
-  ⑦ Germline testing for every patient 〔ASCO High, Strong〕
-  ・Germline testing as an option 〔NCCN 2A〕
-  ・With pretest genetic counselling 〔ASCO Low, Strong〕
+  ④ EBUS or mediastinoscopy when imaging suggests nodal disease, and laparoscopy when abdominal disease is suspected 〔ASCO Moderate, Strong〕 〔STS 2.2, 11.1〕
+  ⑤ Response assessment by modified RECIST 1.1 for mesothelioma 〔ASCO Moderate, Strong〕
+  ⑥ PD-L1 and tumour mutational burden do not predict benefit from immunotherapy 〔ESMO I, D〕 〔ASCO Moderate, Conditional〕
+  ・MSI also does not predict benefit from immunotherapy 〔ASCO Moderate, Conditional〕
+  ⑦ Germline testing with pretest genetic counselling 〔ASCO Low, Strong〕 for every patient 〔ASCO High, Strong〕
+  ・Germline testing is an option 〔NCCN 2A〕
   ・Germline testing is not indicated for a BAP1-deficient tumour without a family history suggesting BAP1 syndrome 〔ESMO V, D〕
-  ※ Tumour genomic testing
-  ・Not routine 〔ESMO III, D〕 〔ASCO Low, Conditional〕
-  ・A multigene panel, including NTRK and ALK 〔NCCN 2A〕
+  ※ Tumour genomic testing is not routine 〔ESMO III, D〕 〔ASCO Low, Conditional〕
+  ・A multigene panel, including NTRK and ALK, is an option 〔NCCN 2A〕
 
 band: Surgery
-  ① Surgery is not recommended on anatomic resectability alone 〔ASCO High, Strong〕
-  ・Only for highly selected patients with clinical T1–3 N0 epithelioid disease 〔ASCO Moderate, Strong〕
-  ・Clinical stage I–IIIA when macroscopic complete resection is expected 〔JLCS C, 1〕
-  ・Surgery for biphasic disease 〔JLCS C, 2〕
-  ・Within multimodality treatment after MDT review in an expert centre 〔ESMO III, C〕 〔STS 3.1, 4.1〕
-  ・Only for cT1–2 N0 epithelioid disease 〔NCCN 2A〕
+  ① Surgery is not recommended on anatomical resectability alone 〔ASCO High, Strong〕
+  ・Surgery is limited to clinical T1 to T3 N0 epithelioid disease 〔ASCO Moderate, Strong〕
+  ・Eligibility is further narrowed to cT1 to T2 N0 epithelioid disease 〔NCCN 2A〕
+  ・Clinical stage I to IIIA when macroscopic complete resection is expected, and biphasic disease 〔JLCS C, 2〕, may be considered 〔JLCS C, 1〕
+  ・Surgery is performed within multimodality treatment after multidisciplinary team review in an expert centre 〔ESMO III, C〕 〔STS 3.1, 4.1〕
   ② Extended pleurectomy decortication rather than extrapleural pneumonectomy 〔ESMO III, B〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕
-  ・Pleurectomy decortication or extended pleurectomy decortication 〔STS 7.1〕
-  ・Pleurectomy decortication 〔JLCS C, 1〕, or extrapleural pneumonectomy 〔JLCS C, 2〕
-  ・Complete macroscopic resection as the aim 〔STS 9.1〕
-  ・Partial debulking by any approach is not recommended 〔STS 9.3〕
+  ・Pleurectomy decortication or extended pleurectomy decortication is recommended 〔STS 7.1〕
+  ・Pleurectomy decortication carries a stronger recommendation 〔JLCS C, 1〕 than extrapleural pneumonectomy 〔JLCS C, 2〕
+  ・Macroscopic complete resection is the aim, and partial debulking by any approach is not recommended 〔STS 9.1, 9.3〕
   ・Surgery is not recommended for sarcomatoid disease 〔ASCO Moderate, Strong〕 〔JLCS C, 2〕
-  ③ Platinum and pemetrexed before or after surgery, 4 to 6 cycles 〔ASCO High, Strong〕 〔STS 5〕
-  ・Cisplatin and pemetrexed before or after surgery 〔JLCS C, 1〕
+  ③ Platinum and pemetrexed before or after surgery for 4 to 6 cycles 〔ASCO High, Strong〕 〔STS 5〕
+  ・Cisplatin and pemetrexed before or after surgery is recommended 〔JLCS C, 1〕
   ・Surgery alone is insufficient 〔ASCO Moderate, Strong〕
-  ・Adjuvant treatment after upfront surgery 〔STS 6〕
+  ・Adjuvant systemic treatment is given after upfront surgery 〔STS 6〕
   ④ Lymph node dissection at surgery, including hilar, mediastinal, internal mammary, diaphragmatic, pericardial and intercostal stations 〔STS 8.1, 8.2〕
     ~ EORTC 1205 {pmid 38843916}
-  ※ Pleurectomy decortication or extended pleurectomy decortication added to chemotherapy shortened survival and increased serious adverse events
+  ※ Pleurectomy decortication or extended pleurectomy decortication added to chemotherapy shortened overall survival and increased serious adverse events
     - MARS 2 {pmid 38740044}
-  ※ ESMO 2022 predates MARS 2
-  ・Contraindications to surgery: sarcomatoid histology, contralateral or supraclavicular nodes and extrathoracic disease, without a stage limit 〔ESMO 2022〕
-  ・No evidence that surgery added to systemic therapy improves survival 〔NCCN 1.2027〕
-  ※ Surgery remains recommended after review of MARS and MARS 2 〔JLCS 2025〕
-  ・Surgeons, physicians and radiation oncologists experienced in mesothelioma are required 〔JLCS〕
-  ※ Lung-sparing surgery for selected patients 〔STS 2026〕
-  ・The MARS 2 result is attributed to CT-only staging and high 90-day mortality 〔STS〕
-  ・Surgery for confirmed ipsilateral N1 disease 〔STS 11.2〕, after EBUS or mediastinoscopy when imaging suggests N1 〔STS 11.1〕
-  ・Surgery is not recommended for contralateral or supraclavicular N2 disease 〔STS 11.3〕
-  ・NCCN 2.2026 text on surgery in N1 and N2 disease, cited by STS, was removed in NCCN 1.2027
+  ※ Sarcomatoid histology, contralateral or supraclavicular nodes, and extrathoracic disease are contraindications to surgery regardless of stage 〔ESMO〕
+  ・No evidence shows that surgery added to systemic therapy improves overall survival 〔NCCN〕
+  ※ Multimodality surgery in experienced mesothelioma centres remains recommended 〔JLCS〕
+  ※ Lung-sparing surgery remains an option after multidisciplinary review, including for confirmed ipsilateral N1 disease after EBUS or mediastinoscopy 〔STS 11.1, 11.2〕
+  ・The MARS 2 result has been attributed to CT-only staging and high 90-day mortality 〔STS〕
+  ・Contralateral or supraclavicular N2 disease is a contraindication to surgery 〔STS 11.3〕
   ※ Extrapleural pneumonectomy within trimodal therapy showed no benefit and possible harm
-  ・An option in highly selected patients in expert centres 〔ASCO Moderate, Strong〕
-  ・Only when pleurectomy decortication cannot clear the tumour and prognostic factors are favourable 〔STS 7.2〕
+  ・It is an option in expert centres only when pleurectomy decortication cannot clear the tumour and prognostic factors are favourable 〔ASCO Moderate, Strong〕 〔STS 7.2〕
     - MARS {pmid 21723781}
 
 band: Treatment around surgery
   ※ Adjuvant hemithoracic radiotherapy is not standard
-  ・An option in expert centres 〔ESMO II, D〕
-  ・An option after extrapleural pneumonectomy, preferably in expert centres 〔ASCO Moderate, Strong〕
-  ・Hemithoracic radiotherapy after extrapleural pneumonectomy 〔JLCS D, 2〕
-  ・3D conformal radiotherapy or IMRT 〔JLCS C, 2〕
+  ・It is an option in expert centres 〔ESMO II, D〕
+  ・It is an option after extrapleural pneumonectomy, preferably in expert centres 〔ASCO Moderate, Strong〕 〔JLCS D, 2〕
+  ・3D conformal radiotherapy or IMRT is used 〔JLCS C, 2〕
     - SAKK 17/04 {pmid 26538423}
-  ※ After pleurectomy decortication or lung-sparing surgery: hemithoracic IMRT 〔ASCO Moderate, Conditional〕, in experienced centres 〔NCCN 2A〕
+  ※ After pleurectomy decortication or lung-sparing surgery, hemithoracic IMRT is an option in experienced centres 〔ASCO Moderate, Conditional〕 〔NCCN 2A〕
   ・Radiotherapy is not recommended after pleurectomy decortication or without surgery 〔JLCS D, 2〕
   ・Radiotherapy is not recommended before lung-sparing surgery 〔ASCO Low, Strong〕
     + Trovo 2021 {pmid 33259933}
   ※ Neoadjuvant immunotherapy is an option 〔ASCO Low, Conditional〕
-  ・Role unknown 〔ESMO 2022〕
-  ・Nivolumab and ipilimumab before surgery 〔NCCN〕
+  ・Its role remains unknown 〔ESMO〕
+  ・Nivolumab with ipilimumab before surgery is listed as an option 〔NCCN〕
   ・Evidence for adjuvant immunotherapy is insufficient 〔ASCO Very Low, Conditional〕
   ※ Intraoperative regional treatment (chemotherapy, povidone-iodine lavage or photodynamic therapy) is an option 〔STS 12.1〕
-  ・No randomised comparison
-  ・Benefit unproven 〔ASCO Low, Conditional〕
+  ・No randomised comparison exists, and benefit is unproven 〔ASCO Low, Conditional〕
 
 band: Effusion and radiotherapy
   ① Recurrent effusion: talc poudrage at thoracoscopy, preferred over VATS partial pleurectomy 〔ESMO I, A〕
   ・An indwelling pleural catheter is an alternative 〔ESMO I, B〕
-  ・Indwelling catheters are not recommended in surgical candidates, because of tract seeding 〔ASCO Moderate, Strong〕
-  ・Pleurodesis after drainage to control the effusion 〔JLCS C, 2〕
-  ・Drainage when disease may be operable, drainage or pleurodesis when it is not 〔NCCN 2A〕
+  ・Indwelling catheters are not recommended in surgical candidates because of tract seeding 〔ASCO Moderate, Strong〕
+  ・Pleurodesis after drainage controls the effusion 〔JLCS C, 2〕
+  ・Drainage is used when disease may be operable, and drainage or pleurodesis when it is not 〔NCCN 2A〕
     - MesoVATS {pmid 24942631}
   ② Palliative radiotherapy to painful or symptomatic sites 〔ESMO III, B〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕
   ③ Prophylactic radiotherapy to procedure tracts is not recommended 〔ESMO I, D〕 〔ASCO High, Strong〕 〔NCCN 2A〕
     - SMART {pmid 27345639}
     - PIT {pmid 30920878}
   ※ Recurrence after surgery
-  ・Resection of an isolated recurrence 〔STS 13.1〕 〔JLCS D, 2〕, or SBRT to an isolated pleural recurrence 〔STS 13.2〕
-  ・Conventionally fractionated or mildly hypofractionated radiotherapy for diffuse or bulky recurrence in selected patients 〔STS 13.3〕
+  ・Isolated recurrence may be treated with resection 〔STS 13.1〕 〔JLCS D, 2〕
+  ・SBRT is an alternative for isolated pleural recurrence 〔STS 13.2〕
+  ・Diffuse or bulky recurrence may be treated with conventionally fractionated or mildly hypofractionated radiotherapy 〔STS 13.3〕
 
 band: Peritoneal mesothelioma
-  ① Selected patients with completely resectable disease, fit for surgery: cytoreductive surgery with HIPEC in an expert centre 〔PSOGI Very Low, Strong〕
-  ・For epithelioid disease without high-risk features 〔NCCN 2A〕
-  ② Unresectable disease or unfit for surgery: systemic treatment largely as for pleural disease 〔NCCN 2A〕
-  ・Every regimen is category 2A
-  ・Nivolumab and ipilimumab is preferred
+  ① Completely resectable disease in patients fit for surgery: cytoreductive surgery with HIPEC in an expert centre 〔PSOGI Very Low, Strong〕
+  ・This option applies to epithelioid disease without high-risk features 〔NCCN 2A〕
+  ② Unresectable disease or unfit for surgery: systemic treatment as for pleural disease 〔NCCN 2A〕
+  ・Every systemic regimen is category 2A, and nivolumab with ipilimumab is preferred
   ・The EU and US immunotherapy licences cover pleural disease only
-  ※ Biphasic or sarcomatoid histology, nodal disease or PCI over 17: systemic treatment first, then reassessment for cytoreduction 〔NCCN 2A〕
-  ※ After progression, without a checkpoint inhibitor before: atezolizumab with bevacizumab 〔NCCN 2A, other recommended〕
-  ※ No randomised trial has tested cytoreductive surgery with HIPEC
-  ・The evidence is from cohort studies
-  ※ CheckMate 743 and KEYNOTE-483 enrolled pleural disease only
-  ・CONFIRM included peritoneal disease
+  ※ Biphasic or sarcomatoid histology, nodal disease or peritoneal cancer index over 17: systemic treatment first, then reassessment for cytoreduction 〔NCCN 2A〕
+  ※ After progression without a previous checkpoint inhibitor, atezolizumab with bevacizumab is an option 〔NCCN 2A, other recommended〕
+  ※ No randomised trial has tested cytoreductive surgery with HIPEC, and evidence comes from cohort studies
+  ※ CheckMate 743 and KEYNOTE-483 enrolled pleural disease only, whereas CONFIRM included peritoneal disease
 
 course: Unresectable pleural mesothelioma
   First line
-    Chosen by histology and performance status
-    ※ First line is not split by histology 〔JLCS〕
-    ・Nivolumab and ipilimumab at PS 0–2 〔JLCS B, 1〕
-    ・Platinum and pemetrexed, with or without a PD-1 antibody, at PS 0–2 〔JLCS B, 2〕
-    ・Any of these options at age 75 or over with PS 0–2 〔JLCS D, 2〕
+    Determined by histology and ECOG performance status
+    ※ First-line treatment is not split by histology 〔JLCS〕
+    ・Nivolumab with ipilimumab is recommended at ECOG performance status 0 to 2 〔JLCS B, 1〕
+    ・Platinum and pemetrexed, with or without a PD-1 antibody, is an option at ECOG performance status 0 to 2 〔JLCS B, 2〕
+    ・Any of these options may be used at age 75 or over with ECOG performance status 0 to 2 〔JLCS D, 2〕
+    ※ Shared first-line principles for all histologies
+    ・Platinum and pemetrexed is given for 4 to 6 cycles with folic acid and vitamin B12 〔ASCO Low, Strong〕
+    ・Carboplatin is an alternative to cisplatin 〔ESMO I, A〕 〔ASCO Moderate, Strong〕, and both CheckMate 743 and KEYNOTE-483 allowed either
+    ・Bevacizumab is not recommended at ECOG performance status 2 or more, age over 75, cardiovascular disease or bleeding risk 〔ASCO Moderate, Strong〕, though it is an option in fit patients over 75 〔ASCO〕
+    ・Immunotherapy benefit persists after treatment is stopped for severe toxicity 〔ASCO Moderate, Strong〕
+    ・Evidence for tumour-treating fields with platinum and pemetrexed is insufficient 〔ASCO Very Low, NA〕
+    ・Atezolizumab added to carboplatin, pemetrexed and bevacizumab did not improve overall survival and is not licensed, with greater benefit in the prespecified non-epithelioid subgroup
+      - BEAT-meso {pmid 39814199}
+    ・In CheckMate 743 and KEYNOTE-483, overall survival gain was largest in non-epithelioid disease and not significant in epithelioid disease, and the EU pembrolizumab licence covers non-epithelioid disease only
     next: Non-epithelioid, PS 0–1
     next: Epithelioid, PS 0–1
     next: PS 2 or more
   Non-epithelioid, PS 0–1
     branch: NE
-    ① Nivolumab and ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ・For up to 2 years 〔ASCO Moderate, Strong〕
+    ① Nivolumab with ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
+    ・Treatment continues for up to 2 years 〔ASCO Moderate, Strong〕
       + CheckMate 743 {pmid 33485464}
-    ② Platinum and pemetrexed for up to 6 cycles with pembrolizumab, pembrolizumab continued for up to 2 years 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ・EU licence for non-epithelioid only
+    ② Platinum and pemetrexed for up to 6 cycles with pembrolizumab, continuing pembrolizumab for up to 2 years 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
       + KEYNOTE-483 {pmid 37931632}
     ③ Platinum and pemetrexed 〔ESMO I, A〕
-    ・Only when immunotherapy is contraindicated 〔ASCO High, Strong〕
-    ・With or without bevacizumab 〔NCCN 1, other recommended〕
-    ※ The OS gain was largest in the non-epithelioid subgroups of CheckMate 743 and KEYNOTE-483
-    ※ Chemotherapy is an option in all histologies, in a guideline predating KEYNOTE-483 〔ESMO 2022〕
+    ・It is restricted to contraindications to immunotherapy 〔ASCO High, Strong〕
+    ・With or without bevacizumab is an option 〔NCCN 1, other recommended〕
     join: Maintenance or observation | No progression
     join: Second line and beyond | Progression
   Epithelioid, PS 0–1
     branch: EP
-    ① Nivolumab and ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ② Platinum and pemetrexed, with or without bevacizumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ・4 to 6 cycles 〔ASCO Low, Strong〕, with folic acid and vitamin B12
-    ・Bevacizumab, when given, is continued until progression 〔ESMO I, A〕
-    ・Bevacizumab added to cisplatin and pemetrexed 〔JLCS B, 2〕
-    ・Bevacizumab has no licence for this cancer
+    ① Nivolumab with ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕, or platinum and pemetrexed with or without bevacizumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
+    ・Nivolumab with ipilimumab and chemotherapy are equally reasonable options 〔ASCO〕
+    ・Nivolumab with ipilimumab is strongly recommended, and chemotherapy with or without pembrolizumab weakly 〔JLCS〕
+    ・Bevacizumab added to cisplatin and pemetrexed is an option 〔JLCS B, 2〕, and holds no licence for mesothelioma
       + EMPHACIS {pmid 12860938}
       + MAPS {pmid 26719230}
-    ③ Platinum and pemetrexed with pembrolizumab 〔ASCO High, Strong〕 〔NCCN 1, other recommended〕
-    ・Moved down from preferred in NCCN 1.2027
-    ・Licensed in the US, and the EU licence excludes epithelioid disease
-    ④ Asymptomatic, minimal disease, not for surgery: observation before chemotherapy is an option 〔ASCO Low, Conditional〕 〔NCCN 2A〕
-    ※ The order of these options is not a ranking
-    ・Nivolumab with ipilimumab and chemotherapy are equally reasonable options 〔ASCO〕
-    ・Nivolumab and ipilimumab is strongly recommended, and the other two weakly 〔JLCS〕
-    ・In the epithelioid subgroups of CheckMate 743 and KEYNOTE-483, the OS gain was not significant
-    ※ Carboplatin is an alternative to cisplatin 〔ESMO I, A〕 〔ASCO Moderate, Strong〕
-    ・CheckMate 743 and KEYNOTE-483 allowed either
-    ※ Bevacizumab is not recommended at PS 2 or more, age over 75, cardiovascular disease or bleeding risk 〔ASCO Moderate, Strong〕
-    ・An option in fit patients over 75 〔ASCO〕
-    ※ Benefit is maintained after immunotherapy is stopped for severe toxicity 〔ASCO Moderate, Strong〕
-    ※ Evidence for tumour treating fields with platinum and pemetrexed is insufficient 〔ASCO Very Low, NA〕
-    ※ Atezolizumab added to carboplatin, pemetrexed and bevacizumab did not improve OS
-    ・This regimen is not licensed
-    ・Benefit was greater in the prespecified non-epithelioid subgroup
-      - BEAT-meso {pmid 39814199}
+    ② Platinum and pemetrexed with pembrolizumab 〔ASCO High, Strong〕 〔NCCN 1, other recommended〕
+    ・Holds a US licence for epithelioid disease, not an EU licence
+    ③ Asymptomatic, minimal disease, not for surgery: observation before chemotherapy as an option 〔ASCO Low, Conditional〕 〔NCCN 2A〕
     join: Maintenance or observation | No progression
     join: Second line and beyond | Progression
   PS 2 or more
     branch: PS
-    ① PS 2: single-agent chemotherapy or palliative care alone 〔ASCO Low, Strong〕
-    ・PS 3 or more: palliative care, without drug treatment 〔JLCS D, 1〕
-    ※ Platinum and pemetrexed, with or without bevacizumab, up to PS 2 〔ESMO 2022〕
+    ① ECOG performance status 2: single-agent chemotherapy or palliative care alone 〔ASCO Low, Strong〕
+    ・At ECOG performance status 3 or more, palliative care without drug treatment is recommended 〔JLCS D, 1〕
+    ※ Platinum and pemetrexed, with or without bevacizumab, is an option up to ECOG performance status 2 〔ESMO〕
     ※ Other chemotherapy options 〔NCCN 2A, useful in certain circumstances〕
-    ・Pemetrexed not possible: platinum with gemcitabine
-    ・Unfit for a platinum doublet: pemetrexed or vinorelbine alone
+    ・When pemetrexed is unsuitable, platinum with gemcitabine is an option
+    ・When unfit for a platinum doublet, pemetrexed or vinorelbine alone is an option
     join: Maintenance or observation | No progression
     join: Second line and beyond | Progression
   Maintenance or observation
     branch: MT
-    ① After bevacizumab with cisplatin and pemetrexed: continuation of bevacizumab 〔ESMO I, A〕
-    ・Graded in the ESMO algorithm only
+    ① After cisplatin, pemetrexed and bevacizumab: continuation of bevacizumab until progression 〔ESMO I, A〕
     ・MAPS did not test maintenance separately
-    ② Otherwise a break after 4 to 6 cycles 〔ASCO Low, Strong〕
+    ② Otherwise: treatment break after 4 to 6 cycles 〔ASCO Low, Strong〕
     ・Switch maintenance gemcitabine is an option, not routine 〔ESMO II, C〕 〔ASCO Moderate, Conditional〕 〔JLCS C, 2〕
-    ・Gemcitabine improved PFS, not OS
+    ・Gemcitabine improved progression-free survival, not overall survival
       ~ NVALT19 {pmid 33515500}
     ※ Pemetrexed maintenance is not recommended 〔ESMO II, E〕 〔ASCO Moderate, Strong〕 〔JLCS C, 2〕
       - CALGB 30901 {pmid 32727707}
@@ -238,44 +211,33 @@ course: Unresectable pleural mesothelioma
   Second line and beyond
     branch: SL
     After chemotherapy alone
-    ① Immunotherapy
-    ・Nivolumab alone 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕 〔JLCS B, 1〕
-    ・Nivolumab and ipilimumab 〔ESMO II, C〕 〔ASCO Moderate, Strong〕 〔NCCN 2A, preferred〕
-    ・Nivolumab alone after chemotherapy is licensed in Japan (2018)
-    ・None is licensed in this setting in the EU or US
-    ・Pembrolizumab alone 〔ESMO II, C〕
+    ① Immunotherapy: nivolumab alone 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 2A, preferred〕 〔JLCS B, 1〕, nivolumab with ipilimumab 〔ESMO II, C〕 〔ASCO Moderate, Strong〕 〔NCCN 2A, preferred〕, or pembrolizumab alone 〔ESMO II, C〕
+    ・Nivolumab alone after chemotherapy is licensed in Japan, and none of these agents is licensed for this setting in the EU or US
       ~ MAPS2 {pmid 30660609}
       ~ CONFIRM {pmid 34656227}
       - PROMISE-meso {pmid 32976938}
       ~ KEYNOTE-158 {pmid 33836153}
     ② Gemcitabine with ramucirumab 〔ESMO III, C〕 〔ASCO Moderate, Strong〕 〔NCCN 2A, other recommended〕
-    ・Ramucirumab has no licence for this cancer
+    ・Ramucirumab holds no licence for mesothelioma
       + RAMES {pmid 34499874}
     ③ Vinorelbine or gemcitabine alone 〔ESMO II, B〕 〔NCCN 2A, other recommended〕
-    ・Oral vinorelbine 〔ASCO Moderate, Strong〕
-    ・Vinorelbine, gemcitabine, or both together 〔JLCS C, 2〕
-    ・Vinorelbine improved PFS but not OS
+    ・Oral vinorelbine is an option 〔ASCO Moderate, Strong〕
+    ・Vinorelbine, gemcitabine, or both together are options 〔JLCS C, 2〕
+    ・Vinorelbine improved progression-free survival, not overall survival
       ~ VIM {pmid 35706488}
-    ④ Pemetrexed alone, if not previously given 〔ESMO III, C〕 〔NCCN 1, other recommended〕
-    ・Pemetrexed alone, including retreatment 〔JLCS C, 2〕
+    ④ Pemetrexed alone without prior pemetrexed 〔ESMO III, C〕 〔NCCN 1, other recommended〕
+    ・Pemetrexed alone, including retreatment, is an option 〔JLCS C, 2〕
       ~ Jassem 2008 {pmid 18375898}
-    ⑤ Platinum and pemetrexed again in selected patients 〔ESMO II, B〕
-    ・After disease control of more than 6 months 〔ASCO Low, Strong〕
-    ・After a good response 〔NCCN 2A〕
-    ※ Both guideline grades for nivolumab alone predate the final CONFIRM analysis, in which OS was not significant
+    ⑤ Platinum and pemetrexed rechallenge after disease control exceeding 6 months 〔ASCO Low, Strong〕 or a good response 〔ESMO II, B〕 〔NCCN 2A〕
+    ※ In the final CONFIRM analysis, overall survival with nivolumab alone was not significantly longer than with placebo
     After nivolumab and ipilimumab
     ① Platinum and pemetrexed, with or without bevacizumab 〔ESMO II, B〕 〔ASCO Low, Conditional〕 〔NCCN 2A, preferred〕
-    ※ No randomised trial after first-line nivolumab and ipilimumab
-    ・First-line chemotherapy for these patients, graded on data from untreated patients 〔ESMO 2022〕
+    ※ No randomised trial has evaluated treatment after first-line nivolumab and ipilimumab, and the recommendation uses data from untreated patients 〔ESMO〕
     After pembrolizumab with chemotherapy, or chemotherapy then immunotherapy
     ① Vinorelbine or gemcitabine, with or without ramucirumab 〔ASCO Low, Conditional〕
-    ② Platinum and pemetrexed again after disease control of more than 6 months 〔ASCO Low, Strong〕
-    ③ Immunotherapy rechallenge when disease was controlled and progressed after completed treatment 〔ASCO Very Low, Conditional〕
-    ※ After pembrolizumab with chemotherapy: nivolumab and ipilimumab 〔NCCN 2A, preferred〕
-    ・Not in other guidelines
-    ・New in NCCN 1.2027
-    ・No trial has tested it in this setting
-    ※ After two lines, no evidence supports routine further treatment 〔ESMO 2022〕
-    ・Clinical trial participation 〔ESMO V, C〕
+    ② Platinum and pemetrexed rechallenge after disease control exceeding 6 months 〔ASCO Low, Strong〕
+    ③ Immunotherapy rechallenge after disease control and progression following completed treatment 〔ASCO Very Low, Conditional〕
+    ※ After pembrolizumab with chemotherapy, nivolumab with ipilimumab is an option without randomised trial data 〔NCCN 2A, preferred〕
+    ※ After two lines, no evidence supports routine further treatment, and clinical trial participation is recommended 〔ESMO V, C〕
 
 off:

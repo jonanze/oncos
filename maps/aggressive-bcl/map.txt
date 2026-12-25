@@ -12,7 +12,7 @@
 #   ISRT in localised HGBL, pembrolizumab and ICE consolidation in PMBCL, high-dose methotrexate with R-CHOP for CNS disease
 #   at diagnosis, methotrexate 8 g/m² induction and non-myeloablative consolidation in primary CNS lymphoma.
 #   Exception kept by Jonan's default 2 (question open): second-line lisocabtagene maraleucel for relapse after 12 months
-#   without transplant is NCCN alone and stays numbered ①
+#   without transplant is NCCN alone and sits on a ※ line
 # Tags give the grade as printed, on the statement the guideline graded. East Asian guidelines first:
 #   〔JSH category〕 JSH practical guidelines 2023, DLBCL NOS chapter (Ohmachi, Int J Hematol 2025;122:3-16, online 28 May 2025).
 #     Categories 1, 2A and 2B, definitions not printed. A bare 〔JSH〕 marks ungraded text. No bispecific antibody, tafasitamab,
@@ -75,17 +75,18 @@ branch: TL | Third line and later | rose
 band: Work-up, PET and supportive care
   ① PET-CT at baseline 〔ESMO V, A〕 〔EHA I, A〕 〔BSH 1A〕 〔NCCN 2A〕
   ② FISH for MYC rearrangement in every patient 〔ESMO V, A〕 〔EHA I, B〕 〔BSH 1B〕 〔NCCN 2A〕
-    ・When MYC is rearranged: BCL2 and BCL6 FISH 〔EHA I, B〕 〔BSH 1B〕 〔NCCN 2A〕, or BCL2 alone 〔ESMO V, B〕
-    ・Immunoglobulin partner of MYC 〔EHA〕 〔BSH 1B〕
+    ・When MYC is rearranged, BCL2 and BCL6 FISH are performed 〔EHA I, B〕 〔BSH 1B〕 〔NCCN 2A〕, with BCL2 alone accepted 〔ESMO V, B〕
+    ・The immunoglobulin partner of MYC is tested 〔EHA〕 〔BSH 1B〕
   ③ Hepatitis B serology with core antibody, hepatitis C and HIV before treatment 〔EHA I, A〕 〔BSH 1A〕 〔NCCN 2A〕
   ④ Interim PET after two to four cycles 〔EHA III, A〕 〔BSH 2B〕 〔NCCN 2A〕
-    ・An option 〔ESMO V, B〕
+    ・Deauville score 1 to 3 is PET-negative and 4 to 5 PET-positive 〔EHA〕 〔BSH〕 〔NCCN〕
+    ・It is an option 〔ESMO V, B〕
     ・Treatment is changed only for no response or progression, after biopsy 〔BSH 1B〕 〔NCCN 2A〕
     ・Deauville score 5 after four cycles: salvage treatment is considered after biopsy 〔EHA III, A〕
-  ⑤ Bulky disease: 7.5 cm or more 〔ESMO〕 〔EHA〕 〔BSH〕 〔NCCN〕
+  ⑤ Bulky disease in limited-stage disease: 7.5 cm or more 〔ESMO〕 〔EHA〕 〔BSH〕 〔NCCN〕
     ・Over 10 cm 〔JSH〕
   ⑥ Primary G-CSF prophylaxis with curative chemoimmunotherapy 〔EHA I, A〕 〔BSH 1B〕
-  ※ Intensified treatment for a positive interim PET did not improve outcome 〔BSH〕
+  ※ Intensified treatment for a positive interim PET did not improve event-free or overall survival 〔BSH〕
     - PETAL {pmid 29750632}
   ※ Selection of treatment by cell of origin is not recommended 〔JSH〕 〔EHA〕
     ・Polatuzumab vedotin with R-CHP or R-miniCHP is preferred for non-GCB subtype by Hans algorithm or ABC subtype by gene expression profiling 〔NCCN〕
@@ -93,13 +94,13 @@ band: Work-up, PET and supportive care
 
 band: CNS prophylaxis
   ① CNS-IPI in every patient 〔EHA III, A〕 〔BSH 1A〕 〔NCCN 2A〕
-    ・High risk: CNS-IPI of 4 to 6, or testicular, renal, adrenal or breast involvement 〔JSH〕 〔NCCN 2A〕
-    ・High-risk extranodal sites: two or more 〔EHA〕, three or more 〔BSH〕, and more than three or intravascular involvement 〔NCCN 2A〕
-    ・Brain MRI and CSF examination in high-risk 〔EHA III, A〕 〔BSH 2B〕 or selected patients 〔ESMO V, B〕
+    ・High risk is CNS-IPI 4 to 6, or testicular, renal, adrenal or breast involvement 〔JSH〕 〔NCCN 2A〕
+    ・High-risk extranodal site thresholds are two or more 〔EHA〕, three or more 〔BSH〕, and more than three or intravascular involvement 〔NCCN 2A〕
+    ・Brain MRI and CSF examination are indicated for high-risk CNS features 〔ESMO V, B〕 〔EHA III, A〕 〔BSH 2B〕
   ② High risk: high-dose methotrexate can be considered 〔JSH 2B〕 〔EHA III, B〕 〔BSH 2B〕 〔NCCN 2A〕
     ・Two cycles of 3 g/m² or more after a complete metabolic response 〔EHA〕
     ・Two to four cycles of 3 to 3.5 g/m² during or after first-line treatment 〔NCCN〕
-  ※ In a retrospective analysis of 1,923 patients at ultra-high CNS risk, high-dose methotrexate did not reduce CNS relapse at 3 years, 8.1% against 9.3%, adjusted HR 1.13
+  ※ In a retrospective analysis of patients at ultra-high CNS risk, high-dose methotrexate did not reduce CNS relapse at 3 years
     ・Ultra-high risk: CNS-IPI of 5 to 6, testicular, renal, adrenal or breast involvement, or three or more extranodal sites
     - Wilson et al. {pmid 42274647}
     - Lewis et al. {pmid 37797284}
@@ -118,10 +119,10 @@ band: CAR-T and bispecific antibodies
   ① CD19 expression at relapse after CD19-directed treatment 〔BSH-RR 2B〕 〔NCCN〕
     ・Caution with prior CD19-directed therapy such as tafasitamab before CD19 CAR-T 〔BSH-RR〕
   ② Holding therapy before apheresis and bridging after it: ISRT, corticosteroids, or one cycle of R-GDP 〔BSH-RR 2B〕
-    ・Bendamustine may impair later CAR-T 〔ESMO〕 〔EHA〕 〔BSH-RR〕 〔NCCN〕 or bispecific antibody treatment 〔ESMO〕 〔EHA〕 〔BSH-RR〕, so polatuzumab vedotin with bendamustine and rituximab is given after apheresis only 〔BSH-RR 2B〕 〔NCCN〕
-    ・Need and choice by tumour burden, distribution and rate of progression, and by fitness and prior treatment 〔BSH-RR 1C〕
+    ・Bendamustine may impair subsequent CAR-T and bispecific antibody efficacy 〔ESMO〕 〔EHA〕 〔BSH-RR〕 〔NCCN〕, so polatuzumab vedotin with bendamustine and rituximab is given after apheresis only 〔BSH-RR 2B〕 〔NCCN〕
+    ・Need and choice depend on tumour burden, distribution, progression rate, fitness and prior treatment 〔BSH-RR 1C〕
   ③ Glofitamab is given for a fixed 12 cycles and epcoritamab until progression 〔BSH-RR〕 〔NCCN〕
-    ・Retreatment with a CD3 x CD20 bispecific antibody can be considered at relapse after a period of remission 〔NCCN〕
+    ・Retreatment with a CD3×CD20 bispecific antibody can be considered at relapse after a period of remission 〔NCCN〕
   ④ Chemosensitive relapse after second-line CAR-T: high-dose therapy with ASCT is an option 〔BSH-RR 2C〕
     ・Not recommended after CD19 CAR-T in transformed indolent lymphoma 〔NCCN〕
   ° Toxicity of note: cytokine release syndrome with CAR-T and bispecific antibodies, and neurotoxicity and prolonged cytopenia with CAR-T
@@ -143,20 +144,18 @@ course: Large B-cell lymphoma
       ・Age 60 to 80 without risk factors 〔ESMO V, B〕
     ~ FLYER {pmid 31868632}
     ② PET-adapted treatment: four cycles in total when interim PET shows a complete metabolic response
-      ・Age 61 to 80, age-adjusted IPI 0, no bulk, PET after two cycles 〔BSH 1A〕
-      ・Age-adjusted IPI 0 with bulk, PET after two cycles 〔ESMO I, B〕
-      ・No bulk, PET after two to three cycles, then one or two further cycles, or ISRT after at least three cycles 〔NCCN 2A〕
+      ・Age 61 to 80 with age-adjusted IPI 0 and no bulk: interim PET after two cycles 〔BSH 1A〕
+      ・Age-adjusted IPI 0 with bulk: interim PET after two cycles 〔ESMO I, B〕
+      ・Without bulk, repeat imaging at two to three cycles directs one to two more cycles or ISRT after at least three cycles 〔NCCN 2A〕
       ・May be sufficient after negative PET at three or four cycles 〔JSH〕
-      ・Deauville score 4 or 5: six cycles in total, then ISRT 30 Gy 〔ESMO III, B〕 〔BSH 1B〕
+      ・Deauville score 4 or 5 warrants six cycles in total, then ISRT 〔ESMO III, B〕 〔BSH 1B〕
     ~ SWOG S1001 {pmid 32658627}
     ③ One or more risk factors, or bulk: six cycles of R-CHOP-21 〔JSH 1〕 〔ESMO I, B〕 〔EHA I, A〕 〔NCCN 2A〕
       ・IPI 0 to 1, when the risk of radiotherapy outweighs two or three more cycles 〔BSH 2B〕
     + MInT {pmid 16648042}
-    ④ IPI 2 or more: six cycles of polatuzumab vedotin with R-CHP 〔JSH 1〕 〔ESMO I, B〕 〔BSH 1B〕 〔NCCN 1〕
-      ・An option without a grade 〔EHA〕
-      ・Stage I–II made up 11% of patients in POLARIX
-    ~ POLARIX {pmid 34904799}
-    ⑤ Three or four cycles of R-CHOP, then ISRT 30 Gy 〔JSH 2A〕 〔ESMO III, B〕 〔BSH 2B〕
+    ④ IPI 2 or more: six cycles of polatuzumab vedotin with R-CHP 〔JSH 1〕 〔ESMO I, B〕 〔EHA〕 〔BSH 1B〕 〔NCCN 1〕
+      ・Limited-stage disease was a small subgroup in POLARIX (chip in Stage III–IV)
+    ⑤ Three or four cycles of R-CHOP, then ISRT 〔JSH 2A〕 〔ESMO III, B〕 〔BSH 2B〕
       ・Not recommended for bulky disease 〔JSH〕
     - SWOG S8736 {pmid 9647875}
     next: Consolidation and end of treatment
@@ -171,20 +170,18 @@ course: Large B-cell lymphoma
       ・R-CHOP-21 remains an alternative 〔EHA I, A〕 〔BSH 2A〕 〔NCCN 1, preferred〕
     ~ POLARIX {pmid 34904799}
     ③ Age 50 or under, good performance status and IPI 3 or more, particularly with high CNS risk: a more dose-intense regimen such as R-CODOX-M/R-IVAC or R-CHOEP is an option 〔ESMO III, B〕
-      ・R-CODOX-M/R-IVAC only 〔BSH 2B〕
-      ・Under 60 and fit with high CNS risk: an intensive regimen containing high-dose methotrexate, such as R-CHOEP, R-CODOX-M/R-IVAC or R-ACVBP 〔EHA III, B〕
+      ・R-CODOX-M/R-IVAC is the sole intensive regimen endorsed here 〔BSH 2B〕
+      ・Up to age 60 if fit with high CNS risk, R-CHOEP, R-CODOX-M/R-IVAC or R-ACVBP can be used 〔EHA III, B〕
     ※ IPI 3 to 5 or age-adjusted IPI 2 to 3: tafasitamab and lenalidomide with R-CHOP 〔ESMO I, A〕 〔NCCN 2A, preferred〕
       ・No EU or US licence in first line
       ・IPI 3 or more 〔NCCN〕
       ~ frontMIND {pmid 42217458}
-    ※ R-CHOP-14 was not superior to R-CHOP-21 〔EHA〕 〔BSH〕 〔NCCN〕
+    ※ Regimens not superior to R-CHOP-21 in unselected DLBCL
+      ・R-CHOP-14 〔EHA〕 〔BSH〕 〔NCCN〕, obinutuzumab instead of rituximab 〔JSH〕, and bortezomib, ibrutinib or lenalidomide added to R-CHOP 〔JSH〕 〔EHA〕 did not improve survival
+      ・DA-EPOCH-R was more toxic than R-CHOP and not superior in unselected DLBCL 〔JSH〕 〔BSH〕, though it remains an alternative 〔NCCN 2A, other recommended〕
       - R-CHOP-14 v 21 {pmid 23615461}
-    ※ DA-EPOCH-R was more toxic than R-CHOP and not superior in unselected DLBCL 〔JSH〕 〔BSH〕
-      ・Listed as an alternative regimen 〔NCCN 2A, other recommended〕
       - Alliance/CALGB 50303 {pmid 30939090}
-    ※ Obinutuzumab in place of rituximab did not improve survival 〔JSH〕
       - GOYA {pmid 28796588}
-    ※ Bortezomib, ibrutinib or lenalidomide added to R-CHOP did not improve survival 〔JSH〕 〔EHA〕
       - REMoDL-B {pmid 30948276}
       - PHOENIX {pmid 30901302}
       - ROBUST {pmid 33621109}
@@ -204,11 +201,11 @@ course: Large B-cell lymphoma
     ③ Performance status impaired by lymphoma: corticosteroid pre-phase before the first cycle 〔ESMO III, B〕 〔EHA I, B〕 〔BSH 1B〕
       ・With vincristine 1 mg 〔EHA II, B〕 〔BSH 2B〕
       ・Dose reduction in the first cycle 〔ESMO〕 〔BSH 2B〕
-    ④ Cardiac disease unsuitable for anthracycline: R-CEOP or R-GCVP in place of R-CHOP 〔ESMO III, B〕 〔EHA III, B〕 〔BSH 1B〕 〔NCCN 2A, other recommended〕
+    ④ Cardiac disease unsuitable for anthracycline: R-CEOP or R-GCVP instead of R-CHOP 〔ESMO III, B〕 〔EHA III, B〕 〔BSH 1B〕 〔NCCN 2A, other recommended〕
       ・LVEF below 50% or heart failure 〔EHA〕
       ・Doxorubicin reduced, omitted or given by continuous infusion 〔JSH 2A〕
-      ・Liposomal doxorubicin in place of doxorubicin 〔ESMO III, B〕 〔EHA III, B〕 〔NCCN 2A, other recommended〕
-      ・Alternative anthracyclines and bendamustine gave disappointing results 〔BSH〕
+      ・Liposomal doxorubicin instead of doxorubicin 〔ESMO III, B〕 〔EHA III, B〕 〔NCCN 2A, other recommended〕
+      ・Alternative anthracyclines and bendamustine showed limited efficacy 〔BSH〕
       ・R-GemOx 〔EHA III, B〕
       ・First-line bendamustine, and liposomal doxorubicin and oxaliplatin for lymphoma, are not covered by Japanese insurance 〔JSH〕
     ※ Unfit for R-miniCHOP: palliative regimens 〔BSH 2B〕
@@ -219,15 +216,15 @@ course: Large B-cell lymphoma
     ① Younger, fit patients: DA-EPOCH-R or R-CODOX-M/R-IVAC 〔JSH-BL 2A〕 〔ESMO IV, B〕 〔EHA III, B〕 〔NCCN 2A〕
       ・DA-EPOCH-R may be preferred 〔NCCN〕
       ・No accepted standard of care 〔BSH〕
-      ・Intensive treatment only for selected younger patients whose MYC partner is an immunoglobulin gene 〔BSH 2B〕
+      ・Intensive treatment is limited to fit younger patients whose MYC partner is an immunoglobulin gene 〔BSH 2B〕
     ~ Dunleavy 2018 [t-dunleavy-et-al]
     ② Six cycles of R-CHOP-21 or R-CHOP-14 〔BSH 2B〕
       ・Only for patients unfit for an intensive regimen 〔EHA I, A〕
       ・Suboptimal, considered when IPI is below 2 〔NCCN 2A〕
       ・Polatuzumab vedotin with R-CHP for IPI 2 to 5 〔BSH 2B〕, though not superior to R-CHOP in this subgroup 〔EHA I, B〕
     ③ Stage I–II: treated as limited-stage large B-cell lymphoma 〔EHA III, B〕
-      ・R-CHOP gives good outcomes, with little benefit from intensive treatment 〔JSH-BL〕
-    ※ CNS prophylaxis is considered in selected patients 〔EHA〕
+      ・R-CHOP achieves high cure rates, with little benefit from intensive treatment 〔JSH-BL〕
+    ※ CNS prophylaxis is considered in patients with high-risk CNS features 〔EHA〕
     ※ Localised disease: consolidative ISRT 〔NCCN 2A, preferred〕
     ※ HGBL not otherwise specified: intensive regimens as used for Burkitt lymphoma 〔JSH-BL 2A〕 〔NCCN 2A〕
       ・Polatuzumab vedotin with R-CHP 〔NCCN 2B〕
@@ -237,13 +234,14 @@ course: Large B-cell lymphoma
       ・CT is usually sufficient after a complete metabolic response on interim PET 〔BSH 2B〕
       ・May be omitted 〔EHA III, B〕
     ② Residual FDG uptake: biopsy before further treatment 〔ESMO IV, B〕 〔EHA III, A〕 〔BSH 1A〕 〔NCCN 2A〕
-      ・When biopsy is not feasible: repeat PET after 8 to 12 weeks 〔EHA III, A〕 〔BSH 1B〕, or ctDNA-MRD testing with a detection limit below 1 part per million 〔NCCN 2B〕
+      ・When biopsy is not feasible, repeat PET after 8 to 12 weeks 〔EHA III, A〕 〔BSH 1B〕
+      ・High-sensitivity ctDNA-MRD testing (below 1 part per million) is an alternative 〔NCCN 2B〕
     ③ Stage I–II with a complete metabolic response after six cycles of full-dose chemoimmunotherapy: radiotherapy is generally not indicated 〔EHA I, A〕
       ・Age 18 to 60, age-adjusted IPI 0, no bulk, after four cycles of R-CHOP and two doses of rituximab 〔BSH 1A〕
       ・ISRT is an option after interim PET with Deauville score 1 to 3 〔NCCN 2A〕
     ~ LYSA/GOELAMS 02-03 {pmid 29061568}
     ④ ISRT to an initially bulky or single residual PET-positive site is an option 〔ESMO II, B〕 〔EHA II, B〕 〔BSH 2B〕 〔NCCN 2A〕
-      ・Bulk of 7 cm or more, or residual FDG-avid disease when biopsy is not feasible 〔ESMO〕
+      ・Bulk of 7 cm or more in advanced-stage disease, or residual FDG-avid disease when biopsy is not feasible 〔ESMO〕
       ・Advanced stage: a single PET-positive residual site only 〔EHA〕
       ・Bulk of 7.5 cm or more in older patients 〔JSH〕
       ・Initially bulky sites in stage I–II 〔NCCN 2B〕
@@ -254,13 +252,13 @@ course: Large B-cell lymphoma
       ・Including HGBL with MYC and BCL2 rearrangement 〔JSH-BL〕 〔EHA IV, B〕 〔BSH 1B〕
       ・Event-free survival may improve, with no overall survival benefit 〔BSH〕
       ~ SWOG 9704 {pmid 24171516}
-    ※ Maintenance treatment after first-line therapy gave no survival gain 〔JSH〕
+    ※ Maintenance treatment after first-line therapy did not improve overall survival 〔JSH〕
     ※ Routine surveillance imaging in remission is not recommended 〔ESMO III, D〕 〔EHA III, B〕
       ・CT no more often than every 6 months for 2 years 〔NCCN 2A〕
     next: Relapsed or refractory disease | Relapse
   Relapsed or refractory disease
     ① Repeat biopsy at each relapse 〔ESMO V, B〕 〔EHA III, B〕 〔BSH-RR 1B〕
-      ・CD20 expression assessed before each line, including before bispecific antibody treatment 〔BSH-RR〕 〔NCCN〕 or retreatment when feasible 〔NCCN〕
+      ・CD20 expression is assessed before each line, including bispecific antibodies and retreatment when feasible 〔BSH-RR〕 〔NCCN〕
     ② Early relapse: refractory disease, or relapse within 12 months of completing first-line treatment 〔ESMO〕 〔EHA〕 〔BSH-RR〕 〔NCCN〕
       ・Within 1 year of complete response 〔JSH〕
     ③ Second-line treatment is chosen by time to relapse and by fitness for CAR-T and for high-dose therapy with ASCT, assessed in every patient 〔BSH-RR 1A〕
@@ -300,26 +298,26 @@ course: Large B-cell lymphoma
   Unsuitable for transplant
     branch: NOT
     ① Glofitamab with gemcitabine and oxaliplatin 〔ESMO I, A〕 〔EHA I, A〕 〔BSH-RR 1A〕 〔NCCN 2A, preferred〕
-      ・Lowered from category 1 for regional inconsistency in STARGLO, which enrolled mostly patients from Asia 〔NCCN〕
+      ・Regional inconsistency occurred in STARGLO, which enrolled mostly Asian patients 〔NCCN〕
       ・EU licence, with no US licence 〔ESMO〕 〔NCCN〕
     + STARGLO {pmid 39550172}
-    ② Polatuzumab vedotin with bendamustine and rituximab 〔ESMO II, B〕 〔EHA III, B〕 〔BSH-RR 2B〕 〔NCCN 2A, preferred〕 〔JSH〕
+    ② Polatuzumab vedotin with bendamustine and rituximab 〔JSH〕 〔ESMO II, B〕 〔EHA III, B〕 〔BSH-RR 2B〕 〔NCCN 2A, preferred〕
       ・Polatuzumab-naive patients 〔ESMO〕 〔BSH-RR〕
     ~ GO29365 {pmid 31693429}
     ③ Tafasitamab with lenalidomide 〔ESMO III, B〕 〔EHA III, C〕 〔BSH-RR 2B〕 〔NCCN 2A, preferred〕
-      ・Late relapse 〔ESMO〕, or disease that is not primary refractory 〔EHA〕 〔NCCN〕
+      ・Indicated for late relapse 〔ESMO〕 and non-primary-refractory disease 〔EHA〕 〔NCCN〕
     ~ L-MIND {pmid 32511983}
-    ④ R-GemOx 〔ESMO III, C〕 〔EHA III, B〕 〔BSH-RR 2B〕 〔NCCN 2A, other recommended〕 〔JSH〕
+    ④ R-GemOx 〔JSH〕 〔ESMO III, C〕 〔EHA III, B〕 〔BSH-RR 2B〕 〔NCCN 2A, other recommended〕
     ⑤ Epcoritamab with gemcitabine and oxaliplatin 〔EHA III, C〕 〔NCCN 2A, preferred〕
       ・Where approved and reimbursed 〔EHA〕
     ~ EPCORE NHL-2 {pmid 39792928}
     ⑥ Bendamustine with rituximab 〔JSH〕
     ※ Relapse after 12 months, fit for CAR-T: lisocabtagene maraleucel 〔NCCN 2A, preferred〕
       ・Second-line CAR-T only for relapse within 12 months 〔ESMO〕 〔EHA〕 〔BSH-RR〕
-      ・Axicabtagene ciloleucel when there are manufacturing issues 〔NCCN〕
+      ・Axicabtagene ciloleucel is an alternative if lisocabtagene maraleucel manufacturing fails 〔NCCN〕
       ~ PILOT {pmid 35839786}
     ※ Polatuzumab vedotin with R-GemOx 〔NCCN 2A, preferred〕
-      ・An option once approved, without a grade 〔EHA〕
+      ・Alternative option subject to regulatory approval 〔EHA〕
       + POLARGO {pmid 42407012}
     ※ Mosunetuzumab with polatuzumab vedotin 〔NCCN 2A, preferred〕
       ~ SUNMO {pmid 41037766}
@@ -341,16 +339,12 @@ course: Large B-cell lymphoma
     ③ Odronextamab 〔ESMO III, A〕 〔EHA III, C〕
       ・EU licence, with no US licence
     ~ ELM-2 {pmid 40097657}
-    ④ A second-line regimen not used before 〔NCCN 2A〕
-      ・Glofitamab with gemcitabine and oxaliplatin 〔ESMO I, A〕
-      ・Polatuzumab vedotin with bendamustine and rituximab 〔ESMO II, B〕 〔EHA III, B〕 〔BSH-RR 2B〕
-      ・Tafasitamab with lenalidomide, also after CAR-T 〔ESMO III, B〕 〔EHA III, C〕 〔BSH-RR 2B〕
+    ④ Any unused regimen from Unsuitable for transplant, including tafasitamab with lenalidomide after CAR-T 〔ESMO〕 〔EHA〕 〔BSH-RR〕 〔NCCN 2A〕
     ⑤ Loncastuximab tesirine 〔ESMO III, B〕 〔EHA III, C〕 〔BSH-RR 2B〕 〔NCCN 2A, other recommended〕
     ~ LOTIS-2 {pmid 33989558}
     ⑥ Relapse after CAR-T, in remission, young and fit: allogeneic transplant 〔ESMO IV, B〕 〔BSH-RR 2C〕 〔NCCN 2A〕
       ・Refractory disease or relapse after ASCT 〔JSH 2B〕, within a clinical trial only 〔JSH〕
     ※ Brentuximab vedotin with lenalidomide and rituximab 〔NCCN 2A, other recommended〕
-      ・The trial is described without a recommendation 〔BSH-RR〕
       + ECHELON-3 {pmid 39772655}
     ※ Transformed indolent lymphoma after two or more lines: the same options, with CAR-T after a prior anthracycline 〔NCCN 2A〕
     ※ Palliative radiotherapy 〔BSH-RR 2B〕 and palliative care 〔ESMO V, B〕 〔BSH-RR 1C〕
@@ -377,10 +371,8 @@ panel: Primary mediastinal B-cell lymphoma
     ・Not licensed in the UK 〔BSH-PM〕
   ~ CheckMate 436 {pmid 31398081}
   ※ Relapsed or refractory disease: pembrolizumab 〔NCCN 2A〕
-    ・No recommendation as monotherapy 〔BSH-PM〕
     ~ KEYNOTE-170 {pmid 31609651}
-  ※ After pembrolizumab or nivolumab with or without brentuximab vedotin at relapse: high-dose therapy with ASCT with or without ISRT in complete response, or CAR-T if less 〔NCCN 2A〕
-  ※ After pembrolizumab or nivolumab with or without brentuximab vedotin in relapsed disease: high-dose therapy with ASCT with or without ISRT after complete response, or CAR-T for less than complete response 〔NCCN 2A〕
+  ※ After pembrolizumab or nivolumab with or without brentuximab vedotin at relapse: high-dose therapy with ASCT with or without ISRT in complete response, or CAR-T for less than complete response 〔NCCN 2A〕
   ※ No data support a change of treatment based on interim PET 〔BSH-PM 2B〕
   ※ Thromboprophylaxis during first-line treatment 〔BSH-PM 1C〕
   ※ Three cycles of ICE after four cycles of R-CHOP-14 〔NCCN 2B〕
@@ -393,13 +385,13 @@ panel: Primary CNS lymphoma
     ・Slit-lamp examination 〔ESMO V, A〕 〔EHA-ESMO IV, A〕
     ・CSF cytology with flow cytometry, unless lumbar puncture is contraindicated 〔ESMO V, B〕 〔EHA-ESMO IV, B〕
     ・PET-CT 〔ESMO V, A〕 〔EHA-ESMO V, B〕
-  ③ Induction with high-dose methotrexate, 3 g/m² or more, in a combination regimen 〔ESMO I, A〕 〔EHA-ESMO I, A〕 〔NCCN 2A〕 〔JSH〕
-    ・Infusion over 2 to 4 hours 〔ESMO〕 or 3 hours 〔EHA-ESMO〕
+  ③ Induction with high-dose methotrexate, 3 g/m² or more, in a combination regimen 〔JSH〕 〔ESMO I, A〕 〔EHA-ESMO I, A〕 〔NCCN 2A〕
+    ・Infusion runs over 2 to 4 hours 〔ESMO〕 〔EHA-ESMO〕
     ・Suitable for ASCT: MATRix at age 70 or under, and R-MA over 70 〔ESMO I, A〕
     ・MATRix at 65 or under with performance status 0 to 3, or at 70 or under with performance status 0 to 2 〔EHA-ESMO I, A〕
-    ・Unsuitable for ASCT: R-MPV, R-MBVP or R-MP 〔ESMO I, A〕, or R-MP, MPV or MT 〔EHA-ESMO I, A〕
-    ・R-MPV or R-MT is preferred, with MATRix listed as other recommended 〔NCCN 2A〕
-    ・Methotrexate dose adjusted to renal function 〔ESMO III, A〕 〔EHA-ESMO III, A〕 〔NCCN 2A〕
+    ・Unsuitable for ASCT: R-MP 〔ESMO I, A〕 〔EHA-ESMO I, A〕, R-MPV and R-MBVP 〔ESMO I, A〕, as well as MPV and MT 〔EHA-ESMO I, A〕
+    ・R-MPV or R-MT is preferred, and MATRix is an alternative 〔NCCN 2A〕
+    ・Methotrexate dose is adjusted to renal function 〔ESMO III, A〕 〔EHA-ESMO III, A〕 〔NCCN 2A〕
   ~ IELSG20 {pmid 19767089}
   ~ IELSG32 induction {pmid 27132696}
   ~ Morris 2013 {pmid 24101038}
@@ -409,7 +401,7 @@ panel: Primary CNS lymphoma
   - HOVON 105 {pmid 30630772}
   ⑤ Fit, with response or stable disease after induction: thiotepa-based high-dose chemotherapy with ASCT 〔ESMO I, A〕 〔EHA-ESMO I, A〕
     ・Complete response 〔NCCN 2A, preferred〕
-    ・Selected older patients, with busulfan and thiotepa 〔EHA-ESMO〕
+    ・Fit older patients may receive busulfan and thiotepa 〔EHA-ESMO〕
     ・An alternative to whole-brain radiotherapy 〔JSH〕
   + MATRix/IELSG43 {pmid 42486133}
   ~ IELSG32 consolidation {pmid 29054815}
@@ -426,7 +418,8 @@ panel: Primary CNS lymphoma
   ⑩ Relapse, unfit: a BTK inhibitor, lenalidomide or temozolomide 〔JSH〕 〔ESMO III, B〕 〔EHA-ESMO III, B〕 〔NCCN 2A, other recommended〕
     ・Ibrutinib or tirabrutinib 〔NCCN 2A, other recommended〕
     ・No EU or US licence for ibrutinib, lenalidomide or temozolomide 〔EHA-ESMO〕
-    ・CAR-T 〔ESMO III, B〕, including axicabtagene ciloleucel 〔NCCN 2A, other recommended〕 or tisagenlecleucel 〔NCCN 2B, other recommended〕, considered investigational 〔EHA-ESMO〕
+    ・CAR-T is an option 〔ESMO III, B〕, considered investigational 〔EHA-ESMO〕
+    ・Axicabtagene ciloleucel 〔NCCN 2A, other recommended〕 and tisagenlecleucel 〔NCCN 2B, other recommended〕 are specific options
   ~ PROSPECT
   ⑪ HIV-associated secondary CNS lymphoma: three cycles of MATRix, three of R-ICE, then carmustine and thiotepa with ASCT, or CAR-T 〔EHA-ESMO-HIV II, B〕
     ・MARIETTA excluded people with HIV 〔EHA-ESMO-HIV〕
@@ -434,7 +427,7 @@ panel: Primary CNS lymphoma
   ※ Secondary CNS involvement at diagnosis: high-dose methotrexate 3 g/m² or more with R-CHOP, on day 15 of a 21-day cycle 〔NCCN 2A〕
   ※ Intrathecal chemotherapy is not recommended in routine practice 〔ESMO III, D〕 〔EHA-ESMO III, D〕
     ・CSF dissemination without methotrexate 3 g/m² or more, or CSF disease persisting at the end of first-line treatment 〔ESMO III, B〕
-    ・Positive CSF or spinal MRI, especially when high-dose methotrexate is not tolerated 〔NCCN 2B〕
+    ・Positive CSF or spinal MRI, especially when high-dose methotrexate cannot be administered safely 〔NCCN 2B〕
   ※ Maintenance with temozolomide or procarbazine is an option without ASCT or radiotherapy 〔ESMO IV, C〕 〔EHA-ESMO IV, C〕
     ・Lenalidomide 〔EHA-ESMO〕
     ・Monthly high-dose methotrexate, rituximab or temozolomide 〔NCCN 2A, useful in certain circumstances〕
@@ -448,26 +441,26 @@ panel: Burkitt lymphoma
   ① Tumour lysis prophylaxis with hydration and rasburicase 〔JSH-BL 2A〕 〔NCCN 2A〕
   ② CSF cytology and flow cytometry in every patient 〔JSH-BL 2B〕 〔EHA-ESMO-HIV III, B〕 〔NCCN 2A〕
     ・With one baseline dose of intrathecal methotrexate 〔EHA-ESMO-HIV〕
-  ③ An intensive regimen: DA-EPOCH-R, modified CODOX-M/IVAC with rituximab, or R-hyper-CVAD/MA 〔JSH-BL 2A〕 〔NCCN 2A〕
-  ~ NCI 89-C-41 {pmid 8622041}
-  ④ Low risk: DA-EPOCH-R adapted to interim PET, or three cycles of R-CODOX-M 〔EHA-ESMO-HIV III, A〕 〔NCCN 2A〕
+  ③ Low risk: DA-EPOCH-R adapted to interim PET, or three cycles of R-CODOX-M 〔EHA-ESMO-HIV III, A〕 〔NCCN 2A〕
     ・Normal LDH with stage I and a single mass under 10 cm, or a completely resected abdominal lesion 〔NCCN〕
     ・Low or intermediate BL-IPI with low-risk features 〔EHA-ESMO-HIV〕
     ・DA-EPOCH-R for two cycles, then PET, with three cycles in total when PET is negative 〔EHA-ESMO-HIV〕 〔NCCN〕
   ~ Roschewski 2020 {pmid 32453640}
-  ⑤ High risk: R-CODOX-M/R-IVAC, or six cycles of DA-EPOCH-R with intrathecal methotrexate 〔EHA-ESMO-HIV III, A〕 〔NCCN 2A〕
+  ④ High risk: R-CODOX-M/R-IVAC, or six cycles of DA-EPOCH-R with intrathecal methotrexate (eight doses if no CNS involvement 〔JSH-BL 2B〕) 〔EHA-ESMO-HIV III, A〕 〔NCCN 2A〕
+    ・R-hyper-CVAD/MA is a further intensive option 〔JSH-BL 2A〕 〔NCCN 2A〕
     ・R-CODOX-M/R-IVAC is preferred for a high BL-IPI 〔EHA-ESMO-HIV III, A〕
-    ・DA-EPOCH-R when aggressive treatment is not tolerated, and at age 60 or over 〔NCCN 2A〕
+    ・DA-EPOCH-R is used when intensive regimens are unsuitable and at age 60 or over 〔NCCN 2A〕
     ・DA-EPOCH-R had fewer side effects than R-CODOX-M/R-IVAC in a randomised trial that closed early 〔NCCN〕
+  ~ NCI 89-C-41 {pmid 8622041}
   ~ HOVON/SAKK 127 {pmid 37922925}
-  ⑥ CNS involvement: a regimen containing high-dose methotrexate 〔JSH-BL 2B〕
+  ⑤ CNS involvement: a regimen containing high-dose methotrexate 〔JSH-BL 2B〕
     ・DA-EPOCH-R is not recommended 〔JSH-BL〕 〔EHA-ESMO-HIV〕
-    ・Intrathecal methotrexate weekly until CSF clears 〔EHA-ESMO-HIV III, B〕, or twice weekly for 4 weeks, weekly for 6 weeks, then monthly for 6 months 〔NCCN〕
-  ⑦ No CNS involvement, with DA-EPOCH-R: intrathecal methotrexate, eight doses in total 〔JSH-BL 2B〕
-  ⑧ LMB, BFM or GMALL protocols with rituximab 〔EHA-ESMO-HIV III, B〕 〔JSH-BL〕
+    ・Intrathecal methotrexate is given weekly until CSF clears 〔EHA-ESMO-HIV III, B〕
+    ・Alternative schedule: twice weekly for 4 weeks, weekly for 6 weeks, then monthly for 6 months 〔NCCN〕
+  ⑥ LMB, BFM or GMALL protocols with rituximab 〔JSH-BL〕 〔EHA-ESMO-HIV III, B〕
     ・Rituximab is licensed in the EU and US in children, not in adults
   + Ribrag 2016 {pmid 27080498}
-  ⑨ Relapse: salvage chemotherapy, then autologous or allogeneic transplant in responders 〔JSH-BL 2A〕 〔EHA-ESMO-HIV IV, C〕 〔NCCN 2A〕
+  ⑦ Relapse: salvage chemotherapy, then autologous or allogeneic transplant in responders 〔JSH-BL 2A〕 〔EHA-ESMO-HIV IV, C〕 〔NCCN 2A〕
   ※ Relapsed or refractory disease: brexucabtagene autoleucel 〔NCCN 2A, useful in certain circumstances〕
   ※ CHOP is not adequate treatment 〔NCCN〕
     ・One cycle to stabilise before an intensive regimen 〔JSH-BL〕 〔EHA-ESMO-HIV III, C〕

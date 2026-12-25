@@ -10,6 +10,7 @@
 #     Its MRI and MMR statements are good practice statements, tagged 〔ASCO good practice〕
 # JSCCR is not used on this map (Jonan 2026-11-12). The other colon maps keep it
 # Camrelizumab has no licence outside China, so UNION is a ※ line
+# Historical note: in dMMR or MSI-H rectal cancer, the ESMO II, A grade applies to dostarlimab
 
 map: Rectal Cancer
 source: NCCN {url https://www.nccn.org/guidelines/category_1}
@@ -21,86 +22,82 @@ branch: dMMR | dMMR or MSI-H | violet
 branch: WW | Watch and wait | sage
 
 band: Staging
-  ① Pelvic MRI that reports tumour height, depth, nodes, lateral nodes, EMVI and the distance to the MRF 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO good practice〕
-  ② MMR or MSI on the biopsy 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO good practice〕
+  ① Pelvic MRI reporting tumour height, depth, nodes, lateral nodes, extramural vascular invasion and distance to the mesorectal fascia 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO good practice〕
+  ② dMMR or MSI testing on the biopsy 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO good practice〕
     ・RAS and BRAF testing is not recommended in localised disease 〔ESMO IV, D〕
   ③ CT of the chest and abdomen, CEA and colonoscopy to the caecum 〔NCCN 2A〕 〔ESMO III, A〕
   ④ Endorectal ultrasound to separate cT1 from cT2 〔NCCN 2A〕 〔ESMO II, A〕
   ※ FDG-PET is not indicated 〔NCCN 2A〕
+  ※ DPYD testing before fluoropyrimidine chemotherapy 〔NCCN〕
 
 band: cT1–2 N0
   ① Low-risk T1: local excision 〔NCCN 2A〕 〔ESMO III, A〕
-  ② High-risk T1 or T2: TME 〔NCCN 2A, preferred〕 〔ESMO III, A〕
-  ③ Organ preservation as the aim: CRT or short-course radiotherapy, then watch and wait or local excision after a good response 〔NCCN 2A〕 〔ESMO II, B〕
+  ② High-risk T1 or T2: total mesorectal excision 〔NCCN 2A, preferred〕 〔ESMO III, A〕
+  ③ Organ preservation as the aim: chemoradiotherapy or short-course radiotherapy, then watch and wait or local excision after a good response 〔NCCN 2A〕 〔ESMO II, B〕
     ~ STAR-TREC {pmid 42633754}
     - GRECCAR-2 {pmid 28601342}
 
 course: Stage II and III rectal cancer
   Risk group on MRI
-    ① High risk: cT4, involved MRF, cN2, EMVI or a lateral node of 7 mm or more 〔ESMO I, A〕
-    ② Intermediate risk: cT2 N+ or cT3 N0–1, clear MRF
-    ※ Upper third: TNT only for cT4 or an involved MRF 〔ESMO I, A〕
+    ① High risk: cT4, involved mesorectal fascia, cN2, extramural vascular invasion or a lateral node of 7 mm or more 〔ESMO I, A〕
+    ② Intermediate risk: cT2 N+ or cT3 N0–1, clear mesorectal fascia
+    ※ Upper third: total neoadjuvant therapy only for cT4 or an involved mesorectal fascia 〔ESMO I, A〕
     next: Intermediate risk, pMMR
     next: High risk, pMMR
     next: dMMR or MSI-H
   Intermediate risk, pMMR
     branch: IR
-    ① CRT or short-course radiotherapy, then TME 〔NCCN 2A〕 〔ESMO I, A〕
+    ① Intermediate risk: chemoradiotherapy or short-course radiotherapy, then total mesorectal excision 〔NCCN 2A〕 〔ESMO I, A〕, or total neoadjuvant therapy 〔NCCN 2A〕
+      ・Total neoadjuvant therapy is reserved for high-risk disease 〔ESMO〕
     + Swedish Rectal Cancer Trial
     + Dutch TME {pmid 11547717}
     ~ CAO/ARO/AIO-94 {pmid 15496622}
     + MRC CR07 [t-mrc-cr07-ncic-ctg-c016]
-    ② FOLFOX or CAPOX for 3 months, with CRT only after a poor response 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate to high, Conditional〕
-      ・For tumours that are not cT4, with a clear MRF and suitable for sphincter-sparing surgery
-      ・Mid or upper rectum only 〔ASCO〕
+    ② Non-cT4 with clear mesorectal fascia, suitable for sphincter-sparing surgery: FOLFOX or CAPOX for 3 months, with chemoradiotherapy only after a poor response 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate to high, Conditional〕
+      ・This option is limited to the mid or upper rectum 〔ASCO〕
     ~ PROSPECT {pmid 37272534}
     ~ FOWARC {pmid 31557064}
     - CONVERT {pmid 36538627}
-    ③ TNT 〔NCCN 2A〕
-      ・High-risk disease only 〔ESMO〕
-    ④ Organ preservation as the aim, tumour under 5 cm: CRT with a contact brachytherapy boost 〔NCCN 2A〕 〔ESMO I, A〕
+    ③ Organ preservation as the aim, tumour under 5 cm: chemoradiotherapy with a contact brachytherapy boost 〔NCCN 2A〕 〔ESMO I, A〕
     ~ OPERA {pmid 39532203}
-    ⑤ Upper rectum, cT3 N0 with a clear MRF: TME first 〔NCCN 2A〕
+    ④ Upper rectum, cT3 N0 with clear mesorectal fascia: upfront total mesorectal excision 〔NCCN 2A〕
     next: Restaging
   High risk, pMMR
     branch: HR
-    ① TNT: radiotherapy and 3 to 4 months of FOLFOX or CAPOX, all before TME 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate to high, Strong〕
-      ・Also for any low rectal tumour 〔ASCO〕
-    ~ RAPIDO {pmid 33301740}
-    + PRODIGE 23 {pmid 33862000}
+    ① Total neoadjuvant therapy: radiotherapy and 3 to 4 months of FOLFOX or CAPOX before total mesorectal excision 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate to high, Strong〕
+      ・This also covers any low rectal tumour 〔ASCO〕
     ~ STELLAR {pmid 35263150}
     ~ TNTCRT {pmid 42492015}
     - Polish II {pmid 31192355}
-    ② TNT not feasible: CRT or short-course radiotherapy, then TME 〔ESMO I, A〕
-      ・Not fit for intensive treatment: CRT or radiotherapy alone 〔NCCN 2A〕
-    ※ Short-course radiotherapy, then camrelizumab with CAPOX, raised the pCR rate in a trial in China
-      ・Camrelizumab is not licensed in the EU or US
+    ② Total neoadjuvant therapy not feasible: chemoradiotherapy or short-course radiotherapy, then total mesorectal excision 〔ESMO I, A〕
+      ・If unfit for intensive treatment, chemoradiotherapy or radiotherapy alone is used 〔NCCN 2A〕
+    ※ Short-course radiotherapy followed by camrelizumab with CAPOX increased the pathological complete response rate in a trial in China
+      ・Camrelizumab holds no EU or US licence
       ~ UNION {pmid 42927765}
     next: Restaging
   dMMR or MSI-H
     branch: dMMR
-    ① A PD-1 inhibitor for 6 months 〔NCCN 2A, preferred〕 〔ESMO II, A〕 〔ASCO Low, Strong〕
-      ・The ESMO grade is for dostarlimab
-      ・Dostarlimab is licensed in the US, not in the EU
-      ・Any PD-1 or PD-L1 inhibitor, with none preferred 〔NCCN〕
+    ① PD-1 inhibitor for 6 months: dostarlimab 〔ESMO II, A〕, or another PD-1 inhibitor 〔NCCN 2A, preferred〕 〔ASCO Low, Strong〕
+      ・Dostarlimab holds a US licence and no EU licence
+      ・No PD-1 or PD-L1 inhibitor is preferred over another 〔NCCN〕
     ~ Cercek 2022 {pmid 35660797}
     ~ Cercek 2025 {pmid 40293177}
     ~ AZUR-1 {pmid 42927858}
-    ② Not a candidate for a checkpoint inhibitor: TNT 〔NCCN 2A〕
+    ② Not a candidate for a checkpoint inhibitor: total neoadjuvant therapy 〔NCCN 2A〕
     ※ Chemotherapy before surgery is not recommended 〔ESMO V, D〕
     ※ Response is assessed at 12 and 24 weeks 〔ESMO III, A〕
-    ※ Persistent disease at 6 months: CRT or short-course radiotherapy, then TME 〔NCCN 2A〕
+    ※ Persistent disease at 6 months is treated with chemoradiotherapy or short-course radiotherapy, then total mesorectal excision 〔NCCN 2A〕
     next: Restaging
   Restaging
     ① MRI, endoscopy and digital rectal examination 〔NCCN 2A〕 〔ESMO I, A〕
       ・A clinical complete response is a flat scar, a smooth wall and no restricted diffusion or nodes on MRI
-    ② Near-complete response: a second assessment 4 to 8 weeks later 〔NCCN 2A〕 〔ESMO I, B〕
+    ② Near-complete response: repeat assessment 4 to 8 weeks later 〔NCCN 2A〕 〔ESMO I, B〕
     ※ A biopsy is not required to confirm a complete response 〔NCCN 2A〕 〔ESMO V, D〕
-    ※ ctDNA is not used for this decision 〔NCCN 2A〕
-    next: TME | Residual tumour
+    ※ Circulating tumour DNA is not used for restaging decisions 〔NCCN 2A〕
+    next: Total mesorectal excision | Residual tumour
     next: Watch and wait | Clinical complete response
-  TME
-    ① TME, or partial mesorectal excision in the upper third 〔ESMO III, A〕
+  Total mesorectal excision
+    ① Total mesorectal excision, or partial mesorectal excision in the upper third 〔ESMO III, A〕
     ② Laparoscopic or robotic surgery by an experienced surgeon 〔ESMO I, A〕
       ・Open surgery is preferred for a threatened margin 〔NCCN 2A〕
     ~ CLASICC {pmid 17634484}
@@ -108,66 +105,61 @@ course: Stage II and III rectal cancer
     ~ COREAN {pmid 24837215}
     - ACOSOG Z6051 {pmid 26441179}
     - ALaCaRT {pmid 26441180}
-    ③ Lateral nodes of 7 mm or more in short axis: dissection after treatment before surgery 〔NCCN 2A〕 〔ESMO IV, A〕
+    ③ Lateral nodes of 7 mm or more in short axis: lateral lymph node dissection after preoperative therapy 〔NCCN 2A〕 〔ESMO IV, A〕
     ※ Lateral dissection is not indicated without suspicious nodes 〔NCCN 2A〕
     next: Adjuvant treatment
   Watch and wait
     branch: WW
-    ① Watch and wait in an experienced team, for a patient committed to surveillance 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate, Conditional〕
+    ① Watch and wait in an experienced team for a patient committed to surveillance 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate, Conditional〕
     ~ OPRA {pmid 35483010}
-    ② Examination, endoscopy and MRI every 3 months for 2 years, then every 6 months 〔ESMO I, A〕
-      ・MRI every 6 months for up to 3 years 〔NCCN〕
+    ② Examination, endoscopy and MRI every 3 months for 2 years, then every 6 months 〔ESMO I, A〕 (MRI up to 3 years 〔NCCN〕)
     ※ Most regrowths arise in the bowel wall within 2 years
       * IWWD {pmid 29976470}
     ※ Watch and wait is not recommended after chemotherapy alone 〔ESMO I, D〕
-    ※ Near-complete response in a baseline cT2 or cT3a N0 tumour: local excision 〔ESMO II, B〕
+    ※ Near-complete response in baseline cT2 or cT3a N0 disease: local excision 〔ESMO II, B〕
     next: Salvage resection | Regrowth
   Adjuvant treatment
     ① No preoperative treatment, stage III: CAPOX or FOLFOX 〔NCCN 2A〕 〔ESMO I, A〕
-    ② No preoperative radiotherapy, with an involved margin, pT4b or poor TME: CRT 〔NCCN 2A〕 〔ESMO III, A〕
-    ③ After CRT or short-course radiotherapy: a fluoropyrimidine with or without oxaliplatin is an option 〔ESMO V, B〕
+    ② No preoperative radiotherapy, involved margin, pT4b or poor mesorectal excision: chemoradiotherapy 〔NCCN 2A〕 〔ESMO III, A〕
+    ③ After chemoradiotherapy or short-course radiotherapy: a fluoropyrimidine with or without oxaliplatin is an option 〔ESMO V, B〕
     ~ ADORE {pmid 25201358}
-    + CAO/ARO/AIO-04 {pmid 26189067}
-    ※ After TNT, adjuvant chemotherapy is not generally recommended 〔NCCN 2A〕 〔ESMO I, D〕
+    ※ After total neoadjuvant therapy, adjuvant chemotherapy is not generally recommended 〔NCCN 2A〕 〔ESMO I, D〕
     ※ PI3K pathway altered: aspirin for 3 years 〔NCCN 2A〕
       ~ ALASCCA {pmid 40961426}
-    ※ ctDNA is not used for adjuvant decisions 〔ESMO II, D〕
+    ※ Circulating tumour DNA is not used for adjuvant decisions 〔ESMO II, D〕
   Salvage resection
     branch: WW pale
-    ① TME for every regrowth 〔ESMO IV, A〕
+    ① Total mesorectal excision for every regrowth 〔ESMO IV, A〕
     ※ Local excision for regrowth is not recommended 〔ESMO IV, D〕
 
 panel: Radiotherapy before surgery > Intermediate risk, pMMR
-  ① Long-course CRT with capecitabine or infusional 5-FU 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate, Conditional〕
-    ・Long-course CRT is preferred over short-course radiotherapy 〔ASCO〕
-  ~ NSABP R-04 {pmid 26374429}
-  ② Short-course radiotherapy, 5 fractions of 5 Gy 〔NCCN 2A〕 〔ESMO I, A〕
+  ① Preoperative radiotherapy: long-course chemoradiotherapy with capecitabine or infusional 5-FU, or short-course radiotherapy (5 fractions of 5 Gy) 〔NCCN 2A〕 〔ESMO I, A〕
+    ・Conventional fractionation is preferred over the 5-day schedule 〔ASCO Moderate, Conditional〕
   ~ Polish I {pmid 15236870}
   ~ TROG 01.04 {pmid 23008301}
   ~ Stockholm III {pmid 28190762}
-  ※ Addition of oxaliplatin to CRT is not recommended 〔NCCN 2A〕
+  ※ Addition of oxaliplatin to chemoradiotherapy is not recommended 〔NCCN 2A〕
     ・Disease-free survival was longer in one of four trials
     - STAR-01 {pmid 21606427}
     - ACCORD 12 {pmid 20194850}
     - NSABP R-04 {pmid 26374429}
     + CAO/ARO/AIO-04 {pmid 26189067}
-  ※ Addition of irinotecan to CRT is not recommended 〔NCCN 2A〕
+  ※ Addition of irinotecan to chemoradiotherapy is not recommended 〔NCCN 2A〕
     - ARISTOTLE {pmid 42508427}
-  ※ Age 75 or over: short-course radiotherapy was better tolerated than CRT, with no gain in R0 resection
+  ※ Age 75 years or older: short-course radiotherapy had fewer serious and grade 3 to 5 preoperative adverse events than chemoradiotherapy, without meeting non-inferiority for R0 resection
     - PRODIGE 42 {pmid 36535196}
 
-panel: Order of TNT > High risk, pMMR
+panel: Order of total neoadjuvant therapy > High risk, pMMR
   ① Radiotherapy first, then FOLFOX or CAPOX 〔NCCN 2A〕 〔ESMO I, A〕 〔ASCO Moderate, Conditional〕
     ・Preferred when organ preservation is the aim 〔ESMO I, B〕
   ~ CAO/ARO/AIO-12 {pmid 31150315}
-  ~ OPRA {pmid 35483010}
-  ② FOLFOX or CAPOX first, then CRT or short-course radiotherapy 〔NCCN 2A〕 〔ESMO I, A〕
-  ③ FOLFIRINOX for 3 months, then CRT 〔NCCN 2A〕 〔ESMO I, A〕
-    ・For a higher risk of distant metastasis 〔ASCO〕
-    ・Irinotecan only in this sequence 〔ESMO〕
+  ② FOLFOX or CAPOX first, then chemoradiotherapy or short-course radiotherapy 〔NCCN 2A〕 〔ESMO I, A〕
+  ③ FOLFIRINOX for 3 months, then chemoradiotherapy 〔NCCN 2A〕 〔ESMO I, A〕
+    ・Used for a higher risk of distant metastasis 〔ASCO〕
+    ・Irinotecan is used only in this sequence 〔ESMO〕
   + PRODIGE 23 {pmid 33862000}
-  ※ TNT with short-course radiotherapy had more locoregional recurrence than CRT at 5 years
-    ・Caution with short-course radiotherapy in high-risk disease 〔NCCN〕
+  ※ Total neoadjuvant therapy with short-course radiotherapy had more locoregional recurrence than chemoradiotherapy at 5 years
+    ・Caution is warranted with short-course radiotherapy in high-risk disease 〔NCCN〕
     ~ RAPIDO {pmid 33301740}
 
 off:

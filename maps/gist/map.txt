@@ -49,14 +49,14 @@ band: Diagnosis and molecular testing
     ・Percutaneous image-guided biopsy is not recommended for a localised primary tumour and is acceptable for metastatic or recurrent disease 〔Asian〕 〔NCCN〕
     ・Multiple core biopsies, EUS-guided or percutaneous, are standard for a large mass that would need multivisceral resection 〔ESMO〕
   ⑥ Genetic counselling for SDH-deficient GIST, and germline KIT and PDGFRA testing for multifocal GIST, a family history of GIST, or NF1 or SDH-deficient GIST 〔NCCN〕
-    ・Syndromes: Carney triad (SDHC epimutation), Carney-Stratakis syndrome (germline SDH subunit mutation), NF1, and familial KIT or PDGFRA mutations 〔Asian〕 〔ESMO〕
+    ・Syndromes associated with GIST include Carney triad (SDHC epimutation), Carney-Stratakis syndrome (germline SDH subunit mutation), NF1 and familial KIT or PDGFRA mutations 〔Asian〕 〔ESMO〕
 
 band: Risk of recurrence after resection
-  ① Risk is set by mitotic count per 5 mm² (50 high-power fields), tumour size, site and rupture, before any TKI 〔Asian〕 〔ESMO〕 〔NCCN〕, and cannot be classified after neoadjuvant imatinib 〔Asian〕 〔NCCN〕
+  ① Risk is determined by mitotic count per 5 mm² (50 high-power fields), tumour size, site and rupture before any TKI 〔Asian〕 〔ESMO〕 〔NCCN〕, and cannot be classified after neoadjuvant imatinib 〔Asian〕 〔NCCN〕
   ② Modified NIH criteria, high risk: size over 10 cm, more than 10 mitoses per 5 mm², rupture, or size over 5 cm with more than 5 mitoses per 5 mm² 〔Asian〕
     ・Non-gastric GIST with size over 5 cm or more than 5 mitoses per 5 mm² is also high risk 〔Asian〕
     ・The modified NIH criteria select patients for adjuvant imatinib 〔Asian〕
-  ③ AFIP criteria (Miettinen), by size, mitotic count and gastric or non-gastric site 〔ESMO〕 〔NCCN〕
+  ③ AFIP criteria (Miettinen), stratified by size, mitotic count and gastric or non-gastric site 〔ESMO〕 〔NCCN〕
     ・Prognostic contour maps use size and mitotic count as continuous variables and include rupture 〔ESMO〕 〔NCCN〕
   ④ Rupture: tumour spillage or fracture, piecemeal resection, incisional biopsy, perforation into the abdomen, blood-stained ascites, or microscopic transperitoneal infiltration 〔Asian〕 〔ESMO〕 〔NCCN〕
     ・Core needle biopsy, superficial capsule laceration and R1 margins are not rupture 〔ESMO〕
@@ -66,17 +66,17 @@ band: Response assessment on TKI
   ② Response is judged by tumour size and density, and an increase in size with a fall in density is a response 〔ESMO〕 〔NCCN〕
     ・FDG-PET shows response within 2 to 4 weeks when an early answer is needed 〔ESMO〕 〔NCCN〕
     ・A dense nodule within a responding mass marks progression 〔ESMO〕
-  ③ Adherence and drug interactions are checked before progression is called 〔ESMO〕 〔NCCN〕
-    ・Plasma imatinib levels are measured in selected situations 〔Asian〕 〔ESMO〕
+  ③ Adherence and drug interactions are checked before diagnosing progression 〔ESMO〕 〔NCCN〕
+    ・Plasma imatinib levels are measured when poor adherence, drug interaction or unexpected toxicity is suspected 〔Asian〕 〔ESMO〕
 
 band: Regimens
   ① Imatinib 400 mg once daily, or 400 mg twice daily
   ② Sunitinib 50 mg once daily for 4 weeks of every 6 (A6181004), or 37.5 mg once daily continuously 〔ESMO III, C〕
     ~ George 2009 {pmid 19282169}
   ③ Regorafenib 160 mg once daily for 3 weeks of every 4 (GRID)
-  ④ Ripretinib 150 mg once daily (INVICTUS), and 150 mg twice daily after progression on 150 mg once daily 〔NCCN〕
+  ④ Ripretinib 150 mg once daily (INVICTUS), and 150 mg twice daily after progression on once-daily dosing 〔NCCN〕
   ⑤ Avapritinib 300 mg once daily (NAVIGATOR)
-  ⑥ Imatinib is stopped shortly before surgery and restarted when oral intake allows 〔ESMO〕 〔NCCN〕
+  ⑥ Imatinib is stopped shortly before surgery and restarted when oral intake resumes 〔ESMO〕 〔NCCN〕
     ・Sunitinib, regorafenib, ripretinib and avapritinib are stopped at least 1 week before surgery 〔NCCN〕
 
 course: GIST | parallel
@@ -85,43 +85,43 @@ course: GIST | parallel
     ① Resectable GIST without expected major morbidity: complete resection with negative macroscopic margins and the pseudocapsule intact 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
       ・Wedge or segmental resection is usually sufficient, without routine lymphadenectomy 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
       ・Enlarged nodes are removed in SDH-deficient GIST 〔Asian〕 〔NCCN〕
-      ・Laparoscopic resection is recommended for smaller GIST in favourable sites 〔Asian〕 〔NCCN〕, is discouraged for large tumours 〔ESMO〕, and follows the principles of oncological surgery 〔ESMO III, A〕
+      ・Laparoscopic resection is recommended for smaller GIST in favourable sites 〔Asian〕 〔NCCN〕, is discouraged for large tumours 〔ESMO〕, and must adhere to oncological surgical principles 〔ESMO III, A〕
       ・Re-resection is not routine after R1 resection 〔ESMO〕 〔NCCN〕
     ② Gastric or duodenal GIST under 2 cm without high-risk features: active surveillance or resection 〔Asian〕 〔ESMO IV, C〕 〔NCCN〕
-      ・High-risk EUS features: irregular border, cystic spaces, ulceration, echogenic foci and heterogeneity 〔NCCN〕
+      ・High-risk EUS features include irregular border, cystic spaces, ulceration, echogenic foci and heterogeneity 〔NCCN〕
       ・When biopsy confirms GIST, resection is performed unless major morbidity is expected 〔ESMO IV, C〕
       ・Rectal nodules are biopsied or excised whatever their size 〔ESMO〕
     ③ R0 resection not feasible, or feasible only with major morbidity such as multivisceral resection, total gastrectomy or abdominoperineal resection: preoperative imatinib for an imatinib-sensitive mutation 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
       ・Size over 10 cm is an indication 〔Asian〕
-      ・Surgery follows at maximal response, usually after 6 to 12 months 〔Asian〕 〔ESMO〕 〔NCCN〕
+      ・Surgery is performed at maximal response, usually after 6 to 12 months 〔Asian〕 〔ESMO〕 〔NCCN〕
       ・Imatinib may start before the mutational analysis result 〔NCCN〕
-      ・KIT exon 9: imatinib 800 mg is an option 〔ESMO〕
+      ・Higher-dose imatinib is an option for KIT exon 9 〔ESMO〕
       ~ RTOG 0132 {pmid 18942073}
     next: After resection: adjuvant imatinib
   After resection: adjuvant imatinib
     branch: LOC pale
-    ① High risk of recurrence with an imatinib-sensitive mutation: imatinib 400 mg daily for 3 years 〔Asian strong〕 〔ESMO I, A〕 〔NCCN 1〕
-      ・At intermediate risk, adjuvant imatinib is a shared decision 〔ESMO〕 or an indication 〔NCCN 1〕
+    ① High risk of recurrence with an imatinib-sensitive mutation: imatinib for 3 years 〔Asian strong〕 〔ESMO I, A〕 〔NCCN 1〕
+      ・At intermediate risk, adjuvant imatinib is decided jointly with the patient 〔ESMO〕
+      ・Intermediate-risk GIST is an indication for adjuvant imatinib 〔NCCN 1〕
       ・Benefit is greatest with KIT exon 11 deletions 〔ESMO〕 〔NCCN〕
       ・A duration of at least 6 years, based on disease-free survival, is an option 〔Asian〕 〔NCCN〕
-      ・Consensus on 6 years was 66.7% 〔Asian〕
       + SSG XVIII {pmid 22453568}
       ~ ACOSOG Z9001 {pmid 19303137}
       ~ EORTC 62024 {pmid 26573069}
       ~ IMADGIST {pmid 39241959}
       ~ PERSIST-5 {pmid 30383140}
-    ② KIT exon 9: imatinib 800 mg daily for 3 years may be considered 〔ESMO II, B〕
+    ② KIT exon 9: higher-dose imatinib for 3 years may be considered 〔ESMO II, B〕
     ③ After preoperative imatinib: imatinib continued to a total of 3 years 〔ESMO〕 〔NCCN〕
     ④ Ruptured GIST: adjuvant imatinib 〔Asian〕 〔ESMO IV, A〕
-      ・Treatment is extended or lifelong 〔Asian〕, optimal duration is not defined 〔ESMO〕, and management follows metastatic disease 〔NCCN〕
-    ⑤ Low risk, PDGFRA D842V, SDH-deficient, NF1-related, BRAF-mutated or NTRK-rearranged GIST: no adjuvant treatment 〔Asian〕 〔ESMO IV, D〕 〔NCCN〕
-    ⑥ Follow-up: CT or MRI at intervals set by risk of recurrence and time since surgery 〔Asian weak〕 〔ESMO〕 〔NCCN〕
+      ・Treatment is extended or lifelong 〔Asian〕, optimal duration is not defined 〔ESMO〕, and management matches metastatic disease 〔NCCN〕
+    ⑤ Low risk, PDGFRA exon 18 D842V, SDH-deficient, NF1-associated, BRAF-mutated or NTRK-rearranged GIST: no adjuvant treatment 〔Asian〕 〔ESMO IV, D〕 〔NCCN〕
+    ⑥ Follow-up: CT or MRI at intervals determined by recurrence risk and time since surgery 〔Asian weak〕 〔ESMO〕 〔NCCN〕
   Advanced or metastatic GIST: first line
     branch: ADV
     ① Imatinib-sensitive KIT or PDGFRA mutation: imatinib 400 mg daily 〔Asian〕 〔ESMO I, A〕 〔NCCN 1〕
       ~ B2222 {pmid 12181401}
       ~ S0033 {pmid 18235122}
-    ② KIT exon 9: imatinib 400 mg with escalation to 800 mg on progression 〔Asian〕 〔NCCN〕, or 800 mg from the start 〔ESMO III, B〕
+    ② KIT exon 9: imatinib 400 mg daily with escalation to 800 mg daily on progression 〔Asian〕 〔NCCN〕, or 800 mg daily from the start 〔ESMO III, B〕
       ・Dose escalation is applied with caution in Asian patients 〔Asian〕
       ~ EORTC 62005 {pmid 15451219}
       ~ MetaGIST {pmid 20124181}
@@ -131,17 +131,16 @@ course: GIST | parallel
     ④ Responding metastatic disease: resection, individualised by the multidisciplinary team 〔Asian〕 〔ESMO III, C〕 〔NCCN〕
       ・Surgery is not routine 〔Asian〕 and is considered when complete resection is possible 〔NCCN〕
       ・Upfront surgery is not recommended for metastatic or recurrent GIST 〔Asian〕 〔ESMO〕
-    ※ A randomised trial of resection of residual disease during imatinib closed early with 41 of 210 planned patients
+    ※ A randomised trial of resection of residual disease during imatinib closed early because of poor accrual
       ~ Du 2014 {pmid 24768330}
     next: Progression on imatinib and later lines | Progression
   Progression on imatinib and later lines
     branch: ADV pale
     ① Limited progression: imatinib continued with resection or ablation of the progressing lesions 〔ESMO IV, C〕 〔NCCN〕
       ・Embolisation, chemoembolisation and palliative radiotherapy are options 〔NCCN 2B〕
-    ② Progression on 400 mg: imatinib 800 mg daily 〔ESMO III, B〕 〔NCCN〕
+    ② Progression on standard-dose imatinib: escalation to 800 mg daily 〔ESMO III, B〕 〔NCCN〕
       ・Switching to sunitinib may be preferable to dose escalation 〔Asian〕
-      ~ S0033 {pmid 18235122}
-      ~ EORTC 62005 {pmid 15451219}
+      ・Crossover data from S0033 and EORTC 62005 (listed in first-line treatment) support dose escalation
     ③ Second line: sunitinib 〔Asian〕 〔ESMO I, A〕 〔NCCN 1〕
       ・Bezuclastinib with sunitinib is an option 〔NCCN〕
       ・Ripretinib is an option after intolerance of sunitinib 〔NCCN〕
@@ -150,32 +149,30 @@ course: GIST | parallel
       ~ PEAK
     ④ Third line: regorafenib 〔Asian〕 〔ESMO I, A〕 〔NCCN 1〕
       ~ GRID {pmid 23177515}
-    ⑤ Fourth line: ripretinib 150 mg daily 〔Asian strong〕 〔ESMO I, A〕 〔NCCN 1〕
-      ・Escalation to 150 mg twice daily is an option after progression 〔NCCN〕
+    ⑤ Fourth line: ripretinib 〔Asian strong〕 〔ESMO I, A〕 〔NCCN 1〕
+      ・Escalation to twice-daily dosing is an option after progression 〔NCCN〕
       ~ INVICTUS {pmid 32511981}
     ⑥ After fourth line: rechallenge with an earlier effective TKI, or continuation beyond progression 〔Asian〕 〔ESMO II, B〕 〔NCCN〕
       ・Avapritinib, cabozantinib, everolimus with a TKI, nilotinib, pazopanib, ponatinib and sorafenib are options 〔NCCN〕
       ~ RIGHT {pmid 24140183}
       ~ PAZOGIST {pmid 27068858}
     ※ Pimitespib after imatinib, sunitinib and regorafenib is recommended 〔Asian〕
-      ・Consensus on pimitespib was 75.0% 〔Asian〕
       ・Pimitespib is licensed in Japan only
       ~ CHAPTER-GIST-301 {pmid 35688358}
   Imatinib-insensitive or wild-type GIST: treatment by genotype
     branch: GEN
-    ① PDGFRA exon 18 mutation including D842V: avapritinib 300 mg daily in advanced disease 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
+    ① PDGFRA exon 18 mutation including D842V: avapritinib in advanced disease 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
       ・Preoperative avapritinib may be considered 〔ESMO III, A〕 〔NCCN〕
       ・Dasatinib is an option in second line 〔NCCN〕
       ~ NAVIGATOR {pmid 32615108}
-    ※ Avapritinib did not improve progression-free survival over regorafenib in third or fourth line GIST unselected by genotype
+    ※ Avapritinib did not improve progression-free survival over regorafenib in third- or fourth-line GIST unselected by genotype
       - VOYAGER {pmid 34343033}
     ② NTRK fusion: larotrectinib or entrectinib 〔Asian〕 〔ESMO III, A〕 〔NCCN〕
-      ・Repotrectinib is an option 〔NCCN 2B〕
+      ・Repotrectinib is an option 〔NCCN 2A〕
       ~ Larotrectinib pooled analysis {pmid 29466156}
       ~ ALKA/STARTRK {pmid 31838007}
       ~ TRIDENT-1 (NTRK) {pmid 41639379}
-    ③ BRAF V600E: dabrafenib with trametinib 〔Asian〕 〔ESMO V, B〕 〔NCCN〕
-      ・Dabrafenib with trametinib holds an FDA licence for BRAF V600E solid tumours
+    ③ BRAF V600E: dabrafenib with trametinib, which holds a US tumour-agnostic licence 〔Asian〕 〔ESMO V, B〕 〔NCCN〕
       ~ ROAR {pmid 37059834}
       ~ NCI-MATCH subprotocol H {pmid 41533998}
     ④ SDH-deficient GIST: sunitinib or regorafenib 〔Asian〕 〔ESMO III, B〕 〔NCCN〕
@@ -183,4 +180,3 @@ course: GIST | parallel
       ・Indolent disease may be observed 〔Asian〕 〔NCCN〕
     ⑤ NF1-associated GIST: observation for indolent disease 〔NCCN〕
     ° Toxicity of note: cognitive effects and intracranial bleeding with avapritinib 〔Asian〕 〔ESMO〕
-
