@@ -285,7 +285,7 @@ class CDP {
   }
 }
 
-async function runWithChromeCDP(chromePath, port, list){
+async function runWithChromeCDP(chromePath, port, list, withGrades){
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'oncos-rc-'));
   const proc = spawn(chromePath, [
     '--headless=new', '--remote-debugging-port=0', '--window-size=1440,900',
@@ -318,6 +318,7 @@ async function runWithChromeCDP(chromePath, port, list){
     await pageCdp.send('Network.enable');
     await pageCdp.send('Network.setBlockedURLs', { urls: ['https://*'] });
     await pageCdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+    await pageCdp.send('Page.addScriptToEvaluateOnNewDocument', { source: `try { localStorage.setItem('oncos.map.grades', ${withGrades ? "'1'" : "'0'"}); } catch (e) {}` });
     const measureSrc = measure.toString();
     for (const m of list) for (const theme of ['light', 'dark']) {
       await pageCdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: theme }] });
@@ -350,7 +351,8 @@ async function runWithChromeCDP(chromePath, port, list){
 }
 
 (async () => {
-  const want = process.argv.slice(2), list = maps().filter(m => !want.length || want.includes(m.id));
+  const args = process.argv.slice(2), withGrades = args.includes('--grades'), want = args.filter(a => a !== '--grades');
+  const list = maps().filter(m => !want.length || want.includes(m.id));
   const srv = await serve(), port = srv.address().port;
   const b = await tryPlaywright();
   let bad = 0;
@@ -358,6 +360,7 @@ async function runWithChromeCDP(chromePath, port, list){
     if (b) {
       for (const m of list) for (const theme of ['light', 'dark']) {
         const ctx = await b.newContext({viewport:{width:1440, height:900}, colorScheme:theme, serviceWorkers:'block'}), p = await ctx.newPage();
+        await ctx.addInitScript(g => { try { localStorage.setItem('oncos.map.grades', g ? '1' : '0'); } catch (e) {} }, withGrades);
         await p.route('**/*', r => r.request().url().startsWith('http://127.0.0.1:' + port) ? r.continue() : r.abort());
         await p.goto('http://127.0.0.1:' + port + '/evidence/?group=' + encodeURIComponent(m.sheet) + '#map', {waitUntil:'domcontentloaded'});
         try { await p.waitForSelector('.om-world .om-wires path', {timeout:15000, state:'attached'}); } catch (e) {}
@@ -377,7 +380,7 @@ async function runWithChromeCDP(chromePath, port, list){
         process.exitCode = 1;
         return;
       }
-      bad = await runWithChromeCDP(chromePath, port, list);
+      bad = await runWithChromeCDP(chromePath, port, list, withGrades);
     }
   } finally {
     srv.close();

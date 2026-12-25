@@ -62,6 +62,27 @@
   var mapSheet = null;    // sheet whose map is showing, or null for the trial table
   var loaded = {};        // id -> Promise of sheet markup
   var drawn = null;       // id currently drawn in the pane
+  var drawnHtml = null;   // cached map payload for instant Grades re-render
+  var GRADES_KEY = 'oncos.map.grades';
+  var showGrades = false;
+  try { showGrades = localStorage.getItem(GRADES_KEY) === '1'; } catch (e) {}
+  function syncGrades(){
+    var v = String(showGrades);
+    document.querySelectorAll('.om-bar .om-grades, #map .om-fs [data-fs="grades"]').forEach(function(b){
+      b.setAttribute('aria-pressed', v);
+    });
+  }
+  function toggleGrades(){
+    showGrades = !showGrades;
+    try { localStorage.setItem(GRADES_KEY, showGrades ? '1' : '0'); } catch (e) {}
+    syncGrades();
+    var pane = document.getElementById('map');
+    if (pane && drawn && drawnHtml) {
+      if (ctrl && ctrl.destroy) ctrl.destroy();
+      pane.innerHTML = ''; ctrl = null; lastZoomPct = null;
+      draw(pane, drawn, drawnHtml);
+    }
+  }
 
   // The map styles load with the first map shown, not with every Evidence visit.
   var css = null;
@@ -171,12 +192,14 @@
       '<button type="button" data-z="out" aria-label="Zoom out">\u2212</button>' +
       '<button type="button" data-z="reset" aria-label="Reset zoom to 100%">100%</button>' +
       '<button type="button" data-z="in" aria-label="Zoom in">+</button></div>' +
+      '<button type="button" class="om-fit om-grades" aria-pressed="' + String(showGrades) + '" hidden>Grades</button>' +
       '<button type="button" class="om-fit" hidden>Fit</button>' +
       '<button type="button" class="om-fit om-fs-on" hidden>Full screen</button>';
     el.addEventListener('click', function(e){
       var b = e.target.closest('button'); if (!b) return;
       if (b.dataset.om) show(b.dataset.om === 'map');
       else if (b.dataset.z) handleZoom(b.dataset.z);
+      else if (b.classList.contains('om-grades')) toggleGrades();
       else if (b.classList.contains('om-fs-on')) full(true);
       else if (b.classList.contains('om-fit')) { if (ctrl) ctrl.fit(); }
     });
@@ -201,6 +224,7 @@
     var on = mapSheet === sheet;
     el.classList.toggle('on', on);
     el.querySelectorAll('.om-fit, .om-zoom').forEach(function(b){ b.hidden = !on; });
+    syncGrades();
     if (!on) full(false);
     el.querySelectorAll('.wl-tab').forEach(function(b){ b.setAttribute('aria-selected', String((b.dataset.om === 'map') === on)); });
     setPane(results, on ? MAPS[mapSheet] : null);
@@ -271,20 +295,24 @@
     }
     window.oncosOutline.link(model, html.rows);
     window.oncosOutline.figures(model, html.rows);
+    drawnHtml = html;
     lastZoomPct = null;
-    ctrl = window.oncosCanvas.render(pane, model, {id: id, onScale: syncZoom, figures: html.rows ? 'Evidence' + (rowsDate ? ' ' + rowsDate : ', live') : 'Evidence did not load'});
+    ctrl = window.oncosCanvas.render(pane, model, {id: id, grades: showGrades, onScale: syncZoom, figures: html.rows ? 'Evidence' + (rowsDate ? ' ' + rowsDate : ', live') : 'Evidence did not load'});
     var fs = document.createElement('div');
     fs.className = 'om-fs';
     fs.innerHTML = '<button type="button" data-z="out" aria-label="Zoom out">\u2212</button>' +
       '<button type="button" data-z="reset" aria-label="Reset zoom to 100%">100%</button>' +
       '<button type="button" data-z="in" aria-label="Zoom in">+</button>' +
+      '<button type="button" data-fs="grades" aria-pressed="' + String(showGrades) + '">Grades</button>' +
       '<button type="button" data-fs="fit">Fit</button><button type="button" data-fs="close">Close</button>';
     fs.addEventListener('click', function(e){
       var b = e.target.closest('button'); if (!b) return;
       if (b.dataset.z) handleZoom(b.dataset.z);
+      else if (b.dataset.fs === 'grades') toggleGrades();
       else if (b.dataset.fs === 'fit') { if (ctrl) ctrl.fit(); } else full(false);
     });
     pane.appendChild(fs);
+    syncGrades();
     lastZoomPct = null;
     if (ctrl && ctrl.scale) syncZoom(ctrl.scale());
   }

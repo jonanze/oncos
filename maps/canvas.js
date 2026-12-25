@@ -30,7 +30,7 @@
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   // Hyphenated terms and ranges stay on one line: "PD-L1", "5-year", "1–49%".
   // A 〔ESGO II, A〕 tag opens the guideline's Evidence card, like a trial name; a source held only as a link opens the link.
-  var SRC = {}, SCALE = [];
+  var SRC = {}, SCALE = [], SHOW_GRADES = false;
   // ⑨ colour: the risk group of an adjuvant or local-treatment decision, from the map's scale: line; nothing else is coloured
   function tierExact(x){ return SCALE.indexOf(String(x).trim()) + 1; }
   function tierLead(x){
@@ -49,6 +49,22 @@
   function keep(s){
     var t = String(s == null ? '' : s), parts = [], k = 0, m, re = new RegExp(window.oncosOutline.TAG.source, 'g');
     function plain(x){ return esc(x).replace(/(\S*\S[-–]\S+)/g, '<span class="nw">$1</span>'); }
+    if (!SHOW_GRADES) {
+      var clean = t.replace(re, '')
+        .replace(/[ \t]{2,}/g, ' ')
+        .replace(/ +([,.;:?!)\]])/g, '$1')
+        .replace(/([(\[]) +/g, '$1')
+        .replace(/\(\s*\)/g, '')
+        .replace(/,\s*,/g, ',')
+        .replace(/,\s*\./g, '.')
+        .replace(/:\s*,/g, ':')
+        .trim();
+      var tm0 = clean.match(/^([\s\S]*?)(\S+)(\s+)(\S+)(\s*)$/);
+      if (tm0 && (tm0[1].trim() !== '') && (tm0[2].length + tm0[4].length <= 36)) {
+        clean = tm0[1] + tm0[2] + '\u00A0' + tm0[4] + tm0[5];
+      }
+      return plain(clean);
+    }
     while ((m = re.exec(t))) {
       var src = SRC[m[1]], label = esc(m[2] ? m[1] + ' ' + m[2] : m[1]);
       // the statement wraps as plain text and a tag wraps as a whole; no word is carried down with a tag,
@@ -297,7 +313,7 @@
   function render(host, model, opts){
     opts = opts || {};
     var O = window.oncosOutline;
-    SRC = model.sources || {}; SCALE = model.scale || [];
+    SRC = model.sources || {}; SCALE = model.scale || []; SHOW_GRADES = !!opts.grades;
     host.innerHTML = '<div class="om-idx"></div><div class="om-view" tabindex="0" aria-label="Board map"><div class="om-world om-sheet"><svg class="om-wires" aria-hidden="true"></svg></div></div>';
     var idx = host.firstChild, view = idx.nextSibling, world = view.firstChild, wires = world.firstChild;
     var nodes = [], leaves = [], maxDepth = 0;
@@ -417,13 +433,14 @@
         curKey = '';
         pack(1, [0, grpEls.length]);
         put(1);
-        b.h1 = el.offsetHeight; b.c1 = box ? box.offsetHeight : 0; b.maxG = 0; b.minG = Infinity;
+        b.h1 = el.offsetHeight; b.c1 = box ? box.offsetHeight : 0; b.maxG = 0; b.minG = Infinity; b.canMergePair = false;
         grpHs = grpEls.map(function(g){
           var h = g.offsetHeight;
           if (h > b.maxG) b.maxG = h;
           if (h < b.minG) b.minG = h;
           return h;
         });
+        for (var gi = 0; gi < grpHs.length - 1; gi++) if (grpHs[gi] + 14 + grpHs[gi + 1] <= b.maxG) b.canMergePair = true;
         if (!grpHs.length) b.minG = 0;
       };
       b.measure1(); blocks.push(b); return b;
@@ -797,7 +814,7 @@
         });
         // on a board, first every band with two to four genuinely balanced groups takes one column per group,
         // tallest first, while the row fits; uneven bands fall through to density-checked b.cols() below
-        if (split) bb.filter(function(b){ return !b.grid && !b.flow && b.groups > 1 && b.groups <= COL_MAX && b.maxG > 0 && b.minG >= 0.40 * b.maxG && !(b.minG < 75 && b.minG < 0.30 * b.maxG); })
+        if (split) bb.filter(function(b){ return !b.grid && !b.flow && b.groups > 1 && b.groups <= COL_MAX && b.maxG > 0 && !b.canMergePair && b.minG >= 0.40 * b.maxG && !(b.minG < 75 && b.minG < 0.30 * b.maxG); })
           .sort(function(x, y){ return y.el.offsetHeight - x.el.offsetHeight; })
           .forEach(function(b){ if (rowW() + (b.groups - b.n) * (COL_W + COL_GAP) <= span) { b.split(); b.full = true; } });
         for (var guard = 0; guard < 24; guard++) {
