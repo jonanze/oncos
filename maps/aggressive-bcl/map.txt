@@ -176,14 +176,12 @@ course: Large B-cell lymphoma
       ・No EU or US licence in first line
       ・IPI 3 or more 〔NCCN〕
       ~ frontMIND {pmid 42217458}
-    ※ R-CHOP-14 was not superior to R-CHOP-21 〔EHA〕 〔BSH〕 〔NCCN〕
+    ※ Regimens not superior to R-CHOP-21 in unselected DLBCL
+      ・R-CHOP-14 〔EHA〕 〔BSH〕 〔NCCN〕, obinutuzumab instead of rituximab 〔JSH〕, and bortezomib, ibrutinib or lenalidomide added to R-CHOP 〔JSH〕 〔EHA〕 did not improve survival
+      ・DA-EPOCH-R was more toxic than R-CHOP and not superior in unselected DLBCL 〔JSH〕 〔BSH〕, though it remains an alternative 〔NCCN 2A, other recommended〕
       - R-CHOP-14 v 21 {pmid 23615461}
-    ※ DA-EPOCH-R was more toxic than R-CHOP and not superior in unselected DLBCL 〔JSH〕 〔BSH〕
-      ・It is an alternative regimen 〔NCCN 2A, other recommended〕
       - Alliance/CALGB 50303 {pmid 30939090}
-    ※ Obinutuzumab instead of rituximab did not improve survival 〔JSH〕
       - GOYA {pmid 28796588}
-    ※ Bortezomib, ibrutinib or lenalidomide added to R-CHOP did not improve survival 〔JSH〕 〔EHA〕
       - REMoDL-B {pmid 30948276}
       - PHOENIX {pmid 30901302}
       - ROBUST {pmid 33621109}

@@ -208,15 +208,15 @@ course: Melanoma | parallel
       ・Nivolumab with ipilimumab is an option for fit patients who accept higher toxicity 〔NCCN 2A, preferred〕 〔ASCO Low, Weak〕 〔ESMO II, C〕, with no EU or US adjuvant licence 〔ESMO〕
       ・BRAF and MEK inhibitors are options for a BRAF V600 mutation 〔NCCN 2B, other recommended〕, including dabrafenib with trametinib for V600E or V600K 〔ASCO Low, Weak〕
       ~ IMMUNED {pmid 32416781}
-    ※ In resected stage III, adjuvant nivolumab with ipilimumab 〔ESMO I, D〕 〔NCCN〕 and adjuvant nivolumab with relatlimab are not recommended 〔NCCN〕
+    ※ Adjuvant regimens not recommended for routine use
+      ・In resected stage III, adjuvant nivolumab with ipilimumab 〔ESMO I, D〕 〔NCCN〕 and adjuvant nivolumab with relatlimab are not recommended 〔NCCN〕
+      ・Adjuvant ipilimumab 〔ESMO〕 and high-dose interferon 〔NCCN〕 are not recommended for routine use 〔ASCO High, Strong〕, though ipilimumab 3 mg/kg is an option after resection of recurrence on adjuvant anti-PD-1 or BRAF and MEK therapy 〔NCCN 2A, useful in certain circumstances〕
+      ・A BRAF inhibitor alone is not recommended as adjuvant therapy 〔ESMO〕 〔NCCN〕
       - CheckMate 915 {pmid 36162037}
       - RELATIVITY-098 {pmid 41109920}
-    ※ Adjuvant ipilimumab 〔ESMO〕 and high-dose interferon 〔NCCN〕 are not recommended for routine use 〔ASCO High, Strong〕
       ~ EORTC 18071 {pmid 25840693}
       ~ SWOG S1404 {pmid 34764195}
-      ・Ipilimumab 3 mg/kg is an option after resection of a recurrence on adjuvant anti-PD-1 therapy or BRAF and MEK inhibitors 〔NCCN 2A, useful in certain circumstances〕
-        + E1609 {pmid 31880964}
-    ※ A BRAF inhibitor alone is not recommended as adjuvant therapy 〔ESMO〕 〔NCCN〕
+      + E1609 {pmid 31880964}
       - BRIM8 {pmid 29477665}
     ※ Individualised neoantigen therapy with intismeran autogene, added to adjuvant pembrolizumab after resection of stage IIB to IV melanoma, prolonged recurrence-free survival over pembrolizumab alone and holds no EU or US licence
       ~ KEYNOTE-942 {pmid 38246194}

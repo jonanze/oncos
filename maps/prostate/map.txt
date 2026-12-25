@@ -128,31 +128,26 @@ course: Advanced prostate cancer
     branch: CS
     next: Metastatic, castration-resistant
     ① Low volume: ADT with an ARSI 〔NCCN 1, preferred〕 〔ESMO I, A〕
-      ・Prostate radiotherapy is an option in de novo disease 〔ESMO II, A〕 〔NCCN 2A, other recommended〕
-      ・Docetaxel may be added in de novo disease for fit men seeking the most intensive treatment 〔ESMO III, C〕 〔NCCN 2B, other recommended〕
-      ・Docetaxel is not recommended in metachronous low-volume disease 〔ESMO II, E〕
+      ・Prostate radiotherapy is an option in de novo disease 〔ESMO II, A〕 〔NCCN 2A, other recommended〕, though STAMPEDE arm H was negative overall (prespecified low-burden subgroup used ADT with or without docetaxel, without an ARSI)
+      ・With abiraterone, radiotherapy prolonged radiographic progression-free survival but not overall survival and reduced serious urinary events, with benefit confined to fewer than 5 bone metastases
+      ・Docetaxel may be added in de novo disease for fit men seeking the most intensive treatment 〔ESMO III, C〕 〔NCCN 2B, other recommended〕, and is not recommended in metachronous low-volume disease 〔ESMO II, E〕
       - STAMPEDE arm H {pmid 30355464}
-      ※ The trial was negative overall, although the low-burden subgroup was prespecified
-      ※ Arm H used ADT with or without docetaxel, without an ARSI
-      ※ With abiraterone, radiotherapy prolonged radiographic progression-free survival but not overall survival, and reduced serious urinary events
-        ~ PEACE-1 radiotherapy {pmid 35405085}
-      ※ Benefit was confined to fewer than 5 bone metastases
-        - HORRAD {pmid 30266309}
-        ~ STOPCAP radiotherapy {pmid 30826218}
+      ~ PEACE-1 radiotherapy {pmid 35405085}
+      - HORRAD {pmid 30266309}
+      ~ STOPCAP radiotherapy {pmid 30826218}
     ② High volume: ADT with an ARSI and docetaxel 〔NCCN 1, preferred〕 〔ESMO II, A〕
       ・The ARSI is abiraterone or darolutamide
       ・ADT with an ARSI alone is used for men unfit for or declining docetaxel 〔NCCN 1, preferred〕 〔ESMO I, A〕
       ・Triplet therapy is also an option in metachronous high-volume disease 〔ESMO II, B〕
       ・Prostate radiotherapy in de novo disease is an option to prevent severe urinary symptoms 〔ESMO II, B〕
+      ・The comparator in both PEACE-1 and ARASENS was ADT and docetaxel, not ADT and an ARSI
+      ・Docetaxel added to ADT alone improved overall survival in high-volume but not low-volume disease, and is used only where no ARSI is available 〔ESMO I, A〕
       + PEACE-1 {pmid 35405085}
       + ARASENS {pmid 35179323}
+      + CHAARTED {pmid 26244877}
+      + STAMPEDE docetaxel {pmid 26719232}
+      - GETUG-AFU 15 {pmid 23306100}
       ° Toxicity of note: higher rates of grade 3 or higher hypertension when abiraterone is added to docetaxel (PEACE-1)
-      ※ The comparator in both trials was ADT and docetaxel, not ADT and an ARSI
-      ※ Docetaxel added to ADT alone improved overall survival in high-volume but not low-volume disease
-        ・ADT with docetaxel alone is used only where no ARSI is available 〔ESMO I, A〕
-        + CHAARTED {pmid 26244877}
-        + STAMPEDE docetaxel {pmid 26719232}
-        - GETUG-AFU 15 {pmid 23306100}
     ③ Relapse with 1 to 3 metastases: stereotactic radiotherapy to every site, with or without ADT 〔NCCN 2A, useful in certain circumstances〕 〔ESMO II, B〕
       ・Neither trial had an overall survival endpoint
       ~ ORIOLE {pmid 32215577}

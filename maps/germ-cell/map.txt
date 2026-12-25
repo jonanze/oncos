@@ -200,20 +200,21 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ③ Poor risk: marker decline is assessed after the first cycle, and intensified chemotherapy is considered after an unfavourable decline 〔ESMO II, A〕 〔EAU Weak〕
       ・Intensified first-line regimens, including dose-dense chemotherapy after an unfavourable marker decline, are not recommended 〔JUA 2, C〕
     ~ GETUG-13 {pmid 25456363}
-    ※ Bleomycin could not be omitted from three cycles of BEP, or from BEP with etoposide 360 mg/m² per cycle, without loss of efficacy
+    ※ Regimens not recommended in first line
+      ・Omitting bleomycin from three cycles of BEP, or from BEP with etoposide 360 mg/m² per cycle, reduced efficacy
+      ・Carboplatin instead of cisplatin is inferior and used only if unfit for cisplatin 〔JUA〕 〔ESMO〕
+      ・First-line high-dose chemotherapy has shown no survival benefit in poor-risk non-seminoma 〔JUA 2, C〕 〔EAU LE 1b〕
       - Loehrer et al. {pmid 7531223}
       - de Wit 1997 {pmid 9164193}
-    ※ Carboplatin instead of cisplatin is inferior in metastatic non-seminoma, and is used only in patients unfit for cisplatin 〔JUA〕 〔ESMO〕
       - MRC TE09/EORTC 30896 {pmid 9164194}
-    ※ First-line high-dose chemotherapy has shown no survival benefit in poor-risk non-seminoma and is not recommended 〔JUA 2, C〕 〔EAU LE 1b〕
       - Motzer 2007 {pmid 17235042}
       - EORTC 30974 {pmid 21059637}
-    ※ With extensive lung or liver metastases or poor general condition, a dose-reduced first cycle is given, followed by the full number of full-dose cycles 〔JUA〕 〔ESMO〕 〔EAU〕
+    ※ Poor-risk disease is treated at a specialist centre 〔JUA〕 〔ESMO〕 〔EAU LE 1b〕 〔NCCN〕
+      ・With extensive lung or liver metastases or poor general condition, a dose-reduced first cycle is given followed by the full number of full-dose cycles 〔JUA〕 〔ESMO〕 〔EAU〕
     ※ Brain metastases at diagnosis are treated with chemotherapy for poor-risk disease, with radiotherapy or surgery where indicated 〔EAU〕 〔NCCN 2A〕
       ・Stereotactic treatment is preferred to whole-brain irradiation 〔EAU〕
       ・The stereotactic limit is four metastases of 3 cm or less 〔JUA〕
       ・Upfront intensified treatment is an option, preferably within a study 〔EAU〕
-    ※ Poor-risk disease is treated at a specialist centre 〔JUA〕 〔ESMO〕 〔EAU LE 1b〕 〔NCCN〕
     next: Residual mass after chemotherapy for non-seminoma
   Seminoma relapse after surveillance or adjuvant treatment
     branch: SEM pale
@@ -245,10 +246,8 @@ course: Testicular germ cell tumours after orchidectomy | parallel
   Residual mass after chemotherapy for non-seminoma
     branch: NS pale
     ① Residual mass over 1 cm with normal or normalising markers: resection of all residual masses 〔JUA〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 2A〕
-    ※ Bilateral nerve-sparing RPLND is the standard template 〔ESMO〕 〔EAU〕 〔NCCN〕
-      ・A modified template is an option in limited disease 〔JUA no recommendation, C〕 〔EAU〕 〔NCCN〕
-    ※ Residual lung metastases are resected as far as safely possible 〔JUA 2, B〕
-    ※ FDG-PET has no role in residual non-seminoma 〔JUA〕 〔EAU〕 〔NCCN〕
+      ・Bilateral nerve-sparing RPLND is the standard template 〔ESMO〕 〔EAU〕 〔NCCN〕, with a modified template an option in limited disease 〔JUA no recommendation, C〕 〔EAU〕 〔NCCN〕
+      ・Residual lung metastases are resected as far as safely possible 〔JUA 2, B〕
     ② Residual mass under 1 cm: surveillance 〔JUA〕 〔ESMO〕 〔NCCN 2A, preferred〕
       ・Resection of all residual masses is favoured where feasible 〔JUA no recommendation, C〕
       ・RPLND is an option when surveillance is unreliable or teratoma predominates in the primary 〔EAU〕 〔NCCN 2B〕
@@ -262,6 +261,7 @@ course: Testicular germ cell tumours after orchidectomy | parallel
       ・Raised but stable markers are monitored closely, and salvage chemotherapy starts only on documented marker progression 〔EAU〕 〔NCCN 2A〕
       ・Surgery is an option in patients with anatomically resectable disease and stable raised markers 〔NCCN 2A〕
     ※ A growing teratoma with normalised markers is resected early 〔EAU〕
+    ※ FDG-PET has no role in residual non-seminoma 〔JUA〕 〔EAU〕 〔NCCN〕
     next: First relapse after cisplatin-based chemotherapy
   First relapse after cisplatin-based chemotherapy
     branch: REL
