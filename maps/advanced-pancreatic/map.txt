@@ -81,6 +81,7 @@ band: Testing
     ・A RAS G12 mutation identifies candidates for daraxonrasib after chemotherapy 〔ESMO〕
   ③ Response is assessed every 8 to 12 weeks by clinical status, CA 19-9 trend and imaging 〔PAGA III, A〕 〔ESMO III, A〕
   ※ Without multigene sequencing, dMMR or MSI and NTRK fusions are tested by standard methods 〔PAGA IV, B〕 〔ESMO IV, B〕
+  ※ DPYD testing before fluoropyrimidine chemotherapy may be considered 〔NCCN〕
   ※ In Japan, germline BRCA testing is insured before chemotherapy
     ・Tumour panels are insured only after standard chemotherapy 〔JPS〕
 

@@ -241,7 +241,7 @@ course: Classic Hodgkin lymphoma
     ① High risk of relapse: brentuximab vedotin for up to 16 cycles 〔ESMO I, B〕 〔EHA 1A〕 〔NCCN 2A〕 〔EBMT〕
       ・High risk: primary refractory disease, relapse within 12 months, or extranodal disease at relapse 〔EHA〕
       ・Two or more of: remission under 1 year, extranodal disease, PET-positive response at transplant, B symptoms, more than one salvage regimen 〔NCCN〕
-      ・No complete remission before transplant, or high-risk relapse features 〔EBMT〕
+      ・Pre-transplant incomplete remission, or any of six risk factors: primary refractory disease, relapse within 12 months, partial response or stable disease to last salvage, extranodal relapse, B symptoms, or two or more salvage regimens 〔EBMT〕
       ・If brentuximab vedotin was given earlier without refractoriness or neuropathy (1 to 6 cycles), complete 16 cycles total 〔EHA〕 〔EBMT〕
       ・Optimal role after prior brentuximab vedotin exposure remains undefined 〔ESMO〕 〔NCCN〕
     ~ AETHERA {pmid 25796459}

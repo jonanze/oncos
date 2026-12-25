@@ -40,6 +40,7 @@ band: Work-up
     ・Performed before perioperative chemotherapy in resectable gastric cancer 〔ESMO III, B〕, and for T3 to T4 junctional adenocarcinoma extending into the cardia 〔ESMO IV, B〕
   ④ dMMR or MSI 〔ESMO II, A〕 and PD-L1 〔ESMO I, A〕 testing on the biopsy
   ⑤ Nutritional assessment 〔ESMO III, A〕 and support 〔ESMO II, A〕
+  ※ DPYD testing before fluoropyrimidine chemotherapy may be considered 〔NCCN〕
   ※ Gastric cancer staging uses the Japanese Classification of Gastric Carcinoma 15th edition, equivalent to UICC TNM 8th edition 〔JGCA〕
     ・Oesophageal cancer staging uses the Japanese Classification of Esophageal Cancer 12th edition 〔JES〕
 

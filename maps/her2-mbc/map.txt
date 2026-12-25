@@ -192,6 +192,7 @@ panel: HR-positive disease, endocrine therapy without chemotherapy
   ~ monarcHER {pmid 32353342}
   ④ Premenopausal and perimenopausal women: ovarian function suppression or ablation with endocrine therapy 〔PAGA〕 〔ESMO I, A〕 〔NCCN〕 〔ABC8 Expert opinion/A〕
     ・Tamoxifen with anti-HER2 therapy without ovarian function suppression is also an option 〔NCCN〕
+  ※ Men: same HER2-targeted and systemic therapy as women, with a GnRH analogue when an aromatase inhibitor is given 〔NCCN〕
 panel: Brain metastases
   ① No neurological symptoms: routine brain imaging is not recommended 〔PAGA〕 〔ESMO V, D〕 〔NCCN〕 〔ABC8 II/D〕
     ・Brain imaging may be considered when detection would change systemic therapy 〔PAGA V, C〕 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕

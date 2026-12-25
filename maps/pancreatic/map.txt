@@ -80,6 +80,7 @@ band: Work-up and testing
   ⑤ Tumour biomarker testing (DNA and RNA sequencing preferred, or circulating tumour DNA if tissue unavailable) for systemic therapy candidates 〔NCCN 2A〕
   ※ Circulating tumour DNA residual-disease testing has no consensus recommendation 〔NCCN〕
     ・Tumour-informed testing with CEA and CA-125 is an option when CA 19-9 is normal or unsecreted 〔NCCN〕
+  ※ DPYD testing before fluoropyrimidine chemotherapy may be considered 〔NCCN〕
 
 band: Regimens and doses
   ① Adjuvant mFOLFIRINOX (PRODIGE 24, 12 cycles every 14 days): oxaliplatin 85 mg/m², leucovorin 400 mg/m², irinotecan 150 mg/m² (originally 180 mg/m²), 5-FU 2400 mg/m² over 46 hours 〔PAGA〕
