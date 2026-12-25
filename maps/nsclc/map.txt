@@ -517,4 +517,4 @@ off:
   SYNSTAR01 {pmid 43139048} | No licence or recommendation
   NRG-LU002 {pmid 43071915} | No licence or recommendation
   Di Federico 2026 {pmid 43154167} | Meta-analysis across trials, no licence or recommendation rests on it (Jonan 2026-12-10)
-  TORG1938 {pmid 43222645}
+  TORG1938 {pmid 43222645} | Not a map statement
