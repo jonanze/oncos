@@ -132,17 +132,16 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
     branch: NEO
     ① Chemotherapy indicated: adjuvant regimen given before surgery 〔ESMO〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕
       ・Indications include a larger tumour, clinical nodal involvement 〔ESMO〕 〔ASCO Moderate, Conditional〕 〔NCCN〕, inoperable disease, breast conservation or delayed surgery 〔ASCO Moderate, Conditional〕 〔NCCN〕
-    ※ Survival is equivalent with neoadjuvant and adjuvant chemotherapy 〔ASCO〕
+      ・Survival is equivalent with neoadjuvant and adjuvant chemotherapy 〔ASCO〕
+      ・Pathological complete response is uncommon 〔ESMO〕 and is less prognostic than in other subtypes 〔NCCN〕 〔St Gallen〕
       - NSABP B-18 and B-27 {pmid 18258986}
       - EBCTCG 2018 {pmid 29242041}
-    ※ Pathological complete response is uncommon 〔ESMO〕 and is less prognostic than in other subtypes 〔NCCN〕 〔St Gallen〕
       * CTNeoBC {pmid 24529560}
     ② Postmenopausal, no indication for chemotherapy: neoadjuvant aromatase inhibitor for 4 to 6 months as an option 〔ESMO〕 〔ASCO Moderate, Conditional〕 〔NCCN 2A〕
-    + Spring 2016 meta-analysis {pmid 27367583}
-    + P024 [t-p024]
-    ~ ACOSOG Z1031 {pmid 21555689}
-    ※ In premenopausal women, neoadjuvant endocrine therapy is not routinely offered outside a trial unless chemotherapy is contraindicated 〔ASCO Moderate, Conditional〕
-      ・Preoperative endocrine therapy with ovarian function suppression is an option 〔NCCN〕
+      ・In premenopausal women, neoadjuvant endocrine therapy is not routinely offered outside a trial unless chemotherapy is contraindicated 〔ASCO Moderate, Conditional〕, though endocrine therapy with ovarian function suppression is an option 〔NCCN〕
+      + Spring 2016 meta-analysis {pmid 27367583}
+      + P024 [t-p024]
+      ~ ACOSOG Z1031 {pmid 21555689}
       - NEST {pmid 32460816}
     ※ With ER below 10% in stage II or III disease, neoadjuvant chemotherapy can use triple-negative regimens with pembrolizumab 〔ASCO Moderate, Strong〕 〔St Gallen〕
       ~ KEYNOTE-756 {pmid 39838117}
@@ -204,16 +203,15 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
       ・Before menopause, ribociclib is given with ovarian function suppression 〔NCCN〕 and never with tamoxifen because of QTc prolongation risk 〔ASCO〕
       ・Ribociclib is also considered after a pathological complete response 〔NCCN〕
     ~ NATALEE {pmid 38507751}
-    ※ Treatment starts after surgery, chemotherapy and radiotherapy 〔ASCO〕 〔NCCN〕, typically within 2 to 12 weeks 〔ASCO〕
-    ※ When both drugs are indicated, abemaciclib is favoured for its shorter course and overall survival benefit 〔ASCO〕
-      ・Abemaciclib and ribociclib are equally preferred 〔NCCN 1, preferred〕
-    ※ A CDK4/6 inhibitor is recommended above a 25% estimated 10-year risk of breast cancer death, considered at 10 to 25% and not recommended below 10% 〔ASCO〕
-      ・In node-negative disease, support is strong with a high-risk genomic signature 〔St Gallen〕
-    ※ A CDK4/6 inhibitor does not replace indicated chemotherapy 〔ASCO〕
-    ※ Palbociclib did not improve invasive disease-free survival after primary surgery or for residual disease after neoadjuvant chemotherapy and is not standard 〔ASCO〕 〔NCCN〕
+    ※ CDK4/6 inhibitor timing and selection
+      ・Starts after surgery, chemotherapy and radiotherapy 〔ASCO〕 〔NCCN〕, typically within 2 to 12 weeks 〔ASCO〕, and does not replace indicated chemotherapy 〔ASCO〕
+      ・When both are indicated, abemaciclib is favoured for its shorter course and overall survival benefit 〔ASCO〕, while both are equally preferred 〔NCCN 1, preferred〕
+      ・Recommended above a 25% estimated 10-year risk of breast cancer death, considered at 10 to 25% and not recommended below 10% 〔ASCO〕, with strong support in node-negative disease with a high-risk genomic signature 〔St Gallen〕
+    ※ Not standard in HR-positive early disease
+      ・Palbociclib did not improve invasive disease-free survival after primary surgery or for residual disease after neoadjuvant chemotherapy 〔ASCO〕 〔NCCN〕
+      ・Capecitabine for residual disease after neoadjuvant chemotherapy is limited to triple-negative disease 〔NCCN〕 and is not recommended in HR-positive disease 〔ASCO Moderate, Strong〕
       - PALLAS {pmid 33460574}
       - PENELOPE-B {pmid 33793299}
-    ※ Capecitabine for residual disease after neoadjuvant chemotherapy is limited to triple-negative disease 〔NCCN〕, and is not recommended in HR-positive disease 〔ASCO Moderate, Strong〕
       - CREATE-X {pmid 28564564}
     ° Toxicity of note: diarrhoea and venous thromboembolism occur with abemaciclib, with higher thromboembolism risk alongside tamoxifen 〔ASCO〕 〔NCCN〕
     next: Endocrine therapy beyond 5 years

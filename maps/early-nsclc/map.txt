@@ -208,21 +208,19 @@ course: Early and locally advanced NSCLC
     ② Perioperative: a PD-1 or PD-L1 antibody continued after surgery 〔JLCS A, 2〕
     ・Pembrolizumab, durvalumab or nivolumab is recommended 〔ESMO I, A〕 〔NCCN 1〕
     ・Tislelizumab is an option based on a trial conducted in China and holds an EU licence 〔ESMO I, A〕
+    ・The EU licence for neoadjuvant and perioperative nivolumab requires PD-L1 TPS 1% or more
+    ・No preference is stated between neoadjuvant-only and perioperative treatment 〔ESMO〕
+    ・Toripalimab improved event-free survival in a trial conducted in China and holds EU and US licences for other cancers, not for NSCLC
       + KEYNOTE-671 {pmid 37272513}
       ~ AEGEAN {pmid 37870974}
       ~ CheckMate 77T {pmid 38749033}
       + RATIONALE-315 {pmid 39581197}
-      ※ Toripalimab improved event-free survival in a trial conducted in China
-      ・Toripalimab holds EU and US licences for other cancers, not for NSCLC
-        ~ Neotorch {pmid 38227033}
+      ~ Neotorch {pmid 38227033}
     ° Toxicity of note: immune-mediated pneumonitis with perioperative PD-1 or PD-L1 antibody therapy
-    ※ The EU licence for neoadjuvant and perioperative nivolumab requires PD-L1 TPS 1% or more
-    ※ No preference is stated between neoadjuvant-only and perioperative treatment 〔ESMO〕
-    ※ EGFR exon 19 deletion or L858R, stage II to IIIB: osimertinib with or without chemotherapy before surgery, then osimertinib 〔NCCN 2A〕
-    ・Pathological response improved, and overall survival data are immature
-    ・Upfront resection followed by adjuvant osimertinib is recommended 〔JLCS〕 〔ESMO〕
+    ※ Driver-positive disease
+    ・EGFR exon 19 deletion or L858R, stage II to IIIB: osimertinib with or without chemotherapy before surgery, then osimertinib 〔NCCN 2A〕, though upfront resection with adjuvant osimertinib is recommended 〔JLCS〕 〔ESMO〕 and overall survival data remain immature
       ~ NeoADAURA {pmid 40454705}
-    ※ ALK-positive stage III: lorlatinib before surgery met its pathological complete response endpoint in a single-arm trial
+    ・ALK-positive stage III: lorlatinib before surgery met its pathological complete response endpoint in a single-arm trial
       ~ LORIN [t-lorin]
     ※ Superior sulcus tumour, T3 to T4 N0 to N1: concurrent chemoradiotherapy, then surgery 〔JLCS C, 1〕 〔ESMO III, B〕 〔NCCN 2A〕
     ※ Chemotherapy alone before surgery improved overall survival 〔JLCS BQ1, B〕 and is an option when immunotherapy or targeted therapy is unsuitable 〔NCCN 2A〕
@@ -233,14 +231,11 @@ course: Early and locally advanced NSCLC
     branch: SX pale
     Extent of resection
     ① Peripheral, node-negative, 2 cm or less: sublobar resection, segmentectomy rather than wedge resection 〔ESMO I, A〕
+      ・Lobectomy, segmentectomy and wedge resection are rated equivalent here 〔ACCP Moderate, Conditional〕
+      ・Segmentectomy or wedge resection is recommended for peripheral T1a to T1b N0 disease 〔NCCN 2A〕
+      ・Resection extent depends on the solid component of the tumour 〔JLCS B, 1〕: 25% or less solid takes segmentectomy or wedge resection, over 25% to 50% takes segmentectomy, and over 50% takes segmentectomy or lobectomy
       + JCOG0802 [t-jcog-0802-wjog-4607l]
       ~ CALGB 140503 {pmid 36780674}
-      ※ Lobectomy, segmentectomy and wedge resection are rated equivalent here 〔ACCP Moderate, Conditional〕
-      ※ Segmentectomy or wedge resection is recommended for peripheral T1a to T1b N0 disease 〔NCCN 2A〕
-      ※ Resection extent depends on the solid component of the tumour 〔JLCS B, 1〕
-      ・Diameter 25% or less solid: segmentectomy or wedge resection
-      ・Over 25% to 50% solid: segmentectomy
-      ・Over 50% solid: segmentectomy or lobectomy
     ② Solid on CT and larger than 2 cm: lobectomy 〔ESMO II, B〕
     ・Lobectomy or greater resection is recommended for stage IA3 to II 〔JLCS B, 1〕
     ※ VATS or robotic surgery is recommended in stage I to II 〔ESMO I, A〕

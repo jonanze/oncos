@@ -136,26 +136,23 @@ course: Locally advanced and metastatic pancreatic cancer | parallel
       + PANOVA-3 {pmid 40448572}
     ※ Enrolment in a clinical trial is encouraged 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN〕
     next: Locally advanced disease: after induction | After induction
-    next: Locally advanced disease: conversion resection | Response
   Locally advanced disease: after induction
     branch: LA pale
-    ① No metastatic progression after multi-agent chemotherapy: chemoradiotherapy or radiotherapy 〔NCCN 2A〕 〔ASTRO Moderate, Strong〕
+    ① Marked CA 19-9 fall, clinical improvement and downstaging: exploration for conversion resection 〔PAGA IV, B〕 〔JPS C, weak〕 〔ESMO IV, B〕
+      ・Stable imaging with clinical improvement or falling CA 19-9 prompts high-volume centre referral 〔NCCN 2A〕
+      ・Resection after chemoradiotherapy or radiotherapy is feasible in a minority with favourable response 〔ASTRO〕
+      ・Adjuvant chemotherapy is suggested after resection 〔JPS C, weak〕
+    ② No metastatic progression after multi-agent chemotherapy: chemoradiotherapy or radiotherapy 〔NCCN 2A〕 〔ASTRO Moderate, Strong〕
       ・Induction lasts 4 to 6 months before chemoradiotherapy 〔NCCN〕
       ・Aims are local control and symptom prevention
       ・Randomised trials showed no overall survival benefit 〔NCCN〕 〔ASTRO〕
       ・Without downstaging, continued chemotherapy 〔ESMO I, B〕, a pause or chemoradiotherapy 〔ESMO〕 are options
       - LAP07 {pmid 27139057}
       - CONKO-007 {pmid 40802908}
-    ② Progression confined to the primary tumour without prior radiotherapy: chemoradiotherapy or SBRT 〔NCCN 2A〕
+    ③ Progression confined to the primary tumour without prior radiotherapy: chemoradiotherapy or SBRT 〔NCCN 2A〕
     ※ Germline BRCA variant without progression on platinum: olaparib maintenance 〔JPS C, weak〕
       ・EU and US licences for olaparib cover metastatic disease 〔ESMO〕
     next: Metastatic disease: second and later lines | Progression
-  Locally advanced disease: conversion resection
-    branch: LA pale
-    ① Marked CA 19-9 fall, clinical improvement and downstaging: exploration for resection 〔PAGA IV, B〕 〔JPS C, weak〕 〔ESMO IV, B〕
-      ・Stable imaging with clinical improvement or falling CA 19-9 prompts high-volume centre referral 〔NCCN 2A〕
-      ・Resection after chemoradiotherapy or radiotherapy is feasible in a minority with favourable response 〔ASTRO〕
-      ・Adjuvant chemotherapy is suggested after resection 〔JPS C, weak〕
   Metastatic disease: first line
     branch: MET
     ① ECOG performance status 0 to 1, bilirubin below 1.5 times upper limit, no major comorbidities: FOLFIRINOX 〔PAGA I, A〕 〔JPS A, strong〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, NALIRIFOX 〔PAGA I, A〕 〔JPS B, weak〕 〔ESMO I, A〕 〔NCCN 1, preferred〕, or gemcitabine with nab-paclitaxel 〔PAGA I, A〕 〔JPS A, strong〕 〔ESMO I, B〕 〔NCCN 1, preferred〕

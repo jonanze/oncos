@@ -247,7 +247,8 @@ course: STS | parallel
     next: Leiomyosarcoma after first line | Leiomyosarcoma
     next: Liposarcoma after first line | Liposarcoma
     next: Other non-adipocytic STS after first line | Other non-adipocytic STS
-    next: Synovial sarcoma with HLA-A*02 and MAGE-A4 expression | Synovial sarcoma, HLA-A*02 and MAGE-A4
+    ※ Synovial sarcoma with HLA-A*02 and MAGE-A4 expression after chemotherapy: afamitresgene autoleucel, US accelerated licence 〔NCCN〕
+      ~ SPEARHEAD-1 {pmid 38554725}
   Leiomyosarcoma after first line
     branch: LMS
     ① After doxorubicin: trabectedin 〔ESMO I, B〕 〔NCCN 1〕, gemcitabine with docetaxel or with dacarbazine 〔ESMO II, B〕 〔NCCN〕, pazopanib 〔ESMO I, B〕 〔NCCN〕 or dacarbazine alone 〔ESMO〕 〔NCCN〕
@@ -276,11 +277,6 @@ course: STS | parallel
     ※ Immune checkpoint inhibitors are also options for UPS, myxofibrosarcoma and undifferentiated sarcomas 〔NCCN〕
       ~ SARC028 {pmid 28988646}
       ~ Alliance A091401 {pmid 29370992}
-  Synovial sarcoma with HLA-A*02 and MAGE-A4 expression
-    branch: HIS pale
-    ① After chemotherapy: afamitresgene autoleucel 〔NCCN〕
-      ・Afamitresgene autoleucel holds a US accelerated licence
-      ~ SPEARHEAD-1 {pmid 38554725}
 
 panel: Desmoid tumour (locally aggressive)
   ① Newly diagnosed disease without a life-threatening site: active surveillance with MRI 〔ESMO III, A〕 〔NCCN〕

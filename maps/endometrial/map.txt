@@ -136,29 +136,27 @@ course: Endometrial cancer
   Adjuvant treatment by risk group
     ① Intermediate risk: vaginal brachytherapy as the grid above, or observation 〔ESGO III, C〕
       ・Observation is favoured particularly under age 60 years or in low-grade tumours 〔ESGO II, A〕
+      ・Vaginal brachytherapy achieved vaginal control comparable to pelvic EBRT with fewer bowel adverse effects
       ~ PORTEC-2 {pmid 20206777}
-      ※ Vaginal brachytherapy achieved vaginal control comparable to pelvic EBRT with fewer bowel adverse effects
+      ・Pelvic EBRT reduced recurrence compared with observation without improving overall survival
       ~ PORTEC-1 {pmid 10791524}
       ~ GOG 99 {pmid 14984936}
-      ※ Pelvic EBRT reduced recurrence compared with observation without improving overall survival
     ② High-intermediate risk: pelvic EBRT as the grid above, or vaginal brachytherapy instead especially if node-negative 〔ESGO II, B〕
       ・No adjuvant treatment is an option when nodes are negative, grade is low and substantial LVSI is absent 〔ESGO IV, B〕
+      ・Vaginal brachytherapy with chemotherapy was not superior to pelvic EBRT and caused more nodal relapses
       - GOG 249 {pmid 30995174}
-      ※ Vaginal brachytherapy with chemotherapy was not superior to pelvic EBRT and caused more nodal relapses
     ③ High risk: chemoradiotherapy as the grid above
       ・Cisplatin with radiotherapy is followed by carboplatin with paclitaxel 〔NCCN 2A, preferred〕
       ・Sequential chemotherapy and radiotherapy, or chemotherapy with or without vaginal brachytherapy, are alternatives 〔ESGO I, B〕
+      ・Chemoradiotherapy improved survival over radiotherapy alone, most markedly in stage III and serous carcinoma
       + PORTEC-3 {pmid 29449189}
-      ※ Chemoradiotherapy improved survival over radiotherapy alone, most markedly in stage III and serous carcinoma
+      ・No benefit from added chemotherapy was seen in dMMR tumours, though stage III–IVA dMMR tumours remain high risk 〔ESGO〕
       + PORTEC-3 molecular {pmid 32749941}
-      ※ No benefit from added chemotherapy was seen in dMMR tumours
-      ・Stage III–IVA dMMR tumours remain in the high-risk group 〔ESGO〕
+      ・Chemotherapy alone yielded relapse-free survival similar to chemoradiotherapy, with more vaginal and nodal relapses and fewer distant relapses
       - GOG 258 {pmid 31189035}
-      ※ Chemotherapy alone yielded relapse-free survival similar to chemoradiotherapy, with more vaginal and nodal relapses and fewer distant relapses
     ④ High risk, dMMR stage III–IVA: chemotherapy with a checkpoint inhibitor, with or without EBRT 〔ESGO II, B〕
+      ・Pembrolizumab with adjuvant chemotherapy did not improve disease-free survival overall, and the dMMR subgroup was not formally tested separately in KEYNOTE-B21
       - KEYNOTE-B21 {pmid 39284383}
-      ※ Pembrolizumab with adjuvant chemotherapy did not improve disease-free survival in the overall population
-      ・The dMMR subgroup was not formally tested separately in KEYNOTE-B21
     ※ Chemotherapy with a checkpoint inhibitor in stage III–IV 〔NCCN 1, preferred〕
       ・Pembrolizumab (any MMR status): stage III–IVA with measurable disease or IVB, excluding carcinosarcoma
       ・Dostarlimab (any MMR status): stage IIIA–IIIC1 with measurable disease, or stage IIIC2–IV and IIIC1 non-endometrioid (serous, clear cell, mixed or carcinosarcoma) regardless of measurability
