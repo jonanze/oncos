@@ -223,7 +223,8 @@ course: Advanced gastric and oesophageal cancer
       ・ATTRACTION-2 enrolled Asian patients only
     + ATTRACTION-2 {pmid 28993052}
     ※ The optimal sequence of these options is not established 〔JGCA〕 〔PAGA〕
-    ※ NTRK fusion, RET fusion, BRAF V600E or high tumour mutational burden: matched targeted therapy 〔NCCN 2A, useful in certain circumstances〕
+    ※ NTRK fusion, RET fusion or BRAF V600E: matched targeted therapy 〔NCCN 2A, useful in certain circumstances〕
+    ※ High tumour mutational burden: pembrolizumab 〔NCCN 2A, useful in certain circumstances〕
   Second line and later, squamous cell carcinoma
     branch: SCC pale
     ① Checkpoint inhibitor-naive: nivolumab or tislelizumab 〔JES Strong〕 〔ESMO I, A〕 〔NCCN 1〕 〔ASCO Moderate, Conditional〕

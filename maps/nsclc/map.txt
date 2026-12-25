@@ -133,7 +133,7 @@ tree: Advanced NSCLC, first line
         + FLAURA {pmid 29151359}
         + FLAURA2 {pmid 37937763}
         + MARIPOSA {pmid 38924756}
-        ° Grade 3 or higher events were more frequent with added chemotherapy (FLAURA2)
+        ° Toxicity of note: grade 3 or higher adverse events are more frequent with added chemotherapy (FLAURA2)
         ③ Gefitinib with carboplatin and pemetrexed 〔ESMO I, B〕 〔JLCS BQ2, A〕
         ※ With a TP53 co-mutation, addition of chemotherapy to osimertinib prolonged PFS
           ~ Zhou 2026 {pmid 42574006}
@@ -185,7 +185,7 @@ tree: Advanced NSCLC, first line
         ~ ALTA-1L {pmid 30280657}
         ~ CROWN {pmid 33207094}
         ~ eXalt3 {pmid 34473194}
-        ° Raised cholesterol and triglycerides with lorlatinib
+        ° Toxicity of note: hypercholesterolaemia and hypertriglyceridaemia with lorlatinib
         ※ Guidelines differ on preference
         ・Lorlatinib is preferred 〔ASCO High, Strong〕 〔ESMO II, A〕
         ・Brain metastases are a particular reason for lorlatinib 〔ESMO〕
@@ -263,6 +263,8 @@ tree: Advanced NSCLC, first line
         ・Pembrolizumab, or atezolizumab when PD-L1 SP142 is TC3 or IC3 〔JLCS A, 1〕
         ② Platinum doublet with pembrolizumab or cemiplimab 〔NCCN 1, preferred〕 〔ASCO Moderate, Conditional〕 〔ESMO I, A〕
         ・Platinum doublet with a PD-1 or PD-L1 antibody 〔JLCS B, 1〕
+        ・Tislelizumab with platinum-pemetrexed (non-squamous, PD-L1 50% or more) 〔ESMO IV, B〕, EU licence only, tested in China
+          ~ RATIONALE-304 {pmid 34033975}
         + KEYNOTE-024 {pmid 27718847}
         + EMPOWER-Lung 1 [t-empower-lung-1]
         + IMpower110 {pmid 32997907}
@@ -270,7 +272,7 @@ tree: Advanced NSCLC, first line
         ・OS was not significantly longer in the one direct trial
           ~ PERSEE {pmid 42927854}
           * Di Federico {pmid 42240993}
-          ° Grade 3 or higher treatment-related events were more frequent with added chemotherapy (PERSEE)
+          ° Toxicity of note: grade 3 or higher treatment-related adverse events are more frequent with added chemotherapy (PERSEE)
         ※ Survival on pembrolizumab alone was longer with TPS 90–100% than with 50–89%, in a retrospective study
           * Aguilar 2019 {pmid 31435660}
         ※ Newer agents improved PFS over pembrolizumab alone from TPS 1%
@@ -292,10 +294,8 @@ tree: Advanced NSCLC, first line
         ・Atezolizumab or nivolumab with a platinum doublet, including nivolumab with carboplatin, paclitaxel and bevacizumab 〔JLCS B, 1〕
           + IMpower130 {pmid 31122901}
         ・Sugemalimab (either histology) or tislelizumab (squamous), any PD-L1 〔ESMO I, A〕
-        ・Tislelizumab, non-squamous, only with PD-L1 50% or more 〔ESMO IV, B〕
         ・Sugemalimab and tislelizumab were tested in China
         ・Both are licensed in the EU, not in the US, for NSCLC
-          ~ RATIONALE-304 {pmid 34033975}
           ~ RATIONALE-307 {pmid 33792623}
           ~ GEMSTONE-302 {pmid 35038432}
         ※ Pembrolizumab alone is an option for patients unable to have a combination 〔NCCN 2B, useful in certain circumstances〕 〔ASCO Moderate, Conditional〕
@@ -364,9 +364,6 @@ panel: Progression, EGFR exon 19 or L858R > Exon 19 or L858R
   ・It is recommended in non-squamous disease only 〔NCCN〕
   ・US licence, not EU
     ~ TROPION-Lung05 {pmid 39761483}
-    ※ Unselected non-squamous disease after chemotherapy and immunotherapy: datopotamab deruxtecan improved PFS, not OS, against docetaxel
-    ・US and EU applications withdrawn
-      ~ TROPION-Lung01 {pmid 39250535}
     ※ After a TKI and before chemotherapy, three antibody–drug conjugates improved PFS over platinum and pemetrexed
     ・Sacituzumab tirumotecan also improved OS
     ・The trials ran in China only
@@ -460,7 +457,7 @@ panel: Progression, KRAS G12C > KRAS G12C
     ※ Divarasib improved OS over sotorasib or adagrasib
     ・Divarasib is not licensed
       + Krascendo 1 {pmid 42929675}
-    ° Hepatotoxicity is common when sotorasib follows a PD-1 antibody
+    ° Toxicity of note: hepatotoxicity when sotorasib is started after a PD-1 antibody
   ② After a first-line checkpoint inhibitor alone: platinum-based doublet chemotherapy 〔ESMO III, A〕
   next: Second line | At progression
 
@@ -540,6 +537,9 @@ panel: Second line
   ・Trastuzumab deruxtecan and telisotuzumab vedotin 〔ESMO III, B〕
   ・Both are licensed in the US, not in the EU
     ~ LUMINOSITY {pmid 38843488}
+  ※ Unselected non-squamous disease after chemotherapy and immunotherapy: datopotamab deruxtecan improved progression-free survival, not overall survival, against docetaxel
+    ・US and EU applications were withdrawn
+      ~ TROPION-Lung01 {pmid 39250535}
 
 off:
   PROFILE 1014 {pmid 25470694} | Crizotinib vs chemotherapy for ALK, replaced by ALEX and CROWN

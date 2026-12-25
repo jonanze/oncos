@@ -355,4 +355,4 @@ panel: Brain metastases from cutaneous melanoma > Unresectable stage III or stag
 
 off:
   BRIM-3 {pmid 21639808} | Superseded by BRAF and MEK inhibitor combinations. The line on a BRAF inhibitor alone carries ESMO's grade for encorafenib, whose randomised arm is in COLUMBUS
-  Sheng et al. {pmid 31403867} | Single-arm phase Ib trial, and toripalimab with axitinib holds no EU or US licence for melanoma (Jonan 2026-11-26)
+  Sheng et al. {pmid 31403867} | Single-arm phase Ib trial, and toripalimab with axitinib holds no EU or US licence for melanoma

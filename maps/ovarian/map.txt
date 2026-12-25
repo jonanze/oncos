@@ -155,8 +155,8 @@ course: Ovarian cancer
   Adjuvant chemotherapy, stage I–II
     branch: EARLY pale
     ① Chemotherapy: high-grade serous or high-grade endometrioid carcinoma of any stage, clear cell carcinoma stage IC2–IC3, infiltrative mucinous carcinoma stage IB–IC3, and any stage II 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 2A〕
-    + ICON1
-    ~ ACTION
+    + ICON1 {pmid 12529345}
+    ~ ACTION {pmid 12529344}
     ② Uncertain benefit, optional chemotherapy: clear cell IA–IC1, low-grade serous IB–IC, low-grade endometrioid IB–IC, expansile mucinous IC, infiltrative mucinous IA 〔PAGA III, C〕 〔ESMO III, C〕
       ・Chemotherapy for every stage I clear cell carcinoma 〔JSGO〕
       ・Clear cell carcinoma stage IA–IB: chemotherapy may be omitted 〔ESGO IV, C〕
@@ -228,7 +228,6 @@ course: Ovarian cancer
     ~ MITO-7 {pmid 24582486}
     ⑤ Paclitaxel not tolerated: carboplatin with docetaxel or with pegylated liposomal doxorubicin 〔JSGO B, 1〕 〔ESMO〕 〔NCCN 2A, other recommended〕
       ・Carboplatin with pegylated liposomal doxorubicin was not adopted 〔PAGA〕
-      ・Reserved for intolerance of a combination 〔JSGO C, 2〕
     ~ SCOTROC1 {pmid 15547181}
     - MITO-2 {pmid 21844495}
     ⑥ Intraperitoneal with intravenous chemotherapy after optimal cytoreduction is an option 〔JSGO B, 2〕 〔KSGO-5.0 Conditional〕 〔NCCN 2A, useful in certain circumstances〕

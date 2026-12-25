@@ -91,7 +91,7 @@ course: Localised colon cancer
       - JCOG0910 {pmid 29079411}
     ※ FLOX is not recommended
       ~ NSABP C-07 {pmid 17470851}
-    ※ Age 70 or over
+    ※ Age 70 or over: adding oxaliplatin to a fluoropyrimidine showed no significant disease-free or overall survival benefit in pooled adjuvant trials
       - ACCENT 2013 {pmid 23733765}
     ※ Age 80 or over: no oxaliplatin 〔JSCCR C, 2〕
     + MOSAIC {pmid 15175436}

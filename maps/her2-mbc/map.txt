@@ -67,7 +67,7 @@ band: Biopsy and HER2 status
     ・Anti-HER2 therapy is considered when HER2 is positive in at least one biopsy 〔ABC8 Expert opinion/B〕
   ② HER2 is positive with an IHC score of 3+, or with dual-probe in situ hybridisation showing a HER2/CEP17 ratio of 2.0 or more and an average HER2 copy number of 4.0 or more signals per cell 〔NCCN〕 〔ASCO-CAP〕 〔ABC8 Expert opinion/A〕
     ・An IHC score of 3+ is complete, intense circumferential membrane staining in more than 10% of tumour cells 〔NCCN〕 〔ASCO-CAP〕
-    ・An IHC score of 2+ is weak to moderate complete membrane staining in more than 10% of tumour cells. It is equivocal and is resolved by in situ hybridisation on the same or a new specimen 〔NCCN〕 〔ASCO-CAP〕
+    ・An IHC score of 2+ is weak to moderate complete membrane staining in more than 10% of tumour cells. It is equivocal and is resolved by in situ hybridisation on the same or a new specimen 〔ESMO I, A〕 〔NCCN〕 〔ASCO-CAP〕
     ・A ratio of 2.0 or more with a copy number below 4.0 (group 2), or a ratio below 2.0 with a copy number of 4.0 to below 6.0 (group 4), is positive only with IHC 3+ on the same tissue 〔NCCN〕 〔ASCO-CAP〕
     ・A ratio below 2.0 with a copy number of 6.0 or more (group 3) is positive with IHC 3+, or with IHC 2+ when a blinded recount confirms group 3 〔NCCN〕 〔ASCO-CAP〕
     ・With IHC 2+ in groups 2 to 4, an additional observer, blinded to the first count, recounts at least 20 cells in the area of IHC 2+ staining 〔NCCN〕 〔ASCO-CAP〕
@@ -88,9 +88,9 @@ band: Anti-HER2 therapy at every line
   ※ Anti-HER2 drugs are contraindicated throughout pregnancy 〔NCCN〕 〔ABC8 Expert opinion/A〕
 band: Monitoring and toxicity
   ① Interstitial lung disease with trastuzumab deruxtecan is monitored regularly 〔NCCN〕 〔ASCO〕, including by CT 〔ABC8 I/A〕
-    ・At grade 1, with radiological changes only, trastuzumab deruxtecan is withheld and prednisone at 0.5 mg/kg or more is considered 〔ABC8 I/A〕
+    ・At grade 1, with radiological changes only, trastuzumab deruxtecan is withheld and prednisolone (or prednisone) at 0.5 mg/kg daily or more is considered 〔ABC8 I/A〕
     ・After grade 1, trastuzumab deruxtecan restarts at the same dose when the changes resolve within 28 days, and one dose level lower when they resolve later 〔ABC8 I/A〕
-    ・At grade 2 or higher, trastuzumab deruxtecan is stopped permanently, and prednisone at 1 mg/kg or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
+    ・At grade 2 or higher, trastuzumab deruxtecan is stopped permanently, and prednisolone (or prednisone) at 1 mg/kg daily or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
   ② Cardiac function is monitored during and after anti-HER2 therapy 〔NCCN〕
     ・Trastuzumab and pertuzumab are not given concurrently with an anthracycline 〔NCCN〕
   ° Toxicity of note: nausea and vomiting with trastuzumab deruxtecan, which need prophylaxis 〔ABC8 I/A〕
@@ -147,7 +147,7 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     branch: SEC
     ① Trastuzumab deruxtecan when not given before 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ABC8 I/A〕, tucatinib with trastuzumab and capecitabine 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or trastuzumab emtansine when trastuzumab deruxtecan is unavailable or unsuitable 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/A〕
       ・Trastuzumab deruxtecan is preferred to the tucatinib regimen 〔ESMO〕 〔ABC8〕
-    ~ DESTINY-Breast03 {pmid 35320644}
+    + DESTINY-Breast03 {pmid 35320644}
     + HER2CLIMB {pmid 31825569}
     + EMILIA {pmid 23020162}
     ※ Pyrotinib with capecitabine, tested in a trial run in China, is licensed there for second-line treatment after a taxane or an anthracycline 〔PAGA〕, and pyrotinib has no EU or US licence

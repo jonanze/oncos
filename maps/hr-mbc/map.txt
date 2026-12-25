@@ -36,8 +36,7 @@
 #     the consensus percentage. The two SERENA-6 grades were placed from the row image on PDF page 15
 # Trial marks: + overall survival benefit, ~ surrogate endpoint or non-inferiority, - no benefit from the tested change,
 #   * no comparison for the statement. Single-arm trials are not chips (Jonan), so TBCRC 048 and BYLieve stay off the map.
-#   MF07-01 is marked - because its 36-month survival analysis was not improved (inclusion.txt, Result), with the later
-#   survival gain left to Jonan
+#   MF07-01 is marked + below (updated overall survival analysis); the 36-month primary analysis showed no survival gain
 # Giredestrant with everolimus was a ※ line after first progression while ABC8 alone listed it (Jonan 2026-11-14). NCCN
 #   10.2026 lists it in the ESR1 class (category 1), so it moves there as a ・ line (Jonan 2026-12-10).
 #   Gedatolisib is in ⑥ after first progression (Jonan 2026-11-14)
@@ -98,7 +97,7 @@ band: Chemotherapy
   ※ Chemotherapy generally continues until progression or intolerable toxicity 〔PAGA I, B〕 〔ASCO〕 〔NCCN 2A〕, within the cumulative dose limit for anthracyclines 〔PAGA〕
     + Gennari 2011 {pmid 21464403}
   ※ Bevacizumab may be added to capecitabine or a taxane in the first chemotherapy line 〔PAGA I, C〕 〔ESMO I, C〕, and in the second 〔PAGA〕
-    ・Bevacizumab has no EMA or FDA licence in this line 〔ESMO〕
+    ・EU licence covers first-line use with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months). There is no second-line EU licence and no US licence in any line
   ※ Dihydropyrimidine dehydrogenase testing precedes capecitabine 〔ESMO V, A〕
     ・Testing may be considered before treatment or after unexpected toxicity, since the deficiency is rare in Asian countries 〔PAGA II, D〕
 

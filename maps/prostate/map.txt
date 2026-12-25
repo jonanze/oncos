@@ -93,7 +93,6 @@ band: ADT, testing and bone
   ② Relugolix maintained castration more often than leuprolide 〔NCCN 2A〕
     ・Fewer major cardiovascular events than with leuprolide, in a prespecified safety analysis
     ・EU and US licence
-    ・No LHRH antagonist named in ESMO
     ~ HERO {pmid 32469183}
   ③ Intermittent ADT is an option for PSA relapse after a good PSA response 〔NCCN 2A〕
     ・Non-inferior to continuous ADT for relapse after radiotherapy
@@ -123,7 +122,7 @@ course: Advanced prostate cancer
       ・Enzalutamide alone 〔NCCN 2A〕
     + EMBARK {pmid 37851874}
     ※ Enzalutamide alone delayed metastases without prolonging OS
-    ※ After prostatectomy with PSA 0.5 ng/mL or more: apalutamide with ADT 〔NCCN 2B〕
+    ※ After prostatectomy with PSA 0.5 ng/mL (0.5 µg/L) or more: apalutamide with ADT 〔NCCN 2B〕
 
   Metastatic, castration-sensitive
     branch: CS
@@ -200,7 +199,7 @@ course: Advanced prostate cancer
     + TAX 327 {pmid 15470213}
     ③ BRCA altered: olaparib or niraparib with abiraterone, or talazoparib with enzalutamide 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, A〕
       ・Other HRR genes: talazoparib with enzalutamide 〔NCCN 1, useful in certain circumstances〕
-      ・No HRR alteration: talazoparib with enzalutamide or olaparib with abiraterone in selected men 〔ESMO II, C〕
+      ・No HRR alteration: talazoparib with enzalutamide or olaparib with abiraterone may be considered without a prior ARSI 〔ESMO II, C〕
       ・EU licence for talazoparib with enzalutamide and for olaparib with abiraterone without a biomarker
     + TALAPRO-2 {pmid 37285865}
     ~ PROpel {pmid 38319800}
@@ -273,18 +272,18 @@ panel: ARSI options > Metastatic, castration-sensitive
     + ARCHES {pmid 31329516}
   ③ Apalutamide 〔NCCN 1, preferred〕 〔ESMO I, A〕
     + TITAN {pmid 31150574}
-    ° Toxicity of note: rash, hypothyroidism and fracture (SPARTAN)
+    ° Toxicity of note: rash, hypothyroidism and fracture
   ④ Darolutamide 〔NCCN 2A, other recommended〕 〔ESMO I, A〕
     ・Low volume 〔NCCN 2B, other recommended〕
+    ・Low brain penetration
     ~ ARANOTE {pmid 39279580}
     ° Toxicity of note: fatigue
-    ・Low brain penetration
   ※ Drug interactions
     ・Enzalutamide and apalutamide are strong CYP3A4 inducers
     ・Darolutamide increases rosuvastatin levels
     ・Abiraterone inhibits CYP2D6
 
-panel: Emerging upfront triplet options > Metastatic, castration-sensitive
+panel: Investigational upfront triplet options > Metastatic, castration-sensitive
   ① BRCA1 or BRCA2 altered: niraparib with abiraterone
     ・BRCA2 only, high volume 〔NCCN 2A, useful in certain circumstances〕
     ・BRCA2 only, low volume 〔NCCN 2B, useful in certain circumstances〕

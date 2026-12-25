@@ -51,7 +51,7 @@
 #   advanced disease. Daraxonrasib before chemotherapy in the second line. Gemcitabine with paclitaxel before
 #   gemcitabine with nab-paclitaxel after FOLFIRINOX (draft1-changes.md, open questions)
 # RASolute 302 is cited by {pmid 42223072}, which resolves through the row's PubMed link until the reference PMID is filled
-# PANOVA-3 (tumour treating fields) is under off: by inclusion rule ③ until a licence is confirmed or Jonan names it
+# PANOVA-3 (tumour-treating fields) is placed in the locally advanced induction step below
 # Liposomal irinotecan doses are written as irinotecan free base, as the EU SmPC (May 2025, section 4.2) prints them:
 #   70 mg/m² with 5-FU and leucovorin, 50 mg/m² in NALIRIFOX. NAPOLI-1 reported its dose as 80 mg/m²
 # Intake (cited by {pmid N}, no Evidence row yet): NEOPAN (40378359), CONKO-007 (40802908), JCOG1407 (36652891),
@@ -256,6 +256,7 @@ panel: Biomarker-directed therapy > Metastatic disease: second and later lines
   ※ NRG1 fusion: zenocutuzumab after progression on systemic therapy 〔NCCN 2A〕
     ~ eNRGy {pmid 39908431}
   ※ HER2 IHC 3+, or IHC 2+ with amplification: trastuzumab deruxtecan in later lines 〔NCCN 2A〕
+    ・The US tumour-agnostic licence is limited to IHC 3+
     ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials]
   ※ FGFR somatic alteration: futibatinib or pemigatinib in later lines 〔NCCN 2A〕
 

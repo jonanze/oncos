@@ -46,7 +46,7 @@ band: Work-up
     ・CT or MRI of the primary and neck, and CT of the chest 〔NCCN 2A〕
     ・FDG-PET for staging 〔JSHNC B, Weak〕
   ② p16 immunohistochemistry for every oropharyngeal cancer 〔PAGA I, A〕 〔NCCN 2A〕
-    ・HPV testing on the biopsy of HPV-positive oropharynx before transoral surgery 〔ASCO-TORS Low, Strong〕
+    ・HPV testing on the biopsy of p16-positive oropharyngeal cancer before transoral surgery 〔ASCO-TORS Low, Strong〕
   ③ PD-L1 combined positive score (CPS) at every site 〔NCCN 2A〕
     ・Before pembrolizumab in recurrent or metastatic disease 〔JSHNC B, Strong〕 〔PAGA II, B〕 〔ASCO-RM High, Strong〕
     ・A CPS of 1 or more is positive 〔ASCO-RM High, Strong〕

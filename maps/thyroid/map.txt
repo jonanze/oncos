@@ -201,6 +201,7 @@ course: Thyroid cancer | parallel
         ~ Study 211 {pmid 34664662}
       ・With BRAF V600E, dabrafenib with trametinib is a first-line option when a VEGFR inhibitor is unsuitable 〔JAES〕 〔ATA Moderate, Conditional〕 〔NCCN〕, and before a multikinase inhibitor in any patient 〔ASCO Low, Conditional〕
     ⑤ RET fusion: selpercatinib or pralsetinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, or a multikinase inhibitor 〔JAES〕
+      ・Pralsetinib holds a US licence for RET-fusion thyroid cancer and has no EU thyroid licence
       ~ LIBRETTO-001 (thyroid) {pmid 32846061}
       ~ ARROW (thyroid) {pmid 34118198}
     ⑥ NTRK fusion: larotrectinib or entrectinib 〔JAES C, Weak〕 〔ATA Moderate, Strong〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, repotrectinib 〔NCCN 2A, preferred〕, or a multikinase inhibitor 〔JAES〕
@@ -327,7 +328,7 @@ course: Thyroid cancer | parallel
     ⑤ Symptomatic or RECIST-progressive disease with a RET mutation: selpercatinib 〔JAES B, Strong〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕
       ~ LIBRETTO-531 {pmid 37870969}
       ・Pralsetinib is an option 〔NCCN 2B, useful in certain circumstances〕, while it is not recommended in the absence of a phase 3 trial 〔ASCO〕
-      ・The US licence of pralsetinib for medullary carcinoma was withdrawn in 2023 〔ATA〕 〔NCCN〕
+      ・The US licence of pralsetinib for medullary carcinoma was withdrawn in 2023, and pralsetinib has no EU thyroid licence 〔NCCN〕
     ⑥ Symptomatic or RECIST-progressive disease without a RET mutation, or after a RET inhibitor: cabozantinib or vandetanib 〔JAES〕 〔NCCN 1, other recommended〕 〔ASCO High, Strong〕
       ~ EXAM {pmid 24002501}
       ~ ZETA {pmid 22025146}

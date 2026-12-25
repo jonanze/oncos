@@ -124,9 +124,9 @@ band: Toxicity and monitoring
     ・A history of autoimmune disease calls for an individual assessment of risk 〔ASCO〕
     ・Corticosteroids and antibiotics may reduce the efficacy of checkpoint inhibitors 〔ABC8 III/A〕
   ② Patients on trastuzumab deruxtecan are monitored regularly for interstitial lung disease 〔NCCN〕, including by CT 〔ABC8 I/A〕
-    ・At grade 1, trastuzumab deruxtecan is withheld and prednisone at 0.5 mg/kg or more is considered 〔ABC8 I/A〕
+    ・At grade 1, trastuzumab deruxtecan is withheld and prednisolone (or prednisone) at 0.5 mg/kg daily or more is considered 〔ABC8 I/A〕
     ・Treatment restarts at the same dose if the lung disease resolves within 28 days, and one dose level lower if recovery takes longer 〔ABC8 I/A〕
-    ・At grade 2 or higher, trastuzumab deruxtecan is stopped permanently, and prednisone at 1 mg/kg or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
+    ・At grade 2 or higher, trastuzumab deruxtecan is stopped permanently, and prednisolone (or prednisone) at 1 mg/kg daily or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
   ③ Testing for dihydropyrimidine dehydrogenase deficiency is recommended before capecitabine 〔ESMO V, A〕
     ・Testing can be considered before treatment or after unexpected toxicity, and the deficiency is rare in Asian countries 〔PAGA II, D〕
   ° Toxicity of note: neutropenia, diarrhoea, nausea and vomiting with sacituzumab govitecan, managed with patient education, prophylaxis and G-CSF as clinically indicated 〔ABC8 I/A〕
@@ -269,7 +269,7 @@ course: Systemic treatment of triple-negative breast cancer
       ・The triple-negative cohort of DESTINY-Breast04 included 58 patients, and its results were similar to those of the whole trial 〔ASCO〕 〔ABC8〕
     + DESTINY-Breast04 {pmid 35665782}
     ③ Germline BRCA1/2 variant: olaparib or talazoparib when no PARP inhibitor was given before 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or carboplatin-based chemotherapy 〔ESMO II, A〕 〔ABC8 I/A〕
-      ・With a germline PALB2 variant, olaparib is an option after chemotherapy 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 II/B〕, without an FDA licence 〔NCCN〕
+      ・With a germline PALB2 variant, olaparib or talazoparib is an option after chemotherapy 〔ESMO II, B〕 〔NCCN 2A〕 〔ABC8 II/B〕, with no EU or US licence 〔ESMO〕 〔NCCN〕
       ・With a somatic BRCA1/2 variant, olaparib can be considered 〔NCCN 2B〕 〔ABC8 II/B〕
     ④ Further lines: single-agent chemotherapy with eribulin, capecitabine or vinorelbine 〔PAGA〕 〔ESMO I, B〕 〔NCCN 2A〕 〔ABC8 I/A〕
     + EMBRACE {pmid 21376385}
@@ -287,7 +287,8 @@ panel: Chemotherapy in metastatic disease > Metastatic disease: first line
   + Gennari et al. {pmid 21464403}
   ③ An anthracycline or a taxane can be given again after a disease-free interval of 12 months or more 〔PAGA II, B〕 〔ABC8 I/B〕
     ・Rechallenge is recommended beyond the third line 〔ESMO II, B〕
-  ※ Bevacizumab can be added to a taxane or capecitabine in the first or second line where available 〔PAGA I, C〕, with an EMA licence and no FDA licence 〔ESMO〕
+  ※ Bevacizumab can be added to a taxane or capecitabine in the first or second line where available 〔PAGA I, C〕
+    ・EU licence covers first-line use with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months). There is no second-line EU licence and no US licence in any line
     ・Bevacizumab is an option only in selected cases in the first line, and consensus was not reached 〔ABC8 I/C〕
 
 panel: Special populations
@@ -303,4 +304,4 @@ panel: Special populations
     ・Trastuzumab deruxtecan is recommended for HER2-low disease with active brain metastases, without an EMA or FDA licence in this setting 〔ESMO III, A〕
 
 off:
-  OptiTROP-Breast03 {pmid 43158512}
+  OptiTROP-Breast03 {pmid 43158512} | No licence or recommendation

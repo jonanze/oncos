@@ -284,7 +284,7 @@ course: Hepatocellular carcinoma | parallel
       ※ TACE with tremelimumab, durvalumab and lenvatinib prolonged progression-free survival, without a significant overall survival gain at the interim analysis 〔KLCA〕
         ~ EMERALD-3 {pmid 42636832}
     ④ Unsuitable for TACE: systemic therapy with the first-line regimens of advanced disease 〔JSH〕 〔ESMO〕 〔NCCN 2A〕 〔AASLD〕
-      ・Systemic therapy first may be considered for a tumour larger than 10 cm, infiltrative morphology, a burden beyond the up-to-seven or seven-eleven criteria, or main portal vein invasion 〔KLCA〕
+      ・Systemic therapy first may be considered for a tumour larger than 10 cm, infiltrative morphology, or a burden beyond the up-to-seven or seven-eleven criteria 〔KLCA〕
       ・TACE is preferred to systemic therapy when a selective approach is possible, with limited tumour size and number, no infiltrative appearance and preserved portal flow 〔EASL 4, strong〕
     next: Intermediate stage: after TACE | After TACE
   Intermediate stage: after TACE

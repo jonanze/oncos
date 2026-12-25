@@ -104,7 +104,6 @@ band: Surgery
   ・The MARS 2 result is attributed to CT-only staging and high 90-day mortality 〔STS〕
   ・Surgery for confirmed ipsilateral N1 disease 〔STS 11.2〕, after EBUS or mediastinoscopy when imaging suggests N1 〔STS 11.1〕
   ・Surgery is not recommended for contralateral or supraclavicular N2 disease 〔STS 11.3〕
-  ・NCCN 2.2026 text on surgery in N1 and N2 disease, cited by STS, was removed in NCCN 1.2027
   ※ Extrapleural pneumonectomy within trimodal therapy showed no benefit and possible harm
   ・An option in highly selected patients in expert centres 〔ASCO Moderate, Strong〕
   ・Only when pleurectomy decortication cannot clear the tumour and prognostic factors are favourable 〔STS 7.2〕
@@ -165,6 +164,14 @@ course: Unresectable pleural mesothelioma
     ・Nivolumab and ipilimumab at PS 0–2 〔JLCS B, 1〕
     ・Platinum and pemetrexed, with or without a PD-1 antibody, at PS 0–2 〔JLCS B, 2〕
     ・Any of these options at age 75 or over with PS 0–2 〔JLCS D, 2〕
+    ※ Shared first-line principles for all histologies:
+    ・Platinum and pemetrexed is given for 4 to 6 cycles 〔ASCO Low, Strong〕, with folic acid and vitamin B12
+    ・Carboplatin is an alternative to cisplatin 〔ESMO I, A〕 〔ASCO Moderate, Strong〕. CheckMate 743 and KEYNOTE-483 allowed either
+    ・Bevacizumab is not recommended at ECOG performance status 2 or more, age over 75, cardiovascular disease or bleeding risk 〔ASCO Moderate, Strong〕, though it is an option in fit patients over 75 〔ASCO〕
+    ・Immunotherapy benefit persists after treatment is stopped for severe toxicity 〔ASCO Moderate, Strong〕
+    ・Evidence for tumour-treating fields with platinum and pemetrexed is insufficient 〔ASCO Very Low, NA〕
+    ・Atezolizumab added to carboplatin, pemetrexed and bevacizumab did not improve overall survival and is not licensed. Benefit was greater in the prespecified non-epithelioid subgroup
+      - BEAT-meso {pmid 39814199}
     next: Non-epithelioid, PS 0–1
     next: Epithelioid, PS 0–1
     next: PS 2 or more
@@ -187,30 +194,17 @@ course: Unresectable pleural mesothelioma
     branch: EP
     ① Nivolumab and ipilimumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
     ② Platinum and pemetrexed, with or without bevacizumab 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-    ・4 to 6 cycles 〔ASCO Low, Strong〕, with folic acid and vitamin B12
     ・Bevacizumab, when given, is continued until progression 〔ESMO I, A〕
     ・Bevacizumab added to cisplatin and pemetrexed 〔JLCS B, 2〕
     ・Bevacizumab has no licence for this cancer
       + EMPHACIS {pmid 12860938}
       + MAPS {pmid 26719230}
     ③ Platinum and pemetrexed with pembrolizumab 〔ASCO High, Strong〕 〔NCCN 1, other recommended〕
-    ・Moved down from preferred in NCCN 1.2027
     ・Licensed in the US, and the EU licence excludes epithelioid disease
     ④ Asymptomatic, minimal disease, not for surgery: observation before chemotherapy is an option 〔ASCO Low, Conditional〕 〔NCCN 2A〕
-    ※ The order of these options is not a ranking
     ・Nivolumab with ipilimumab and chemotherapy are equally reasonable options 〔ASCO〕
     ・Nivolumab and ipilimumab is strongly recommended, and the other two weakly 〔JLCS〕
-    ・In the epithelioid subgroups of CheckMate 743 and KEYNOTE-483, the OS gain was not significant
-    ※ Carboplatin is an alternative to cisplatin 〔ESMO I, A〕 〔ASCO Moderate, Strong〕
-    ・CheckMate 743 and KEYNOTE-483 allowed either
-    ※ Bevacizumab is not recommended at PS 2 or more, age over 75, cardiovascular disease or bleeding risk 〔ASCO Moderate, Strong〕
-    ・An option in fit patients over 75 〔ASCO〕
-    ※ Benefit is maintained after immunotherapy is stopped for severe toxicity 〔ASCO Moderate, Strong〕
-    ※ Evidence for tumour treating fields with platinum and pemetrexed is insufficient 〔ASCO Very Low, NA〕
-    ※ Atezolizumab added to carboplatin, pemetrexed and bevacizumab did not improve OS
-    ・This regimen is not licensed
-    ・Benefit was greater in the prespecified non-epithelioid subgroup
-      - BEAT-meso {pmid 39814199}
+    ・In the epithelioid subgroups of CheckMate 743 and KEYNOTE-483, the overall survival gain was not significant
     join: Maintenance or observation | No progression
     join: Second line and beyond | Progression
   PS 2 or more
@@ -262,7 +256,7 @@ course: Unresectable pleural mesothelioma
     ⑤ Platinum and pemetrexed again in selected patients 〔ESMO II, B〕
     ・After disease control of more than 6 months 〔ASCO Low, Strong〕
     ・After a good response 〔NCCN 2A〕
-    ※ Both guideline grades for nivolumab alone predate the final CONFIRM analysis, in which OS was not significant
+    ※ In the final CONFIRM analysis, overall survival with nivolumab alone was not significantly longer than with placebo
     After nivolumab and ipilimumab
     ① Platinum and pemetrexed, with or without bevacizumab 〔ESMO II, B〕 〔ASCO Low, Conditional〕 〔NCCN 2A, preferred〕
     ※ No randomised trial after first-line nivolumab and ipilimumab
@@ -272,9 +266,7 @@ course: Unresectable pleural mesothelioma
     ② Platinum and pemetrexed again after disease control of more than 6 months 〔ASCO Low, Strong〕
     ③ Immunotherapy rechallenge when disease was controlled and progressed after completed treatment 〔ASCO Very Low, Conditional〕
     ※ After pembrolizumab with chemotherapy: nivolumab and ipilimumab 〔NCCN 2A, preferred〕
-    ・Not in other guidelines
-    ・New in NCCN 1.2027
-    ・No trial has tested it in this setting
+    ・No trial has tested this sequence
     ※ After two lines, no evidence supports routine further treatment 〔ESMO 2022〕
     ・Clinical trial participation 〔ESMO V, C〕
 

@@ -234,10 +234,14 @@ course: Small-cell lung cancer
     ・Tambotatug pelitecan and risvutatug rezetecan, tested in China, are not licensed in the EU or US
       + TAISHAN-302 {pmid 42734213}
       + ARTEMIS-008 {pmid 43112883}
-    ※ The FDA withdrew the second-line indication of lurbinectedin alone on 30 September 2026
-    ・Never licensed alone in the EU
-    ・LAGOON, a phase III trial against topotecan or irinotecan, did not improve OS
+    ※ The US licence for second-line single-agent lurbinectedin was withdrawn on 30 September 2026, and it was never licensed alone in the EU
+    ・In LAGOON, single-agent lurbinectedin did not improve overall survival against topotecan or irinotecan
       - LAGOON {pmid 43143305}
+    ① Topotecan, oral or intravenous, ECOG performance status 0 to 2 〔ASCO Moderate, Strong〕 〔NCCN 2A, preferred〕 〔JLCS A, 2〕
+    ・Lurbinectedin remains listed in NCCN as category 2B if not given before, despite the US licence withdrawal 〔NCCN 2B, other recommended〕
+      + O'Brien 2006 {pmid 17135646}
+      - von Pawel 1999 {pmid 10080612}
+      ~ PM1183-B-005-14 {pmid 32224306}
     next: Sensitive relapse | Relapse ≥ 90 days
     next: Refractory relapse | Relapse < 90 days
   Sensitive relapse
@@ -251,26 +255,16 @@ course: Small-cell lung cancer
     ・Platinum rechallenge 〔ASCO Moderate, Strong〕
     ・Carboplatin and etoposide 〔JLCS A, 2〕
       ~ GFPC 01–13 {pmid 32888454}
-    ③ Topotecan or lurbinectedin as a single agent, PS 0–2 〔ASCO Moderate, Strong〕
-    ・Topotecan, oral or intravenous 〔NCCN 2A, preferred〕 〔JLCS A, 2〕
-    ・Lurbinectedin if not given before 〔NCCN 2B, other recommended〕
-      + O'Brien 2006 {pmid 17135646}
-      - von Pawel 1999 {pmid 10080612}
-      ~ PM1183-B-005-14 {pmid 32224306}
-    ④ Cisplatin, etoposide and irinotecan 〔JLCS A, 2〕
+    ③ Cisplatin, etoposide and irinotecan 〔JLCS A, 2〕
       + JCOG0605 {pmid 27312053}
-    ※ Tarlatamab, topotecan and lurbinectedin are equally preferred single agents, in a guideline predating DeLLphi-304 〔ASCO〕
-    ※ In GFPC 01–13 the PFS gain was significant only for relapse 180 days or more after chemotherapy
+    ※ In GFPC 01–13, the progression-free survival gain was significant only for relapse 180 days or more after chemotherapy
   Refractory relapse
     branch: REL pale
     ① Tarlatamab 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔JLCS B, 1〕
     ・DeLLphi-304 included progression during first-line platinum
-    ② Topotecan or lurbinectedin as a single agent, PS 0–2 〔ASCO Moderate, Strong〕
-    ・Topotecan, oral or intravenous 〔NCCN 2A, preferred〕
-    ・Lurbinectedin if not given before 〔NCCN 2B, other recommended〕
 
 off:
   Roth 1992 {pmid 1310103} | CAV and alternating regimens no longer used, platinum and etoposide is standard
   Fukuoka 1991 {pmid 1648142} | CAV and alternating regimens no longer used, platinum and etoposide is standard
   BL-B01D1-101 {pmid 42497381} | Single-arm phase Ib in China, izalontamab brengitecan not licensed
-  TREASURE (AIO-TRK-0320) {pmid 42424047}
+  TREASURE (AIO-TRK-0320) {pmid 42424047} | Not a map statement

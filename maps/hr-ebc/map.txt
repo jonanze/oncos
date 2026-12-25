@@ -33,7 +33,7 @@
 #     where it adds a point. The source is declared as "St" so that the tag prints "St Gallen" (outline.js reads the first
 #     word of a tag as the source name)
 # Trial marks: + overall survival or mortality benefit, ~ surrogate endpoint or non-inferiority, - no benefit from the
-#   tested change, * no comparison for the statement. Single-arm trials go under off: (Jonan), so POSITIVE is off the map
+#   tested change, * no comparison for the statement. Single-arm trials usually go under off:; POSITIVE is included below for pregnancy interruption
 # Giredestrant is a ・ option under ② and ④, with its shared caveats on one ※ line (Jonan 2026-12-10, after NCCN 10.2026
 #   and the FDA licence)
 

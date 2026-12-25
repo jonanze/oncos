@@ -82,7 +82,7 @@ band: Work-up, PET and supportive care
     ・An option 〔ESMO V, B〕
     ・Treatment is changed only for no response or progression, after biopsy 〔BSH 1B〕 〔NCCN 2A〕
     ・Deauville score 5 after four cycles: salvage treatment is considered after biopsy 〔EHA III, A〕
-  ⑤ Bulky disease: 7.5 cm or more 〔ESMO〕 〔EHA〕 〔BSH〕 〔NCCN〕
+  ⑤ Bulky disease in limited-stage disease: 7.5 cm or more 〔ESMO〕 〔EHA〕 〔BSH〕 〔NCCN〕
     ・Over 10 cm 〔JSH〕
   ⑥ Primary G-CSF prophylaxis with curative chemoimmunotherapy 〔EHA I, A〕 〔BSH 1B〕
   ※ Intensified treatment for a positive interim PET did not improve outcome 〔BSH〕
@@ -243,7 +243,7 @@ course: Large B-cell lymphoma
       ・ISRT is an option after interim PET with Deauville score 1 to 3 〔NCCN 2A〕
     ~ LYSA/GOELAMS 02-03 {pmid 29061568}
     ④ ISRT to an initially bulky or single residual PET-positive site is an option 〔ESMO II, B〕 〔EHA II, B〕 〔BSH 2B〕 〔NCCN 2A〕
-      ・Bulk of 7 cm or more, or residual FDG-avid disease when biopsy is not feasible 〔ESMO〕
+      ・Bulk of 7 cm or more in advanced-stage disease, or residual FDG-avid disease when biopsy is not feasible 〔ESMO〕
       ・Advanced stage: a single PET-positive residual site only 〔EHA〕
       ・Bulk of 7.5 cm or more in older patients 〔JSH〕
       ・Initially bulky sites in stage I–II 〔NCCN 2B〕
@@ -379,8 +379,7 @@ panel: Primary mediastinal B-cell lymphoma
   ※ Relapsed or refractory disease: pembrolizumab 〔NCCN 2A〕
     ・No recommendation as monotherapy 〔BSH-PM〕
     ~ KEYNOTE-170 {pmid 31609651}
-  ※ After pembrolizumab or nivolumab with or without brentuximab vedotin at relapse: high-dose therapy with ASCT with or without ISRT in complete response, or CAR-T if less 〔NCCN 2A〕
-  ※ After pembrolizumab or nivolumab with or without brentuximab vedotin in relapsed disease: high-dose therapy with ASCT with or without ISRT after complete response, or CAR-T for less than complete response 〔NCCN 2A〕
+  ※ After pembrolizumab or nivolumab with or without brentuximab vedotin at relapse: high-dose therapy with ASCT with or without ISRT in complete response, or CAR-T for less than complete response 〔NCCN 2A〕
   ※ No data support a change of treatment based on interim PET 〔BSH-PM 2B〕
   ※ Thromboprophylaxis during first-line treatment 〔BSH-PM 1C〕
   ※ Three cycles of ICE after four cycles of R-CHOP-14 〔NCCN 2B〕
