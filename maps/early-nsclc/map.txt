@@ -91,9 +91,15 @@
 #     option ("Not in NCCN"). It gives a different recommendation, cut-off or grade, never an absence
 #   No meta lines (Jonan 2026-11-13): no comment on our own reading ("no guideline read cites this analysis"). The
 #     option is stated plainly ("can be considered")
-#   node maps/prose-check.cjs fails omission and meta lines, a guideline as the subject of a sentence, semicolons
-#     and second person, and lists for review a ・ line that repeats its parent or a sibling. A draft is shown only
-#     after it passes and a line-by-line read against these rules (2026-11-14)
+#   node maps/prose-check.cjs enforces About Me/writing-rules.md and the map prose rules: it fails omission,
+#     meta and changelog lines, a guideline as the subject of a sentence, semicolons, em dashes, second person,
+#     vague relational verbs (follows, guides, informs, drives, shapes), interpretive verbs (reflects, underscores,
+#     highlights, showcases), banned AI vocabulary, vague safety wording, narrative "Emerging" headings, banned
+#     shorthand (RT, CRT, OS, PFS, DFS, rPFS, PS 0-4, 5-FU/LV, not done), US spelling residuals, toxicity lines
+#     missing "Toxicity of note:", childless untagged verbless ※ caveats, and split options. It flags adjacent ※
+#     repeats, cross-block near-duplicates, lines >= 40 words, and undefined "selected" qualifiers for review.
+#     node maps/check.cjs also fails off: entries without "| reason".
+#     A draft is shown only after it passes and a line-by-line read against these rules (2026-11-14, hardened 2026-12-25)
 #   A bare 〔ESMO〕 tag names the guideline on a sub-line whose grade sits on the line above, or on an ungraded
 #     statement. An optional recommendation keeps its strength in words: "is an option" (2026-11-13)
 #   PD-L1 and similar cut-offs: lead with the band every guideline agrees on, then one line per band where they

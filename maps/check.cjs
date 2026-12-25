@@ -2,6 +2,7 @@
    - every map trial points at an Evidence row, or carries a PMID (or, before PubMed lists it, a {url}) and is listed for intake;
      a {pmid N} trial links itself to the one row whose reference cites that PMID (filing and publishing link it, no map edit);
      a PMID cited by several rows, or found only in a row's text, fails, naming the rows
+   - off: entries must carry a non-empty "| reason"
    - a trial line gives the trial's name only, with no figure; results are on the trial card (Jonan 2026-11-11)
    - outline errors, including more than eight branch: lines or a branch: on a box carrying the risk ramp (outline.js)
    - every row of the sheet is on the map, under off:, or in excluded.txt; any remaining rows are listed in unplaced.txt as informational (they do not fail the check)
@@ -108,6 +109,7 @@ for (const dir of fs.readdirSync(__dirname).sort()) {
     on.add(sr.anchor);
   });
   m.off.forEach(o => {
+    if (!o.reason || !o.reason.trim()) fail(dir, o.at, 'wording', dir + '/map.txt:' + o.at + ' off: ' + o.name + ' is missing "| reason"');
     if (o.pmid && many[o.pmid]) fail(dir, o.at, 'link', dir + '/map.txt:' + o.at + ' off: PMID ' + o.pmid + ' is cited by ' + many[o.pmid].length + ' rows (' + many[o.pmid].join(', ') + '); give the [t-...] anchor');
     else if (o.pmid && !o.anchor) fail(dir, o.at, 'link', dir + '/map.txt:' + o.at + ' off: no Evidence row cites PMID ' + o.pmid);
     else if (!byAnchor.has(o.anchor)) fail(dir, o.at, 'link', dir + '/map.txt:' + o.at + ' off: no Evidence row ' + o.anchor);
