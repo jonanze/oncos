@@ -38,6 +38,8 @@
 #       neoplasm, English version (J Gynecol Oncol 2025;36:e119); evidence A to D, strength 1 recommend or
 #       2 suggest, "against" for a recommendation not to; tagged only where JSGO differs from ESGO and NCCN
 #       (lymphadenectomy); its literature ends in 2021, before chemotherapy with immunotherapy
+#   Provenance moved from body (2026-12-25): ESGO 2025 and NCCN 1.2027 recommendations for adjuvant checkpoint
+#     inhibitor therapy rest on the KEYNOTE-B21 dMMR subgroup, which was not formally tested
 #   JSGO adjuvant chemotherapy by JSGO risk group (JGOG 2033, JGOG 2043) dropped as outdated (Jonan 2026-11-11)
 #   KSGO 5.1 (2025) read and left off: it grades only first-line chemotherapy with immunotherapy and durvalumab with
 #     olaparib, which NCCN already lists (Jonan 2026-11-11)
@@ -56,188 +58,184 @@ branch: PR | Progression after platinum | apricot
 
 band: Diagnosis and surgery
   ① Total hysterectomy and bilateral salpingo-oophorectomy 〔ESGO II, A〕 〔NCCN 2A〕
-    ・By minimally invasive surgery 〔ESGO I, A〕 〔NCCN 2A, preferred〕
-    ・Infracolic omentectomy for clinical stage I–II serous carcinoma, carcinosarcoma and undifferentiated carcinoma 〔ESGO IV, B〕
+    ・Minimally invasive surgery is preferred 〔ESGO I, A〕 〔NCCN 2A, preferred〕
+    ・Infracolic omentectomy is performed for clinical stage I–II serous carcinoma, carcinosarcoma and undifferentiated carcinoma 〔ESGO IV, B〕
   ② Sentinel node biopsy for staging 〔ESGO II, A〕 〔NCCN 2A, preferred〕
-    ・No mapping on one side: lymphadenectomy on that side in high-intermediate or high risk 〔ESGO II, A〕 〔NCCN 2A〕
-    ・No pelvic lymphadenectomy for grade 1–2 presumed stage IA 〔JSGO C, 2〕
-    ・Pelvic lymphadenectomy when intermediate or high risk is presumed 〔JSGO B, 1〕, with para-aortic lymphadenectomy to the renal vein 〔JSGO C, 2〕
-    ・Sentinel node biopsy in place of lymphadenectomy only within a clinical trial 〔JSGO B, 2〕
+    ・When mapping fails on one side, lymphadenectomy is performed on that side in high-intermediate or high risk 〔ESGO II, A〕 〔NCCN 2A〕
+    ・Pelvic lymphadenectomy is omitted for grade 1 to 2 presumed stage IA disease 〔JSGO C, 2〕
+    ・Pelvic lymphadenectomy is recommended for presumed intermediate or high risk 〔JSGO B, 1〕, with para-aortic lymphadenectomy to the renal vein 〔JSGO C, 2〕
+    ・Sentinel node biopsy in place of lymphadenectomy is restricted to clinical trials 〔JSGO B, 2〕
   ③ Unfit for surgery: definitive radiotherapy 〔NCCN 2A, preferred〕
-    ・EBRT with intrauterine brachytherapy for high-grade or deeply invasive tumours 〔ESGO II, B〕
-    ・Brachytherapy alone for low-grade tumours without deep invasion 〔ESGO II, B〕
-    ・A levonorgestrel IUD or other hormonal therapy in selected patients 〔NCCN 2A〕
-  ④ Molecular class by POLE, MMR and p53 in every tumour 〔ESGO IV, A〕 〔NCCN 2A〕
-    ・On the biopsy where possible 〔ESGO IV, A〕
-    ・ER is tested in every tumour 〔ESGO IV, A〕, and ER and PR in stage III–IV, recurrent disease and NSMP tumours 〔NCCN 2A〕
-    ・CTNNB1 mutation testing, or nuclear β-catenin immunohistochemistry, is an option in low-grade, low-stage NSMP tumours to stratify risk 〔NCCN 2A〕
-  ⑤ MMR immunohistochemistry in every tumour, which also screens for Lynch syndrome 〔ESGO III, A〕 〔NCCN 2A〕
+    ・External-beam radiotherapy with intrauterine brachytherapy is used for high-grade or deeply invasive tumours 〔ESGO II, B〕
+    ・Brachytherapy alone is used for low-grade tumours without deep invasion 〔ESGO II, B〕
+    ・A levonorgestrel intrauterine device or other hormonal therapy is an alternative when radiotherapy is unsuitable 〔NCCN 2A〕
+  ④ Molecular classification by POLE, mismatch repair (MMR) and p53 on every tumour 〔ESGO IV, A〕 〔NCCN 2A〕
+    ・Testing is performed on the biopsy specimen where possible 〔ESGO IV, A〕
+    ・MMR immunohistochemistry screens for Lynch syndrome in every tumour 〔ESGO III, A〕 〔NCCN 2A〕
     ・Germline multigene panel testing is recommended for every patient 〔NCCN 2A〕
-  ⑥ HER2 in advanced or recurrent p53 abnormal tumours, and in all serous carcinomas and carcinosarcomas 〔ESGO IV, C〕
-    ・HER2 in every p53 abnormal tumour, and in all metastatic or recurrent disease 〔NCCN 2A〕
-  ※ NTRK and RET fusion testing in metastatic or recurrent disease, and TMB testing, are options 〔NCCN 2A〕
+    ・ER is tested in every tumour 〔ESGO IV, A〕, and ER and PgR are tested in stage III–IV, recurrent and NSMP tumours 〔NCCN 2A〕
+    ・CTNNB1 mutation testing or nuclear β-catenin immunohistochemistry is an option to stratify low-grade, low-stage NSMP tumours 〔NCCN 2A〕
+  ⑤ HER2 testing in advanced or recurrent p53 abnormal tumours, and in all serous carcinomas and carcinosarcomas 〔ESGO IV, C〕
+    ・HER2 is tested in every p53 abnormal tumour and in all metastatic or recurrent disease 〔NCCN 2A〕
+  ※ NTRK and RET fusion testing and TMB testing are options in metastatic or recurrent disease 〔NCCN 2A〕
   ※ L1CAM testing is an option, particularly in NSMP and intermediate or high-intermediate risk tumours 〔NCCN 2A〕
-  ※ ESR1 mutation testing is an option in ER-positive low-grade NSMP tumours to guide the choice of endocrine therapy 〔NCCN 2A〕
-  ※ Staging by FIGO 2009 〔NCCN〕, or by FIGO 2023 with molecular class 〔ESGO〕
+  ※ ESR1 mutation testing is an option in ER-positive low-grade NSMP tumours when selecting endocrine therapy 〔NCCN 2A〕
+  ※ Staging uses FIGO 2009 〔NCCN〕 or FIGO 2023 with molecular class 〔ESGO〕
 
 band: First-line chemotherapy
-  ※ Carboplatin-paclitaxel replaced doxorubicin, cisplatin and paclitaxel
+  ※ Carboplatin with paclitaxel replaced doxorubicin, cisplatin and paclitaxel
     ~ GOG 209 {pmid 33078978}
-  ※ Bevacizumab added to carboplatin-paclitaxel did not improve PFS
-    ・Listed for stage III–IV 〔NCCN 2A, preferred〕 and for recurrence 〔NCCN 2A, other recommended〕
-    ・No EU or US licence for endometrial cancer
-    ・In exploratory analyses of GOG-86P, the benefit was greater in TP53-mutated or p53-overexpressing tumours
+  ※ Bevacizumab added to carboplatin with paclitaxel did not improve progression-free survival
+    ・It is listed for stage III–IV 〔NCCN 2A, preferred〕 and for recurrence 〔NCCN 2A, other recommended〕
+    ・Bevacizumab has no EU or US licence for endometrial cancer
+    ・In exploratory analyses of GOG-86P, benefit appeared greater in TP53-mutated or p53-overexpressing tumours
     - GOG-86P {pmid 29804638}
     - MITO END-2 {pmid 31677820}
 
-course:
+course: Endometrial cancer
   Stage III–IV at diagnosis
     branch: ADV
     ① Complete resection feasible: cytoreduction, removing only suspicious nodes 〔ESGO IV, B〕 〔NCCN 2A〕
-      ・Preoperative systemic therapy is an alternative, and is preferred for stage IV MMR deficient tumours 〔NCCN 2A〕
+      ・Preoperative systemic therapy is an alternative and is preferred for stage IV dMMR tumours 〔NCCN 2A〕
     ② Unresectable from local extent: definitive radiotherapy with image-guided brachytherapy, or systemic therapy first, chosen by molecular class 〔ESGO IV, C〕
-      ・EBRT with or without brachytherapy or systemic therapy, then reassessment for surgery 〔NCCN 2A〕
-      ・Systemic therapy first, then surgery or radiotherapy by response 〔NCCN 2A〕
+      ・External-beam radiotherapy with or without brachytherapy, or systemic therapy followed by reassessment for surgery or radiotherapy, are options 〔NCCN 2A〕
     ③ Disseminated disease, or residual disease after surgery: first-line systemic therapy 〔NCCN 2A〕
     next: Advanced or recurrent, first line
   Newly diagnosed, after hysterectomy and staging
-    Classification order: POLE, then MMR, then p53
-      ・With more than one feature, POLE outranks MMR and MMR outranks p53 〔ESGO IV, B〕
-    Tumours with none of these are NSMP, split by ER (positive if 10% or more) and grade
-    | Risk group | POLE mutated | MMR deficient | NSMP, ER positive, low grade | p53 abnormal, or NSMP with ER negative or high grade | Adjuvant treatment |
+    Classification order is POLE, then MMR, then p53
+      ・When more than one feature is present, POLE outranks MMR and MMR outranks p53 〔ESGO IV, B〕
+    Tumours without these features are NSMP, grouped by ER (positive at 10% or more) and grade
+    | Risk group | POLE mutated | dMMR | NSMP, ER positive, low grade | p53 abnormal, or NSMP with ER negative or high grade | Adjuvant treatment |
     | Low | Stage I–II | Low grade with invasion under 50%, or high grade without invasion | Myometrial invasion under 50% | - | None 〔ESGO II, A〕 |
     | Intermediate | - | Myometrial invasion 50% or more, or high grade with any invasion | Myometrial invasion 50% or more, or cervical stromal invasion | - | Vaginal brachytherapy 〔ESGO I, A〕 |
     | High-intermediate | - | Substantial LVSI, or cervical stromal invasion | Substantial LVSI | - | Pelvic EBRT 〔ESGO II, A〕 |
     | High | - | Stage III–IVA | Stage III–IVA | Any myometrial invasion, stage I–IVA | Chemoradiotherapy 〔ESGO I, A〕 |
-    | Uncertain | Stage III–IVA | - | - | No myometrial invasion | POLE mutated: de-escalation from high-risk treatment can be considered 〔ESGO IV, B〕. Without myometrial invasion: adjuvant treatment generally not recommended 〔ESGO IV, C〕 |
-    ※ Stage here is FIGO 2023
+    | Uncertain | Stage III–IVA | - | - | No myometrial invasion | POLE mutated: de-escalation can be considered 〔ESGO IV, B〕. No myometrial invasion: adjuvant treatment generally not recommended 〔ESGO IV, C〕 |
+    ※ Staging in the table above uses FIGO 2023
     Endometrioid stage I by FIGO 2009 stage, grade and molecular class
-    | Endometrioid, FIGO 2009 | Molecular class unknown | POLE mutated 〔NCCN 1〕, or NSMP with CTNNB1 wild type 〔NCCN 2B〕 | NSMP with CTNNB1 mutated, or MMR deficient |
-    | IA, grade 1–2 | Observation preferred. Vaginal brachytherapy can be considered with LVSI or age 60 or over 〔NCCN 2A〕 | Observation | Observation preferred. Vaginal brachytherapy can be considered with LVSI or age 60 or over 〔NCCN 2A〕 |
-    | IA, grade 3 | Vaginal brachytherapy preferred. Observation can be considered without myometrial invasion 〔NCCN 2A〕. EBRT can be considered at age 70 or over or with LVSI 〔NCCN 2B〕 | Observation | Vaginal brachytherapy preferred. Observation can be considered without myometrial invasion 〔NCCN 2A〕 |
-    | IB, grade 1 | Vaginal brachytherapy preferred. Observation can be considered under age 60 without LVSI 〔NCCN 2A〕 | Observation | Vaginal brachytherapy preferred. Observation can be considered under age 60 without LVSI 〔NCCN 2A〕 |
-    | IB, grade 2 | Vaginal brachytherapy preferred. EBRT can be considered at age 60 or over or with LVSI. Observation can be considered under age 60 without LVSI 〔NCCN 2A〕 | Observation | Vaginal brachytherapy preferred. Observation can be considered under age 60 without LVSI 〔NCCN 2A〕 |
-    | IB, grade 3 | EBRT, vaginal brachytherapy or both 〔NCCN 2A〕, with or without systemic therapy 〔NCCN 2B〕 | Observation | Vaginal brachytherapy 〔NCCN 2A〕 |
+    | Endometrioid, FIGO 2009 | POLE mutated 〔NCCN 1〕, or NSMP with CTNNB1 wild type 〔NCCN 2B〕 | Unknown, dMMR, or NSMP with CTNNB1 mutated |
+    | IA, grade 1 to 2 | Observation | Observation preferred. Vaginal brachytherapy can be considered with LVSI or age 60 or over 〔NCCN 2A〕 |
+    | IA, grade 3 | Observation | Vaginal brachytherapy preferred. Observation can be considered without myometrial invasion 〔NCCN 2A〕. Unknown class only: EBRT can be considered at age 70 or over or with LVSI 〔NCCN 2B〕 |
+    | IB, grade 1 | Observation | Vaginal brachytherapy preferred. Observation can be considered under age 60 without LVSI 〔NCCN 2A〕 |
+    | IB, grade 2 | Observation | Vaginal brachytherapy preferred. Observation can be considered under age 60 without LVSI 〔NCCN 2A〕. Unknown class only: EBRT can be considered at age 60 or over or with LVSI 〔NCCN 2A〕 |
+    | IB, grade 3 | Observation | Unknown class: EBRT, vaginal brachytherapy or both 〔NCCN 2A〕, with or without systemic therapy 〔NCCN 2B〕. dMMR or CTNNB1 mutated: vaginal brachytherapy 〔NCCN 2A〕 |
     ~ PORTEC-4a {pmid 41449145}
-    ※ Adjuvant treatment chosen by molecular profile was non-inferior to vaginal brachytherapy for 5-year vaginal recurrence in high-intermediate risk endometrioid carcinoma
+    ※ Adjuvant treatment stratified by molecular profile was non-inferior to vaginal brachytherapy for 5-year vaginal recurrence in high-intermediate risk endometrioid carcinoma
       ・Patients with a favourable profile received no adjuvant treatment
     Other stages and histologies by FIGO 2009 stage, histology and molecular class
     | Histology and FIGO 2009 stage | Adjuvant treatment |
     | Endometrioid II, POLE mutated, grade 1, microscopic cervical invasion | Observation 〔NCCN 2A〕 |
     | Endometrioid II | EBRT preferred, vaginal brachytherapy or both 〔NCCN 2A〕, with or without systemic therapy 〔NCCN 2B〕 |
     | Endometrioid III, POLE mutated | Systemic therapy, or EBRT with or without vaginal brachytherapy 〔NCCN 2A〕 |
-    | Endometrioid III–IVA, NSMP, MMR deficient or p53 abnormal | Systemic therapy, with or without EBRT or vaginal brachytherapy 〔NCCN 2A〕 |
+    | Endometrioid III–IVA, NSMP, dMMR or p53 abnormal | Systemic therapy, with or without EBRT or vaginal brachytherapy 〔NCCN 2A〕 |
     | Endometrioid IVB | Systemic therapy 〔NCCN 2A〕 |
     | Serous or clear cell, invasive IA–II | Systemic therapy with or without EBRT or vaginal brachytherapy, or EBRT with or without vaginal brachytherapy 〔NCCN 2A〕 |
     | Serous or clear cell III–IV, or carcinosarcoma I–IV | Systemic therapy, with or without EBRT or vaginal brachytherapy 〔NCCN 2A〕 |
-    ※ Non-endometrioid stage I with a POLE mutation: de-escalation of adjuvant treatment or observation can be considered 〔NCCN 2A〕
+    ※ For non-endometrioid stage I tumours with a POLE mutation, de-escalation of adjuvant treatment or observation can be considered 〔NCCN 2A〕
     next: Adjuvant treatment by risk group
   Adjuvant treatment by risk group
-    ① Intermediate risk: vaginal brachytherapy
-      ・No adjuvant treatment is an option 〔ESGO III, C〕
-      ・Especially under 60 years or in low-grade tumours 〔ESGO II, A〕
+    ① Intermediate risk: vaginal brachytherapy as the grid above, or observation 〔ESGO III, C〕
+      ・Observation is favoured particularly under age 60 years or in low-grade tumours 〔ESGO II, A〕
       ~ PORTEC-2 {pmid 20206777}
-      ※ Vaginal brachytherapy controlled the vagina as well as pelvic EBRT, with fewer bowel effects
+      ※ Vaginal brachytherapy achieved vaginal control comparable to pelvic EBRT with fewer bowel adverse effects
       ~ PORTEC-1 {pmid 10791524}
       ~ GOG 99 {pmid 14984936}
-      ※ Pelvic EBRT lowered recurrence against observation without improving overall survival
-    ② High-intermediate risk: pelvic EBRT
-      ・Vaginal brachytherapy instead, especially if node-negative 〔ESGO II, B〕
-      ・No adjuvant treatment if node-negative, low grade and without substantial LVSI 〔ESGO IV, B〕
+      ※ Pelvic EBRT reduced recurrence compared with observation without improving overall survival
+    ② High-intermediate risk: pelvic EBRT as the grid above, or vaginal brachytherapy instead especially if node-negative 〔ESGO II, B〕
+      ・No adjuvant treatment is an option when nodes are negative, grade is low and substantial LVSI is absent 〔ESGO IV, B〕
       - GOG 249 {pmid 30995174}
-      ※ Vaginal brachytherapy with chemotherapy was not superior, with more nodal relapses
-    ③ High risk: chemoradiotherapy
-      ・Cisplatin with RT, then carboplatin-paclitaxel 〔NCCN 2A, preferred〕
+      ※ Vaginal brachytherapy with chemotherapy was not superior to pelvic EBRT and caused more nodal relapses
+    ③ High risk: chemoradiotherapy as the grid above
+      ・Cisplatin with radiotherapy is followed by carboplatin with paclitaxel 〔NCCN 2A, preferred〕
       ・Sequential chemotherapy and radiotherapy, or chemotherapy with or without vaginal brachytherapy, are alternatives 〔ESGO I, B〕
       + PORTEC-3 {pmid 29449189}
-      ※ Chemoradiotherapy improved survival over radiotherapy alone, most in stage III and serous carcinoma
+      ※ Chemoradiotherapy improved survival over radiotherapy alone, most markedly in stage III and serous carcinoma
       + PORTEC-3 molecular {pmid 32749941}
-      ※ No benefit from added chemotherapy in MMR deficient tumours
-      ・MMR deficient stage III–IVA remains in the high-risk group 〔ESGO 2025〕
+      ※ No benefit from added chemotherapy was seen in dMMR tumours
+      ・Stage III–IVA dMMR tumours remain in the high-risk group 〔ESGO〕
       - GOG 258 {pmid 31189035}
-      ※ Chemotherapy alone gave the same relapse-free survival as chemoradiotherapy, with more vaginal and nodal relapses and fewer distant relapses
-    ④ High risk, MMR deficient stage III–IVA: chemotherapy with a checkpoint inhibitor, with or without EBRT 〔ESGO II, B〕
+      ※ Chemotherapy alone yielded relapse-free survival similar to chemoradiotherapy, with more vaginal and nodal relapses and fewer distant relapses
+    ④ High risk, dMMR stage III–IVA: chemotherapy with a checkpoint inhibitor, with or without EBRT 〔ESGO II, B〕
       - KEYNOTE-B21 {pmid 39284383}
-      ※ Pembrolizumab with adjuvant chemotherapy did not improve DFS in all patients
-      ・The ESGO and NCCN recommendations rest on the MMR deficient subgroup, which was not formally tested
+      ※ Pembrolizumab with adjuvant chemotherapy did not improve disease-free survival in the overall population
+      ・The dMMR subgroup was not formally tested separately in KEYNOTE-B21
     ※ Chemotherapy with a checkpoint inhibitor in stage III–IV 〔NCCN 1, preferred〕
-      ・Pembrolizumab, any MMR status: stage III–IVA with measurable disease, or IVB, not carcinosarcoma
-      ・Dostarlimab, any MMR status: stage IIIA–IIIC1 with measurable disease
-      ・Dostarlimab, any MMR status: stage IIIC2–IV, and IIIC1 serous, clear cell, mixed or carcinosarcoma, with or without measurable disease
-      ・Durvalumab, MMR deficient only: stage III with measurable disease after surgery, or stage IV
-      ・Pembrolizumab in MMR deficient stage III–IV outside the NRG-GY018 criteria, from KEYNOTE-B21 〔NCCN 2A〕
+      ・Pembrolizumab (any MMR status): stage III–IVA with measurable disease or IVB, excluding carcinosarcoma
+      ・Dostarlimab (any MMR status): stage IIIA–IIIC1 with measurable disease, or stage IIIC2–IV and IIIC1 non-endometrioid (serous, clear cell, mixed or carcinosarcoma) regardless of measurability
+      ・Durvalumab (dMMR only): stage III with measurable disease after surgery, or stage IV
+      ・Pembrolizumab is also an option in dMMR stage III–IV outside the NRG-GY018 criteria, based on KEYNOTE-B21 〔NCCN 2A〕
     next: Recurrence | Recurrence
   Recurrence
     branch: REC
-    Vaginal, pelvic or in a few sites: local treatment first
-    ① No radiotherapy before: EBRT with image-guided brachytherapy 〔ESGO IV, A〕, or EBRT with or without brachytherapy 〔NCCN 2A〕
-      ・With or without chemotherapy 〔ESGO IV, A〕 〔NCCN 2B〕
+    Vaginal, pelvic or limited-site disease receives local treatment first
+    ① No prior radiotherapy: EBRT with image-guided brachytherapy 〔ESGO IV, A〕, or EBRT with or without brachytherapy 〔NCCN 2A〕
+      ・Chemotherapy may be added 〔ESGO IV, A〕 〔NCCN 2B〕
       ・Surgical resection is an alternative 〔NCCN 2A〕
-    ② Vaginal brachytherapy only before: EBRT with a brachytherapy boost 〔ESGO IV, C〕
-    ③ EBRT before: radical surgery if clear margins are feasible 〔ESGO IV, A〕
-      ・Otherwise systemic therapy chosen by molecular class
-      ・MMR deficient, no checkpoint inhibitor before: chemotherapy with a checkpoint inhibitor, then the checkpoint inhibitor alone 〔ESGO II, B〕
-      ・Systemic therapy, or brachytherapy for small-volume vaginal disease, as alternatives to surgery 〔NCCN 2A〕
+    ② Prior vaginal brachytherapy only: EBRT with a brachytherapy boost 〔ESGO IV, C〕
+    ③ Prior EBRT: radical surgery when clear margins are feasible 〔ESGO IV, A〕
+      ・When surgery is not feasible, systemic therapy is chosen by molecular class
+      ・In dMMR tumours without prior checkpoint inhibitor therapy, first-line chemotherapy with a checkpoint inhibitor is recommended 〔ESGO II, B〕
+      ・Systemic therapy, or brachytherapy for small-volume vaginal disease, are alternatives to surgery 〔NCCN 2A〕
     ④ One to five metastases: surgery, stereotactic radiotherapy or ablation 〔ESGO IV, B〕 〔NCCN 2A〕
-      ・In up to three regions 〔ESGO IV, B〕
+      ・Lesions are limited to three regions 〔ESGO IV, B〕
       ・Conventional EBRT is an alternative 〔NCCN 2A〕
-      ・Ablation once the primary cancer is controlled 〔NCCN 2A〕
-    Widespread, or not suited to local treatment: first-line systemic therapy
+      ・Ablation is performed once the primary cancer is controlled 〔NCCN 2A〕
+    Widespread disease, or disease unsuitable for local treatment, receives first-line systemic therapy
     next: Advanced or recurrent, first line | Widespread
   Advanced or recurrent, first line
     branch: FL
-    Selection by MMR status
-      ・Six cycles of carboplatin-paclitaxel is the standard chemotherapy 〔ESGO I, A〕
-    ① MMR deficient: carboplatin-paclitaxel with dostarlimab, durvalumab or pembrolizumab, then the antibody as maintenance 〔ESGO I, A〕 〔NCCN 1, preferred〕
-      ・Carcinosarcoma not included in NRG-GY018
+    Systemic therapy is chosen by MMR status, with six cycles of carboplatin with paclitaxel as the standard chemotherapy 〔ESGO I, A〕
+    ① dMMR: carboplatin with paclitaxel plus dostarlimab, durvalumab or pembrolizumab, then antibody maintenance 〔ESGO I, A〕 〔NCCN 1, preferred〕
+      ・Carcinosarcoma was excluded from NRG-GY018
       ~ RUBY {pmid 36972026}
       ~ NRG-GY018 {pmid 36972022}
       ~ DUO-E {pmid 37864337}
-    ② MMR proficient: carboplatin-paclitaxel 〔NCCN 2A, preferred〕, for rapidly growing or symptomatic disease 〔ESGO I, A〕
-      ・Adding pembrolizumab or dostarlimab 〔ESGO I, B〕 〔NCCN 1, preferred〕
-      ・Durvalumab with chemotherapy, then durvalumab with olaparib 〔ESGO I, B〕 〔NCCN 2B, other recommended〕, at recurrence 〔NCCN 2B, useful in certain circumstances〕
+    ② pMMR: carboplatin with paclitaxel 〔NCCN 2A, preferred〕, for rapidly growing or symptomatic disease 〔ESGO I, A〕
+      ・Adding pembrolizumab or dostarlimab is an option 〔ESGO I, B〕 〔NCCN 1, preferred〕
+      ・Durvalumab with chemotherapy, then durvalumab with olaparib, is an option 〔ESGO I, B〕 〔NCCN 2B, other recommended〕, including at recurrence 〔NCCN 2B, useful in certain circumstances〕
       ~ RUBY {pmid 36972026}
-      ※ At the second interim, RUBY improved OS in all patients
-        ・The benefit was smaller and not significant in MMR proficient tumours
+      ※ At the second interim analysis, RUBY improved overall survival in the overall population
+        ・The gain in pMMR tumours was smaller and not statistically significant
       ~ NRG-GY018 {pmid 36972022}
       ~ DUO-E {pmid 37864337}
-    ③ HER2 3+, when a checkpoint inhibitor cannot be given: carboplatin-paclitaxel with trastuzumab 〔ESGO II, B〕
-      ・HER2 positive serous carcinoma or carcinosarcoma, whether or not a checkpoint inhibitor can be given 〔NCCN 2A, preferred〕
+    ③ HER2 IHC 3+, when a checkpoint inhibitor is unsuitable: carboplatin with paclitaxel plus trastuzumab 〔ESGO II, B〕
+      ・In HER2-positive serous carcinoma or carcinosarcoma, trastuzumab is added regardless of checkpoint inhibitor eligibility 〔NCCN 2A, preferred〕
       + Fader et al. {pmid 29584549}
-      ※ Serous carcinoma only
+      ※ Fader et al. enrolled serous carcinoma only
     ④ Low grade, ER positive, low volume or slowly growing: endocrine therapy
-      ・Progestin, medroxyprogesterone or megestrol 〔ESGO III, A〕 〔NCCN 2A, other recommended〕
-      ・Aromatase inhibitor or tamoxifen 〔ESGO IV, C〕 〔NCCN 2A, other recommended〕
-      ・Megestrol alternating with tamoxifen 〔NCCN 2A, preferred〕, or medroxyprogesterone alternating with tamoxifen 〔NCCN 2A, other recommended〕
-      ・Everolimus with letrozole 〔NCCN 2A, preferred〕
-      ・Fulvestrant 〔NCCN 2A, other recommended〕
-      ・CDK4/6 inhibitor with letrozole or fulvestrant 〔NCCN 2A, useful in certain circumstances〕
+      ・Progestins (medroxyprogesterone or megestrol) are recommended 〔ESGO III, A〕 〔NCCN 2A, other recommended〕
+      ・An aromatase inhibitor or tamoxifen is an option 〔ESGO IV, C〕 〔NCCN 2A, other recommended〕
+      ・Alternating regimens include megestrol with tamoxifen 〔NCCN 2A, preferred〕 and medroxyprogesterone with tamoxifen 〔NCCN 2A, other recommended〕
+      ・Everolimus with letrozole is a preferred option 〔NCCN 2A, preferred〕
+      ・Fulvestrant is an option 〔NCCN 2A, other recommended〕
+      ・A CDK4/6 inhibitor with letrozole or fulvestrant is useful in certain circumstances 〔NCCN 2A, useful in certain circumstances〕
     next: Progression after platinum | Progression
   Progression after platinum
     branch: PR
-    MMR testing repeated on the relapse when feasible 〔ESGO IV, B〕
-      ・MSI or MMR testing at recurrence if not done before 〔NCCN 2A〕
-    ① MMR deficient, no checkpoint inhibitor before: a PD-1 or PD-L1 inhibitor alone
-      ・Pembrolizumab or dostarlimab 〔ESGO III, A〕 〔NCCN 2A, useful in certain circumstances〕
-      ・Avelumab, nivolumab or tislelizumab 〔NCCN 2A, useful in certain circumstances〕, retifanlimab 〔NCCN 2B〕
+    MMR testing is repeated on the relapse specimen when feasible 〔ESGO IV, B〕, or performed if not completed previously 〔NCCN 2A〕
+    ① dMMR, no prior checkpoint inhibitor: a PD-1 or PD-L1 inhibitor alone
+      ・Pembrolizumab or dostarlimab is recommended 〔ESGO III, A〕 〔NCCN 2A, useful in certain circumstances〕
+      ・Avelumab, nivolumab or tislelizumab 〔NCCN 2A, useful in certain circumstances〕, and retifanlimab 〔NCCN 2B〕, are alternatives
       ・Lenvatinib with pembrolizumab is an alternative 〔ESGO I, B〕
-      ・Also at relapse after perioperative platinum 〔NCCN 2A, useful in certain circumstances〕
+      ・Monotherapy also applies at relapse after perioperative platinum 〔NCCN 2A, useful in certain circumstances〕
       * KEYNOTE-158 {pmid 34990208}
       * GARNET {pmid 37363992}
-    ② MMR proficient, no checkpoint inhibitor before: lenvatinib with pembrolizumab 〔ESGO I, A〕 〔NCCN 1, useful in certain circumstances〕
-      ・Axitinib with avelumab 〔NCCN 2A, useful in certain circumstances〕
-      ・At relapse after adjuvant chemotherapy only when chemotherapy cannot be given 〔ESGO III, C〕, after any perioperative platinum 〔NCCN 1, useful in certain circumstances〕
+    ② pMMR, no prior checkpoint inhibitor: lenvatinib with pembrolizumab 〔ESGO I, A〕 〔NCCN 1, useful in certain circumstances〕
+      ・Axitinib with avelumab is an alternative 〔NCCN 2A, useful in certain circumstances〕
+      ・After adjuvant chemotherapy, use is restricted to patients unsuitable for chemotherapy 〔ESGO III, C〕, whereas relapse after any perioperative platinum qualifies 〔NCCN 1, useful in certain circumstances〕
       + KEYNOTE-775 {pmid 35045221}
+      ° Toxicity of note: hypertension (frequently grade 3), hypothyroidism, diarrhoea and fatigue occur with lenvatinib and pembrolizumab, requiring regular blood pressure and thyroid function monitoring
     ③ After a checkpoint inhibitor: platinum rechallenge, doxorubicin, weekly paclitaxel or endocrine therapy 〔ESGO IV, B〕
-      ・Single agents or doublets such as cisplatin-doxorubicin, doxorubicin or paclitaxel 〔NCCN 2A, other recommended〕
-    ④ HER2 2+ or 3+: trastuzumab deruxtecan 〔ESGO III, B〕 〔NCCN 2A, useful in certain circumstances〕
-      ・HER2 1+ as well in carcinosarcoma 〔NCCN 2A, useful in certain circumstances〕
+      ・Single agents or doublets such as cisplatin with doxorubicin, doxorubicin or paclitaxel are options 〔NCCN 2A, other recommended〕
+    ④ HER2 IHC 2+ or 3+: trastuzumab deruxtecan 〔ESGO III, B〕 〔NCCN 2A, useful in certain circumstances〕
+      ・HER2 IHC 1+ also qualifies in carcinosarcoma 〔NCCN 2A, useful in certain circumstances〕
       * DESTINY-PanTumor02 {pmid 37870536}
-    ※ HER2 3+ with platinum rechallenge possible: carboplatin-paclitaxel with trastuzumab 〔ESGO II, B〕
-    ※ TMB-high tumours: pembrolizumab, or ipilimumab with nivolumab 〔NCCN 2A, useful in certain circumstances〕
+      ° Toxicity of note: interstitial lung disease or pneumonitis with trastuzumab deruxtecan, requiring regular monitoring including CT surveillance and prompt corticosteroid treatment for suspected cases
+    ※ HER2 IHC 3+ with platinum rechallenge feasible: carboplatin with paclitaxel plus trastuzumab 〔ESGO II, B〕
+    ※ TMB-high tumours (10 or more mutations per megabase): pembrolizumab, or ipilimumab with nivolumab 〔NCCN 2A, useful in certain circumstances〕
     ※ Fusion-directed therapy 〔NCCN 2A, useful in certain circumstances〕
-      ・NTRK: larotrectinib, entrectinib or repotrectinib
-      ・RET: selpercatinib
+      ・NTRK fusions: larotrectinib, entrectinib or repotrectinib are options
+      ・RET fusions: selpercatinib is an option
 
 off:
   JGOG 2033 {pmid 17996926} | Outdated (Jonan 2026-11-11). Adjuvant chemotherapy against pelvic RT

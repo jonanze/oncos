@@ -62,53 +62,56 @@ branch: EARLY | Early relapse | rose
 branch: SEC | Second line | violet
 branch: LATER | Third line and later | teal
 band: Biopsy and HER2 status
-  ① A metastatic lesion is biopsied at the first diagnosis of metastatic disease, to confirm histology and reassess ER, PgR and HER2 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO-CAP〕 〔ABC8 I/B〕
-    ・When the receptor status of the metastasis differs from that of the primary tumour, treatment follows the metastasis 〔PAGA〕 〔ESMO V, B〕
+  ① Biopsy of a metastatic lesion at first diagnosis of metastatic disease, to confirm histology and reassess ER, PgR and HER2 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO-CAP〕 〔ABC8 I/B〕
+    ・With discordant receptor results, treatment is based on the receptor status of the metastasis 〔PAGA〕 〔ESMO V, B〕
     ・Anti-HER2 therapy is considered when HER2 is positive in at least one biopsy 〔ABC8 Expert opinion/B〕
-  ② HER2 is positive with an IHC score of 3+, or with dual-probe in situ hybridisation showing a HER2/CEP17 ratio of 2.0 or more and an average HER2 copy number of 4.0 or more signals per cell 〔NCCN〕 〔ASCO-CAP〕 〔ABC8 Expert opinion/A〕
-    ・An IHC score of 3+ is complete, intense circumferential membrane staining in more than 10% of tumour cells 〔NCCN〕 〔ASCO-CAP〕
-    ・An IHC score of 2+ is weak to moderate complete membrane staining in more than 10% of tumour cells. It is equivocal and is resolved by in situ hybridisation on the same or a new specimen 〔ESMO I, A〕 〔NCCN〕 〔ASCO-CAP〕
-    ・A ratio of 2.0 or more with a copy number below 4.0 (group 2), or a ratio below 2.0 with a copy number of 4.0 to below 6.0 (group 4), is positive only with IHC 3+ on the same tissue 〔NCCN〕 〔ASCO-CAP〕
-    ・A ratio below 2.0 with a copy number of 6.0 or more (group 3) is positive with IHC 3+, or with IHC 2+ when a blinded recount confirms group 3 〔NCCN〕 〔ASCO-CAP〕
-    ・With IHC 2+ in groups 2 to 4, an additional observer, blinded to the first count, recounts at least 20 cells in the area of IHC 2+ staining 〔NCCN〕 〔ASCO-CAP〕
-    ・IHC 0 and 1+ are both HER2-negative. The IHC score is always reported, because IHC 1+, or 2+ without amplification, gives eligibility for trastuzumab deruxtecan 〔NCCN〕 〔ASCO-CAP〕
-    ・HER2-low (IHC 1+, or 2+ without amplification) is named as a category in the report 〔ABC8 Expert opinion/A〕, whereas a HER2-low category is judged premature and the report keeps the HER2-negative result with a comment on eligibility 〔ASCO-CAP〕
+  ② HER2 positivity: IHC 3+, or dual-probe in situ hybridisation with HER2/CEP17 ratio 2.0 or more and average HER2 copy number 4.0 or more signals per cell 〔NCCN〕 〔ASCO-CAP〕 〔ABC8 Expert opinion/A〕
+    ・IHC 3+ is complete, intense circumferential membrane staining in more than 10% of tumour cells 〔NCCN〕 〔ASCO-CAP〕
+    ・IHC 2+ is weak to moderate complete membrane staining in more than 10% of tumour cells 〔NCCN〕 〔ASCO-CAP〕
+    ・Equivocal IHC 2+ results are resolved by in situ hybridisation on the same or a new specimen 〔ESMO I, A〕 〔NCCN〕 〔ASCO-CAP〕
+    ・Groups 2 (ratio 2.0 or more, copy number below 4.0) and 4 (ratio below 2.0, copy number 4.0 to below 6.0) require concurrent IHC 3+ to be positive 〔NCCN〕 〔ASCO-CAP〕
+    ・Group 3 (ratio below 2.0, copy number 6.0 or more) is positive with IHC 3+, or with IHC 2+ confirmed by a blinded recount 〔NCCN〕 〔ASCO-CAP〕
+    ・In groups 2 to 4 with IHC 2+, a blinded second observer recounts at least 20 cells in the IHC 2+ area 〔NCCN〕 〔ASCO-CAP〕
+    ・IHC 0 and IHC 1+ are both classified as HER2-negative, with the exact score always reported for trastuzumab deruxtecan eligibility 〔NCCN〕 〔ASCO-CAP〕
+    ・HER2-low (IHC 1+, or 2+ without amplification) is named as a category in the report 〔ABC8 Expert opinion/A〕, whereas it is judged premature pending formal categorisation 〔ASCO-CAP〕
   ※ ER-low disease (1 to 10% of cells staining) is eligible for endocrine therapy and often behaves like ER-negative disease 〔NCCN〕
 band: Anti-HER2 therapy at every line
-  ① Anti-HER2 therapy is part of first-line treatment for every patient without a contraindication 〔ASCO High, Strong〕 〔ABC8 I/A〕
-    ・With clinical heart failure or a markedly reduced LVEF, the use of anti-HER2 therapy is individualised 〔ASCO〕
+  ① Anti-HER2 therapy in first-line treatment for every patient without a contraindication 〔ASCO High, Strong〕 〔ABC8 I/A〕
+    ・With clinical heart failure or a markedly reduced LVEF, anti-HER2 therapy is individualised 〔ASCO〕
   + H0648g {pmid 11248153}
-  ② After progression, anti-HER2 therapy continues in each further line 〔PAGA〕 〔NCCN 2A〕 〔ABC8 I/A〕
-    ・The regimen at each line is chosen according to previous anti-HER2 therapy, the disease-free interval and availability 〔NCCN〕 〔ABC8 I/A〕
-  ③ An approved biosimilar can replace trastuzumab 〔NCCN〕 〔ASCO〕 〔ABC8 I/A〕
-    ・Subcutaneous trastuzumab, alone or with pertuzumab, can replace intravenous trastuzumab and pertuzumab, and is no substitute for trastuzumab emtansine or trastuzumab deruxtecan 〔NCCN〕
-    ・The data are insufficient for a recommendation on the subcutaneous route 〔ASCO〕
-  ④ Older patients are offered anti-HER2 therapy unless they have an absolute cardiac contraindication 〔ABC8 I/A〕
-    ・Frail older patients may need a lower starting dose of a tyrosine kinase inhibitor or an antibody-drug conjugate 〔ABC8 Expert opinion/A〕
+  ② Continuation of anti-HER2 therapy in each further line after progression 〔PAGA〕 〔NCCN 2A〕 〔ABC8 I/A〕
+    ・The regimen depends on prior anti-HER2 therapy, disease-free interval and drug availability 〔NCCN〕 〔ABC8 I/A〕
+  ③ Approved biosimilars as replacements for trastuzumab 〔NCCN〕 〔ASCO〕 〔ABC8 I/A〕
+    ・Subcutaneous trastuzumab, alone or with pertuzumab, can replace intravenous formulations, but not trastuzumab emtansine or trastuzumab deruxtecan 〔NCCN〕
+    ・Data remain insufficient to recommend the subcutaneous route 〔ASCO〕
+  ④ Older patients: anti-HER2 therapy unless an absolute cardiac contraindication exists 〔ABC8 I/A〕
+    ・Frail older patients may need a lower starting dose of a tyrosine kinase inhibitor or antibody-drug conjugate 〔ABC8 Expert opinion/A〕
   ※ Anti-HER2 drugs are contraindicated throughout pregnancy 〔NCCN〕 〔ABC8 Expert opinion/A〕
 band: Monitoring and toxicity
-  ① Interstitial lung disease with trastuzumab deruxtecan is monitored regularly 〔NCCN〕 〔ASCO〕, including by CT 〔ABC8 I/A〕
-    ・At grade 1, with radiological changes only, trastuzumab deruxtecan is withheld and prednisolone (or prednisone) at 0.5 mg/kg daily or more is considered 〔ABC8 I/A〕
-    ・After grade 1, trastuzumab deruxtecan restarts at the same dose when the changes resolve within 28 days, and one dose level lower when they resolve later 〔ABC8 I/A〕
-    ・At grade 2 or higher, trastuzumab deruxtecan is stopped permanently, and prednisolone (or prednisone) at 1 mg/kg daily or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
-  ② Cardiac function is monitored during and after anti-HER2 therapy 〔NCCN〕
+  ① Interstitial lung disease monitoring on trastuzumab deruxtecan 〔NCCN〕 〔ASCO〕, including by CT 〔ABC8 I/A〕
+    ・At grade 1 (radiological changes only), trastuzumab deruxtecan is withheld and prednisolone (or prednisone) at 0.5 mg/kg daily or more is considered 〔ABC8 I/A〕
+    ・After grade 1, it restarts at the same dose if resolved within 28 days, and one dose level lower if recovery takes longer 〔ABC8 I/A〕
+    ・At grade 2 or higher, it is stopped permanently, and prednisolone (or prednisone) at 1 mg/kg daily or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
+  ② Cardiac function monitoring during and after anti-HER2 therapy 〔NCCN〕
     ・Trastuzumab and pertuzumab are not given concurrently with an anthracycline 〔NCCN〕
-  ° Toxicity of note: nausea and vomiting with trastuzumab deruxtecan, which need prophylaxis 〔ABC8 I/A〕
-  ° Toxicity of note: diarrhoea with tucatinib, trastuzumab and capecitabine, managed by patient education and early intervention 〔ABC8 I/A〕
+  ③ Dihydropyrimidine dehydrogenase testing before capecitabine 〔ESMO V, A〕
+    ・Testing can be considered before treatment or after unexpected toxicity, and deficiency is rare in Asian countries 〔PAGA II, D〕
+  ° Toxicity of note: nausea and vomiting occur with trastuzumab deruxtecan and require prophylaxis 〔ABC8 I/A〕
+  ° Toxicity of note: diarrhoea occurs with tucatinib, trastuzumab and capecitabine, managed with patient education and early intervention 〔ABC8 I/A〕
 course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
   First line, de novo disease or relapse more than 12 months after neoadjuvant or adjuvant anti-HER2 therapy
     branch: FIRST
     ① Fit for chemotherapy: trastuzumab and pertuzumab with docetaxel 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO High, Strong〕 〔ABC8 I/A〕 or paclitaxel 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔ASCO High, Strong〕 〔ABC8 I/B〕, or trastuzumab deruxtecan with pertuzumab 〔ESMO I, A〕 〔NCCN 2A, preferred〕 〔ABC8 I/A〕
-      ・Trastuzumab deruxtecan with pertuzumab is an option where approved, with its gain in progression-free survival weighed against immature overall survival data, greater toxicity and the activity of trastuzumab deruxtecan in later lines 〔ABC8〕
-      ・The taxane is given for 4 to 6 months, or to maximal response, when tolerated 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Intermediate, Moderate〕
-      ・Nab-paclitaxel can replace docetaxel or paclitaxel 〔PAGA II, A〕 〔ESMO II, A〕 〔ABC8 II/B〕, but only for medical necessity such as hypersensitivity 〔NCCN〕
-      ・Eribulin 〔ABC8 I/A〕, vinorelbine 〔ESMO III, A〕 〔ABC8 II/A〕 or capecitabine 〔ABC8 I/A〕 can replace docetaxel or paclitaxel
-      ・When pertuzumab is not given, trastuzumab is combined with a taxane or vinorelbine 〔ABC8 I/A〕
+      ・Trastuzumab deruxtecan with pertuzumab is an option where approved, weighing progression-free survival gain against immature overall survival data, toxicity and later-line activity 〔ABC8〕
+      ・The taxane runs for 4 to 6 months or to maximal response, unless limiting toxicity requires earlier discontinuation 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Intermediate, Moderate〕
+      ・Nab-paclitaxel can replace docetaxel or paclitaxel 〔PAGA II, A〕 〔ESMO II, A〕 〔ABC8 II/B〕, limited to medical necessity such as hypersensitivity 〔NCCN〕
+      ・Alternative chemotherapy partners for trastuzumab and pertuzumab are eribulin 〔ABC8 I/A〕, vinorelbine 〔ESMO III, A〕 〔ABC8 II/A〕 and capecitabine 〔ABC8 I/A〕
+      ・Without pertuzumab, trastuzumab is combined with a taxane or vinorelbine 〔ABC8 I/A〕
     + CLEOPATRA {pmid 22149875}
     ~ DESTINY-Breast09 {pmid 41160818}
     ~ PERUSE {pmid 30796821}
     ~ JBCRG-M06/EMERALD {pmid 42480197}
-    ② Taxane contraindicated: trastuzumab and pertuzumab with a less toxic chemotherapy such as capecitabine or vinorelbine 〔PAGA III, C〕 〔ESMO III, C〕
+    ② Taxane contraindicated: trastuzumab and pertuzumab with capecitabine or vinorelbine 〔PAGA III, C〕 〔ESMO III, C〕
     ③ Chemotherapy contraindicated, HR-negative: trastuzumab with or without pertuzumab 〔PAGA III, C〕 〔ESMO III, C〕 〔ABC8 Expert opinion/C〕
     ※ Anbenitamab with albumin-bound docetaxel (HB1801) improved progression-free survival over docetaxel with trastuzumab and pertuzumab in a trial run in China, and anbenitamab has no EU or US licence
       ~ HEALER {pmid 42929681}
@@ -117,7 +120,7 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     next: Maintenance after induction chemotherapy
   Relapse during or within 12 months of neoadjuvant or adjuvant anti-HER2 therapy
     branch: EARLY
-    ① A second-line regimen 〔PAGA II, B〕 〔ESMO II, B〕 〔ASCO Intermediate, Moderate〕, preferably trastuzumab deruxtecan alone 〔PAGA〕 〔ESMO〕 〔ASCO〕 or with pertuzumab 〔ABC8 I/A〕
+    ① Second-line regimen 〔PAGA II, B〕 〔ESMO II, B〕 〔ASCO Intermediate, Moderate〕, preferably trastuzumab deruxtecan alone 〔PAGA〕 〔ESMO〕 〔ASCO〕 or with pertuzumab 〔ABC8 I/A〕
       ・Trastuzumab deruxtecan alone is an option with rapid progression within 6 months of trastuzumab, or within 12 months of trastuzumab with pertuzumab 〔NCCN 2A〕
       ・Early relapse covers relapse within 6 to 12 months of neoadjuvant or adjuvant anti-HER2 therapy, including adjuvant trastuzumab emtansine 〔ESMO〕
     + DESTINY-Breast03 {pmid 35320644}
@@ -129,23 +132,21 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     ① HR-negative: trastuzumab and pertuzumab with tucatinib 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/A〕, or trastuzumab and pertuzumab alone 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO Intermediate, Moderate〕 〔ABC8 I/A〕
       ・Tucatinib maintenance is preferred 〔ABC8〕
     ~ HER2CLIMB-05 {pmid 41369677}
-    ° Toxicity of note: raised liver enzymes with tucatinib maintenance
+    ° Toxicity of note: raised liver enzymes occur with tucatinib maintenance
     ② HR-positive: trastuzumab and pertuzumab with endocrine therapy and palbociclib 〔ESMO I, C〕 〔NCCN 2A〕 〔ABC8 I/A〕, with endocrine therapy 〔PAGA〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO Insufficient, Weak〕 〔ABC8 Expert opinion/B〕, or with tucatinib 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/A〕
-      ・The palbociclib regimen is preferred 〔ESMO〕 〔ABC8〕
-      ・Endocrine therapy is added to tucatinib maintenance 〔ABC8〕
-      ・The endocrine therapy is an aromatase inhibitor 〔NCCN〕
-      ・Palbociclib can be deferred to a later line 〔NCCN〕
-      ・Trastuzumab and pertuzumab without endocrine therapy are an option 〔NCCN 2A〕
+      ・The palbociclib regimen is preferred 〔ESMO〕 〔ABC8〕, while palbociclib may be deferred to a later line 〔NCCN〕
+      ・Endocrine therapy (an aromatase inhibitor 〔NCCN〕) is added to tucatinib maintenance 〔ABC8〕
+      ・Omitting endocrine therapy from maintenance dual anti-HER2 blockade is also an option 〔NCCN 2A〕
     ~ PATINA {pmid 41604639}
     ~ PERTAIN {pmid 30106636}
-    ※ Maintenance follows a response or stable disease on induction chemotherapy and continues until progression or unacceptable toxicity 〔PAGA I, A〕 〔ESMO〕 〔NCCN〕 〔ASCO Intermediate, Moderate〕 〔ABC8 Expert opinion/B〕
-    ※ As maintenance, palbociclib and tucatinib have an FDA licence and no EMA licence 〔ESMO〕
+    ※ Maintenance starts after a response or stable disease on induction chemotherapy and continues until progression or unacceptable toxicity 〔PAGA I, A〕 〔ESMO〕 〔NCCN〕 〔ASCO Intermediate, Moderate〕 〔ABC8 Expert opinion/B〕
+    ※ As maintenance, palbociclib and tucatinib hold a US licence and no EU licence 〔ESMO〕
     ※ In sustained complete remission, the optimal duration of anti-HER2 therapy is unknown 〔NCCN〕 〔ASCO〕
       ・Stopping anti-HER2 therapy after several years of sustained complete remission may be considered when rechallenge is available 〔ABC8 Expert opinion/C〕
     next: Second line, after progression on first-line treatment
   Second line, after progression on first-line treatment
     branch: SEC
-    ① Trastuzumab deruxtecan when not given before 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ABC8 I/A〕, tucatinib with trastuzumab and capecitabine 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or trastuzumab emtansine when trastuzumab deruxtecan is unavailable or unsuitable 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/A〕
+    ① Trastuzumab deruxtecan when not used previously 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ABC8 I/A〕, tucatinib with trastuzumab and capecitabine 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or trastuzumab emtansine when trastuzumab deruxtecan is unavailable or unsuitable 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/A〕
       ・Trastuzumab deruxtecan is preferred to the tucatinib regimen 〔ESMO〕 〔ABC8〕
     + DESTINY-Breast03 {pmid 35320644}
     + HER2CLIMB {pmid 31825569}
@@ -158,72 +159,70 @@ course: Systemic treatment of HER2-positive metastatic breast cancer | parallel
     next: Third line and later
   Third line and later
     branch: LATER
-    ① A regimen not yet given: trastuzumab deruxtecan 〔PAGA III, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ABC8 I/A〕, tucatinib with trastuzumab and capecitabine 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ABC8 I/A〕, or trastuzumab emtansine 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO High, Strong〕 〔ABC8 I/A〕
-      ・Trastuzumab deruxtecan is preferred when it was not given in the second line 〔ABC8〕
-      ・The three regimens are not ranked, and the choice also weighs toxicity and schedule 〔PAGA〕 〔ESMO〕 〔ASCO〕
+    ① Any standard regimen not previously used: trastuzumab deruxtecan 〔PAGA III, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ABC8 I/A〕, tucatinib with trastuzumab and capecitabine 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Strong〕 〔ABC8 I/A〕, or trastuzumab emtansine 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO High, Strong〕 〔ABC8 I/A〕
+      ・Trastuzumab deruxtecan is preferred when unused in the second line 〔ABC8〕
+      ・Otherwise, these three regimens are unranked and selection weighs toxicity and schedule 〔PAGA〕 〔ESMO〕 〔ASCO〕
     + DESTINY-Breast02 {pmid 37086745}
     ~ DESTINY-Breast01 {pmid 31825192}
     + HER2CLIMB {pmid 31825569}
     + TH3RESA {pmid 24793816}
-    ② After trastuzumab deruxtecan, the tucatinib regimen and trastuzumab emtansine: trastuzumab with a chemotherapy not yet given 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 II/A〕, lapatinib with trastuzumab 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 I/B〕 or with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, neratinib with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, or margetuximab with chemotherapy 〔PAGA I, B〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕
-      ・Neratinib with capecitabine and margetuximab with chemotherapy are not recommended in routine practice 〔ABC8 I/D〕
-      ・Neratinib and margetuximab have an FDA licence and no EMA licence 〔PAGA〕 〔ESMO〕
+    ② After those three regimens: trastuzumab with a chemotherapy not previously used 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 II/A〕, lapatinib with trastuzumab 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕 〔ABC8 I/B〕 or with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, neratinib with capecitabine 〔PAGA I, C〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕, or margetuximab with chemotherapy 〔PAGA I, B〕 〔ESMO I, C〕 〔NCCN 2A〕 〔ASCO Moderate, Weak〕
+      ・Neratinib with capecitabine and margetuximab with chemotherapy are not recommended routinely 〔ABC8 I/D〕
+      ・Neratinib and margetuximab hold a US licence and no EU licence 〔PAGA〕 〔ESMO〕
     ~ EGF100151 {pmid 17192538}
     + EGF104900 {pmid 20124187}
     ~ NALA {pmid 32678716}
     ~ SOPHIA {pmid 33480963}
     ※ Data on these regimens after trastuzumab deruxtecan or tucatinib are lacking 〔PAGA〕 〔ESMO〕 〔NCCN〕 〔ABC8 I/B〕
-    ※ After the first line, pertuzumab can be given with trastuzumab, with or without chemotherapy, to patients who have not received it 〔NCCN〕 〔ASCO Insufficient, Weak〕 〔ABC8 II/B〕
+    ※ After first line, pertuzumab can be given with trastuzumab (with or without chemotherapy) if never received 〔NCCN〕 〔ASCO Insufficient, Weak〕 〔ABC8 II/B〕
       - PHEREXA {pmid 28437161}
     ※ Trastuzumab and pertuzumab with chemotherapy are not continued beyond progression outside a trial 〔ABC8 I/E〕
-    ※ Pertuzumab given again with trastuzumab and chemotherapy, after an intervening regimen, improved progression-free and overall survival in a randomised trial in Japan
+    ※ Pertuzumab retreatment with trastuzumab and chemotherapy, after an intervening regimen, improved progression-free and overall survival in a randomised trial in Japan
       + PRECIOUS {pmid 35754298}
     ※ With a germline BRCA1/2 pathogenic variant, olaparib or talazoparib is an option 〔NCCN 2A〕
 panel: HR-positive disease, endocrine therapy without chemotherapy
-  ① First line when chemotherapy is unsuitable: endocrine therapy with trastuzumab 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A〕 〔ASCO Moderate, Strong〕 〔ABC8 I/B〕, with trastuzumab and pertuzumab 〔PAGA II, B〕 〔ESMO II, B〕 〔ABC8 I/B〕, with lapatinib and trastuzumab 〔PAGA II, B〕 〔ESMO II, C〕 〔NCCN 2A〕 〔ABC8 I/B〕, or with lapatinib 〔PAGA II, B〕 〔ESMO II, C〕 〔NCCN 2A〕 〔ASCO Moderate, Strong〕
+  ① First line when chemotherapy is unsuitable: endocrine therapy with trastuzumab 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A〕 〔ASCO Moderate, Strong〕 〔ABC8 I/B〕, with trastuzumab and pertuzumab 〔PAGA II, B〕 〔ESMO II, B〕 〔ABC8 I/B〕, with lapatinib and trastuzumab 〔PAGA II, B〕 〔ESMO II, C〕 〔NCCN 2A〕 〔ASCO Moderate, Strong〕 〔ABC8 I/B〕, or with lapatinib 〔PAGA II, B〕 〔ESMO II, C〕 〔NCCN 2A〕 〔ASCO Moderate, Strong〕
     ・Endocrine therapy, with or without anti-HER2 therapy, is an initial option alongside chemotherapy 〔NCCN 2A〕
-    ・Dual anti-HER2 blockade with endocrine therapy improves progression-free survival, with more side effects, a higher cost and no proven overall survival benefit 〔ABC8 I/B〕
+    ・Dual anti-HER2 blockade with endocrine therapy improves progression-free survival with more adverse effects, higher cost and no proven overall survival benefit 〔ABC8 I/B〕
   ~ TAnDEM {pmid 19786670}
   ~ EGF30008 {pmid 19786658}
   ~ ALTERNATIVE {pmid 32822287}
-  ② Comorbidity that precludes anti-HER2 therapy, such as cardiac disease: endocrine therapy alone 〔PAGA III, C〕 〔ESMO III, C〕 〔ASCO Intermediate, Weak〕
-  ③ Later lines: endocrine therapy with trastuzumab 〔ESMO III, A〕 〔ABC8 II/A〕 or with lapatinib 〔PAGA I, C〕 〔ESMO I, C〕, or abemaciclib with fulvestrant and trastuzumab 〔NCCN 2B〕 〔ASCO Moderate, Weak〕
+  ② Comorbidity precluding anti-HER2 therapy (such as cardiac disease): endocrine therapy alone 〔PAGA III, C〕 〔ESMO III, C〕 〔ASCO Intermediate, Weak〕
+  ③ Later lines: endocrine therapy with trastuzumab 〔ESMO III, A〕 〔ABC8 II/A〕 or lapatinib 〔PAGA I, C〕 〔ESMO I, C〕, or abemaciclib with fulvestrant and trastuzumab 〔NCCN 2B〕 〔ASCO Moderate, Weak〕
   ~ monarcHER {pmid 32353342}
   ④ Premenopausal and perimenopausal women: ovarian function suppression or ablation with endocrine therapy 〔PAGA〕 〔ESMO I, A〕 〔NCCN〕 〔ABC8 Expert opinion/A〕
-    ・Tamoxifen with anti-HER2 therapy, without ovarian function suppression, is also an option 〔NCCN〕
+    ・Tamoxifen with anti-HER2 therapy without ovarian function suppression is also an option 〔NCCN〕
 panel: Brain metastases
   ① No neurological symptoms: routine brain imaging is not recommended 〔PAGA〕 〔ESMO V, D〕 〔NCCN〕 〔ABC8 II/D〕
-    ・Brain imaging may be considered when brain metastases would change the systemic therapy 〔PAGA V, C〕 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕
-    ・The data are insufficient to recommend for or against surveillance MRI, and the decision is shared with the patient 〔ASCO Low, Weak〕
+    ・Brain imaging may be considered when detection would change systemic therapy 〔PAGA V, C〕 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕
+    ・Data are insufficient to recommend for or against surveillance MRI, so the decision is shared 〔ASCO Low, Weak〕
   ② Neurological symptoms: brain imaging 〔ESMO II, A〕, preferably MRI 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A〕 〔ASCO Low, Strong〕
-  ③ One or a limited number of brain metastases: stereotactic radiosurgery 〔NCCN 2A, preferred〕 〔ASCO Intermediate, Weak〕 〔ABC8 I/B〕, or resection of a metastasis over 3 to 4 cm or with symptomatic mass effect 〔NCCN 2A〕 〔ASCO Intermediate, Strong〕 〔ABC8 I/B〕
-    ・Radiosurgery is preferred to whole-brain radiotherapy 〔ESMO I, A〕 〔NCCN〕 〔ABC8 I/A〕
-    ・Whole-brain radiotherapy is not added routinely after radiosurgery 〔NCCN〕 〔ASCO〕
-    ・Radiotherapy to the cavity follows resection 〔NCCN〕 〔ASCO Intermediate, Weak〕
-    ・Local therapy can be deferred for metastases under 2 cm without symptomatic mass effect when an anti-HER2 therapy with brain activity is available, after multidisciplinary discussion 〔ASCO Low, Moderate〕
+  ③ One or a limited number of brain metastases: stereotactic radiosurgery 〔NCCN 2A, preferred〕 〔ASCO Intermediate, Weak〕 〔ABC8 I/B〕, or resection for metastases over 3 to 4 cm or with symptomatic mass effect 〔NCCN 2A〕 〔ASCO Intermediate, Strong〕 〔ABC8 I/B〕
+    ・Stereotactic radiosurgery without routine whole-brain radiotherapy is preferred 〔ESMO I, A〕 〔NCCN〕 〔ASCO〕 〔ABC8 I/A〕
+    ・Radiotherapy to the cavity is given after resection 〔NCCN〕 〔ASCO Intermediate, Weak〕
+    ・Local therapy can be deferred for metastases under 2 cm without symptomatic mass effect when a brain-active anti-HER2 regimen is available 〔ASCO Low, Moderate〕
   - NCCTG N0574 {pmid 27458945}
   ④ Extensive brain metastases: whole-brain radiotherapy with hippocampal avoidance and memantine, or stereotactic radiosurgery 〔NCCN 2A〕 〔ASCO Low, Moderate〕
-    ・Hippocampal avoidance requires no metastasis within 5 mm of the hippocampi 〔NCCN〕 〔ASCO〕 and a life expectancy of at least 4 months 〔NCCN〕
-    ・Memantine starts with whole-brain radiotherapy and is given for 6 months in total 〔NCCN〕 〔ASCO〕
+    ・Hippocampal avoidance requires no metastasis within 5 mm of the hippocampi 〔NCCN〕 〔ASCO〕 and life expectancy of at least 4 months 〔NCCN〕
+    ・Memantine starts with whole-brain radiotherapy and continues for 6 months 〔NCCN〕 〔ASCO〕
   ~ NRG CC001 {pmid 32058845}
   - RTOG 0614 {pmid 23956241}
   ~ Aizer 2026 {pmid 41712219}
-  ⑤ After local therapy, without extracranial progression: the current systemic therapy continues unchanged 〔PAGA〕 〔ESMO IV, B〕 〔ASCO Low, Moderate〕 〔ABC8 I/D〕
-    ・Tucatinib with trastuzumab and capecitabine is an alternative, either at once or at progression after local therapy 〔ASCO〕 〔ABC8 I/A〕
-  ⑥ Progression in the brain after at least one anti-HER2 regimen, without an indication for local therapy: tucatinib with trastuzumab and capecitabine 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕 〔ASCO Low, Weak〕 〔ABC8 I/A〕, trastuzumab deruxtecan 〔PAGA II, A〕 〔ESMO III, A〕 〔NCCN 2A, preferred〕 〔ABC8 II/B〕, or trastuzumab emtansine 〔ESMO III, B〕 〔NCCN 2A〕 〔ABC8 II/A〕
-    ・Trastuzumab deruxtecan is preferred in the second line, with the tucatinib regimen when trastuzumab deruxtecan is unavailable or unsuitable 〔ESMO〕 and after progression on it 〔ESMO I, A〕
+  ⑤ After local therapy without extracranial progression: current systemic therapy continues unchanged 〔PAGA〕 〔ESMO IV, B〕 〔ASCO Low, Moderate〕 〔ABC8 I/D〕
+    ・Tucatinib with trastuzumab and capecitabine is an alternative, immediately or at progression after local therapy 〔ASCO〕 〔ABC8 I/A〕
+  ⑥ Brain progression after at least one anti-HER2 regimen, without local-therapy indication: tucatinib with trastuzumab and capecitabine 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕 〔ASCO Low, Weak〕 〔ABC8 I/A〕, trastuzumab deruxtecan 〔PAGA II, A〕 〔ESMO III, A〕 〔NCCN 2A, preferred〕 〔ABC8 II/B〕, or trastuzumab emtansine 〔ESMO III, B〕 〔NCCN 2A〕 〔ABC8 II/A〕
+    ・Trastuzumab deruxtecan is preferred in the second line, using the tucatinib regimen when unavailable or unsuitable 〔ESMO〕, and after progression 〔ESMO I, A〕
     ・The tucatinib regimen is preferred 〔ABC8〕
   + HER2CLIMB {pmid 31825569}
   ~ DESTINY-Breast12 {pmid 39271844}
-  ※ Further options are capecitabine with lapatinib or with neratinib 〔ESMO III, B〕 〔NCCN 2A〕, trastuzumab emtansine with neratinib 〔NCCN 2A〕, and pertuzumab with high-dose trastuzumab 〔NCCN 2A〕
-    ・The role of neratinib with capecitabine in brain metastases needs further study 〔ASCO〕 〔ABC8 I/D〕
+  ※ Later options include capecitabine with lapatinib or neratinib 〔ESMO III, B〕 〔NCCN 2A〕, trastuzumab emtansine with neratinib 〔NCCN 2A〕, and pertuzumab with high-dose trastuzumab 〔NCCN 2A〕
+    ・The role of neratinib with capecitabine in brain metastases requires further study 〔ASCO〕 〔ABC8 I/D〕
   ※ Stereotactic radiotherapy is not given concurrently with an antibody-drug conjugate 〔ESMO IV, D〕
-  ⑦ Poor performance status or poor prognosis: best supportive care, with short-course whole-brain radiotherapy for symptoms 〔NCCN 2A〕 〔ASCO Low, Weak〕
-  ⑧ Brain recurrence after radiotherapy: repeat radiosurgery, surgery, or whole-brain radiotherapy with memantine when not given before 〔NCCN 2A〕 〔ASCO Low, Moderate〕, or systemic therapy with activity in the brain 〔NCCN 2A〕 〔ASCO Intermediate, Moderate〕
-  ⑨ Leptomeningeal disease: a change of systemic therapy, with radiotherapy, intrathecal therapy or both 〔ESMO V, A〕
-    ・The systemic options are trastuzumab deruxtecan 〔ESMO III, A〕 〔NCCN 2A, preferred〕 〔ABC8 III/B〕 and tucatinib with trastuzumab and capecitabine 〔ESMO III, A〕 〔ABC8 III/B〕
-    ・Radiotherapy is directed at nodular or symptomatic sites 〔ESMO V, A〕 〔NCCN 2A〕 〔ABC8 III/B〕
+  ⑦ Poor performance status or prognosis: best supportive care, with short-course whole-brain radiotherapy for symptoms 〔NCCN 2A〕 〔ASCO Low, Weak〕
+  ⑧ Brain recurrence after radiotherapy: repeat radiosurgery, surgery, whole-brain radiotherapy with memantine if unused 〔NCCN 2A〕 〔ASCO Low, Moderate〕, or brain-active systemic therapy 〔NCCN 2A〕 〔ASCO Intermediate, Moderate〕
+  ⑨ Leptomeningeal disease: change of systemic therapy, with radiotherapy, intrathecal therapy or both 〔ESMO V, A〕
+    ・Systemic options are trastuzumab deruxtecan 〔ESMO III, A〕 〔NCCN 2A, preferred〕 〔ABC8 III/B〕 and tucatinib with trastuzumab and capecitabine 〔ESMO III, A〕 〔ABC8 III/B〕
+    ・Radiotherapy targets nodular or symptomatic sites 〔ESMO V, A〕 〔NCCN 2A〕 〔ABC8 III/B〕
     ・Intrathecal therapy, including intrathecal trastuzumab, may be considered after multidisciplinary discussion 〔ESMO III, C〕 〔NCCN 2A〕 〔ABC8 III/C〕
   ※ Treatment is planned by a multidisciplinary team 〔ESMO V, A〕 〔NCCN〕 〔ASCO Intermediate, Strong〕 〔ABC8 Expert opinion/C〕
-  ※ After treatment, brain MRI is repeated every 2 to 3 months for 1 to 2 years and every 4 to 6 months after that 〔NCCN〕
-off:
+  ※ After treatment, brain MRI is repeated every 2 to 3 months for 1 to 2 years and every 4 to 6 months thereafter 〔NCCN〕

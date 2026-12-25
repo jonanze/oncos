@@ -24,6 +24,8 @@
 #   Tag order PAGA, ESMO, ASCO, NCCN, St Gallen, ABC8
 #   The ASCO 2021 neoadjuvant guideline (Korde) and its 2022 pembrolizumab update are archived (Jonan 2026-11-16) and
 #   are never tagged. Early ASCO tags come only from the 2021 adjuvant olaparib update (Tung), which prints no rating
+# Provenance moved from body (2026-12-25): the triple-negative cohort of DESTINY-Breast04 enrolled 58 patients (figure
+#   kept on card); consensus was not reached in ABC8 2026 on first-line bevacizumab
 # Tags give the grade as printed, evidence first and strength second, on the statement the guideline graded:
 #   〔PAGA level, grade〕 Pan-Asian adapted ESMO guidelines: early breast cancer 2024 (Park, ESMO Open 2024;9:102974) on
 #     the early steps, metastatic breast cancer 2023 (Im, ESMO Open 2023;8:101541) on the metastatic steps. A bare
@@ -66,52 +68,54 @@ branch: SURG | Early disease, primary surgery | blue
 branch: MET | Metastatic disease | rose
 
 band: Testing
-  ① Germline BRCA1/2 testing is offered to patients who meet national criteria and to candidates for adjuvant olaparib 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕
-    ・Triple-negative disease at any age is itself an indication for testing 〔NCCN 2A〕 〔St Gallen〕
-    ・Germline testing is not reimbursed in Singapore 〔PAGA〕
-  ② Germline BRCA1/2 status is tested in HER2-negative metastatic disease 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN〕
+  ① Germline BRCA1/2 testing in triple-negative disease at any age 〔NCCN 2A〕 〔St Gallen〕, for adjuvant olaparib eligibility 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕, and in metastatic disease 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN〕
     ・Where treatment is available, germline PALB2 〔ESMO I, A〕 and somatic BRCA1/2 〔ESMO III, A〕 are also tested
-    ・Testing of other genes can be considered, and germline PALB2 is the only one with a treatment implication 〔ABC8 Expert opinion/C〕
-  ③ PD-L1 is tested before first-line treatment of metastatic disease 〔PAGA I, A〕 〔ESMO I, A〕 〔ABC8 I/A〕, and a combined positive score (CPS) of 10 or more selects pembrolizumab 〔PAGA〕 〔ESMO〕 〔NCCN〕 〔ABC8 I/A〕
-    ・The CPS is read with the 22C3 antibody 〔NCCN〕
-    ・PD-L1 staining of 1% or more of immune cells selects atezolizumab 〔ESMO〕 〔ABC8 I/A〕, and the staining is read with the SP142 antibody 〔PAGA〕 〔ABC8 I/A〕
-    ・A metastatic sample is preferred for PD-L1 testing 〔ABC8 I/A〕
-    ・When the metastatic sample is negative, the primary tumour is tested, and a positive result on either sample is sufficient 〔ABC8 I/A〕
-    ・In early disease, PD-L1 does not guide treatment 〔PAGA I, E〕 〔ESMO I, E〕
-  ④ HER2 is reassessed as low, ultralow or 0 in metastatic disease 〔ESMO I, A〕
+    ・Among other tested genes, germline PALB2 is the only one with a treatment implication 〔ABC8 Expert opinion/C〕
+    ・Germline testing is not reimbursed in Singapore 〔PAGA〕
+  ② PD-L1 testing before first-line metastatic treatment 〔PAGA I, A〕 〔ESMO I, A〕 〔ABC8 I/A〕
+    ・A combined positive score (CPS) of 10 or more (22C3 antibody 〔NCCN〕) selects pembrolizumab 〔PAGA〕 〔ESMO〕 〔NCCN〕 〔ABC8 I/A〕
+    ・Immune-cell PD-L1 staining of 1% or more (SP142 antibody 〔PAGA〕 〔ABC8 I/A〕) selects atezolizumab 〔ESMO〕 〔ABC8 I/A〕
+    ・A metastatic sample is preferred, and if negative the primary tumour is tested, with either positive sufficient 〔ABC8 I/A〕
+    ・In early disease, PD-L1 is not used to select treatment 〔PAGA I, E〕 〔ESMO I, E〕
+  ③ HER2 reassessment as low, ultralow or 0 in metastatic disease 〔ESMO I, A〕
     ・HER2-low is IHC 1+, or IHC 2+ with negative in situ hybridisation 〔PAGA〕 〔ASCO〕 〔NCCN〕
-    ・HER2-low status on one sample, from any stage of the disease, is sufficient for trastuzumab deruxtecan 〔ABC8 I/A〕
-    ・After an initial HER2 0 result, HER2 is reassessed during the course of the disease 〔ABC8 I/A〕
-  ⑤ A metastatic lesion is biopsied at the first diagnosis of metastatic disease, to confirm histology and reassess ER, PgR and HER2 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/B〕
-    ・When the receptor status of the metastasis differs from that of the primary tumour, treatment follows the metastasis 〔PAGA〕 〔ESMO V, B〕
-    ・When ER or HER2 is positive on at least one biopsy, endocrine or anti-HER2 therapy is considered, whatever the timing of the biopsy 〔ABC8 Expert opinion/B〕
-  ⑥ Tumour genomic profiling is performed when the result would change treatment or give access to a trial 〔PAGA V, B〕 〔ESMO III, B〕 〔ABC8 I/B〕
-    ・MSI-H or dMMR, a high tumour mutational burden, NTRK and RET fusions and BRAF mutations select tumour-agnostic therapies 〔ESMO III, B〕, in the third line or later 〔NCCN 2A〕
-  ※ Tumour-infiltrating lymphocytes add prognostic information in early disease, with no threshold for treatment decisions 〔PAGA I, B〕 〔ESMO I, B〕 〔St Gallen〕
+    ・HER2-low status on one sample from any stage is sufficient for trastuzumab deruxtecan 〔ABC8 I/A〕
+    ・After an initial HER2 0 result, HER2 is reassessed during the course of disease 〔ABC8 I/A〕
+  ④ Biopsy of a metastatic lesion at first diagnosis of metastatic disease, to confirm histology and reassess ER, PgR and HER2 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ABC8 I/B〕
+    ・With discordant receptor results, treatment is based on the receptor status of the metastasis 〔PAGA〕 〔ESMO V, B〕
+    ・When ER or HER2 is positive on any biopsy, endocrine or anti-HER2 therapy is considered 〔ABC8 Expert opinion/B〕
+  ⑤ Tumour genomic profiling when results would change treatment or grant trial access 〔PAGA V, B〕 〔ESMO III, B〕 〔ABC8 I/B〕
+    ・MSI-H or dMMR, high TMB, NTRK and RET fusions, and BRAF mutations select tumour-agnostic therapies 〔ESMO III, B〕 in third line or later 〔NCCN 2A〕
+  ※ Tumour-infiltrating lymphocytes add prognostic information in early disease without a treatment threshold 〔PAGA I, B〕 〔ESMO I, B〕 〔St Gallen〕
   ※ No validated biomarker selects patients for sacituzumab govitecan or datopotamab deruxtecan 〔ABC8〕
 
 band: Regimens and doses in early disease
-  ① Pembrolizumab with chemotherapy: pembrolizumab 200 mg every 3 weeks, with paclitaxel 80 mg/m² weekly and carboplatin AUC 5 every 3 weeks or AUC 1.5 weekly for four cycles, then with doxorubicin 60 mg/m² or epirubicin 90 mg/m² and cyclophosphamide 600 mg/m² every 3 weeks for four cycles, then pembrolizumab 200 mg every 3 weeks for nine cycles after surgery 〔NCCN 1, preferred〕
-    ・Every preoperative cycle is given with G-CSF 〔NCCN〕
-    ・The benefit of G-CSF with checkpoint inhibitor regimens is uncertain 〔PAGA〕
-  ② Dose-dense anthracycline and taxane with G-CSF 〔PAGA I, B〕 〔ESMO〕: doxorubicin 60 mg/m² and cyclophosphamide 600 mg/m² every 14 days for four cycles, then paclitaxel 175 mg/m² every 14 days for four cycles or 80 mg/m² weekly for 12 weeks 〔NCCN〕
+  ① Pembrolizumab with chemotherapy 〔NCCN 1, preferred〕
+    ・Pembrolizumab 200 mg every 3 weeks, with paclitaxel 80 mg/m² weekly and carboplatin AUC 5 every 3 weeks or AUC 1.5 weekly for four cycles
+    ・Followed by pembrolizumab with doxorubicin 60 mg/m² or epirubicin 90 mg/m² and cyclophosphamide 600 mg/m² every 3 weeks for four cycles
+    ・Then adjuvant pembrolizumab 200 mg every 3 weeks for nine cycles after surgery
+    ・Every preoperative cycle includes G-CSF 〔NCCN〕, though the benefit of G-CSF with checkpoint inhibitors is uncertain 〔PAGA〕
+  ② Dose-dense anthracycline and taxane with G-CSF 〔PAGA I, B〕 〔ESMO〕 〔NCCN〕
+    ・Doxorubicin 60 mg/m² and cyclophosphamide 600 mg/m² every 14 days for four cycles, then paclitaxel 175 mg/m² every 14 days for four cycles or 80 mg/m² weekly for 12 weeks
     ・With immunotherapy, dose-dense scheduling lacks high-level evidence and remains an option in high-risk disease 〔ESMO〕
   + INT C9741 (CALGB 9741) {pmid 12668651}
   + EBCTCG 2019 {pmid 30739743}
   + ECOG E1199 {pmid 18420499}
-  ③ Carboplatin with paclitaxel: paclitaxel 80 mg/m² weekly with carboplatin AUC 5 to 6 every 3 weeks for four cycles before surgery, or with carboplatin AUC 1.5 to 2 weekly on days 1, 8 and 15 every 28 days for six cycles 〔NCCN 2A〕
-  ④ Docetaxel and cyclophosphamide: docetaxel 75 mg/m² and cyclophosphamide 600 mg/m² every 21 days for four to six cycles 〔NCCN〕
+  ③ Platinum-taxane neoadjuvant regimen 〔NCCN 2A〕
+    ・Paclitaxel 80 mg/m² weekly with carboplatin AUC 5 to 6 every 3 weeks for four cycles before surgery, or AUC 1.5 to 2 on days 1, 8 and 15 every 28 days for six cycles
+  ④ Docetaxel 75 mg/m² and cyclophosphamide 600 mg/m² every 21 days for four to six cycles 〔NCCN〕
   + US Oncology 9735 {pmid 17135639}
-  ⑤ Carboplatin and docetaxel with pembrolizumab: carboplatin AUC 6, docetaxel 75 mg/m² and pembrolizumab 200 mg every 21 days for six cycles before surgery, with G-CSF 〔NCCN 2A〕
-  ※ Dose-dense doxorubicin and cyclophosphamide then paclitaxel, and docetaxel with cyclophosphamide, are preferred in stage I disease and can be considered in stage II and III disease when pembrolizumab is not given 〔NCCN 1, preferred〕
-  ※ Chemotherapy lasts 12 to 24 weeks, or four to eight cycles, with or without pembrolizumab 〔PAGA I, A〕
-  ※ Neoadjuvant therapy starts promptly after staging, ideally within 2 to 4 weeks 〔ESMO V, A〕, and adjuvant chemotherapy starts within 4 to 6 weeks of surgery 〔ESMO IV, A〕
-    ・Efficacy is reduced when adjuvant chemotherapy starts more than 12 weeks after surgery 〔ESMO〕
-    ・Surgery usually follows neoadjuvant chemotherapy within 4 to 6 weeks, and outcomes are worse with delays beyond 9 weeks 〔ESMO〕
+  ⑤ Carboplatin AUC 6, docetaxel 75 mg/m² and pembrolizumab 200 mg every 21 days for six cycles before surgery, with G-CSF 〔NCCN 2A〕
+  ※ Dose-dense doxorubicin and cyclophosphamide then paclitaxel, and docetaxel with cyclophosphamide, are preferred in stage I and options in stage II–III without pembrolizumab 〔NCCN 1, preferred〕
+  ※ Chemotherapy lasts 12 to 24 weeks (four to eight cycles), with or without pembrolizumab 〔PAGA I, A〕
+  ※ Neoadjuvant therapy starts ideally within 2 to 4 weeks of staging 〔ESMO V, A〕, and adjuvant chemotherapy within 4 to 6 weeks of surgery 〔ESMO IV, A〕
+    ・Adjuvant efficacy falls after 12 weeks 〔ESMO〕, and surgery is usually performed within 4 to 6 weeks after neoadjuvant therapy, with worse survival beyond 9 weeks 〔ESMO〕
   ※ Fertility preservation is discussed before systemic treatment 〔PAGA V, A〕 〔ESMO V, A〕
 
 band: Regimens and doses in metastatic disease
-  ① Pembrolizumab with chemotherapy: pembrolizumab 200 mg every 21 days or 400 mg every 42 days, with nab-paclitaxel 100 mg/m² or paclitaxel 90 mg/m² on days 1, 8 and 15 every 28 days, or with carboplatin AUC 2 and gemcitabine 1000 mg/m² on days 1 and 8 every 21 days 〔NCCN〕
+  ① Pembrolizumab with chemotherapy 〔NCCN〕
+    ・Pembrolizumab 200 mg every 21 days or 400 mg every 42 days
+    ・With nab-paclitaxel 100 mg/m² or paclitaxel 90 mg/m² on days 1, 8 and 15 every 28 days, or carboplatin AUC 2 and gemcitabine 1000 mg/m² on days 1 and 8 every 21 days
   ② Sacituzumab govitecan 10 mg/kg on days 1 and 8 every 21 days, alone or with pembrolizumab 200 mg every 21 days 〔NCCN〕
   ③ Datopotamab deruxtecan 6 mg/kg every 21 days 〔NCCN〕
   ④ Trastuzumab deruxtecan 5.4 mg/kg every 21 days 〔NCCN〕
@@ -119,189 +123,179 @@ band: Regimens and doses in metastatic disease
   ⑥ Platinum with a germline BRCA1/2 variant: carboplatin AUC 6 every 21 to 28 days, or cisplatin 75 mg/m² every 21 days 〔NCCN〕
 
 band: Toxicity and monitoring
-  ① Patients on pembrolizumab are monitored closely for immune-related adverse events during and after treatment 〔PAGA V, A〕, including hypothyroidism and adrenal insufficiency 〔NCCN〕
+  ① Monitoring for immune-related adverse events during and after pembrolizumab 〔PAGA V, A〕, including hypothyroidism and adrenal insufficiency 〔NCCN〕
     ・Immune-related endocrine disease can be permanent, and the effect on fertility is unknown 〔St Gallen〕
-    ・A history of autoimmune disease calls for an individual assessment of risk 〔ASCO〕
-    ・Corticosteroids and antibiotics may reduce the efficacy of checkpoint inhibitors 〔ABC8 III/A〕
-  ② Patients on trastuzumab deruxtecan are monitored regularly for interstitial lung disease 〔NCCN〕, including by CT 〔ABC8 I/A〕
+    ・A history of autoimmune disease requires individual risk assessment 〔ASCO〕
+    ・Corticosteroids and antibiotics may reduce checkpoint inhibitor efficacy 〔ABC8 III/A〕
+  ② Interstitial lung disease monitoring on trastuzumab deruxtecan 〔NCCN〕, including by CT 〔ABC8 I/A〕
     ・At grade 1, trastuzumab deruxtecan is withheld and prednisolone (or prednisone) at 0.5 mg/kg daily or more is considered 〔ABC8 I/A〕
-    ・Treatment restarts at the same dose if the lung disease resolves within 28 days, and one dose level lower if recovery takes longer 〔ABC8 I/A〕
-    ・At grade 2 or higher, trastuzumab deruxtecan is stopped permanently, and prednisolone (or prednisone) at 1 mg/kg daily or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
-  ③ Testing for dihydropyrimidine dehydrogenase deficiency is recommended before capecitabine 〔ESMO V, A〕
-    ・Testing can be considered before treatment or after unexpected toxicity, and the deficiency is rare in Asian countries 〔PAGA II, D〕
-  ° Toxicity of note: neutropenia, diarrhoea, nausea and vomiting with sacituzumab govitecan, managed with patient education, prophylaxis and G-CSF as clinically indicated 〔ABC8 I/A〕
-  ° Toxicity of note: stomatitis, nausea and dry eye with datopotamab deruxtecan, managed with steroid mouthwash, antiemetics, eye drops and regular ophthalmological review 〔ABC8 I/A〕
+    ・Treatment restarts at the same dose if resolved within 28 days, and one dose level lower if recovery takes longer 〔ABC8 I/A〕
+    ・At grade 2 or higher, it is stopped permanently, and prednisolone (or prednisone) at 1 mg/kg daily or more is started promptly and tapered over at least 4 weeks 〔ABC8 I/A〕
+  ③ Dihydropyrimidine dehydrogenase testing before capecitabine 〔ESMO V, A〕
+    ・Testing can be considered before treatment or after unexpected toxicity, and deficiency is rare in Asian countries 〔PAGA II, D〕
+  ° Toxicity of note: neutropenia, diarrhoea, nausea and vomiting occur with sacituzumab govitecan, managed with education, prophylaxis and G-CSF as indicated 〔ABC8 I/A〕
+  ° Toxicity of note: stomatitis, nausea and dry eye occur with datopotamab deruxtecan, managed with steroid mouthwash, antiemetics, eye drops and ophthalmological review 〔ABC8 I/A〕
 
 course: Systemic treatment of triple-negative breast cancer
   Triple-negative breast cancer
-    ① Triple-negative disease is ER-negative and PgR-negative, with staining in fewer than 1% of cells, and HER2-negative 〔NCCN〕
-    ※ Some ER-low tumours (ER 1 to 9%) behave as triple-negative disease, with a higher response to chemotherapy and less benefit from endocrine therapy 〔PAGA II, B〕, and are treated in a similar way 〔ESMO〕
-      ・The ER-low range is 1 to 10% 〔ESMO〕 〔NCCN〕 〔ABC8〕
-      ・Endocrine therapy is standard in early ER-low disease 〔St Gallen〕, and the decision is individualised 〔NCCN〕
-      ・Omission of endocrine therapy may be associated with worse overall survival, particularly with residual disease after neoadjuvant therapy or ER of 6 to 10% 〔ESMO〕
-      ・In stage II, high-grade ER-low disease, neoadjuvant chemotherapy with an immune checkpoint inhibitor is recommended 〔St Gallen〕
-      ・In metastatic ER-low disease, treatment options extend beyond endocrine therapy, and trials for triple-negative disease are open to these patients 〔ABC8 III/B〕
+    ① ER-negative and PgR-negative (under 1% staining), and HER2-negative 〔NCCN〕
+    ※ Some ER-low tumours (1 to 10% 〔ESMO〕 〔NCCN〕 〔ABC8〕) behave like triple-negative disease, with higher chemotherapy response and less endocrine benefit 〔PAGA II, B〕, and are treated similarly 〔ESMO〕
+      ・Endocrine therapy is standard in early ER-low disease 〔St Gallen〕, individualised 〔NCCN〕, because omission may associate with worse overall survival, particularly with residual disease or ER 6 to 10% 〔ESMO〕
+      ・In stage II high-grade ER-low disease, neoadjuvant chemotherapy with a checkpoint inhibitor is recommended 〔St Gallen〕
+      ・In metastatic ER-low disease, options extend beyond endocrine therapy and triple-negative trials are open to these patients 〔ABC8 III/B〕
     next: Early disease: neoadjuvant therapy | Treatment before surgery
     next: Early disease: primary surgery, then adjuvant chemotherapy | Surgery first
     next: Metastatic disease: first line | Metastatic disease
   Early disease: neoadjuvant therapy
     branch: NEO
-    ① Stage II and III, cT2 to cT4 or node-positive: pembrolizumab with paclitaxel and carboplatin, followed by pembrolizumab with an anthracycline and cyclophosphamide 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔St Gallen〕
-      ・Pembrolizumab is withheld when risk factors for excessive immune toxicity are present 〔PAGA〕
+    ① Stage II and III (cT2 to cT4 or node-positive): pembrolizumab with paclitaxel and carboplatin, then with an anthracycline and cyclophosphamide 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔St Gallen〕
+      ・Pembrolizumab is withheld when risk factors for excessive immune toxicity exist 〔PAGA〕
     + KEYNOTE-522 {pmid 32101663}
-    ② cT1c cN0: neoadjuvant chemotherapy without pembrolizumab 〔PAGA I, A〕 〔ESMO I, A〕
-      ・Regimens include an anthracycline with cyclophosphamide followed by a taxane, with carboplatin 〔ESMO〕
-      ・Preoperative chemotherapy can be considered at cT1c cN0, and is preferred from cT2 or cN1 〔NCCN 2A〕
-      ・Neoadjuvant therapy is favoured from about 2 cm, and a T1c N0 tumour is treated with surgery followed by an anthracycline and a taxane 〔St Gallen〕
-    ③ Stage II and III when pembrolizumab is not given: an anthracycline with cyclophosphamide and a taxane, with carboplatin 〔ESMO〕 〔NCCN 2A〕 〔St Gallen〕 or without it 〔NCCN 2A〕
-      ・The regimen with carboplatin is preferred 〔ESMO〕 〔St Gallen〕, whatever the germline BRCA1/2 status 〔ESMO〕
-      ・Carboplatin raises the rate of pathological complete response 〔St Gallen〕 and improves disease-free survival 〔ESMO〕 〔St Gallen〕, at the cost of more haematological toxicity 〔ESMO〕
-      ・Carboplatin improves overall survival, with a greater benefit suggested before menopause 〔ESMO〕
-      ・A gain in overall survival with carboplatin is not proven 〔St Gallen〕
+    ② cT1c cN0: neoadjuvant chemotherapy without pembrolizumab 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕
+      ・Neoadjuvant therapy is favoured from about 2 cm, whereas cT1c cN0 is treated with surgery first 〔St Gallen〕
+    ③ Stage II and III without pembrolizumab: anthracycline with cyclophosphamide and a taxane, with carboplatin 〔ESMO〕 〔NCCN 2A〕 〔St Gallen〕 or without it 〔NCCN 2A〕
+      ・Carboplatin is preferred regardless of germline BRCA1/2 status 〔ESMO〕 〔St Gallen〕
+      ・Carboplatin improves pathological complete response 〔St Gallen〕 and disease-free survival 〔ESMO〕 〔St Gallen〕, with more haematological toxicity 〔ESMO〕
+      ・Carboplatin improves overall survival (more marked before menopause) 〔ESMO〕, though an overall survival gain is unproven 〔St Gallen〕
     ~ GeparSixto (GBG 66) {pmid 24794243}
     ~ CALGB 40603 {pmid 25092775}
     ~ BrighTNess {pmid 29501363}
     - Gupta et al. (TMC) {pmid 41115255}
-    ④ Anthracycline contraindicated: a regimen without an anthracycline is an option 〔ESMO V, B〕, such as carboplatin and docetaxel with pembrolizumab for six cycles before surgery 〔ESMO〕 〔NCCN 2A〕
+    ④ Anthracycline contraindicated: non-anthracycline regimen 〔ESMO V, B〕, such as carboplatin and docetaxel with pembrolizumab 〔ESMO〕 〔NCCN 2A〕
       ~ NeoPACT {pmid 37991778}
-    ⑤ Inoperable locally advanced or inflammatory disease: chemotherapy with an anthracycline, a taxane and a platinum, with pembrolizumab whatever the PD-L1 status 〔ABC8 I/A〕
+    ⑤ Inoperable locally advanced or inflammatory disease: anthracycline, taxane and platinum with pembrolizumab regardless of PD-L1 status 〔ABC8 I/A〕
     ※ Neoadjuvant chemotherapy can be considered in triple-negative lobular carcinoma 〔ESMO IV, B〕
-    ※ The association of a pathological complete response with survival is strongest in triple-negative disease 〔NCCN〕
+    ※ Pathological complete response correlates most strongly with survival in triple-negative disease 〔NCCN〕
       * CTNeoBC {pmid 24529560}
-    ※ Neoadjuvant durvalumab with chemotherapy, without an adjuvant phase, improved survival without a significant rise in pathological complete response 〔St Gallen〕
+    ※ Neoadjuvant durvalumab with chemotherapy (no adjuvant phase) improved survival without a significant rise in pathological complete response 〔St Gallen〕
       ・Durvalumab has no licence in breast cancer
       - GeparNuevo {pmid 31095287}
     next: Early disease: after neoadjuvant therapy and surgery
   Early disease: after neoadjuvant therapy and surgery
     branch: NEO pale
-    ① After neoadjuvant pembrolizumab, whatever the pathological response: pembrolizumab every 3 weeks for nine cycles 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕 〔St Gallen〕
-      ・After a complete response, adjuvant pembrolizumab is given only for high-risk disease 〔NCCN 2A〕
-      ・With residual disease, capecitabine, or olaparib when a germline BRCA1/2 variant is present, can be given with or after pembrolizumab 〔PAGA V, C〕 〔NCCN〕 〔St Gallen〕
-      ・Capecitabine for residual disease is recommended after any neoadjuvant chemotherapy 〔ESMO I, A〕
-      ・Olaparib can be combined with pembrolizumab or follow it 〔ESMO〕
+    ① After neoadjuvant pembrolizumab, regardless of pathological response: adjuvant pembrolizumab every 3 weeks for nine cycles 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕 〔St Gallen〕
+      ・After a pathological complete response, adjuvant pembrolizumab is limited to high-risk disease 〔NCCN 2A〕
+      ・With residual disease, capecitabine or olaparib (if germline BRCA1/2 variant) may be combined with or given after pembrolizumab 〔PAGA V, C〕 〔ESMO〕 〔NCCN〕 〔St Gallen〕
     + KEYNOTE-522 {pmid 32101663}
     ② Residual disease without neoadjuvant pembrolizumab: capecitabine 1000 to 1250 mg/m² twice daily on days 1 to 14 every 21 days for six to eight cycles 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕
     + CREATE-X (JBCRG-04) {pmid 28564564}
-    ※ A platinum agent in place of capecitabine did not improve invasive disease-free survival in residual basal-subtype disease and caused more severe toxicity
+    ※ Platinum instead of capecitabine did not improve invasive disease-free survival in residual basal-subtype disease and increased severe toxicity
       - ECOG-ACRIN EA1131 {pmid 34092112}
     ③ Residual disease with a germline BRCA1/2 variant: olaparib 300 mg twice daily for 1 year 〔PAGA I, A〕 〔ASCO〕 〔NCCN 1, preferred〕 〔St Gallen〕
-      ・The indication is residual pT2 to pT4 pN0 disease after any neoadjuvant chemotherapy 〔ESMO I, A〕
-      ・Olaparib is not combined with capecitabine 〔PAGA I, E〕
-      ・Olaparib has not been compared with capecitabine, which was not permitted in OlympiA 〔ASCO〕 〔NCCN〕
-      ・Germline PALB2 variants are treated in the same way 〔St Gallen〕
-      ・After treatment for inoperable locally advanced or inflammatory disease, olaparib with pembrolizumab is preferred to capecitabine with pembrolizumab 〔ABC8 III/B〕
+      ・Indicated for residual pT2 to pT4 pN0 disease after any neoadjuvant chemotherapy 〔ESMO I, A〕
+      ・Olaparib is not combined with capecitabine 〔PAGA I, E〕 and has not been compared with it (excluded from OlympiA) 〔ASCO〕 〔NCCN〕
+      ・Germline PALB2 variants are treated similarly 〔St Gallen〕
+      ・After inoperable locally advanced or inflammatory disease, olaparib with pembrolizumab is preferred to capecitabine with pembrolizumab 〔ABC8 III/B〕
     + OlympiA {pmid 34081848}
     ※ Capecitabine and olaparib start after radiotherapy 〔NCCN〕
   Early disease: primary surgery, then adjuvant chemotherapy
     branch: SURG
-    ① cT1a–b cN0: primary surgery, with adjuvant treatment by pathological stage 〔ESMO〕
+    ① cT1a–b cN0: primary surgery, adjuvant therapy by pathological stage 〔ESMO〕
     ② pT1a pN0: no adjuvant chemotherapy 〔PAGA II, B〕 〔ESMO IV, D〕 〔NCCN 2A〕
-      ・Chemotherapy can be considered with high-risk features, such as young age with high-grade histology 〔NCCN 2B〕
+      ・Chemotherapy can be considered with high-risk features such as young age and high-grade histology 〔NCCN 2B〕
     ③ pT1b pN0: adjuvant chemotherapy 〔PAGA I, A〕 〔St Gallen〕
-      ・Adjuvant systemic therapy is considered individually 〔ESMO IV, C〕 〔NCCN 2A〕
-      ・Docetaxel with cyclophosphamide is the regimen for tumours of 1 cm or less 〔St Gallen〕
-    ④ pT1c or larger, or node-positive: adjuvant chemotherapy 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕, with an anthracycline and a taxane 〔St Gallen〕
-      ・In stage II and III disease, carboplatin is added to the anthracycline, cyclophosphamide and taxane 〔St Gallen〕
+      ・Considered individually 〔ESMO IV, C〕 〔NCCN 2A〕, using docetaxel with cyclophosphamide for tumours of 1 cm or less 〔St Gallen〕
+    ④ pT1c or larger, or node-positive: adjuvant chemotherapy 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕 with an anthracycline and taxane 〔St Gallen〕
+      ・In stage II–III disease, carboplatin is added 〔St Gallen〕
       ~ PEARLY {pmid 42218963}
       + RJBC-1501 {pmid 41365333}
-      ・Weekly paclitaxel with carboplatin is an option 〔NCCN 2A〕, including selected high-risk stage I disease 〔ESMO〕
+      ・Weekly paclitaxel with carboplatin is an option 〔NCCN 2A〕, including high-risk stage I disease 〔ESMO〕
       ~ PATTERN {pmid 32789480}
     ⑤ Node-negative secretory or adenoid cystic carcinoma: no chemotherapy 〔PAGA II, B〕 〔NCCN 2A〕
-      ・Adjuvant chemotherapy is not routinely recommended for classical well-differentiated adenoid cystic carcinoma 〔ESMO IV, D〕
-      ・Higher-grade or solid-basaloid adenoid cystic carcinoma, and node-positive disease, are considered individually 〔ESMO IV, C〕
-    ⑥ Stage I node-negative low-grade metaplastic carcinoma or low-risk apocrine carcinoma: no chemotherapy 〔ESMO IV, D〕
-    ※ An immune checkpoint inhibitor is not started after surgery when none was given before it 〔PAGA V, D〕 〔St Gallen〕
+      ・Not routinely recommended for classical well-differentiated adenoid cystic carcinoma 〔ESMO IV, D〕
+      ・Higher-grade, solid-basaloid or node-positive cases are assessed individually 〔ESMO IV, C〕
+    ⑥ Stage I node-negative low-grade metaplastic or low-risk apocrine carcinoma: no chemotherapy 〔ESMO IV, D〕
+    ※ A checkpoint inhibitor is not started after surgery when none was given before it 〔PAGA V, D〕 〔St Gallen〕
       - ALEXANDRA/IMpassion030 {pmid 39883436}
     next: Early disease: after adjuvant chemotherapy
   Early disease: after adjuvant chemotherapy
     branch: SURG pale
-    ① Germline BRCA1/2 variant with a tumour over 2 cm or a positive node: olaparib 300 mg twice daily for 1 year 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO〕 〔NCCN 1, preferred〕 〔St Gallen〕
-      ・Olaparib also follows chemotherapy for pT1c N0 disease, and is considered for pT1b N0 disease or a nodal micrometastasis 〔NCCN〕
-      ・Germline PALB2 variants are treated in the same way 〔St Gallen〕
+    ① Germline BRCA1/2 variant with tumour over 2 cm or positive node: olaparib 300 mg twice daily for 1 year 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO〕 〔NCCN 1, preferred〕 〔St Gallen〕
+      ・Olaparib is also given after chemotherapy for pT1c N0 disease, and considered for pT1b N0 or nodal micrometastasis 〔NCCN〕
+      ・Germline PALB2 variants are treated similarly 〔St Gallen〕
     + OlympiA {pmid 34081848}
     ※ Capecitabine 650 mg/m² twice daily for 1 year after adjuvant chemotherapy is useful in certain circumstances 〔NCCN〕
       ~ SYSUCC-001 {pmid 33300950}
   Metastatic disease: first line
     branch: MET
-    ① PD-L1 CPS of 10 or more, de novo disease or relapse 6 months or more after neoadjuvant or adjuvant treatment: pembrolizumab with paclitaxel, nab-paclitaxel or carboplatin and gemcitabine 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or pembrolizumab with sacituzumab govitecan 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕
-      ・A checkpoint inhibitor with chemotherapy is recommended for PD-L1-positive disease, with no PD-L1 cut-off specified 〔ASCO Moderate, Strong〕
-      ・Pembrolizumab with chemotherapy is preferred for most patients while overall survival data for the sacituzumab govitecan regimen are immature 〔ABC8〕
-      ・A germline BRCA1/2 variant does not change this choice 〔NCCN〕, and the PARP inhibitor is kept for a later line 〔ABC8 Expert opinion/B〕
-      ・Data on a second pembrolizumab regimen after neoadjuvant or adjuvant immunotherapy are limited 〔ESMO〕 〔ABC8〕
-      ・Relapse 6 to 12 months after the end of neoadjuvant or adjuvant immunotherapy can also be treated with the later-line options 〔ESMO〕
+    ① PD-L1 CPS 10 or more, de novo or relapse 6 months or more after early therapy: pembrolizumab with paclitaxel, nab-paclitaxel or carboplatin and gemcitabine 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or pembrolizumab with sacituzumab govitecan 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕
+      ・A checkpoint inhibitor with chemotherapy is recommended for PD-L1-positive disease without a specified cut-off 〔ASCO Moderate, Strong〕
+      ・Pembrolizumab with chemotherapy is preferred while overall survival data for sacituzumab govitecan remain immature 〔ABC8〕
+      ・A germline BRCA1/2 variant does not alter this choice, reserving the PARP inhibitor for a later line 〔NCCN〕 〔ABC8 Expert opinion/B〕
+      ・Data on a second pembrolizumab regimen after early immunotherapy are limited 〔ESMO〕 〔ABC8〕, and relapse 6 to 12 months later can use later-line options 〔ESMO〕
     + KEYNOTE-355 {pmid 33278935}
     ~ ASCENT-04/KEYNOTE-D19 {pmid 41564397}
-    ※ Atezolizumab with nab-paclitaxel is an option with PD-L1 on 1% or more of immune cells, in de novo disease or relapse 12 months or more after adjuvant treatment 〔PAGA II, A〕 〔ESMO II, A〕 〔ASCO Moderate, Strong〕 〔ABC8 II/B〕
-      ・Atezolizumab has an EMA licence and no FDA licence for this use 〔PAGA〕 〔ESMO〕
-      ・Atezolizumab is not given with paclitaxel 〔ASCO〕
+    ※ Atezolizumab with nab-paclitaxel is an option with PD-L1 on 1% or more of immune cells, de novo or relapse 12 months or more after adjuvant treatment 〔PAGA II, A〕 〔ESMO II, A〕 〔ASCO Moderate, Strong〕 〔ABC8 II/B〕
+      ・Atezolizumab holds an EU licence and no US licence for this use 〔PAGA〕 〔ESMO〕, and is not combined with paclitaxel 〔ASCO〕
       ~ IMpassion130 {pmid 30345906}
       - IMpassion131 {pmid 34219000}
-    ② CPS below 10, or immunotherapy unsuitable: sacituzumab govitecan or datopotamab deruxtecan 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or a taxane or an anthracycline as a single agent 〔PAGA〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕 〔ABC8 I/A〕
-      ・Immunotherapy is unsuitable with a medical contraindication, or with relapse within 6 months of the end of neoadjuvant or adjuvant immunotherapy 〔ABC8〕
+    ② CPS below 10, or immunotherapy unsuitable: sacituzumab govitecan or datopotamab deruxtecan 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or single-agent taxane or anthracycline 〔PAGA〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕 〔ABC8 I/A〕
+      ・Unsuitable means a medical contraindication or relapse within 6 months of early immunotherapy 〔ABC8〕
       ・Datopotamab deruxtecan is preferred for relapse within 6 months of adjuvant therapy 〔ESMO I, A〕 〔ABC8 I/A〕
-      ・No preference between the two antibody-drug conjugates in the first line is established 〔ABC8〕
-      ・Carboplatin is a further option, with nab-paclitaxel 〔PAGA〕 〔NCCN 2A〕, with gemcitabine 〔NCCN 2A〕, or alone after an anthracycline given for early disease 〔ABC8 I/A〕
-      ・Platinum-based and non-platinum regimens are both appropriate 〔ASCO〕
+      ・No preference between the two antibody-drug conjugates is established 〔ABC8〕
+      ・Carboplatin is also used with nab-paclitaxel 〔PAGA〕 〔NCCN 2A〕, with gemcitabine 〔NCCN 2A〕, and as monotherapy after an early-stage anthracycline 〔ABC8 I/A〕
+      ・Platinum and non-platinum regimens are both appropriate 〔ASCO〕
     ~ ASCENT-03 {pmid 41124233}
     + TROPION-Breast02 {pmid 41937088}
     ③ CPS below 10 with a germline BRCA1/2 variant: olaparib or talazoparib 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or platinum chemotherapy 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕
-      ・A PARP inhibitor is offered after chemotherapy given in the neoadjuvant, adjuvant or metastatic setting 〔ASCO〕
-      ・Previous treatment with an anthracycline and a taxane is not required before a PARP inhibitor 〔PAGA II, B〕
+      ・PARP inhibition is offered after prior neoadjuvant, adjuvant or metastatic chemotherapy 〔ASCO〕, without requiring prior anthracycline and taxane 〔PAGA II, B〕
       ・In Japan, olaparib is licensed only after an anthracycline and a taxane 〔PAGA〕
-      ・A PARP inhibitor is given in the first line when none was given for early disease, with a germline BRCA1/2 or PALB2 variant 〔ABC8〕
-      ・Sacituzumab govitecan or datopotamab deruxtecan is also an option with a germline BRCA1/2 variant 〔ABC8〕
-      ・Platinum is the preferred chemotherapy after an anthracycline 〔ABC8 I/A〕, and it has not been compared with a PARP inhibitor 〔NCCN〕 〔ABC8 II/B〕
+      ・It is used first line if unused in early disease, including germline PALB2 variants 〔ABC8〕
+      ・Sacituzumab govitecan or datopotamab deruxtecan is also an option 〔ABC8〕
+      ・Platinum is preferred after an anthracycline 〔ABC8 I/A〕 and has not been compared with a PARP inhibitor 〔NCCN〕 〔ABC8 II/B〕
     ~ OlympiAD {pmid 28578601}
     ~ EMBRACA {pmid 30110579}
     - TNT (CRUK/07/012) {pmid 29713086}
     next: Metastatic disease: second and later lines
   Metastatic disease: second and later lines
     branch: MET pale
-    ① Sacituzumab govitecan when not given before 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕
-      ・It is given from the second line 〔ESMO〕 〔NCCN〕, after a taxane 〔PAGA〕, after two or more lines with at least one for metastatic disease 〔ABC8〕, or after two or more lines for metastatic disease 〔ASCO〕
-      ・With a germline BRCA1/2 or PALB2 variant, a PARP inhibitor or carboplatin precedes it in the second line 〔ESMO I, A〕
+    ① Sacituzumab govitecan when not used previously 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕
+      ・It is given from the second line 〔ESMO〕 〔NCCN〕, after a taxane 〔PAGA〕
+      ・Two or more prior lines are required, including at least one for metastatic disease 〔ABC8〕, whereas both must be metastatic 〔ASCO〕
+      ・With a germline BRCA1/2 or PALB2 variant, a PARP inhibitor or carboplatin precedes it in second line 〔ESMO I, A〕
     + ASCENT {pmid 33882206}
     ※ Sacituzumab tirumotecan improved progression-free and overall survival over chemotherapy after two or more lines in a trial run in China, and has no EU or US licence
       + OptiTROP-Breast01 {pmid 40217078}
-    ② HER2-low: trastuzumab deruxtecan when not given before 〔PAGA I, A〕 〔ESMO II, B〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕 〔ABC8 I/B〕
-      ・Trastuzumab deruxtecan is given after one or more lines of chemotherapy for metastatic disease 〔PAGA〕 〔ASCO〕 〔NCCN〕 〔ABC8〕, or from the third line 〔ESMO〕
-      ・It can be the first line after relapse during or within 6 months of adjuvant chemotherapy 〔NCCN〕
-      ・The triple-negative cohort of DESTINY-Breast04 included 58 patients, and its results were similar to those of the whole trial 〔ASCO〕 〔ABC8〕
+    ② HER2-low: trastuzumab deruxtecan when not used previously 〔PAGA I, A〕 〔ESMO II, B〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕 〔ABC8 I/B〕
+      ・It is used from the second line after metastatic chemotherapy 〔PAGA〕 〔ASCO〕 〔NCCN〕 〔ABC8〕, and from the third line 〔ESMO〕
+      ・It can be first line after relapse during or within 6 months of adjuvant chemotherapy 〔NCCN〕
+      ・The triple-negative cohort of DESTINY-Breast04 showed results consistent with the overall trial population 〔ASCO〕 〔ABC8〕
     + DESTINY-Breast04 {pmid 35665782}
-    ③ Germline BRCA1/2 variant: olaparib or talazoparib when no PARP inhibitor was given before 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or carboplatin-based chemotherapy 〔ESMO II, A〕 〔ABC8 I/A〕
+    ③ Germline BRCA1/2 variant: olaparib or talazoparib when unused first line 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕 〔ABC8 I/A〕, or carboplatin-based chemotherapy 〔ESMO II, A〕 〔ABC8 I/A〕
       ・With a germline PALB2 variant, olaparib or talazoparib is an option after chemotherapy 〔ESMO II, B〕 〔NCCN 2A〕 〔ABC8 II/B〕, with no EU or US licence 〔ESMO〕 〔NCCN〕
       ・With a somatic BRCA1/2 variant, olaparib can be considered 〔NCCN 2B〕 〔ABC8 II/B〕
     ④ Further lines: single-agent chemotherapy with eribulin, capecitabine or vinorelbine 〔PAGA〕 〔ESMO I, B〕 〔NCCN 2A〕 〔ABC8 I/A〕
     + EMBRACE {pmid 21376385}
-    ※ One antibody-drug conjugate directly after another is not recommended routinely, and chemotherapy between the two is an option 〔ABC8〕
+    ※ Sequential antibody-drug conjugates without intervening chemotherapy are not recommended routinely 〔ABC8〕
     ※ Checkpoint inhibitor monotherapy is not recommended in later lines 〔ABC8 I/E〕
-      ・A pembrolizumab regimen can be given in a later line when no PD-1 or PD-L1 inhibitor was given before 〔NCCN〕
-      ・Monotherapy may be considered with high PD-L1 expression and no previous checkpoint inhibitor 〔PAGA〕
-      ・After progression on a PD-1 or PD-L1 inhibitor, no data support a further line with another 〔NCCN〕
+      ・A pembrolizumab regimen can be used later if no PD-1 or PD-L1 inhibitor was given before 〔NCCN〕
+      ・Monotherapy may be considered with high PD-L1 expression and no prior checkpoint inhibitor 〔PAGA〕
+      ・After progression on a PD-1 or PD-L1 inhibitor, no data support another 〔NCCN〕
     ※ Androgen receptor antagonists are not used outside a trial 〔PAGA〕 〔ABC8 II/D〕
 
 panel: Chemotherapy in metastatic disease > Metastatic disease: first line
-  ① Sequential single agents are preferred, with combination chemotherapy kept for imminent organ failure, visceral crisis or rapid progression 〔PAGA II, A〕 〔ESMO II, A〕 〔ASCO Moderate, Strong〕 〔NCCN〕 〔ABC8 I/A〕
-    ・With imminent organ failure, the options are capecitabine or a taxane, each with or without bevacizumab 〔ESMO I, B〕
-  ② Each regimen other than an anthracycline continues until progression or unacceptable toxicity 〔PAGA I, B〕 〔NCCN〕 〔ABC8 I/B〕
-  + Gennari et al. {pmid 21464403}
-  ③ An anthracycline or a taxane can be given again after a disease-free interval of 12 months or more 〔PAGA II, B〕 〔ABC8 I/B〕
+  ① Sequential single agents preferred, keeping combinations for imminent organ failure, visceral crisis or rapid progression 〔PAGA II, A〕 〔ESMO II, A〕 〔ASCO Moderate, Strong〕 〔NCCN〕 〔ABC8 I/A〕
+    ・With imminent organ failure, options are capecitabine or a taxane, each with or without bevacizumab 〔ESMO I, B〕
+  ② Continuation of non-anthracycline regimens until progression or unacceptable toxicity 〔PAGA I, B〕 〔NCCN〕 〔ABC8 I/B〕
+  + Gennari 2011 {pmid 21464403}
+  ③ Reuse of an anthracycline or taxane after a disease-free interval of 12 months or more 〔PAGA II, B〕 〔ABC8 I/B〕
     ・Rechallenge is recommended beyond the third line 〔ESMO II, B〕
   ※ Bevacizumab can be added to a taxane or capecitabine in the first or second line where available 〔PAGA I, C〕
-    ・EU licence covers first-line use with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months). There is no second-line EU licence and no US licence in any line
-    ・Bevacizumab is an option only in selected cases in the first line, and consensus was not reached 〔ABC8 I/C〕
+    ・The EU licence covers first-line use with paclitaxel, or with capecitabine when taxanes or anthracyclines are unsuitable (and none was given in the preceding 12 months)
+    ・There is no second-line EU licence and no US licence in any line
+    ・Bevacizumab is an option in the first line only 〔ABC8 I/C〕
 
 panel: Special populations
-  ① Older patients: treatment by biological age after geriatric assessment 〔PAGA II, A〕 〔ESMO III, A〕 〔ABC8 I/A〕, with standard treatment and appropriate adaptation for fit patients 〔ESMO I, A〕, including a standard multidrug regimen 〔PAGA II, B〕
-  ② Men: the same systemic therapy as for women 〔PAGA IV, A〕 〔ESMO V, A〕 〔NCCN〕, with genetic counselling and germline testing for every man 〔ESMO V, A〕 〔NCCN〕 〔St Gallen〕 〔ABC8 II/A〕
-  ③ Pregnancy: chemotherapy in the second and third trimesters, up to 35 weeks 〔NCCN〕 〔ABC8 II/A〕
+  ① Older patients: treatment by biological age after geriatric assessment 〔PAGA II, A〕 〔ESMO III, A〕 〔ABC8 I/A〕, using standard multidrug regimens with adaptation when fit 〔PAGA II, B〕 〔ESMO I, A〕
+  ② Men: same systemic therapy as for women 〔PAGA IV, A〕 〔ESMO V, A〕 〔NCCN〕, with genetic counselling and germline testing for every man 〔ESMO V, A〕 〔NCCN〕 〔St Gallen〕 〔ABC8 II/A〕
+  ③ Pregnancy: chemotherapy in the second and third trimesters up to 35 weeks 〔NCCN〕 〔ABC8 II/A〕
     ・Checkpoint inhibitors, PARP inhibitors and antibody-drug conjugates are contraindicated 〔NCCN〕
   ④ Resected isolated locoregional recurrence: chemotherapy 〔ABC8 I/B〕
-    ・A checkpoint inhibitor is added to induction chemotherapy after previous adjuvant chemotherapy without immunotherapy 〔St Gallen〕
+    ・A checkpoint inhibitor is added to induction chemotherapy after prior adjuvant chemotherapy without immunotherapy 〔St Gallen〕
   + CALOR {pmid 24439313}
-  ⑤ Brain metastases: brain imaging in patients without neurological symptoms may be considered when the result would change systemic therapy 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕
+  ⑤ Brain metastases: brain imaging without neurological symptoms may be considered when results would change systemic therapy 〔ESMO V, C〕 〔ABC8 Expert opinion/C〕
     ・With a germline BRCA1/2 variant and stable brain metastases, a PARP inhibitor is preferred to chemotherapy 〔ESMO I, A〕
-    ・Trastuzumab deruxtecan is recommended for HER2-low disease with active brain metastases, without an EMA or FDA licence in this setting 〔ESMO III, A〕
+    ・Trastuzumab deruxtecan is recommended for HER2-low disease with active brain metastases, without an EU or US licence in this setting 〔ESMO III, A〕
 
 off:
   OptiTROP-Breast03 {pmid 43158512} | No licence or recommendation

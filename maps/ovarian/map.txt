@@ -46,6 +46,8 @@
 #   KEYLYNK-001 and RAMP 201. ESGO predates MIRASOL, OReO, PRIMA and PAOLA-1 final survival and SOLO-1 at 7 years.
 #   ASCO-NACT does not mention DUO-O or LION. ASCO-REC names KEYNOTE-B96 and RAMP 201 without a grade. NCCN 4.2026 does
 #   not mention DUO-O, KEYLYNK-001, OReO, DESKTOP III or SOC-1
+# Provenance moved from body (2026-12-25): carboplatin monotherapy is omitted from NCCN 4.2026 stage I regimens.
+#   In GOG 157, grade 3 to 4 neuropathy occurred in 11% with six cycles versus 2% with three cycles (figures kept on card)
 # Licensing is taken from the guideline texts, labels not read. Rucaparib first line: EU licence, no US licence, not
 #   approved in Japan or Korea, not available in Singapore (PAGA, ASCO-PARP). PARP inhibitor maintenance at recurrence:
 #   US licences restricted to BRCA1/2 mutations, EU licences unchanged for all three drugs (ESMO, NCCN, ASCO-PARP). PARP
@@ -82,172 +84,169 @@ branch: PR | Platinum-resistant recurrence | rose
 
 band: Diagnosis and molecular testing
   ① CA-125, pelvic ultrasound by an expert examiner, and CT of the thorax, abdomen and pelvis 〔PAGA III, A〕 〔ESMO III, A〕 〔ASCO-NACT Moderate, Strong〕
-    ・Mucinous tumours: CEA, CA 19-9 and endoscopy of the upper and lower gastrointestinal tract 〔ESMO〕 〔NCCN 2A〕
+    ・In mucinous tumours, CEA, CA 19-9 and upper and lower gastrointestinal endoscopy are performed 〔ESMO〕 〔NCCN 2A〕
   ② Assessment by a gynaecological oncologist before treatment 〔NCCN 2A〕 〔ASCO-NACT Moderate, Strong〕
   ③ Pathological diagnosis by the WHO 2020 classification, by an expert gynaecological pathologist 〔PAGA IV, A〕 〔ESMO IV, A〕
-  ④ Minimum immunohistochemistry of PAX8, ER, WT-1 and p53, with low-grade morphology and aberrant p53 classified as high-grade serous carcinoma 〔ESGO IV, A〕
+  ④ Minimum immunohistochemistry panel of PAX8, ER, WT-1 and p53 〔ESGO IV, A〕
+    ・Low-grade morphology with aberrant p53 is classified as high-grade serous carcinoma 〔ESGO IV, A〕
   ⑤ Germline and somatic BRCA1/2 testing at diagnosis of high-grade non-mucinous carcinoma 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕
-    ・In every epithelial ovarian cancer 〔NCCN 2A〕 〔ASCO-NACT High, Strong〕 〔ASCO-PARP High, Strong〕
+    ・Testing is recommended in every epithelial ovarian cancer 〔NCCN 2A〕 〔ASCO-NACT High, Strong〕 〔ASCO-PARP High, Strong〕
   ⑥ HRD testing in stage III–IV high-grade carcinoma before first-line maintenance 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕
-    ・Reflex testing when no BRCA1/2 mutation is found 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
-    ・A test validated in a phase III trial is preferred 〔ESGO I, A〕 〔ASCO-PARP High, Strong〕
-    ・HRD-positive: a BRCA1/2 mutation or a genomic instability score of 42 or more by Myriad myChoice, or genomic loss of heterozygosity of 16% or more by FoundationOne CDx 〔ASCO-PARP〕
+    ・Reflex HRD testing is performed when no BRCA1/2 mutation is found 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
+    ・An assay validated in a phase III trial is preferred 〔ESGO I, A〕 〔ASCO-PARP High, Strong〕
+    ・HRD positivity is defined by a BRCA1/2 mutation, a genomic instability score of 42 or more on Myriad myChoice, or genomic loss of heterozygosity of 16% or more on FoundationOne CDx 〔ASCO-PARP〕
   ⑦ Mismatch repair or MSI testing in endometrioid and clear cell carcinoma 〔ESGO II, A〕
-    ・All endometrioid carcinoma 〔NCCN 2A〕
+    ・All endometrioid carcinomas are tested 〔NCCN 2A〕
 
 band: Low-grade serous carcinoma
-  ① Primary cytoreductive surgery, even when residual disease under 1 cm is the likely result 〔ESGO IV, B〕 〔ESMO〕
+  ① Primary cytoreductive surgery, even when residual disease under 1 cm is expected 〔ESGO IV, B〕 〔ESMO〕
   ② Stage II–IV: carboplatin and paclitaxel, with or without bevacizumab 〔ESGO II, A〕 〔ESMO〕 〔NCCN 2A, preferred〕
-  ③ After chemotherapy, maintenance letrozole or another anti-oestrogen is an option 〔ESMO IV, B〕 〔ESGO IV, B〕
-    ・ER-positive tumours only 〔PAGA IV, B〕
-    ・Letrozole 〔NCCN 2A〕
-    ・Other hormonal therapy 〔NCCN 2B〕
-    ・Hormonal therapy alone in place of chemotherapy 〔NCCN 2B〕
+  ③ Maintenance letrozole or another anti-oestrogen after chemotherapy as an option 〔ESMO IV, B〕 〔ESGO IV, B〕
+    ・Maintenance endocrine therapy is limited to ER-positive tumours 〔PAGA IV, B〕
+    ・Letrozole 〔NCCN 2A〕 and other hormonal therapies 〔NCCN 2B〕 are options
+    ・Hormonal therapy alone may replace chemotherapy 〔NCCN 2B〕
   ④ Recurrence: hormonal therapy 〔PAGA II, A〕 〔ESMO II, A〕 〔ESGO II, A〕 〔NCCN 2A〕
-    ・An aromatase inhibitor is preferred when not used before 〔NCCN 2A〕
+    ・An aromatase inhibitor is preferred when none was used previously 〔NCCN 2A〕
   ⑤ Recurrence after platinum chemotherapy: trametinib 〔ESGO I, A〕 〔NCCN 2A, useful in certain circumstances〕
-    ・After platinum chemotherapy and hormonal therapy 〔PAGA I, A〕 〔ESMO I, A〕
+    ・Trametinib is recommended after both platinum chemotherapy and hormonal therapy 〔PAGA I, A〕 〔ESMO I, A〕
     ・Trametinib has no EU or US licence for this indication
     ~ GOG 281/LOGS {pmid 35123694}
     ・Binimetinib is an option 〔NCCN 2B〕
     - MILO {pmid 32822286}
   ⑥ KRAS and BRAF testing to select targeted treatment 〔ESGO IV, C〕 〔NCCN 2A〕
-  ※ Avutometinib with defactinib for recurrence with a KRAS mutation 〔NCCN 2A, useful in certain circumstances〕
-    ・US accelerated approval on response rate
-    ・No recommendation pending progression-free survival data 〔ASCO-REC〕
+  ※ Avutometinib with defactinib is an option for recurrence with a KRAS mutation 〔NCCN 2A, useful in certain circumstances〕
+    ・It holds accelerated US approval based on response rate
+    ・No guideline recommendation is assigned pending progression-free survival data 〔ASCO-REC〕
     ~ RAMP 201 {pmid 40644648}
 
 band: PARP inhibitor maintenance, first line
-  ① Started after a complete or partial response, or no evidence of disease, at the end of platinum chemotherapy 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔ASCO-PARP Moderate, Strong〕
-  ② Stable disease after chemotherapy with bevacizumab: bevacizumab maintenance 〔JSGO B, 1〕 〔PAGA〕 〔ESMO〕
-  ③ Olaparib 300 mg twice daily, rucaparib 600 mg twice daily, niraparib 200 or 300 mg once daily 〔NCCN 2A〕
-    ・Niraparib 200 mg when weight is below 77 kg or platelets are below 150,000/µL (150 × 10⁹/L) 〔NCCN 2A〕
+  ① Initiation after a complete or partial response, or no evidence of disease, at completion of platinum chemotherapy 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔ASCO-PARP Moderate, Strong〕
+  ② Bevacizumab maintenance for stable disease after chemotherapy with bevacizumab 〔JSGO B, 1〕 〔PAGA〕 〔ESMO〕
+  ③ Olaparib 300 mg twice daily, rucaparib 600 mg twice daily, or niraparib 200 or 300 mg once daily 〔NCCN 2A〕
+    ・Niraparib starts at 200 mg daily when weight is below 77 kg or platelets are below 150,000/µL (150 × 10⁹/L) 〔NCCN 2A〕
     ・Olaparib with bevacizumab is given only when bevacizumab was started with chemotherapy 〔PAGA〕 〔ESMO〕
-  ④ Dose interruption or reduction is preferred to early discontinuation for chronic low-grade toxicity 〔ASCO-PARP Low, Strong〕
-  ° Toxicity of note: anaemia, thrombocytopenia and hypertension with niraparib, and myelodysplastic syndrome or acute myeloid leukaemia
-    ・Permanent discontinuation for myelodysplastic syndrome, acute myeloid leukaemia or pneumonitis 〔ASCO-PARP High, Strong〕
+  ④ Rucaparib first-line maintenance holds an EU licence only, with no US licence, no approval in Japan or Korea, and no availability in Singapore
+  ⑤ Dose interruption or reduction preferred to early discontinuation for chronic low-grade toxicity 〔ASCO-PARP Low, Strong〕
+  ° Toxicity of note: anaemia, thrombocytopenia and hypertension occur with niraparib, and myelodysplastic syndrome or acute myeloid leukaemia with PARP inhibitors
+    ・Permanent discontinuation is required for myelodysplastic syndrome, acute myeloid leukaemia or pneumonitis 〔ASCO-PARP High, Strong〕
 
 band: Follow-up and supportive care
-  ① Visits every 2 to 4 months for 2 years, then every 3 to 6 months to 5 years 〔NCCN 2A〕
-    ・Every 1 to 3 months in the first 2 years 〔JSGO C, 2〕
-  ② CA-125, examination, and CT when clinically indicated 〔JSGO C, 2〕 〔PAGA IV, B〕 〔ESMO IV, B〕 〔NCCN 2A〕
+  ① Clinical visits every 2 to 4 months for 2 years, then every 3 to 6 months to 5 years 〔NCCN 2A〕
+    ・Visits occur every 1 to 3 months during the first 2 years 〔JSGO C, 2〕
+  ② CA-125, physical examination, and CT when clinically indicated 〔JSGO C, 2〕 〔PAGA IV, B〕 〔ESMO IV, B〕 〔NCCN 2A〕
   ③ Hormone replacement therapy for surgical menopause 〔JSGO B, 1〕
-    ・High-grade serous carcinoma only, avoided in low-grade serous and endometrioid carcinoma 〔NCCN 2A〕
-  ④ BRCA1/2 carriers: follow-up beyond 5 years 〔PAGA III, B〕 〔ESMO III, B〕
+    ・Hormone replacement therapy is restricted to high-grade serous carcinoma and avoided in low-grade serous and endometrioid carcinoma 〔NCCN 2A〕
+  ④ Surveillance beyond 5 years for BRCA1/2 carriers 〔PAGA III, B〕 〔ESMO III, B〕
   ⑤ Referral of BRCA1/2 carriers to a high-risk breast clinic 〔PAGA I, A〕 〔ESMO I, A〕
   ⑥ Multidisciplinary support to prevent associated cancers in hereditary cancer syndromes 〔JSGO B, 1〕
-  ⑦ Malignant bowel obstruction: palliative surgery in selected patients 〔JSGO C, 2〕 〔ESGO IV, B〕 〔NCCN 2A〕
-    ・Corticosteroids, octreotide or both 〔JSGO C, 2〕
+  ⑦ Malignant bowel obstruction: palliative surgery when obstruction is focal and operative risk is acceptable 〔JSGO C, 2〕 〔ESGO IV, B〕 〔NCCN 2A〕
+    ・Corticosteroids, octreotide or both are used for symptom relief 〔JSGO C, 2〕
 
 course: Ovarian cancer
   Stage I–II, surgery
     branch: EARLY
     ① Surgical staging: hysterectomy, bilateral salpingo-oophorectomy, omentectomy, peritoneal cytology and biopsies, and pelvic and para-aortic lymph node dissection 〔JSGO C, 2〕 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕
-      ・Lymph node dissection can be omitted in low-grade endometrioid and expansile mucinous carcinoma with clinically and radiologically negative nodes 〔ESMO〕
-      ・Mucinous carcinoma on frozen section with non-suspicious nodes 〔NCCN 2A〕
-      ・Minimally invasive surgery by an experienced gynaecological oncologist 〔JSGO C, 1〕
+      ・Lymph node dissection can be omitted in low-grade endometrioid 〔ESMO〕 and expansile mucinous carcinoma 〔ESMO〕 〔NCCN 2A〕 when nodes are clinically and radiologically negative, or non-suspicious on frozen section
+      ・Minimally invasive surgery may be performed by an experienced gynaecological oncologist 〔JSGO C, 1〕
       ・Midline laparotomy remains the standard approach 〔ESMO〕 〔NCCN 2A〕
     ② Fertility preservation desired, stage IA: unilateral salpingo-oophorectomy with complete staging 〔ESGO III, A〕 〔ESMO〕 〔NCCN 2A〕
-      ・Stage IA low-grade non-clear cell carcinoma 〔JSGO B, 1〕
-      ・Stage IC1 low-grade, or stage IA high-grade including clear cell carcinoma 〔JSGO C, 2〕
-      ・Stage IB: bilateral salpingo-oophorectomy with preservation of the uterus 〔NCCN 2A〕
+      ・This applies to stage IA low-grade non-clear cell carcinoma 〔JSGO B, 1〕, and may be considered in stage IC1 low-grade or stage IA high-grade including clear cell carcinoma 〔JSGO C, 2〕
+      ・For stage IB disease, bilateral salpingo-oophorectomy with uterine preservation is an option 〔NCCN 2A〕
     next: Adjuvant chemotherapy, stage I–II
   Adjuvant chemotherapy, stage I–II
     branch: EARLY pale
-    ① Chemotherapy: high-grade serous or high-grade endometrioid carcinoma of any stage, clear cell carcinoma stage IC2–IC3, infiltrative mucinous carcinoma stage IB–IC3, and any stage II 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 2A〕
+    ① Chemotherapy for high-grade serous or high-grade endometrioid carcinoma of any stage, clear cell carcinoma stage IC2–IC3, infiltrative mucinous carcinoma stage IB–IC3, and any stage II 〔PAGA II, A〕 〔ESMO II, A〕 〔NCCN 2A〕
     + ICON1 {pmid 12529345}
     ~ ACTION {pmid 12529344}
     ② Uncertain benefit, optional chemotherapy: clear cell IA–IC1, low-grade serous IB–IC, low-grade endometrioid IB–IC, expansile mucinous IC, infiltrative mucinous IA 〔PAGA III, C〕 〔ESMO III, C〕
-      ・Chemotherapy for every stage I clear cell carcinoma 〔JSGO〕
-      ・Clear cell carcinoma stage IA–IB: chemotherapy may be omitted 〔ESGO IV, C〕
+      ・Chemotherapy is recommended for all stage I clear cell carcinoma 〔JSGO〕
+      ・In stage IA to IB clear cell carcinoma, omission of chemotherapy may be considered 〔ESGO IV, C〕
     ③ Observation after complete staging: low-grade serous IA, low-grade endometrioid IA, expansile mucinous IA–IB 〔PAGA II, E〕 〔ESMO II, E〕 〔NCCN 2A〕
-      ・Stage IA–IB low-grade non-clear cell carcinoma 〔JSGO B, 2〕 〔NCCN 2A〕
+      ・Stage IA to IB low-grade non-clear cell carcinoma may also be observed 〔JSGO B, 2〕 〔NCCN 2A〕
     ※ PARP inhibitor maintenance is not recommended for completely staged stage I–II disease 〔ASCO-PARP Low, Strong〕
-      ・The stage III–IV maintenance options extend to stage II, with limited data 〔NCCN 2A〕
+      ・Maintenance options for stage III–IV disease extend to stage II, with limited data 〔NCCN 2A〕
     next: Adjuvant regimen, stage I–II
   Adjuvant regimen, stage I–II
     branch: EARLY pale
     ① Carboplatin with paclitaxel 〔PAGA I, B〕 〔ESMO I, B〕 〔NCCN 2A, preferred〕
-      ・Six cycles for high-grade serous carcinoma and stage II 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A〕. High-grade endometrioid carcinoma and stage IC: six cycles 〔PAGA II, B〕 〔ESMO II, B〕, or three to six 〔NCCN 2A〕. Other stage IA–IB disease: three to six cycles 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A〕
+      ・Six cycles are recommended for high-grade serous carcinoma and stage II disease 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A〕
+      ・High-grade endometrioid carcinoma and stage IC disease receive six cycles 〔PAGA II, B〕 〔ESMO II, B〕, with three to six cycles accepted 〔NCCN 2A〕
+      ・For other stage IA to IB disease, three to six cycles are recommended 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A〕
       ・In an exploratory GOG 157 analysis, the lower recurrence rate with six cycles was confined to serous carcinoma 〔ESMO〕
-      ° Toxicity of note: grade 3–4 neuropathy in 11% with six cycles and 2% with three in GOG 157
+      ° Toxicity of note: grade 3 to 4 neuropathy is more frequent with six cycles than with three cycles
     - GOG 157 {pmid 16860852}
     ② Carboplatin alone for six cycles 〔PAGA I, A〕 〔ESMO I, A〕
-      ・Reserved for intolerance of a combination 〔JSGO C, 2〕
-      ・Not among the stage I regimens 〔NCCN〕
+      ・Carboplatin alone is reserved for patients unable to receive combination chemotherapy 〔JSGO C, 2〕
   Stage III–IV, surgery
     branch: ADV
-    ① Surgery aims at complete cytoreduction with no macroscopic residual disease 〔JSGO A, 1〕 〔PAGA III, A〕 〔ESMO III, A〕
+    ① Complete cytoreduction with no macroscopic residual disease as the surgical goal 〔JSGO A, 1〕 〔PAGA III, A〕 〔ESMO III, A〕
     ② Choice between primary surgery and neoadjuvant chemotherapy by a specialised gynaecological oncology team 〔JSGO C, 1〕 〔PAGA III, A〕 〔ESMO III, A〕 〔ESGO IV, A〕 〔ASCO-NACT High, Strong〕
-      ・Diagnostic laparoscopy when resectability is uncertain 〔JSGO B, 2〕 〔ESGO III, B〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Conditional〕
+      ・Diagnostic laparoscopy is used when resectability is uncertain 〔JSGO B, 2〕 〔ESGO III, B〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Conditional〕
     ③ Complete cytoreduction feasible in a fit patient: primary cytoreductive surgery 〔PAGA III, A〕 〔ESMO III, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Conditional〕
-    ④ Complete cytoreduction unlikely, or high perioperative risk: neoadjuvant chemotherapy, then interval cytoreductive surgery 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-NACT High, Strong〕
-      ・Histological confirmation by core biopsy before chemotherapy 〔JSGO B, 2〕 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Conditional〕
-      ・Interval surgery after three cycles 〔PAGA I, A〕 〔ESMO I, A〕
-      ・Interval surgery after three to four cycles 〔NCCN 2A〕 〔ASCO-NACT Low, Conditional〕
+    ④ Complete cytoreduction unlikely, or high perioperative risk: neoadjuvant chemotherapy followed by interval cytoreductive surgery 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-NACT High, Strong〕
+      ・Histological confirmation by core biopsy is required before chemotherapy 〔JSGO B, 2〕 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Conditional〕
+      ・Interval surgery is performed after three cycles 〔PAGA I, A〕 〔ESMO I, A〕, with up to four cycles accepted 〔NCCN 2A〕 〔ASCO-NACT Low, Conditional〕
     ~ EORTC 55971 {pmid 20818904}
     ~ CHORUS {pmid 26002111}
     ~ SCORPION {pmid 33028623}
     - JCOG0602 {pmid 27323348}
     ⑤ Suboptimal primary surgery: interval surgery when complete resection becomes achievable after chemotherapy 〔JSGO C, 2〕
-    ⑥ HIPEC with cisplatin 100 mg/m² at interval surgery is an option in stage III 〔KSGO-5.1 I, B〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Conditional〕
-      ・Not a standard of care 〔PAGA II, D〕 〔ESMO II, D〕
-      ・Within clinical trials only 〔JSGO B, 2〕
-      ・Stage IV with a favourable response to neoadjuvant chemotherapy 〔NCCN 2B〕
-      ・Adequate renal function is required, with sodium thiosulfate for renal protection 〔NCCN 2A〕
+    ⑥ HIPEC with cisplatin 100 mg/m² at interval surgery as an option in stage III disease 〔KSGO-5.1 I, B〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Conditional〕
+      ・HIPEC is not a standard of care 〔PAGA II, D〕 〔ESMO II, D〕
+      ・HIPEC is restricted to clinical trials 〔JSGO B, 2〕
+      ・It may be considered in stage IV disease responding to neoadjuvant chemotherapy 〔NCCN 2B〕
+      ・Adequate renal function and sodium thiosulfate renal protection are required 〔NCCN 2A〕
     + OVHIPEC-1 {pmid 29342393}
     - KOV-HIPEC-01 {pmid 35262624}
-    ※ No systematic lymphadenectomy after complete resection with clinically negative nodes 〔JSGO B, 2 against〕 〔ESGO I, E〕 〔ESMO〕 〔NCCN 2A〕
-      ・Resection of enlarged or suspicious nodes 〔JSGO B, 1〕 〔ESGO IV, A〕 〔NCCN 2A〕
-      ・No lymphadenectomy of clinically negative nodes at interval surgery 〔JSGO C, 2 against〕 〔NCCN 2A〕
+    ※ Systematic lymphadenectomy is omitted after complete resection with clinically negative nodes 〔JSGO B, 2 against〕 〔ESGO I, E〕 〔ESMO〕 〔NCCN 2A〕
+      ・Enlarged or suspicious nodes are resected 〔JSGO B, 1〕 〔ESGO IV, A〕 〔NCCN 2A〕
+      ・Clinically negative nodes are not dissected at interval surgery 〔JSGO C, 2 against〕 〔NCCN 2A〕
       - LION {pmid 30811909}
     next: First-line chemotherapy
   First-line chemotherapy
     branch: ADV pale
-    ① Carboplatin AUC 5–6 with paclitaxel 175 mg/m² every 3 weeks for six cycles 〔JSGO A, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕 〔ASCO-NACT High, Strong〕
-      ・With neoadjuvant chemotherapy: six cycles in total, before and after interval surgery 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO-NACT High, Strong〕
+    ① Carboplatin AUC 5 to 6 with paclitaxel 175 mg/m² every 3 weeks for six cycles 〔JSGO A, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕 〔ASCO-NACT High, Strong〕
+      ・With neoadjuvant therapy, six cycles in total are given across pre- and postoperative phases 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕 〔ASCO-NACT High, Strong〕
     + GOG 111 {pmid 7494563}
     ~ GOG 158 {pmid 12860964}
-    ② With bevacizumab, then bevacizumab maintenance, in stage III–IV 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A, preferred〕
-      ・Bevacizumab 15 mg/kg every 3 weeks for a maximum of 15 months 〔ESGO I, A〕
-      ・Alternative schedule of 7.5 mg/kg for 12 months 〔NCCN 2A〕
-      ・The benefit was greater in stage IV and in stage III with residual disease over 1 cm, in a post hoc analysis 〔ESMO〕
-      ・With neoadjuvant chemotherapy, bevacizumab can be considered 〔PAGA II, B〕 〔ESMO II, B〕
+    ② Carboplatin and paclitaxel with bevacizumab, then bevacizumab maintenance in stage III–IV 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A, preferred〕
+      ・Standard dosing is bevacizumab 15 mg/kg every 3 weeks for up to 15 months 〔ESGO I, A〕, with 7.5 mg/kg for 12 months as an alternative 〔NCCN 2A〕
+      ・In a post hoc analysis, benefit was greater in stage IV disease and in stage III disease with residual disease over 1 cm 〔ESMO〕
+      ・Bevacizumab can be considered with neoadjuvant chemotherapy 〔PAGA II, B〕 〔ESMO II, B〕
       ・Bevacizumab is withheld for 4 to 6 weeks before interval surgery 〔NCCN 2A〕
     ~ GOG 218 {pmid 22204724}
     ~ ICON7 {pmid 22204725}
     - BOOST {pmid 36332161}
     ③ Dose-dense weekly paclitaxel 80 mg/m² with carboplatin every 3 weeks 〔JSGO B, 1〕 〔NCCN 2A, other recommended〕
-      ・The benefit in JGOG 3016 was not confirmed in GOG-262 or ICON8 〔ESMO〕
+      ・The benefit seen in JGOG 3016 was not confirmed in GOG-262 or ICON8 〔ESMO〕
     + JGOG 3016 {pmid 19767092}
     - GOG-262 {pmid 26933849}
     - ICON8 {pmid 31791688}
     ④ Frail patients: weekly paclitaxel 60 mg/m² with carboplatin AUC 2 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO II, A〕 〔NCCN 2A, other recommended〕
-      ・No dose reduction or exclusion from treatment on age alone 〔JSGO C, 2 against〕 〔ESGO IV, D〕
-      ・Vulnerability assessment from 70 years of age 〔ESGO IV, A〕
+      ・Dose reduction or exclusion from treatment is not based on age alone 〔JSGO C, 2 against〕 〔ESGO IV, D〕
+      ・Vulnerability assessment is performed from age 70 years 〔ESGO IV, A〕
     ~ MITO-7 {pmid 24582486}
-    ⑤ Paclitaxel not tolerated: carboplatin with docetaxel or with pegylated liposomal doxorubicin 〔JSGO B, 1〕 〔ESMO〕 〔NCCN 2A, other recommended〕
-      ・Carboplatin with pegylated liposomal doxorubicin was not adopted 〔PAGA〕
+    ⑤ Paclitaxel contraindicated or unsuitable: carboplatin with docetaxel or with pegylated liposomal doxorubicin 〔JSGO B, 1〕 〔ESMO〕 〔NCCN 2A, other recommended〕
+      ・Carboplatin with pegylated liposomal doxorubicin was not adopted in the Pan-Asian consensus 〔PAGA〕
     ~ SCOTROC1 {pmid 15547181}
     - MITO-2 {pmid 21844495}
-    ⑥ Intraperitoneal with intravenous chemotherapy after optimal cytoreduction is an option 〔JSGO B, 2〕 〔KSGO-5.0 Conditional〕 〔NCCN 2A, useful in certain circumstances〕
-      ・Not a standard of care 〔PAGA I, E〕 〔ESMO I, E〕
+    ⑥ Intraperitoneal with intravenous chemotherapy after optimal cytoreduction as an option 〔JSGO B, 2〕 〔KSGO-5.0 Conditional〕 〔NCCN 2A, useful in certain circumstances〕
+      ・It is not a standard of care 〔PAGA I, E〕 〔ESMO I, E〕
     + GOG 172 {pmid 16394300}
     - GOG-252 {pmid 31002578}
     ~ iPocc {pmid 38320049}
     ※ Progression during first-line chemotherapy is treated as platinum-resistant disease 〔NCCN 2A〕
-      ・Repeat biopsy with molecular profiling 〔ASCO-NACT Moderate, Conditional〕
-      ・Second-line chemotherapy, a clinical trial or end-of-life care, with surgery only for palliation 〔ASCO-NACT Moderate, Strong〕
-      ・Second-line chemotherapy, a clinical trial or best supportive care 〔JSGO C, 2〕
-    ※ A checkpoint inhibitor added to first-line chemotherapy and maintenance is not recommended outside clinical trials 〔ASCO-PARP〕
-      ・Durvalumab or pembrolizumab with olaparib maintenance improved progression-free survival, without an overall survival benefit
-      ・Neither trial had a control arm with a PARP inhibitor without the checkpoint inhibitor
+      ・Repeat biopsy with molecular profiling is considered 〔ASCO-NACT Moderate, Conditional〕
+      ・Options are second-line chemotherapy, a clinical trial or best supportive care, with surgery reserved for palliation 〔JSGO C, 2〕 〔ASCO-NACT Moderate, Strong〕
+    ※ Adding a checkpoint inhibitor to first-line chemotherapy and maintenance is not recommended outside clinical trials 〔ASCO-PARP〕
+      ・Durvalumab or pembrolizumab with olaparib maintenance improved progression-free survival without an overall survival benefit
+      ・Neither trial included a PARP inhibitor maintenance control arm without the checkpoint inhibitor
       ~ DUO-O {pmid 41380962}
       ~ KEYLYNK-001 {pmid 42705254}
     ※ Mucinous carcinoma: capecitabine or fluorouracil with oxaliplatin 〔NCCN 2A, preferred〕 〔ASCO-NACT〕
-      ・The regimen is not changed on histological subtype alone 〔JSGO B, 2 against〕
+      ・The regimen is not altered on histological subtype alone 〔JSGO B, 2 against〕
     ※ Carcinosarcoma is treated as high-grade serous carcinoma 〔ESGO IV, A〕 〔NCCN 2A〕
-    ※ No cytotoxic maintenance chemotherapy 〔JSGO B, 1 against〕
+    ※ Cytotoxic maintenance chemotherapy is not recommended 〔JSGO B, 1 against〕
     next: Maintenance, BRCA1/2 mutation
     next: Maintenance, HRD-positive without a BRCA1/2 mutation
     next: Maintenance, HRD-negative or unknown
@@ -257,12 +256,10 @@ course: Ovarian cancer
     ~ SOLO-1 {pmid 30345884}
     ~ PRIMA {pmid 31562799}
     ② After chemotherapy with bevacizumab: olaparib with bevacizumab 〔JSGO B, 1〕 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕
-      ・Niraparib with bevacizumab when olaparib is not tolerated 〔KSGO-5.1〕 〔NCCN 2A〕
+      ・Niraparib with bevacizumab is an option when olaparib causes prohibitive toxicity or is contraindicated 〔KSGO-5.1〕 〔NCCN 2A〕
       ・A PARP inhibitor alone is also an option after bevacizumab 〔NCCN 2A〕
     ~ PAOLA-1 {pmid 31851799}
-    ③ Rucaparib for 2 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
-      ・EU licence, with no US licence for first-line maintenance
-      ・Not approved in Japan or Korea, and not available in Singapore
+    ③ Rucaparib for 2 years (see band for regional licence limits) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
     ~ ATHENA-MONO {pmid 35658487}
     next: Recurrence | Relapse
   Maintenance, HRD-positive without a BRCA1/2 mutation
@@ -271,141 +268,129 @@ course: Ovarian cancer
     ~ PAOLA-1 {pmid 31851799}
     ② After chemotherapy without bevacizumab: niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
     ~ PRIMA {pmid 31562799}
-    ③ Rucaparib for 2 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
-      ・EU licence, with no US licence for first-line maintenance
-      ・Not approved in Japan or Korea, and not available in Singapore
+    ③ Rucaparib for 2 years (see band for regional licence limits) 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕 〔ASCO-PARP High, Strong〕
     ~ ATHENA-MONO {pmid 35658487}
-    ※ Olaparib alone 〔NCCN 2A〕
-      ・No phase III data support olaparib alone in this group 〔ASCO-PARP〕
+    ※ Olaparib alone is an option 〔NCCN 2A〕
+      ・Randomised phase III data for olaparib monotherapy in BRCA wild-type, HRD-positive disease are lacking 〔ASCO-PARP〕
     next: Recurrence | Relapse
   Maintenance, HRD-negative or unknown
     branch: HRDN
-    ① After chemotherapy with bevacizumab: bevacizumab to a total of 15 months 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, B〕 〔NCCN 2A〕
+    ① After chemotherapy with bevacizumab: bevacizumab maintenance to a total of 15 months 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, B〕 〔NCCN 2A〕
     ② After chemotherapy without bevacizumab: niraparib for 3 years 〔JSGO B, 1〕 〔KSGO-5.0 Strong〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕
-      ・Not recommended 〔ASCO-PARP High, Strong〕
-      ・PARP inhibitors are of minimal benefit in HR-proficient tumours 〔NCCN 2A〕
-      ・No overall survival benefit at the final analysis of PRIMA
+      ・Niraparib is not recommended in this group 〔ASCO-PARP High, Strong〕
+      ・PARP inhibitors provide minimal benefit in homologous recombination-proficient tumours 〔NCCN 2A〕
+      ・No overall survival benefit was seen in the final analysis of PRIMA
     ~ PRIMA {pmid 31562799}
-    ③ Rucaparib for 2 years 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕
-      ・Not recommended 〔ASCO-PARP High, Strong〕
-      ・EU licence, with no US licence for first-line maintenance
-      ・Not approved in Japan or Korea, and not available in Singapore
+    ③ Rucaparib for 2 years (see band for regional licence limits) 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, B〕
+      ・Rucaparib is not recommended in this group 〔ASCO-PARP High, Strong〕
     ~ ATHENA-MONO {pmid 35658487}
     ④ Observation 〔ESGO I, C〕 〔NCCN 2A〕 〔ASCO-NACT Moderate, Strong〕
     next: Recurrence | Relapse
   Recurrence
     ① Assessment of histotype, BRCA status, prior lines and response, platinum-free interval, feasibility of complete secondary cytoreduction, residual toxicity and patient preference 〔PAGA I–III, A〕 〔ESMO I–III, A〕
-    ② Tumour testing if not done: BRCA1/2, FRα, HER2, PD-L1, MSI or mismatch repair, TMB, BRAF, KRAS, NTRK and RET 〔NCCN 2A〕
+    ② Tumour testing not previously completed: BRCA1/2, FRα, HER2, PD-L1, MSI or mismatch repair, TMB, BRAF, KRAS, NTRK and RET 〔NCCN 2A〕
       ・HRD testing is not repeated at recurrence 〔PAGA〕
-      ・Comprehensive genomic profiling, timed by the treatment plan 〔JSGO C, 2〕
+      ・Comprehensive genomic profiling is timed according to the treatment plan 〔JSGO C, 2〕
     ③ Oligometastatic recurrence: radiotherapy, surgery or ablation 〔JSGO C, 2〕 〔ESGO IV, B〕 〔NCCN 2A〕
-      ・The same maintenance can continue after local treatment 〔ESGO IV, C〕
+      ・Existing maintenance therapy can continue after local treatment 〔ESGO IV, C〕
     ※ Treatment on a rising CA-125 alone, before clinical or radiological relapse, is not recommended 〔JSGO B, 2 against〕
-      ・Treatment is delayed until clinical or radiological relapse 〔NCCN 2A〕
-      ・Immediate treatment 〔NCCN 2B〕
+      ・Treatment is delayed until clinical or radiological relapse 〔NCCN 2A〕, although immediate treatment is a category 2B option 〔NCCN 2B〕
       - MRC OV05 [t-mrc-ov05-eortc-55955]
     next: Platinum-sensitive recurrence
     next: Platinum-resistant recurrence
   Platinum-sensitive recurrence
     branch: PS
-    Relapse 6 months or more after the last platinum dose 〔JSGO〕 〔NCCN 2A〕 〔ASCO-REC〕
-    ① First relapse more than 6 months after platinum, complete resection predicted: secondary cytoreductive surgery at an experienced centre 〔JSGO B, 2〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕
-      ・Selection by a validated algorithm 〔ESGO I, A〕
-      ・A positive AGO score requires complete resection at first surgery, ECOG 0 and ascites below 500 mL 〔ESMO〕
-      ・Insufficient evidence for or against 〔ASCO-REC〕
-      ・HIPEC is not recommended with surgery for relapse 〔ESGO II, D〕
+    Relapse occurs 6 months or more after the last platinum dose 〔JSGO〕 〔NCCN 2A〕 〔ASCO-REC〕
+    ① First relapse more than 6 months after platinum with complete resection predicted: secondary cytoreductive surgery at an experienced centre 〔JSGO B, 2〕 〔KSGO-5.0 Strong〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A〕
+      ・Candidates are chosen with a validated algorithm 〔ESGO I, A〕
+      ・A positive AGO score requires complete resection at first surgery, ECOG performance status 0 and ascites below 500 mL 〔ESMO〕
+      ・Evidence is insufficient to recommend for or against secondary cytoreduction 〔ASCO-REC〕
+      ・HIPEC is not recommended during surgery for relapse 〔ESGO II, D〕
     + DESKTOP III {pmid 34874631}
     ~ SOC-1 {pmid 33705695}
     - GOG-0213 {pmid 31722153}
-    ② Carboplatin with pegylated liposomal doxorubicin, paclitaxel or gemcitabine 〔JSGO A, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕
-      ・Pegylated liposomal doxorubicin 〔ASCO-REC Low, Strong〕
-      ・Paclitaxel 〔ASCO-REC Moderate, Strong〕
-      ・Gemcitabine 〔ASCO-REC Moderate, Conditional〕
-      ・Pegylated liposomal doxorubicin is the preferred partner on tolerability 〔ESMO〕
-      ・Prior bevacizumab and no prior PARP inhibitor: PARP inhibitor maintenance after response is preferred, regardless of BRCA and HRD status 〔ESGO I, A〕
-      ・Prior bevacizumab and PARP inhibitor: platinum chemotherapy is still recommended 〔ESGO I, B〕
+    ② Carboplatin with pegylated liposomal doxorubicin 〔ASCO-REC Low, Strong〕, paclitaxel 〔ASCO-REC Moderate, Strong〕 or gemcitabine 〔ASCO-REC Moderate, Conditional〕 〔JSGO A, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕
+      ・Pegylated liposomal doxorubicin is the preferred partner for a lower risk of alopecia, neuropathy and hypersensitivity reactions 〔ESMO〕
+      ・After prior bevacizumab without a prior PARP inhibitor, PARP inhibitor maintenance after response is preferred regardless of BRCA and HRD status 〔ESGO I, A〕
+      ・After both prior bevacizumab and a PARP inhibitor, platinum chemotherapy remains recommended 〔ESGO I, B〕
     + ICON4 {pmid 12826431}
     ~ CALYPSO {pmid 20498395}
-    ③ With bevacizumab, then bevacizumab until progression 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕 〔ASCO-REC Moderate, Strong〕
-      ・Preferred when a rapid response is needed 〔PAGA V, A〕 〔ESMO V, A〕
-      ・Prior PARP inhibitor and no prior bevacizumab: platinum chemotherapy with bevacizumab 〔ESGO I, A〕
-      ・After PARP inhibitor maintenance: bevacizumab added to platinum chemotherapy 〔JSGO C, 2〕
-      ・After first-line bevacizumab, repeat bevacizumab with platinum 〔JSGO B, 2〕 〔KSGO-5.0 Conditional〕 〔ESGO I, A〕
+    ③ Carboplatin doublet with bevacizumab, then bevacizumab until progression 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A, preferred〕 〔ASCO-REC Moderate, Strong〕
+      ・This combination is preferred when rapid tumour shrinkage is needed 〔PAGA V, A〕 〔ESMO V, A〕
+      ・After prior PARP inhibitor maintenance (without prior bevacizumab 〔ESGO I, A〕), bevacizumab is added to platinum chemotherapy 〔JSGO C, 2〕
+      ・After first-line bevacizumab, repeat bevacizumab with platinum chemotherapy is an option 〔JSGO B, 2〕 〔KSGO-5.0 Conditional〕 〔ESGO I, A〕
       ・Carboplatin with pegylated liposomal doxorubicin is the preferred partner for repeat bevacizumab 〔ESGO I, A〕
       ・Repeat bevacizumab is not licensed in Europe 〔ESMO〕
     ~ OCEANS {pmid 22529265}
     ~ GOG-0213 bevacizumab {pmid 28438473}
     ~ MITO-16b {pmid 33539744}
     + AGO-OVAR 2.21 {pmid 32305099}
-    ※ Platinum intolerance: trabectedin with pegylated liposomal doxorubicin can be considered 〔PAGA II, C〕 〔ESMO II, C〕 〔ESGO II, C〕
+    ※ Platinum contraindicated or unsuitable: trabectedin with pegylated liposomal doxorubicin can be considered 〔PAGA II, C〕 〔ESMO II, C〕 〔ESGO II, C〕
       ・Trabectedin added to pegylated liposomal doxorubicin is not recommended 〔ASCO-REC Moderate, Strong〕
-      ・EU licence, with no US licence
+      ・Trabectedin holds an EU licence and no US licence
       ~ OVA-301 {pmid 20516432}
     next: Maintenance after platinum at recurrence | Response
   Maintenance after platinum at recurrence
     branch: PS pale
     ① BRCA1/2 mutation, no prior PARP inhibitor: olaparib, niraparib or rucaparib until progression 〔JSGO B, 1〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 1〕 〔ASCO-PARP High, Strong〕
-      ・US licences: niraparib for germline mutations, olaparib and rucaparib for germline or somatic mutations
-      ・Caution beyond 24 months, given the risk of myelodysplastic syndrome 〔NCCN 2A〕
-      ・Bevacizumab is stopped before PARP inhibitor maintenance 〔NCCN 2A〕
-      ・A PARP inhibitor with bevacizumab is not recommended after recurrence 〔NCCN 2A〕
+      ・US licences cover niraparib for germline mutations, and olaparib and rucaparib for germline or somatic mutations
+      ・Caution is warranted beyond 24 months because of the risk of myelodysplastic syndrome 〔NCCN 2A〕
+      ・Bevacizumab is stopped before PARP inhibitor maintenance starts 〔NCCN 2A〕
+      ・Combining a PARP inhibitor with bevacizumab is not recommended after recurrence 〔NCCN 2A〕
     ~ Study 19 {pmid 22452356}
     ~ SOLO-2 {pmid 28754483}
     ~ NOVA {pmid 27717299}
     ~ ARIEL3 {pmid 28916367}
     ② No BRCA1/2 mutation, no prior PARP inhibitor: niraparib or rucaparib 〔JSGO B, 2〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕
-      ・Olaparib keeps an EU licence regardless of BRCA status 〔ESMO〕
-      ・Not recommended 〔ASCO-PARP〕
-      ・Restricted to BRCA1/2-mutated disease 〔NCCN 2A〕
-      ・US licences were restricted to BRCA-mutated disease after the final survival analyses of NOVA and ARIEL3
-      ・EU licences are unchanged 〔ESMO〕
+      ・In non-BRCA-mutated disease, maintenance PARP inhibition is not recommended 〔ASCO-PARP〕 and is restricted to BRCA1/2-mutated disease 〔NCCN 2A〕
+      ・US licences for recurrent maintenance were restricted to BRCA1/2-mutated disease after final survival analyses of NOVA and ARIEL3
+      ・EU licences remain unchanged for all three agents, including olaparib regardless of BRCA status 〔ESMO〕
     ~ NOVA {pmid 27717299}
     ~ ARIEL3 {pmid 28916367}
-    ③ After prior PARP inhibitor maintenance: a repeat PARP inhibitor is an option 〔JSGO B, 2〕 〔ESGO II, B〕 〔NCCN 2A〕
-      ・BRCA-mutated disease without progression during the prior PARP inhibitor 〔NCCN 2A〕
-      ・Prior exposure of 18 months first line or 12 months in later lines, or 12 months with and 6 months without a BRCA1/2 mutation 〔ESGO II, B〕
-      ・Insufficient data, with trial participation encouraged 〔ASCO-PARP〕
-      ・No licence covers a repeat PARP inhibitor 〔ESMO〕
+    ③ After prior PARP inhibitor maintenance: a repeat PARP inhibitor as an option 〔JSGO B, 2〕 〔ESGO II, B〕 〔NCCN 2A〕
+      ・Eligibility is restricted to BRCA-mutated disease without progression during prior PARP inhibitor therapy 〔NCCN 2A〕
+      ・Prior exposure thresholds are 18 months first line or 12 months in later lines, or 12 months with and 6 months without a BRCA1/2 mutation 〔ESGO II, B〕
+      ・Data remain insufficient, and trial participation is encouraged 〔ASCO-PARP〕
+      ・No licence covers repeat PARP inhibitor maintenance 〔ESMO〕
     ~ OReO {pmid 37797734}
     ※ A PARP inhibitor alone is not recommended as treatment of recurrence 〔ASCO-PARP High, Strong〕
-      ・Niraparib alone for HRD-positive disease after three or more regimens, when platinum is not feasible 〔JSGO C, 2〕
-      ・US licences for PARP inhibitor treatment were withdrawn in 2022 and 2023
+      ・Niraparib alone is an option for HRD-positive disease after three or more regimens when platinum is unsuitable 〔JSGO C, 2〕
+      ・US licences for PARP inhibitor monotherapy in recurrence were withdrawn in 2022 and 2023
       ~ SOLO3 {pmid 32073956}
       - ARIEL4 {pmid 35298906}
   Platinum-resistant recurrence
     branch: PR
-    Relapse within 6 months of the last platinum dose, or progression during platinum 〔JSGO〕 〔NCCN 2A〕 〔ASCO-REC〕
-      ・Platinum intolerance, early symptomatic relapse after platinum or patient preference also lead to treatment without platinum 〔PAGA II–IV, A〕 〔ESMO II–IV, A〕
-    Early palliative care 〔PAGA I, A〕 〔ESMO I, A〕
+    Relapse occurs within 6 months of the last platinum dose, or during platinum therapy 〔JSGO〕 〔NCCN 2A〕 〔ASCO-REC〕
+      ・Platinum hypersensitivity or unsuitability, early symptomatic relapse after platinum, or patient preference also warrant non-platinum treatment 〔PAGA II–IV, A〕 〔ESMO II–IV, A〕
+    Early palliative care is integrated alongside systemic therapy 〔PAGA I, A〕 〔ESMO I, A〕
     ① High-grade serous carcinoma with FRα in 75% or more of tumour cells at 2+ or 3+ intensity, after one to three lines: mirvetuximab soravtansine 〔KSGO-5.1 I, A〕 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO-REC High, Strong〕
-      ・EU and US licences
-      ° Toxicity of note: blurred vision and keratopathy, with lubricating eye drops and regular eye examinations
+      ・Mirvetuximab soravtansine holds EU and US licences
+      ° Toxicity of note: blurred vision and keratopathy occur, requiring lubricating eye drops and regular eye examinations
     + MIRASOL {pmid 38055253}
     ② No prior bevacizumab and no contraindication: bevacizumab with weekly paclitaxel, pegylated liposomal doxorubicin or topotecan 〔JSGO B, 2〕 〔PAGA I, A〕 〔ESMO I, A〕 〔ESGO I, A〕 〔NCCN 2A, preferred〕 〔ASCO-REC Moderate, Strong〕
-      ・After prior bevacizumab, a single agent with or without bevacizumab 〔JSGO C, 2〕
+      ・After prior bevacizumab, a single agent with or without bevacizumab is an option 〔JSGO C, 2〕
       ・Weekly paclitaxel is the preferred partner 〔ESGO II, A〕
     ~ AURELIA {pmid 24637997}
-    ③ Weekly paclitaxel, pegylated liposomal doxorubicin, topotecan or gemcitabine as a single agent 〔JSGO B, 2〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, A〕 〔NCCN 2A, preferred〕
-      ・Pegylated liposomal doxorubicin 〔ASCO-REC High, Strong〕
-      ・Paclitaxel 〔ASCO-REC Moderate, Strong〕
-      ・Gemcitabine 〔ASCO-REC Moderate, Conditional〕
+    ③ Weekly paclitaxel 〔ASCO-REC Moderate, Strong〕, pegylated liposomal doxorubicin 〔ASCO-REC High, Strong〕, gemcitabine 〔ASCO-REC Moderate, Conditional〕 or topotecan as a single agent 〔JSGO B, 2〕 〔PAGA I, B〕 〔ESMO I, B〕 〔ESGO I, A〕 〔NCCN 2A, preferred〕
       ・Irinotecan is licensed in Japan for platinum-resistant disease
-      ・Supportive care alone when the expected benefit of chemotherapy is limited 〔JSGO C, 2〕 〔ESGO III, A〕
+      ・Supportive care alone is appropriate when the expected benefit of chemotherapy is limited 〔JSGO C, 2〕 〔ESGO III, A〕
     ~ Gordon 2001 {pmid 11454878}
     - Mutch 2007 {pmid 17602086}
     ④ Relacorilant with nab-paclitaxel 〔NCCN 2A, preferred〕 〔ASCO-REC Moderate, Conditional〕
-      ・Up to three prior lines including bevacizumab, with no corticosteroid premedication 〔NCCN 2A〕
+      ・This regimen is used after up to three prior lines including bevacizumab, with no corticosteroid premedication 〔NCCN 2A〕
     + ROSELLA {pmid 40473448}
     ⑤ HER2 IHC 3+ or 2+: trastuzumab deruxtecan 〔KSGO-5.1 III, C〕 〔NCCN 2A, useful in certain circumstances〕
-      ・US accelerated approval for HER2 IHC 3+ solid tumours
-    ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials]
-    ※ PD-L1 CPS 1 or more: pembrolizumab with weekly paclitaxel, with or without bevacizumab 〔NCCN 2A, useful in certain circumstances〕
-      ・US licence of February 2026, after one or two prior lines
-      ・No recommendation pending the full report 〔ASCO-REC〕
+      ・It holds accelerated US approval for HER2 IHC 3+ solid tumours
+      ° Toxicity of note: interstitial lung disease or pneumonitis with trastuzumab deruxtecan, requiring regular monitoring including CT surveillance and prompt corticosteroid treatment for suspected cases
+    ~ DESTINY-PanTumor02 [t-destiny-pantumor02--tumour-agnostic-basket-trials] {pmid 37870536}
+    ※ PD-L1 combined positive score (CPS) 1 or more: pembrolizumab with weekly paclitaxel, with or without bevacizumab 〔NCCN 2A, useful in certain circumstances〕
+      ・This regimen holds a US licence from February 2026 after one or two prior lines
+      ・No guideline recommendation is assigned pending the full report 〔ASCO-REC〕
       + KEYNOTE-B96 {pmid 41974150}
-    ※ Pembrolizumab for dMMR, MSI-H or TMB of 10 mut/Mb or more, and dostarlimab for dMMR or MSI-H 〔NCCN 2A, useful in certain circumstances〕
-    ※ Platinum rechallenge after a non-platinum regimen, when there was no progression during platinum 〔PAGA III, B〕 〔ESMO III, B〕
-    ※ No surgery, except for a resectable solitary lesion or symptom relief 〔JSGO C, 2 against〕
+    ※ Pembrolizumab is an option for dMMR, MSI-H or TMB of 10 or more mutations per megabase, and dostarlimab for dMMR or MSI-H 〔NCCN 2A, useful in certain circumstances〕
+    ※ Tumour-agnostic targeted options apply to NTRK fusions (larotrectinib, entrectinib or repotrectinib), RET fusions (selpercatinib) and BRAF V600E mutations (dabrafenib with trametinib) 〔NCCN 2A〕
+    ※ Platinum rechallenge after a non-platinum regimen is an option when there was no progression during platinum 〔PAGA III, B〕 〔ESMO III, B〕
+    ※ Surgery is not recommended, except for a resectable solitary lesion or symptom relief 〔JSGO C, 2 against〕
 
 off:
   GOG 3026 {pmid 41385758} | No licence or recommendation: ribociclib with letrozole in low-grade serous carcinoma is in no guideline read, and the trial is single-arm

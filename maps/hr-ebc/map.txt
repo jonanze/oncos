@@ -20,6 +20,10 @@
 #   removed by Jonan on 2026-11-14, with every statement that rested on it alone. Tag order PAGA, ESMO, ASCO, NCCN,
 #   St Gallen. S-1 (POTENT) left the map with JBCS. Capecitabine for residual disease stays as one ※ line on its restriction
 #   to triple-negative disease
+# Provenance moved from body (2026-12-25): OPTIMA Prosigna result was reported as a congress abstract. EBCTCG 2012
+#   reported ~30% relative reduction in recurrence and 20 to 25% in mortality (kept on card). St Gallen 2025 panel vote:
+#   about two thirds favoured chemotherapy for four positive nodes with a low recurrence score; many panellists set a
+#   higher threshold for chemotherapy when an adjuvant CDK4/6 inhibitor is an option
 # Tags give the grade as printed, evidence first and strength second, on the statement the guideline graded:
 #   〔PAGA level, grade〕 Pan-Asian adapted ESMO guideline 2024 (Park, ESMO Open 2024;9:102974)
 #   〔ESMO level, grade〕 ESMO early breast cancer guideline 2026 (Trapani, Ann Oncol 2026, journal pre-proof accepted
@@ -51,29 +55,29 @@ branch: ADD | Added to endocrine therapy | violet
 branch: EXT | Beyond 5 years | sand
 
 band: Receptors, risk and genomic assays
-  ① ER, PgR, HER2, grade and Ki-67 are assessed on every tumour 〔PAGA I, A〕 〔ESMO I, A〕
+  ① ER, PgR, HER2, grade and Ki-67 assessed on every tumour 〔PAGA I, A〕 〔ESMO I, A〕
   ② ER of 1% or more is positive 〔NCCN〕, and endocrine therapy is indicated 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 2A〕
-  ※ In ER-low disease (1 to 10%) the benefit of endocrine therapy is smaller, and the decision is individual 〔NCCN〕, although endocrine therapy remains the norm 〔St Gallen〕
-    ・ER-low disease can resemble triple-negative disease and is treated in a similar way 〔ESMO〕
+  ※ In ER-low disease (1 to 10%) the benefit of endocrine therapy is smaller and the decision is individual 〔NCCN〕, although endocrine therapy remains the norm 〔St Gallen〕
+    ・ER-low disease can resemble triple-negative disease and is treated similarly 〔ESMO〕
     ・Omission of endocrine therapy may be associated with worse overall survival, particularly with residual disease after neoadjuvant therapy or ER of 6 to 10% 〔ESMO〕
     ・The decision becomes individual when ER and PgR are below 5% 〔ASCO High, Strong〕
   ③ Luminal A-like tumours do not need chemotherapy unless the disease burden is high, and luminal B-like tumours receive chemotherapy followed by endocrine therapy 〔PAGA I, A〕
-    ・A reduction of 3 to 5% in the absolute risk of distant recurrence is the minimum for a routine recommendation of chemotherapy 〔St Gallen〕
-  ④ A gene expression assay guides the decision when the indication for chemotherapy is uncertain 〔PAGA I, B〕 〔ESMO I, B〕 〔NCCN 1〕
-    ・Before menopause, the assay can be recommended in node-negative disease, and its result is discussed individually with one to three positive nodes 〔ESMO I, B〕
-    ・Assays are not routinely used or widely accessible across Asia, and are not reimbursed in Singapore 〔PAGA〕
+    ・A reduction of 3 to 5% in the absolute risk of distant recurrence is the minimum for routine chemotherapy 〔St Gallen〕
+  ④ Gene expression assay when the indication for chemotherapy is uncertain 〔PAGA I, B〕 〔ESMO I, B〕 〔NCCN 1〕
+    ・Before menopause, the assay can be recommended in node-negative disease, and discussed individually with one to three positive nodes 〔ESMO I, B〕
+    ・Assays are not routinely accessible across Asia and are not reimbursed in Singapore 〔PAGA〕
     ・No assay is preferred over another, and RSClin is preferred to the recurrence score alone 〔ASCO〕
-  ※ With high clinical risk and low 70-gene risk, chemotherapy gave no benefit above age 50, and a small benefit at age 50 or younger 〔NCCN〕
+  ※ With high clinical risk and low 70-gene risk, chemotherapy gave no benefit above age 50 and a small benefit at age 50 or younger 〔NCCN〕
     ~ MINDACT {pmid 27557300}
-  ※ In high clinical-risk disease with 0 to 9 positive nodes above age 40, chemotherapy directed by the Prosigna score was non-inferior to chemotherapy for all (congress abstract) 〔ESMO〕 〔ASCO〕
+  ※ In high clinical-risk disease with 0 to 9 positive nodes above age 40, chemotherapy directed by the Prosigna score was non-inferior to chemotherapy for all 〔ESMO〕 〔ASCO〕
     ~ OPTIMA [t-optima]
-  ⑤ Germline BRCA1/2 testing is offered to patients who meet national criteria and to candidates for adjuvant olaparib 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕
+  ⑤ Germline BRCA1/2 testing for patients meeting national criteria and candidates for adjuvant olaparib 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕
     ・Testing is favoured for diagnosis at age 50 or younger, male breast cancer and a strong family history 〔St Gallen〕
-  ⑥ Menopausal status is established before endocrine therapy is chosen, with oestradiol and FSH where it is in doubt 〔PAGA V, A〕 〔ESMO V, A〕
-    ・Under age 60, amenorrhoea after chemotherapy or on tamoxifen needs serial oestradiol and FSH in the postmenopausal range before an aromatase inhibitor is given without ovarian function suppression 〔NCCN〕
+  ⑥ Menopausal status confirmed before endocrine therapy, with oestradiol and FSH when uncertain 〔PAGA V, A〕 〔ESMO V, A〕
+    ・Under age 60, amenorrhoea after chemotherapy or on tamoxifen requires serial oestradiol and FSH in the postmenopausal range before giving an aromatase inhibitor alone 〔NCCN〕
 
 band: Chemotherapy regimens
-  ① Higher risk: an anthracycline followed by a taxane 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕, given dose-dense with G-CSF 〔PAGA I, B〕 〔NCCN 1, preferred〕
+  ① Higher risk: anthracycline followed by taxane 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕, dose-dense with G-CSF 〔PAGA I, B〕 〔NCCN 1, preferred〕
     ・Adding an anthracycline to taxane-based chemotherapy may be considered with higher genomic risk, with inconsistent results 〔ESMO〕
   + INT 0148 (CALGB 9344) {pmid 12637460}
   ~ NSABP B-28 {pmid 15897552}
@@ -81,7 +85,7 @@ band: Chemotherapy regimens
   + INT C9741 (CALGB 9741) {pmid 12668651}
   + EBCTCG 2019 {pmid 30739743}
   ※ Dose-dense AC is doxorubicin 60 mg/m² and cyclophosphamide 600 mg/m² every 14 days for four cycles, followed by paclitaxel 175 mg/m² every 14 days for four cycles or 80 mg/m² weekly for 12 weeks 〔NCCN〕
-  ※ Adjuvant chemotherapy reduces the relative risk of recurrence by 30% and of death by 20 to 25% 〔ESMO〕
+  ※ Adjuvant chemotherapy reduces both recurrence and breast cancer mortality 〔ESMO〕
     + EBCTCG 2012 {pmid 22152853}
   ② Lower risk, or cardiac risk: docetaxel 75 mg/m² and cyclophosphamide 600 mg/m² (TC) every 21 days for four to six cycles 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
   + US Oncology 9735 {pmid 17135639}
@@ -90,68 +94,65 @@ band: Chemotherapy regimens
   ※ An anthracycline is favoured above a 25% estimated 10-year risk of breast cancer death and avoided below 20% 〔ASCO〕
     ・A non-anthracycline regimen is favoured for node-negative disease with a recurrence score of 26 to 30, and an anthracycline with a taxane for node-positive disease or a score above 30 〔St Gallen〕
     + EBCTCG 2023 {pmid 37061269}
-  ③ Fit older patients: a standard multidrug regimen 〔PAGA II, B〕 after geriatric assessment 〔PAGA II, A〕 〔ESMO III, A〕
-    ・Adjuvant chemotherapy is not routinely recommended in older patients with HR-positive, HER2-negative disease, including those with high genomic risk 〔ESMO I, D〕
-    ・Adjuvant chemotherapy can be considered for carefully selected fit patients with high-risk disease after geriatric assessment 〔ESMO III, B〕
+  ③ Fit older patients with high-risk disease: geriatric assessment 〔PAGA II, A〕 〔ESMO III, A〕, then a standard multidrug regimen 〔PAGA II, B〕 〔ESMO III, B〕
+    ・Adjuvant chemotherapy is not routinely recommended in older patients with HR-positive, HER2-negative disease, even with high genomic risk 〔ESMO I, D〕
   ※ Adjuvant chemotherapy starts within 4 to 6 weeks 〔ESMO IV, A〕 or 8 weeks 〔ASCO Low, Conditional〕 of surgery, and no later than 12 weeks 〔ESMO〕 〔ASCO〕
-  ※ Endocrine therapy follows chemotherapy and is not given with it 〔NCCN〕
-  ° Toxicity of note: neuropathy with taxanes 〔NCCN〕
+  ※ Endocrine therapy starts after chemotherapy and is not given concurrently 〔NCCN〕
+  ° Toxicity of note: neuropathy occurs with taxanes 〔NCCN〕
 
 course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
   Postmenopausal after primary surgery: chemotherapy or not
     branch: POST
-    ① Node-negative, recurrence score 25 or less: endocrine therapy without chemotherapy 〔ESMO〕 〔NCCN 1〕
+    ① Node-negative, recurrence score 25 or less: endocrine therapy alone 〔ESMO〕 〔NCCN 1〕
     ~ TAILORx {pmid 29860917}
-    ② One to three positive nodes, recurrence score 25 or less: endocrine therapy without chemotherapy 〔ESMO〕 〔NCCN 1〕
+    ② One to three positive nodes, recurrence score 25 or less: endocrine therapy alone 〔ESMO〕 〔NCCN 1〕
     ~ RxPONDER {pmid 34914339}
-    ③ Recurrence score 26 or more, or four or more positive nodes: chemotherapy followed by endocrine therapy 〔PAGA I, A〕 〔NCCN 1〕
-      ・With up to nine positive nodes, a validated genomic assay is recommended to individualise the decision on chemotherapy 〔ESMO I, A〕
-      ・Data for omitting chemotherapy on a genomic assay are limited with four to nine positive nodes 〔ESMO〕
-      ・With four nodes and a low recurrence score, about two thirds of the panel favoured chemotherapy 〔St Gallen〕
+    ③ Recurrence score 26 or more, or four or more positive nodes: chemotherapy then endocrine therapy 〔PAGA I, A〕 〔NCCN 1〕
+      ・With up to nine positive nodes, a validated genomic assay is recommended to individualise the decision 〔ESMO I, A〕
+      ・Evidence for omitting chemotherapy using a genomic assay is limited with four to nine positive nodes 〔ESMO〕
     ~ Paik et al. {pmid 16720680}
     ※ At age 70 or older with a high genomic grade index, chemotherapy added to endocrine therapy did not improve overall survival 〔ASCO〕
       - ASTER 70s {pmid 40752909}
     next: Adjuvant endocrine therapy
   Premenopausal after primary surgery: chemotherapy or not
     branch: PRE
-    ① Node-negative, recurrence score 15 or less: endocrine therapy without chemotherapy 〔NCCN 2A〕
-    ② Node-negative, recurrence score 16 to 25: chemotherapy followed by endocrine therapy, or ovarian function suppression with endocrine therapy 〔NCCN 2A〕
-      ・Endocrine therapy alone is limited to a score of 12, and above it ovarian function suppression comes first, with chemotherapy added as the risk rises 〔St Gallen〕
+    ① Node-negative, recurrence score 15 or less: endocrine therapy alone 〔NCCN 2A〕
+    ② Node-negative, recurrence score 16 to 25: chemotherapy then endocrine therapy, or ovarian function suppression with endocrine therapy 〔NCCN 2A〕
+      ・Endocrine therapy alone is limited to a score of 12, and above it ovarian function suppression comes first, with chemotherapy added as risk rises 〔St Gallen〕
     ~ TAILORx {pmid 29860917}
-    ③ One to three positive nodes, recurrence score 25 or less: chemotherapy followed by endocrine therapy, or ovarian function suppression with endocrine therapy 〔NCCN 2A〕
+    ③ One to three positive nodes, recurrence score 25 or less: chemotherapy then endocrine therapy, or ovarian function suppression with endocrine therapy 〔NCCN 2A〕
       ・Premenopausal node-positive disease is high clinical risk, and chemotherapy is considered 〔PAGA I, A〕
       ・Ovarian function suppression and chemotherapy are favoured together 〔St Gallen〕
     ~ RxPONDER {pmid 34914339}
-    ④ Recurrence score 26 or more 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕, or four or more positive nodes 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕: chemotherapy followed by endocrine therapy
-    ※ The benefit of chemotherapy at lower scores may reflect the ovarian suppression it induces 〔ESMO〕 〔NCCN〕
-    ※ Under age 35, both ovarian function suppression and chemotherapy are strongly favoured 〔St Gallen〕
+    ④ Recurrence score 26 or more 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 2A〕, or four or more positive nodes 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN 1〕: chemotherapy then endocrine therapy
+    ※ The benefit of chemotherapy at lower scores may be due to induced ovarian suppression 〔ESMO〕 〔NCCN〕
+    ※ Under age 35, ovarian function suppression and chemotherapy are both strongly favoured 〔St Gallen〕
     next: Adjuvant endocrine therapy
   Neoadjuvant systemic therapy
     branch: NEO
-    ① Chemotherapy indicated: the adjuvant regimen given before surgery 〔ESMO〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕
-      ・The indications are a larger tumour or clinical nodal involvement 〔ESMO〕 〔ASCO Moderate, Conditional〕 〔NCCN〕, and inoperable disease, a wish for a smaller operation or a delay to surgery 〔ASCO Moderate, Conditional〕 〔NCCN〕
-    ※ Survival is the same with neoadjuvant and adjuvant chemotherapy 〔ASCO〕
+    ① Chemotherapy indicated: adjuvant regimen given before surgery 〔ESMO〕 〔ASCO Moderate, Strong〕 〔NCCN 2A〕
+      ・Indications include a larger tumour, clinical nodal involvement 〔ESMO〕 〔ASCO Moderate, Conditional〕 〔NCCN〕, inoperable disease, breast conservation or delayed surgery 〔ASCO Moderate, Conditional〕 〔NCCN〕
+    ※ Survival is equivalent with neoadjuvant and adjuvant chemotherapy 〔ASCO〕
       - NSABP B-18 and B-27 {pmid 18258986}
       - EBCTCG 2018 {pmid 29242041}
-    ※ Pathological complete response is uncommon 〔ESMO〕, and it is less prognostic than in other subtypes 〔NCCN〕 〔St Gallen〕
+    ※ Pathological complete response is uncommon 〔ESMO〕 and is less prognostic than in other subtypes 〔NCCN〕 〔St Gallen〕
       * CTNeoBC {pmid 24529560}
-    ② Postmenopausal, no indication for chemotherapy: a neoadjuvant aromatase inhibitor is an option 〔ESMO〕 〔ASCO Moderate, Conditional〕 〔NCCN 2A〕
-      ・The duration is 4 to 6 months 〔ASCO〕 〔NCCN〕
+    ② Postmenopausal, no indication for chemotherapy: neoadjuvant aromatase inhibitor for 4 to 6 months as an option 〔ESMO〕 〔ASCO Moderate, Conditional〕 〔NCCN 2A〕
     + Spring 2016 meta-analysis {pmid 27367583}
     + P024 [t-p024]
     ~ ACOSOG Z1031 {pmid 21555689}
     ※ In premenopausal women, neoadjuvant endocrine therapy is not routinely offered outside a trial unless chemotherapy is contraindicated 〔ASCO Moderate, Conditional〕
       ・Preoperative endocrine therapy with ovarian function suppression is an option 〔NCCN〕
       - NEST {pmid 32460816}
-    ※ With ER below 10% in stage II or III disease, neoadjuvant chemotherapy can follow triple-negative protocols with pembrolizumab 〔ASCO Moderate, Strong〕 〔St Gallen〕
+    ※ With ER below 10% in stage II or III disease, neoadjuvant chemotherapy can use triple-negative regimens with pembrolizumab 〔ASCO Moderate, Strong〕 〔St Gallen〕
       ~ KEYNOTE-756 {pmid 39838117}
-    ※ A gene expression assay on the core biopsy can inform the choice between chemotherapy and endocrine therapy 〔ASCO Moderate, Conditional〕 〔NCCN〕
+    ※ A gene expression assay on the core biopsy can help decide between chemotherapy and endocrine therapy 〔ASCO Moderate, Conditional〕 〔NCCN〕
     ※ Neoadjuvant therapy starts promptly after staging, ideally within 2 to 4 weeks 〔ESMO V, A〕
-    ※ With medical inoperability or limited life expectancy, primary endocrine therapy or watch and wait can be considered 〔ESMO V, C〕
+    ※ With medical inoperability or limited life expectancy, primary endocrine therapy or observation can be considered 〔ESMO V, C〕
     next: Adjuvant endocrine therapy
   Adjuvant endocrine therapy
     branch: ET
-    ① Postmenopausal: an aromatase inhibitor for 5 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕, tamoxifen for 2 to 3 years followed by an aromatase inhibitor 〔PAGA I, A〕 〔ESMO〕 〔ASCO High, Strong〕 〔NCCN 1〕, or an aromatase inhibitor for 2 to 3 years followed by tamoxifen 〔ESMO〕 〔NCCN 1〕
+    ① Postmenopausal: aromatase inhibitor for 5 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕, tamoxifen for 2 to 3 years then aromatase inhibitor 〔PAGA I, A〕 〔ESMO〕 〔ASCO High, Strong〕 〔NCCN 1〕, or aromatase inhibitor for 2 to 3 years then tamoxifen 〔ESMO〕 〔NCCN 1〕
     ~ ATAC {pmid 12090977}
     ~ BIG 1-98 {pmid 16382061}
     - FATA-GIM3 {pmid 29482983}
@@ -159,18 +160,17 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
     ※ Anastrozole, letrozole and exemestane have similar efficacy 〔ASCO〕 〔NCCN〕
       - NCIC CTG MA.27 {pmid 23358971}
       - FACE {pmid 28113032}
-    ② Postmenopausal, lower risk, or an aromatase inhibitor not tolerated or contraindicated: tamoxifen for 5 years 〔PAGA I, A〕 〔ESMO I, B〕 〔ASCO High, Strong〕 〔NCCN 1〕
-      ・Tamoxifen alone is limited to patients who decline or cannot take an aromatase inhibitor 〔NCCN〕
+    ② Postmenopausal, lower risk, or aromatase inhibitor contraindicated, unsuitable or declined: tamoxifen for 5 years 〔PAGA I, A〕 〔ESMO I, B〕 〔ASCO High, Strong〕 〔NCCN 1〕
       ・Significant osteoporosis is a further reason for tamoxifen 〔ASCO〕
-      ・Giredestrant for 5 years is a further option in high-risk disease in place of standard endocrine therapy 〔ESMO I, B〕, or when an aromatase inhibitor is contraindicated, declined or not tolerated 〔NCCN 2A〕
+      ・Giredestrant for 5 years is an alternative in high-risk disease 〔ESMO I, B〕, and when an aromatase inhibitor is contraindicated, unsuitable or declined 〔NCCN 2A〕
     + EBCTCG 2011 {pmid 21802721}
     ~ lidERA (BC) [t-lidera]
-    ③ Premenopausal, low risk, such as luminal A-like stage I disease: tamoxifen for 5 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕
+    ③ Premenopausal, low risk (such as luminal A-like stage I): tamoxifen for 5 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕
     ④ Premenopausal, higher risk: ovarian function suppression with an aromatase inhibitor 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕, or with tamoxifen 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕 〔NCCN 1〕
-      ・Higher risk means young age, grade 3 disease or positive nodes 〔NCCN〕 〔St Gallen〕, or an estimated 10-year risk of breast cancer death above 10% 〔ASCO〕
-      ・The aromatase inhibitor gives the greater benefit 〔ESMO〕 and is preferred, with a change to tamoxifen for toxicity 〔ASCO High, Strong〕
-      ・Giredestrant with ovarian function suppression for 5 years is a further option in high-risk disease in place of standard endocrine therapy 〔ESMO I, B〕, or when tamoxifen or an aromatase inhibitor, with or without ovarian function suppression, is not tolerated 〔NCCN 2A〕
-      ・Giredestrant alone before menopause has no safety data on symptomatic ovarian cysts 〔NCCN〕
+      ・Higher risk includes young age, grade 3 disease or positive nodes 〔NCCN〕 〔St Gallen〕, and an estimated 10-year breast cancer mortality risk above 10% 〔ASCO〕
+      ・The aromatase inhibitor provides greater recurrence reduction 〔ESMO〕 and is preferred, switching to tamoxifen for toxicity 〔ASCO High, Strong〕
+      ・Giredestrant with ovarian function suppression for 5 years is an alternative in high-risk disease 〔ESMO I, B〕, and when standard endocrine therapy is unsuitable 〔NCCN 2A〕
+      ・Giredestrant alone before menopause has no safety data regarding symptomatic ovarian cysts 〔NCCN〕
     ~ TEXT & SOFT {pmid 24881463}
     ~ SOFT {pmid 25495490}
     ~ EBCTCG 2022 {pmid 35123662}
@@ -178,56 +178,53 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
     ~ lidERA (BC) [t-lidera]
     ※ Ovarian function suppression lasts 5 years, with a minimum of 2 years 〔NCCN〕
       ・Extension beyond 5 years is unproven 〔ASCO〕 〔NCCN〕 but may reduce recurrence further 〔St Gallen〕
-    ※ A GnRH agonist, such as goserelin 3.6 mg every 4 weeks or 10.8 mg every 12 weeks, starts before or with chemotherapy 〔NCCN〕, or after it in patients who remain premenopausal 〔ESMO〕 〔NCCN〕
+    ※ A GnRH agonist, such as goserelin 3.6 mg every 4 weeks or 10.8 mg every 12 weeks, starts before or with chemotherapy 〔NCCN〕, or after it in patients remaining premenopausal 〔ESMO〕 〔NCCN〕
       ~ ASTRRA {pmid 37607321}
-    ※ High risk for giredestrant means node-positive disease, or node-negative disease over 1 cm with grade 3, a Ki-67 of 20% or more or a high-risk genomic signature 〔ESMO〕 〔NCCN〕
-      ・Follow-up of lidERA is short 〔NCCN〕
-      ・Giredestrant has not been studied with a CDK4/6 inhibitor 〔ESMO〕, nor in place of one in patients eligible for it 〔NCCN〕
-      ・Giredestrant has no EMA licence 〔ESMO〕, and has held an FDA licence since November 2026 for stage I to III disease at intermediate or high risk
-    ° Toxicity of note: fractures with aromatase inhibitors, and thrombosis and endometrial cancer with tamoxifen 〔ASCO〕
+    ※ High risk for giredestrant means node-positive disease, or node-negative disease over 1 cm with grade 3, Ki-67 of 20% or more or a high-risk genomic signature 〔ESMO〕 〔NCCN〕
+      ・Follow-up in lidERA is short 〔NCCN〕
+      ・Giredestrant has not been studied with a CDK4/6 inhibitor 〔ESMO〕, nor in place of one in eligible patients 〔NCCN〕
+      ・Giredestrant has no EU licence 〔ESMO〕, and has held a US licence since November 2026 for stage I to III disease at intermediate or high risk
+    ° Toxicity of note: fractures occur with aromatase inhibitors, and venous thromboembolism and endometrial cancer with tamoxifen 〔ASCO〕
     next: Treatment added to endocrine therapy in higher-risk disease
   Treatment added to endocrine therapy in higher-risk disease
     branch: ADD
-    ① Germline BRCA1/2 variant with four or more positive nodes, or with residual disease after neoadjuvant chemotherapy and a CPS+EG score of 3 or more: olaparib 300 mg twice daily for 1 year with endocrine therapy 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
+    ① Germline BRCA1/2 variant with four or more positive nodes, or residual disease after neoadjuvant chemotherapy and CPS+EG score of 3 or more: olaparib 300 mg twice daily for 1 year with endocrine therapy 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO Moderate, Strong〕 〔NCCN 1, preferred〕
       ・Germline PALB2 variants are treated in the same way 〔ASCO Moderate, Strong〕 〔St Gallen〕
-      ・Olaparib is reasonable for selected high-risk patients outside the OlympiA criteria 〔ASCO〕
-      ・Olaparib is not given with a CDK4/6 inhibitor 〔ESMO V, E〕, including abemaciclib 〔PAGA V, A〕
-      ・In selected high-risk disease, olaparib followed by a CDK4/6 inhibitor may be considered 〔PAGA V, A〕 〔ESMO V, C〕, with priority for olaparib 〔ASCO〕
-      ・The best sequence of olaparib and a CDK4/6 inhibitor is unknown 〔NCCN〕
+      ・Olaparib is reasonable for high-risk patients outside the OlympiA criteria 〔ASCO〕
+      ・Olaparib is not given concurrently with a CDK4/6 inhibitor 〔ESMO V, E〕, including abemaciclib 〔PAGA V, A〕
+      ・In high-risk disease, olaparib followed by a CDK4/6 inhibitor may be considered 〔PAGA V, A〕 〔ESMO V, C〕, prioritising olaparib 〔ASCO〕
+      ・The optimal sequence of olaparib and a CDK4/6 inhibitor is unknown 〔NCCN〕
     + OlympiA {pmid 34081848}
-    ② Four or more positive nodes, or one to three with grade 3 disease, a tumour of 5 cm or more, or a Ki-67 of 20% or more: abemaciclib 150 mg twice daily for 2 years 〔PAGA I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-      ・The indication is stage III or high-risk stage II disease, before or after menopause 〔ESMO I, A〕
+    ② Four or more positive nodes, or one to three with grade 3, tumour 5 cm or more, or Ki-67 of 20% or more: abemaciclib 150 mg twice daily for 2 years 〔PAGA I, A〕 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
     + monarchE {pmid 32954927}
-    ③ Any positive node other than micrometastasis, or a node-negative tumour over 5 cm, or a node-negative tumour of 2 to 5 cm with grade 3 disease or with grade 2 disease and either a Ki-67 of 20% or more or high genomic risk: ribociclib 400 mg daily on days 1 to 21 of 28 for 3 years, with an aromatase inhibitor 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
-      ・The indication is high-risk stage II or III disease, before or after menopause 〔ESMO I, A〕
+    ③ Node-positive (excluding micrometastasis) or high-risk node-negative disease: ribociclib 400 mg daily on days 1 to 21 of 28 for 3 years with an aromatase inhibitor 〔ASCO High, Strong〕 〔NCCN 1, preferred〕
+      ・High-risk node-negative means over 5 cm, or 2 to 5 cm with grade 3, or grade 2 with Ki-67 of 20% or more or high genomic risk 〔NCCN〕
+      ・Both CDK4/6 inhibitors apply to high-risk stage II or III disease before or after menopause 〔ESMO I, A〕
       ・Ribociclib is not licensed for early breast cancer in Japan or Korea 〔PAGA〕
-      ・Before menopause, ribociclib is given with ovarian function suppression 〔NCCN〕, and never with tamoxifen, for the risk of QTc prolongation 〔ASCO〕
+      ・Before menopause, ribociclib is given with ovarian function suppression 〔NCCN〕 and never with tamoxifen because of QTc prolongation risk 〔ASCO〕
       ・Ribociclib is also considered after a pathological complete response 〔NCCN〕
     ~ NATALEE {pmid 38507751}
     ※ Treatment starts after surgery, chemotherapy and radiotherapy 〔ASCO〕 〔NCCN〕, typically within 2 to 12 weeks 〔ASCO〕
-    ※ When both drugs are indicated, abemaciclib is favoured for its shorter course and its overall survival benefit 〔ASCO〕
+    ※ When both drugs are indicated, abemaciclib is favoured for its shorter course and overall survival benefit 〔ASCO〕
       ・Abemaciclib and ribociclib are equally preferred 〔NCCN 1, preferred〕
     ※ A CDK4/6 inhibitor is recommended above a 25% estimated 10-year risk of breast cancer death, considered at 10 to 25% and not recommended below 10% 〔ASCO〕
       ・In node-negative disease, support is strong with a high-risk genomic signature 〔St Gallen〕
     ※ A CDK4/6 inhibitor does not replace indicated chemotherapy 〔ASCO〕
-      ・Many panellists set a higher threshold for chemotherapy when a CDK4/6 inhibitor is an option 〔St Gallen〕
-    ※ Palbociclib did not improve invasive disease-free survival after primary surgery or in residual disease after neoadjuvant chemotherapy, and is not a standard option 〔ASCO〕 〔NCCN〕
+    ※ Palbociclib did not improve invasive disease-free survival after primary surgery or for residual disease after neoadjuvant chemotherapy and is not standard 〔ASCO〕 〔NCCN〕
       - PALLAS {pmid 33460574}
       - PENELOPE-B {pmid 33793299}
-    ※ Capecitabine for residual disease after neoadjuvant chemotherapy is limited to triple-negative disease 〔NCCN〕, and adjuvant capecitabine is not recommended in HR+ disease 〔ASCO Moderate, Strong〕
+    ※ Capecitabine for residual disease after neoadjuvant chemotherapy is limited to triple-negative disease 〔NCCN〕, and is not recommended in HR-positive disease 〔ASCO Moderate, Strong〕
       - CREATE-X {pmid 28564564}
-    ° Toxicity of note: diarrhoea and venous thromboembolism with abemaciclib, with more thromboembolism alongside tamoxifen 〔ASCO〕 〔NCCN〕
+    ° Toxicity of note: diarrhoea and venous thromboembolism occur with abemaciclib, with higher thromboembolism risk alongside tamoxifen 〔ASCO〕 〔NCCN〕
     next: Endocrine therapy beyond 5 years
   Endocrine therapy beyond 5 years
     branch: EXT
-    ① Low risk, such as T1c N0 grade 2 disease: endocrine therapy stops at 5 years 〔ASCO High, Strong〕 〔St Gallen〕
-    ② Higher risk, postmenopausal: an aromatase inhibitor for a further 2 to 5 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕
-      ・A total of 7 to 8 years is sufficient for most high-risk patients 〔PAGA I, A〕
+    ① Low risk (such as T1c N0 grade 2): endocrine therapy stops at 5 years 〔ASCO High, Strong〕 〔St Gallen〕
+    ② Higher risk, postmenopausal: aromatase inhibitor for a further 2 to 5 years 〔PAGA I, A〕 〔ESMO I, A〕 〔ASCO High, Strong〕
+      ・A total of 7 to 8 years is sufficient for most high-risk patients 〔PAGA I, A〕, with 10 years favoured for three or more positive nodes 〔St Gallen〕
       - ABCSG-16 / SALSA {pmid 34320285}
       - IDEAL {pmid 28922787}
-      ・The extension is 3 to 5 years, and node-positive disease may benefit from 7.5 to 10 years in total 〔NCCN 2A〕
-      ・After 5 years of tamoxifen, an aromatase inhibitor is given for 5 years 〔NCCN 1〕
-      ・The total is 7 to 8 years with high genomic risk or one positive node, and 10 years with three or more positive nodes 〔St Gallen〕
+      ・Extension is 3 to 5 years, with 7.5 to 10 years total in node-positive disease 〔NCCN 2A〕, and 5 years of an aromatase inhibitor after 5 years of tamoxifen 〔NCCN 1〕
     ~ EBCTCG 2025 {pmid 40783288}
     ~ MA.17 (NCIC CTG) {pmid 14551341}
     - NSABP B-33 {pmid 18332472}
@@ -238,14 +235,14 @@ course: Systemic treatment of stage I to III HR+ HER2- breast cancer | parallel
     + ATLAS {pmid 23219286}
     ※ CTS5, PAM50 ROR and EndoPredict estimate the risk of late recurrence 〔ASCO High, Strong〕
       ・A high Breast Cancer Index (H/I) ratio predicts benefit from extended therapy 〔ASCO High, Strong〕 〔NCCN 2A〕
-      ・The benefit of this test is unknown after ovarian function suppression, a CDK4/6 inhibitor or olaparib 〔NCCN〕
-    ° Toxicity of note: fractures with extended aromatase inhibitor treatment 〔ASCO〕 〔NCCN〕, and endometrial cancer with 10 years of tamoxifen 〔NCCN〕
+      ・The benefit of this assay is unknown after ovarian function suppression, a CDK4/6 inhibitor or olaparib 〔NCCN〕
+    ° Toxicity of note: fracture risk rises with extended aromatase inhibitors 〔ASCO〕 〔NCCN〕, and endometrial cancer risk rises with 10 years of tamoxifen 〔NCCN〕
 
 panel: Bone-modifying agents
-  ① Postmenopausal or on ovarian function suppression, at high risk of relapse: an adjuvant bisphosphonate 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕
+  ① Postmenopausal or on ovarian function suppression, at high risk of relapse: adjuvant bisphosphonate 〔PAGA I, B〕 〔ESMO I, A〕 〔NCCN 2A〕
     ・Bone loss is a further indication 〔ESMO〕
     ・Specific evidence in Asian women is lacking, and bisphosphonates are not routinely used to prevent recurrence in Asia 〔PAGA〕
-    ・The duration is up to 5 years 〔ESMO〕 〔NCCN〕, with at least 3 years 〔ESMO〕
+    ・Duration is 3 to 5 years 〔ESMO〕, up to 5 years 〔NCCN〕
   + EBCTCG 2015 {pmid 26211824}
   ※ Adjuvant denosumab is not recommended to prevent recurrence 〔NCCN〕
     ・Denosumab prevents treatment-related bone loss and fractures, and its effect on recurrence is unclear 〔ESMO〕
@@ -253,29 +250,28 @@ panel: Bone-modifying agents
     ~ ABCSG-18 {pmid 38319865}
 
 panel: Monitoring on endocrine therapy
-  ① Aromatase inhibitor or ovarian function suppression: bone density is measured regularly 〔PAGA I, A〕 〔NCCN〕, and bone loss is treated with a bisphosphonate 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN〕 or denosumab 〔NCCN〕
-  ② Aromatase inhibitor with ovarian function suppression: oestradiol is monitored 〔NCCN〕
-  ③ Tamoxifen: routine transvaginal ultrasound is not recommended 〔PAGA V, D〕 〔NCCN〕
+  ① Aromatase inhibitor or ovarian function suppression: regular bone density monitoring 〔PAGA I, A〕 〔NCCN〕, treating bone loss with a bisphosphonate 〔PAGA I, A〕 〔ESMO I, A〕 〔NCCN〕 or denosumab 〔NCCN〕
+  ② Aromatase inhibitor with ovarian function suppression: oestradiol monitoring 〔NCCN〕
+  ③ Tamoxifen: no routine transvaginal ultrasound 〔PAGA V, D〕 〔NCCN〕
     ・An annual gynaecological examination is recommended 〔PAGA V, C〕
     ・CYP2D6 testing is not recommended, and strong CYP2D6 inhibitors such as fluoxetine and paroxetine are used with caution 〔NCCN〕
   ※ Endocrine therapy starts within 8 weeks of surgery or chemotherapy, with or after radiotherapy 〔ASCO Low, Conditional〕
   ※ Adverse effects and adherence are reviewed at every visit 〔ASCO Moderate, Conditional〕 〔NCCN〕
 
 panel: Men, pregnancy, small tumours and favourable histology
-  ① Men: tamoxifen 〔PAGA IV, A〕 〔ESMO IV, A〕, for 5 to 10 years 〔NCCN 2A〕
-    ・Tamoxifen or an aromatase inhibitor with a GnRH agonist is an option 〔ESMO III, B〕
+  ① Men: tamoxifen 〔PAGA IV, A〕 〔ESMO IV, A〕 for 5 to 10 years 〔NCCN 2A〕
+    ・Tamoxifen or an aromatase inhibitor with a GnRH agonist is an option 〔ESMO III, B〕, and an aromatase inhibitor is never given without a GnRH agonist 〔PAGA IV, A〕 〔NCCN 2A〕
     ・A GnRH agonist may be added in higher-risk disease 〔PAGA IV, B〕
-    ・When tamoxifen is contraindicated, an aromatase inhibitor is given only with a GnRH agonist 〔PAGA IV, A〕 〔NCCN 2A〕
     ・Extended endocrine therapy can be considered in high-risk disease 〔ESMO V, C〕
-    ・Chemotherapy, CDK4/6 inhibitors and olaparib follow the recommendations for women 〔PAGA IV, A〕 〔ESMO V, A〕
+    ・Chemotherapy, CDK4/6 inhibitors and olaparib are the same as for women 〔PAGA IV, A〕 〔ESMO V, A〕
     ・Genetic counselling for germline testing is recommended 〔ESMO V, A〕
-  ② Wish for pregnancy in lower-risk disease: endocrine therapy can be interrupted after 18 to 30 months for up to 2 years and then resumed 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕
+  ② Wish for pregnancy in lower-risk disease: interruption of endocrine therapy after 18 to 30 months for up to 2 years, then resumption 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A〕
     ・Long-term safety is unknown 〔NCCN〕
   ~ POSITIVE {pmid 37133584}
   ※ Fertility preservation is discussed before systemic treatment 〔PAGA V, A〕 〔ESMO V, A〕 〔NCCN〕
-  ③ Pregnancy: chemotherapy can be given in the second and third trimesters up to 35 weeks, and endocrine therapy, CDK4/6 inhibitors and olaparib wait until after delivery 〔NCCN〕
+  ③ Pregnancy: chemotherapy in the second and third trimesters up to 35 weeks, with endocrine therapy, CDK4/6 inhibitors and olaparib deferred until after delivery 〔NCCN〕
   ④ Pure tubular, mucinous or cribriform cancer, node-negative: endocrine therapy for tumours of 3 cm or more, and considered for smaller tumours 〔NCCN 2A〕
-  ⑤ pT1a pN0 disease: endocrine therapy is considered 〔NCCN 2B〕, and chemotherapy is not given 〔St Gallen〕
+  ⑤ pT1a pN0 disease: endocrine therapy considered 〔NCCN 2B〕, without chemotherapy 〔St Gallen〕
 
 off:
   ELPh trial {pmid 22331951} | Cited by no guideline in the set. The statement it supported, a change of endocrine drug for arthralgia, rested on JBCS alone and left the map when Jonan removed JBCS (2026-11-14)
