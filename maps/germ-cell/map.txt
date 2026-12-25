@@ -70,7 +70,7 @@ branch: NS | Non-seminoma | sage
 branch: REL | Relapse and salvage | rose
 
 band: Diagnosis, markers and staging
-  ① Radical orchidectomy through an inguinal incision gives the diagnosis and the pT category, and a scrotal approach is avoided 〔JUA〕 〔ESMO III, A〕 〔EAU Strong〕 〔NCCN 2A〕
+  ① Radical orchidectomy through an inguinal incision establishes the diagnosis and pT category, and a scrotal approach is avoided 〔JUA〕 〔ESMO III, A〕 〔EAU Strong〕 〔NCCN 2A〕
     ・In life-threatening metastatic disease with raised markers, chemotherapy starts before orchidectomy 〔ESMO III, A〕 〔EAU Strong〕 〔NCCN〕
   ② Bilateral testicular ultrasound is performed in every patient with a suspected testicular tumour 〔JUA〕 〔ESMO〕 〔EAU Strong〕 〔NCCN 2A〕
   ③ AFP, hCG and LDH are measured before and after orchidectomy 〔JUA〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 2A〕
@@ -83,7 +83,7 @@ band: Diagnosis, markers and staging
   ⑤ Brain MRI is indicated in poor-risk disease, with multiple lung metastases, a high hCG or neurological symptoms 〔JUA〕 〔ESMO III, A〕 〔EAU Strong〕 〔NCCN〕
     ・The hCG trigger is above 5,000 mIU/mL (5,000 IU/L) 〔EAU〕 〔NCCN〕
     ・In non-seminoma, choriocarcinoma predominance and AFP above 10,000 ng/mL (10,000 µg/L) are further triggers 〔NCCN〕
-  ※ Testis-sparing surgery with frozen section is an option for synchronous bilateral tumours or a solitary testis in experienced centres 〔JUA〕 〔ESMO III, A〕 〔EAU〕 〔NCCN 2A〕
+  ※ Testis-sparing surgery with frozen section is an option for synchronous bilateral tumours or a solitary testis at a specialist centre 〔JUA〕 〔ESMO III, A〕 〔EAU〕 〔NCCN 2A〕
   ※ Contralateral testicular biopsy is not routine, and is discussed with men at high risk of germ cell neoplasia in situ, such as a testicular volume under 12 mL or cryptorchidism 〔ESMO V, C〕 〔EAU Strong〕
   ※ Serum microRNA-371a-3p is not recommended in routine care 〔JUA no recommendation, C〕 〔ESMO III, D〕
     ・The test is not available in Japan, even at the patient's own cost 〔JUA〕
@@ -97,7 +97,7 @@ band: First-line chemotherapy and supportive care
   ② VIP every 21 days with primary G-CSF prophylaxis: etoposide 75 mg/m², ifosfamide 1,200 mg/m² with mesna and cisplatin 20 mg/m² on days 1 to 5 〔ESMO〕 〔EAU〕 〔NCCN〕
   ③ Sperm banking is discussed before treatment 〔JUA〕 〔ESMO II, B〕 〔EAU Strong〕 〔NCCN 2A〕
   ④ Thromboprophylaxis during first-line chemotherapy is an individual decision 〔ESMO III, B〕 〔EAU Weak〕
-  ⑤ Peripheral venous access is used in place of a central venous device 〔ESMO III, A〕 〔EAU Weak〕
+  ⑤ Peripheral venous access is used instead of a central venous device 〔ESMO III, A〕 〔EAU Weak〕
   ※ Primary G-CSF prophylaxis is considered in intermediate- and poor-risk disease 〔ESMO〕
   ※ Filgrastim with BEP-based chemotherapy improved delivery of the planned cycles, with no change in failure-free or overall survival
     ~ Fosså 1998 {pmid 9469362}
@@ -125,7 +125,7 @@ course: Testicular germ cell tumours after orchidectomy | parallel
       * SGCCG risk-adapted studies {pmid 25210015}
     ※ Adjuvant radiotherapy is not recommended 〔JUA 2, B〕 〔ESMO II, D〕 〔EAU Strong〕
       ・Para-aortic radiotherapy of 20 Gy in 10 fractions is an option for patients who decline surveillance 〔NCCN 2A〕
-      ・Radiotherapy is reserved for highly selected patients unsuitable for chemotherapy 〔EAU Strong〕
+      ・Radiotherapy is reserved for patients unsuitable for both chemotherapy and surveillance 〔EAU Strong〕
       ~ MRC TE18 / EORTC 30942 {pmid 15718317}
     ° Toxicity of note: second cancers after adjuvant radiotherapy 〔JUA〕 〔ESMO〕 〔EAU LE 2b〕
     next: Seminoma relapse after surveillance or adjuvant treatment
@@ -137,13 +137,13 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ② Radiotherapy to the para-aortic and ipsilateral iliac nodes: 30 Gy in stage IIA and 36 Gy in stage IIB 〔JUA〕 〔ESMO II, A〕 〔EAU Weak〕
       ・Radiotherapy is limited to nodes under 3 cm, with 30 Gy for 1 to 2 cm and 36 Gy for 2 to 3 cm 〔NCCN 2A〕
       ・In stage IIB, radiotherapy is for patients unsuitable for chemotherapy 〔ESMO II, A〕
-    ③ Nerve-sparing RPLND for marker-negative nodes of 3 cm or less, in expert centres only 〔EAU Weak〕 〔NCCN 2A〕
+    ③ Nerve-sparing RPLND for marker-negative nodes of 3 cm or less, at a specialist centre only 〔EAU Weak〕 〔NCCN 2A〕
       ・The grade is lower for nodes of 2 to 3 cm 〔NCCN 2B〕
     ~ SEMS {pmid 36913642}
     ※ Carboplatin AUC 7 followed by involved-node radiotherapy is an option for nodes under 3 cm 〔NCCN 2B〕
       ・The evidence is insufficient for routine practice 〔EAU〕
       ~ SAKK 01/10 {pmid 36228644}
-    ※ Single-agent carboplatin has insufficient efficacy in stage II 〔JUA〕
+    ※ Single-agent carboplatin has insufficient efficacy in stage II seminoma 〔JUA〕
     ※ Marker-negative nodes under 2 cm are confirmed by repeat imaging after 6 to 8 weeks or by biopsy before treatment 〔JUA〕 〔ESMO III, B〕 〔EAU〕
       ・The interval is 4 to 8 weeks 〔NCCN〕
     ※ Stage IIA means nodes of 2 cm or less, and stage IIB nodes over 2 cm and up to 5 cm 〔JUA〕 〔EAU〕 〔NCCN〕
@@ -153,9 +153,9 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ① Good risk: three cycles of BEP 〔JUA〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 1, preferred〕, or four cycles of EP 〔JUA〕 〔NCCN 1, preferred〕
       ・EP is given when bleomycin is contraindicated or undesirable 〔JUA 2, C〕 〔ESMO〕 〔EAU〕
     ② Intermediate risk: four cycles of BEP 〔JUA〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 1, preferred〕, or four cycles of VIP when bleomycin is contraindicated 〔JUA 2, C〕 〔ESMO〕 〔EAU〕 〔NCCN 2A〕
-    ※ In good-risk disease with LDH above 2.5 times the upper limit of normal, intensification of treatment can be considered 〔NCCN〕
+    ※ In good-risk disease with high LDH (above the IGCCCG 2021 cut-off), treatment intensification can be considered 〔NCCN〕
       ・Treatment as for intermediate risk has a rationale, without prospective data 〔EAU〕
-    ※ Single-agent carboplatin is inferior to cisplatin-based combination chemotherapy 〔EAU LE 1b〕
+    ※ Single-agent carboplatin is inferior to cisplatin-based combination chemotherapy in metastatic seminoma 〔EAU LE 1b〕
       - Bokemeyer 2004 {pmid 15266338}
     next: Residual mass after chemotherapy for seminoma
   Stage I non-seminoma
@@ -170,23 +170,23 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ~ AUO AH 01/94 (GTCSG) {pmid 18458040}
     ③ Nerve-sparing RPLND when surveillance and chemotherapy are both unsuitable 〔JUA〕 〔EAU Strong〕
       ・RPLND is not recommended, and is considered only when both other strategies are contraindicated 〔ESMO II, D〕
-      ・RPLND is an option in both risk groups at a high-volume centre 〔NCCN 2A〕
+      ・RPLND is an option in both risk groups at a specialist centre 〔NCCN 2A〕
     ※ With somatic-type malignancy in the primary tumour, RPLND is preferred 〔JUA〕 〔EAU〕 〔NCCN〕
     ※ Relapse on surveillance occurs in about 15% without and 50% with lymphovascular invasion 〔JUA〕 〔EAU〕
     next: Non-seminoma relapse after surveillance or one cycle of BEP
   Stage II non-seminoma
     branch: NS
-    ① Raised markers: chemotherapy as for good- or intermediate-risk metastatic disease 〔JUA〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 1〕
+    ① Raised markers: chemotherapy using the same regimen as for good- or intermediate-risk metastatic disease 〔JUA〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 1〕
     ※ Marker-negative stage IIA nodes are restaged after 6 weeks before treatment is chosen 〔JUA〕 〔ESMO〕 〔EAU Weak〕
-    ② Normal markers, stage IIA: nerve-sparing RPLND in a specialised centre 〔JUA〕 〔ESMO〕 〔EAU Weak〕 〔NCCN 2A〕
+    ② Normal markers, stage IIA: nerve-sparing RPLND at a specialist centre 〔JUA〕 〔ESMO〕 〔EAU Weak〕 〔NCCN 2A〕
       ・Three cycles of BEP or four cycles of EP are an equal option 〔NCCN 2A〕
-    ③ Normal markers, stage IIB: chemotherapy as for good-risk metastatic disease 〔JUA〕 〔EAU〕 〔NCCN 2A〕
-      ・RPLND is for selected disease confined to the primary landing zone 〔JUA〕 〔NCCN〕
-    ※ Pathological stage II after RPLND is followed by surveillance or by adjuvant chemotherapy of at most two cycles 〔JUA〕 〔EAU〕
+    ③ Normal markers, stage IIB: chemotherapy using the same regimen as for good-risk metastatic disease 〔JUA〕 〔EAU〕 〔NCCN 2A〕
+      ・RPLND is an option for marker-negative disease confined to the primary landing zone 〔JUA〕 〔NCCN〕
+    ※ Pathological stage II after RPLND is managed with surveillance or adjuvant chemotherapy of at most two cycles 〔JUA〕 〔EAU〕
       ・One cycle of BEP is appropriate 〔ESMO〕
       ・The regimen is two cycles of EP, and surveillance is preferred for pN1 〔NCCN〕
       ・Disease staged pN3 can receive BEP for 2 to 3 cycles or EP for 2 to 4 cycles 〔NCCN〕
-    ※ Completely resected pure teratoma is followed without chemotherapy 〔ESMO〕 〔EAU〕 〔NCCN〕
+    ※ Completely resected pure teratoma is managed with surveillance without chemotherapy 〔ESMO〕 〔EAU〕 〔NCCN〕
     next: Residual mass after chemotherapy for non-seminoma | After chemotherapy
   Metastatic non-seminoma by IGCCCG group
     branch: NS
@@ -203,21 +203,21 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ※ Bleomycin could not be omitted from three cycles of BEP, or from BEP with etoposide 360 mg/m² per cycle, without loss of efficacy
       - Loehrer et al. {pmid 7531223}
       - de Wit 1997 {pmid 9164193}
-    ※ Carboplatin in place of cisplatin is inferior, and is used only in patients unfit for cisplatin 〔JUA〕 〔ESMO〕
+    ※ Carboplatin instead of cisplatin is inferior in metastatic non-seminoma, and is used only in patients unfit for cisplatin 〔JUA〕 〔ESMO〕
       - MRC TE09/EORTC 30896 {pmid 9164194}
-    ※ First-line high-dose chemotherapy has shown no survival benefit and is not recommended 〔JUA 2, C〕 〔EAU LE 1b〕
+    ※ First-line high-dose chemotherapy has shown no survival benefit in poor-risk non-seminoma and is not recommended 〔JUA 2, C〕 〔EAU LE 1b〕
       - Motzer 2007 {pmid 17235042}
       - EORTC 30974 {pmid 21059637}
     ※ With extensive lung or liver metastases or poor general condition, a dose-reduced first cycle is given, followed by the full number of full-dose cycles 〔JUA〕 〔ESMO〕 〔EAU〕
-    ※ Brain metastases at diagnosis are treated with chemotherapy as for poor-risk disease, with radiotherapy or surgery where indicated 〔EAU〕 〔NCCN 2A〕
+    ※ Brain metastases at diagnosis are treated with chemotherapy for poor-risk disease, with radiotherapy or surgery where indicated 〔EAU〕 〔NCCN 2A〕
       ・Stereotactic treatment is preferred to whole-brain irradiation 〔EAU〕
       ・The stereotactic limit is four metastases of 3 cm or less 〔JUA〕
       ・Upfront intensified treatment is an option, preferably within a study 〔EAU〕
-    ※ Poor-risk disease is treated at a high-volume centre 〔JUA〕 〔ESMO〕 〔EAU LE 1b〕 〔NCCN〕
+    ※ Poor-risk disease is treated at a specialist centre 〔JUA〕 〔ESMO〕 〔EAU LE 1b〕 〔NCCN〕
     next: Residual mass after chemotherapy for non-seminoma
   Seminoma relapse after surveillance or adjuvant treatment
     branch: SEM pale
-    ① Relapse on surveillance: radiotherapy or chemotherapy by the stage at relapse, as for disease at presentation 〔NCCN〕
+    ① Relapse on surveillance: radiotherapy or chemotherapy by stage at relapse, using the same regimen as for newly diagnosed disease 〔NCCN〕
     ② Relapse after carboplatin or radiotherapy: cisplatin-based chemotherapy by stage 〔EAU〕 〔NCCN〕
     ※ Relapse after carboplatin is mostly retroperitoneal or iliac, and can be late 〔ESMO〕 〔EAU〕
   Residual mass after chemotherapy for seminoma
@@ -225,11 +225,11 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ① No residual mass, or a mass of 3 cm or less with normal markers: surveillance without PET 〔JUA〕 〔ESMO〕 〔EAU〕 〔NCCN 2A〕
     ② Residual mass over 3 cm: FDG-PET at least 6 weeks after chemotherapy 〔JUA 2, B〕 〔ESMO III, B〕 〔NCCN 2A〕
       ・The interval is at least 2 months 〔EAU LE 2b〕
-    ※ A negative PET is followed by observation only 〔JUA〕 〔ESMO〕 〔EAU〕 〔NCCN〕
+    ※ A negative PET is managed with observation only 〔JUA〕 〔ESMO〕 〔EAU〕 〔NCCN〕
     ③ PET-positive residual mass: repeat PET before any further treatment 〔JUA〕 〔EAU〕 〔NCCN 2A, preferred〕
       ・The interval is 6 to 12 weeks 〔JUA〕 〔EAU〕 〔NCCN〕
       ・Biopsy is recommended before radiotherapy or resection 〔ESMO〕
-      ・Resection, or biopsy in selected patients, is the alternative 〔NCCN 2A〕
+      ・Resection or biopsy is the alternative 〔NCCN 2A〕
     ※ Most positive scans are false positive 〔JUA〕 〔ESMO〕
     ④ Growing mass or rising markers: second-line treatment 〔JUA〕 〔EAU〕 〔NCCN 2A〕
       ・Without an hCG rise, a growing mass is biopsied first 〔EAU〕
@@ -237,10 +237,10 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     next: First relapse after cisplatin-based chemotherapy
   Non-seminoma relapse after surveillance or one cycle of BEP
     branch: NS pale
-    ① Chemotherapy by the IGCCCG group at relapse, as for disease at presentation 〔EAU〕 〔NCCN〕
-    ※ RPLND can be appropriate in selected patients 〔NCCN〕
+    ① Chemotherapy by the IGCCCG group at relapse, using the same regimen as for newly diagnosed disease 〔EAU〕 〔NCCN〕
+    ※ RPLND can be appropriate for low-volume marker-negative retroperitoneal relapse 〔NCCN〕
     ※ Relapse on surveillance is marker negative in 15 to 35% of patients 〔JUA〕
-    ※ Outcome after relapse following one cycle of BEP may be worse than for metastatic disease at presentation 〔ESMO〕 〔EAU〕
+    ※ Prognosis after relapse following one cycle of BEP may be worse than for metastatic disease at presentation 〔ESMO〕 〔EAU〕
     ※ About one-third of relapses after one cycle of BEP are late relapses 〔EAU〕
   Residual mass after chemotherapy for non-seminoma
     branch: NS pale
@@ -251,24 +251,22 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ※ FDG-PET has no role in residual non-seminoma 〔JUA〕 〔EAU〕 〔NCCN〕
     ② Residual mass under 1 cm: surveillance 〔JUA〕 〔ESMO〕 〔NCCN 2A, preferred〕
       ・Resection of all residual masses is favoured where feasible 〔JUA no recommendation, C〕
-      ・RPLND is an option in selected patients 〔EAU〕 〔NCCN 2B〕
+      ・RPLND is an option when surveillance is unreliable or teratoma predominates in the primary 〔EAU〕 〔NCCN 2B〕
       ・After salvage chemotherapy, masses under 1 cm are resected as well 〔EAU〕
     ③ Necrosis or teratoma in the specimen: no further treatment 〔JUA〕 〔ESMO〕 〔EAU〕 〔NCCN 2A〕
     ④ Viable cancer in the specimen: two further cycles of chemotherapy 〔JUA 2, C〕 〔NCCN 2A〕
-      ・After complete resection with under 10% viable cells, chemotherapy gives no benefit and surveillance follows 〔ESMO IV, C〕 〔EAU〕 〔NCCN〕
+      ・After complete resection with under 10% viable cells, adjuvant chemotherapy adds no benefit and surveillance is used instead 〔ESMO IV, C〕 〔EAU〕 〔NCCN〕
       ・Chemotherapy is for incomplete resection or over 10% viable cells in intermediate- or poor-risk disease 〔ESMO〕 〔EAU〕
-      ・No chemotherapy follows resection after second-line treatment 〔EAU〕 〔NCCN〕
+      ・No adjuvant chemotherapy is given after resection following second-line treatment 〔EAU〕 〔NCCN〕
     ※ When markers have not normalised at the end of first-line chemotherapy, consolidation with a salvage regimen such as TIP before confirmed progression is widely given in Japan 〔JUA〕
-      ・Raised but stable markers are followed closely, and salvage chemotherapy starts only on documented marker progression 〔EAU〕 〔NCCN 2A〕
-      ・Surgery is an option in highly selected patients with raised but stable markers 〔NCCN 2A〕
+      ・Raised but stable markers are monitored closely, and salvage chemotherapy starts only on documented marker progression 〔EAU〕 〔NCCN 2A〕
+      ・Surgery is an option in patients with anatomically resectable disease and stable raised markers 〔NCCN 2A〕
     ※ A growing teratoma with normalised markers is resected early 〔EAU〕
     next: First relapse after cisplatin-based chemotherapy
   First relapse after cisplatin-based chemotherapy
     branch: REL
     ① Conventional-dose chemotherapy: four cycles of TIP 〔JUA 2, C〕 〔ESMO II, A〕 〔EAU〕 〔NCCN 2A, preferred〕
-      ・VeIP for four cycles is an equal option 〔ESMO〕 〔NCCN 2A, preferred〕
-      ・VIP for four cycles is an equal option 〔ESMO〕 〔EAU〕
-      ・GIP for four cycles is a possible option 〔EAU〕
+      ・Equal four-cycle alternatives are VeIP 〔ESMO〕 〔NCCN 2A, preferred〕 and VIP 〔ESMO〕 〔EAU〕, and GIP is a further option 〔EAU〕
       ・Paclitaxel is given at 250 mg/m² over 24 hours or at 175 mg/m² over 3 hours 〔EAU〕
       ・Paclitaxel is licensed in Japan at 210 mg/m² over 3 hours every 3 weeks 〔JUA〕
     ~ Kondagunta et al. {pmid 16170162}
@@ -281,7 +279,7 @@ course: Testicular germ cell tumours after orchidectomy | parallel
       ~ TI-CE {pmid 20194867}
       - IT-94 {pmid 15928070}
       ~ Lorch 2007 {pmid 17602082}
-    ※ Prognosis follows the IPFSG score: histology, primary site, response to first-line treatment, progression-free interval, AFP, hCG, and liver, bone or brain metastases 〔JUA〕 〔ESMO IV, C〕 〔EAU〕
+    ※ Prognosis is stratified by the IPFSG score: histology, primary site, response to first-line treatment, progression-free interval, AFP, hCG, and liver, bone or brain metastases 〔JUA〕 〔ESMO IV, C〕 〔EAU〕
     ※ Brain metastases at relapse receive multimodal treatment that includes radiotherapy 〔ESMO〕 〔EAU〕 〔NCCN〕
       ・Consolidation radiotherapy is given even after a complete response to chemotherapy 〔EAU〕
     ※ TIN (paclitaxel, ifosfamide and nedaplatin) is a Japan-only regimen 〔JUA〕
@@ -293,12 +291,10 @@ course: Testicular germ cell tumours after orchidectomy | parallel
     ② Gemcitabine and oxaliplatin, with or without paclitaxel 〔JUA 2, C〕 〔ESMO〕 〔EAU〕 〔NCCN 2A〕
       ・A clinical trial is preferred after high-dose chemotherapy 〔NCCN 2A, preferred〕
       ・Gemcitabine with paclitaxel, and oral etoposide, are further options 〔NCCN 2A〕
-    ③ Resection of all remaining disease where feasible, raised markers included in selected patients 〔ESMO III, A〕 〔EAU〕 〔NCCN 2A〕
+    ③ Resection of all remaining resectable disease where feasible, including patients with raised markers 〔ESMO III, A〕 〔EAU〕 〔NCCN 2A〕
     ※ Irinotecan with nedaplatin is a Japan-only regimen, and irinotecan is not covered by Japanese insurance for this use 〔JUA 2, C〕
     ※ Immune checkpoint inhibitors and targeted agents are not standard treatment 〔JUA no recommendation, D〕 〔ESMO〕 〔EAU〕
       ・Tumour-agnostic treatment can be considered for an actionable alteration 〔NCCN〕
-
-
 
 panel: IGCCCG risk groups
   | IGCCCG risk groups | Non-seminoma | Seminoma |
@@ -306,7 +302,7 @@ panel: IGCCCG risk groups
   | Intermediate | Testis or retroperitoneal primary, no non-pulmonary visceral metastases, and any of AFP 1,000 to 10,000 ng/mL (1,000 to 10,000 µg/L), hCG 5,000 to 50,000 mIU/mL (5,000 to 50,000 IU/L) or LDH 1.5 to 10 times the upper limit of normal | Any primary site with non-pulmonary visceral metastases, normal AFP, any hCG and any LDH |
   | Poor | Any of mediastinal primary, non-pulmonary visceral metastases, AFP over 10,000 ng/mL (10,000 µg/L), hCG over 50,000 mIU/mL (50,000 IU/L) or LDH over 10 times the upper limit of normal | No seminoma is poor risk |
   | 5-year progression-free and overall survival, 2021 | Good 90% and 96%, intermediate 78% and 89%, poor 54% and 67% | Good 89% and 95%, intermediate 79% and 88% |
-  ※ The 1997 classification sets prognosis and first-line treatment 〔JUA 1, A〕 〔ESMO III, A〕 〔NCCN〕 〔IGCCCG 1997〕
+  ※ The 1997 classification stratifies prognosis and determines first-line treatment 〔JUA 1, A〕 〔ESMO III, A〕 〔NCCN〕 〔IGCCCG 1997〕
     ・The 2021 updates require validation before they replace the 1997 groups 〔JUA〕
   ※ The group is assigned on markers taken immediately before chemotherapy 〔ESMO〕 〔EAU〕
   ※ In the 2021 non-seminoma update, older age, lung metastases and LDH above 2.5 times the upper limit of normal are added adverse factors 〔ESMO〕 〔EAU〕 〔NCCN〕 〔IGCCCG-NS 2021〕
@@ -316,33 +312,31 @@ panel: IGCCCG risk groups
 
 panel: Clinical stage IS
   ① Markers persistently raised or rising after orchidectomy, without visible metastases: systemic chemotherapy 〔JUA〕 〔ESMO〕 〔EAU〕 〔NCCN〕
-    ・The regimen follows the IGCCCG group 〔EAU〕
-    ・Non-seminoma is treated with three cycles of BEP or four cycles of EP 〔NCCN 1, preferred〕
+    ・The regimen is chosen by IGCCCG risk group 〔EAU〕
+    ・Non-seminoma is treated as good-risk metastatic disease 〔NCCN 1, preferred〕
     ・In seminoma, marker measurement and imaging are repeated before treatment 〔NCCN 2A〕
   ※ Causes of false-positive markers are excluded before treatment 〔JUA〕 〔ESMO〕 〔NCCN〕
     ・Stable, slightly raised markers can be monitored first 〔EAU〕
     ・An AFP below 20 ng/mL (20 µg/L) alone, or a mildly raised LDH or hCG alone in seminoma, is not a reason for treatment 〔NCCN〕
 
 panel: Primary mediastinal germ cell tumours > Metastatic non-seminoma by IGCCCG group
-  ① Mediastinal non-seminoma, poor risk whatever the markers: four cycles of BEP or four cycles of VIP, with close monitoring of lung function 〔JUA〕 〔NCCN 1〕
-    ・BEP is changed to VIP when DLCO falls by 25% or more 〔JUA〕
-    ・BEP is given with particular care when thoracic surgery is planned 〔JUA〕
-  ※ Respiratory failure after thoracic surgery is more frequent after regimens containing bleomycin 〔JUA〕
+  ① Mediastinal non-seminoma, poor risk regardless of markers: four cycles of BEP or VIP, with close monitoring of lung function 〔JUA〕 〔NCCN 1〕
+    ・BEP is switched to VIP when DLCO falls by 25% or more, and bleomycin is used cautiously before thoracic surgery because of postoperative respiratory failure 〔JUA〕
   ② Residual mass: resection after chemotherapy, normally once markers are normal 〔JUA〕 〔NCCN〕
     ・A single resectable residual lesion can be resected with raised markers 〔JUA〕
-  ③ Mediastinal seminoma: chemotherapy by IGCCCG group, as for testicular seminoma 〔JUA〕 〔NCCN〕
-  ※ Initial radiotherapy for mediastinal seminoma gave poorer progression-free survival than chemotherapy 〔JUA〕
-  ※ First-line high-dose chemotherapy is not established 〔JUA〕
-    ・It is an option for selected patients, preferably within a prospective protocol 〔EAU〕
-  ※ Treatment takes place at a high-volume expert centre 〔ESMO II, A〕 〔NCCN〕
-  ※ Diagnosis rests on AFP, hCG, testicular ultrasound and biopsy of the mass 〔JUA〕 〔EAU〕
+  ③ Mediastinal seminoma: chemotherapy by IGCCCG group, using the same regimens as testicular seminoma 〔JUA〕 〔NCCN〕
+  ※ Initial radiotherapy for mediastinal seminoma achieved lower progression-free survival than chemotherapy 〔JUA〕
+  ※ First-line high-dose chemotherapy is not established in mediastinal non-seminoma 〔JUA〕
+    ・It is an option for poor-risk mediastinal non-seminoma, preferably within a prospective protocol 〔EAU〕
+  ※ Treatment is delivered at a specialist centre 〔ESMO II, A〕 〔NCCN〕
+  ※ Diagnosis requires AFP, hCG, testicular ultrasound and biopsy of the mass 〔JUA〕 〔EAU〕
     ・Chemotherapy can start without biopsy when markers are markedly raised and delay is unsafe 〔NCCN〕
   ※ Mediastinal non-seminoma is associated with Klinefelter syndrome and with haematological malignancy 〔JUA〕
-  ※ When a teratoma grows while markers fall, chemotherapy is stopped and the mass is resected 〔JUA〕
-  ※ At relapse a mediastinal primary carries the highest weight in the IPFSG score 〔JUA〕 〔EAU〕
+  ※ If a mediastinal teratoma enlarges while markers fall, chemotherapy is stopped and the mass is resected early 〔JUA〕
+  ※ At relapse a mediastinal primary is the strongest adverse prognostic factor in the IPFSG score 〔JUA〕 〔EAU〕
 
 panel: Late relapse > First relapse after cisplatin-based chemotherapy
-  ① Relapse more than 2 years after complete response: complete resection where feasible, in an expert centre 〔JUA 2, C〕 〔ESMO II, A〕 〔EAU〕 〔NCCN 2A, preferred〕
+  ① Relapse more than 2 years after complete response: complete resection where feasible, at a specialist centre 〔JUA 2, C〕 〔ESMO II, A〕 〔EAU〕 〔NCCN 2A, preferred〕
     ・Resection is indicated whatever the marker level 〔EAU〕 〔NCCN〕
     ・Resection is for marker-negative disease, and raised markers lead to biopsy and chemotherapy 〔JUA〕 〔ESMO〕
   ② Unresectable disease: chemotherapy chosen by the histology of the relapse, then resection of residual disease 〔JUA〕 〔ESMO II, A〕 〔EAU〕

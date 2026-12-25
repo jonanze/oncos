@@ -80,36 +80,36 @@ branch: NM | Castration-resistant, no metastases | teal
 branch: CR | Castration-resistant, metastatic | violet
 
 band: States and volume
-  PCWG4 (2026) names three states: androgen pathway modulator naive, sensitive and resistant (APMN, APMS, APMR)
+  ① PCWG4 (2026) defines three states: androgen pathway modulator naive, sensitive and resistant (APMN, APMS, APMR)
     ・They replace the castration-sensitive and castration-resistant states of PCWG3 (2016)
-  CHAARTED high volume: 4 or more bone metastases with at least 1 beyond the spine and pelvis, or visceral metastases
-  LATITUDE high risk: at least 2 of Gleason 8 or more, 3 or more bone lesions, visceral metastases
-  ※ Both are defined on CT and bone scan
+  ② CHAARTED high volume is 4 or more bone metastases with at least 1 beyond the spine and pelvis, or visceral metastases
+  ③ LATITUDE high risk is at least 2 of Gleason 8 or more, 3 or more bone lesions, or visceral metastases
+  ※ Both definitions use CT and bone scan
     ・PSMA PET detects more lesions and was not used to define volume in these trials
 
 band: ADT, testing and bone
   ① A first-generation antiandrogen for at least 7 days with the first LHRH agonist injection, to block the testosterone flare 〔NCCN 2A〕
     ・Indicated for metastases in weight-bearing bone or a large prostate mass
   ② Relugolix maintained castration more often than leuprolide 〔NCCN 2A〕
-    ・Fewer major cardiovascular events than with leuprolide, in a prespecified safety analysis
-    ・EU and US licence
+    ・Fewer major cardiovascular events occurred than with leuprolide in a prespecified safety analysis
+    ・Relugolix holds EU and US licences
     ~ HERO {pmid 32469183}
   ③ Intermittent ADT is an option for PSA relapse after a good PSA response 〔NCCN 2A〕
-    ・Non-inferior to continuous ADT for relapse after radiotherapy
+    ・It was non-inferior to continuous ADT for relapse after radiotherapy
     ・Non-inferiority was not shown in metastatic disease
-    ・In metastatic disease, only when ADT is given alone 〔NCCN 2A〕
+    ・In metastatic disease, it is used only when ADT is given alone 〔NCCN 2A〕
     ~ PR.7 {pmid 22931259}
     - SWOG 9346 {pmid 23550669}
   ④ Germline and tumour testing in all metastatic disease 〔NCCN 2A〕
-    ・Germline testing in castration-sensitive disease 〔ESMO III, A〕
-    ・Tumour testing for BRCA1, BRCA2, CDK12 and PALB2 before the first treatment for castration-resistant disease 〔ESMO III, A〕
-    ・Mismatch repair testing after an ARSI 〔ESMO III, A〕
-    ・PTEN IHC in castration-sensitive disease 〔NCCN 2A〕
-  ⑤ Fracture risk on ADT: denosumab 60 mg every 6 months, zoledronic acid 5 mg yearly or alendronate 70 mg weekly 〔NCCN 2A〕
-    ・Low bone density or a prior fragility fracture: a bisphosphonate or denosumab 〔ESMO III, A〕
+    ・Germline testing is recommended in castration-sensitive disease 〔ESMO III, A〕
+    ・Tumour testing for BRCA1, BRCA2, CDK12 and PALB2 precedes first-line treatment for castration-resistant disease 〔ESMO III, A〕
+    ・Mismatch repair testing is performed after an ARSI 〔ESMO III, A〕
+    ・PTEN immunohistochemistry is performed in castration-sensitive disease 〔NCCN 2A〕
+  ⑤ Fracture risk on ADT: bone-modifying agents (denosumab 60 mg every 6 months, zoledronic acid 5 mg yearly or alendronate 70 mg weekly) 〔NCCN 2A〕
+    ・For low bone density or a prior fragility fracture, a bisphosphonate or denosumab is recommended 〔ESMO III, A〕
     ~ HALT {pmid 19671656}
-  ⑥ Bone metastases in castration-resistant disease: denosumab 120 mg every 4 weeks 〔NCCN 1, preferred〕 〔ESMO I, A〕
-    ・Zoledronic acid 4 mg every 12 weeks 〔NCCN 2A〕
+  ⑥ Bone metastases in castration-resistant disease: bone-modifying agents with calcium and vitamin D, specifically denosumab 120 mg every 4 weeks 〔NCCN 1, preferred〕 〔ESMO I, A〕, or zoledronic acid 4 mg every 12 weeks 〔NCCN 2A〕
+    ・Zoledronic acid requires a creatinine clearance of 30 mL/min (0.5 mL/s) or more
     ・Monthly dosing is not recommended in castration-sensitive disease 〔NCCN 2A〕 〔ESMO II, E〕
     ~ Fizazi 2011 {pmid 21353695}
 
@@ -119,60 +119,58 @@ course: Advanced prostate cancer
     next: Metastatic, castration-sensitive | Metastases appear
     next: Castration-resistant, no metastases on CT or bone scan | PSA rises on ADT
     ① PSA doubling time 9 months or less: enzalutamide with leuprolide 〔NCCN 1〕
-      ・Enzalutamide alone 〔NCCN 2A〕
+      ・Enzalutamide alone is an alternative 〔NCCN 2A〕
     + EMBARK {pmid 37851874}
-    ※ Enzalutamide alone delayed metastases without prolonging OS
+    ※ Enzalutamide alone delayed metastases without prolonging overall survival
     ※ After prostatectomy with PSA 0.5 ng/mL (0.5 µg/L) or more: apalutamide with ADT 〔NCCN 2B〕
 
   Metastatic, castration-sensitive
     branch: CS
     next: Metastatic, castration-resistant
     ① Low volume: ADT with an ARSI 〔NCCN 1, preferred〕 〔ESMO I, A〕
-      ・Addition of radiotherapy to the prostate is an option in de novo disease 〔ESMO II, A〕 〔NCCN 2A, other recommended〕
-      ・Addition of docetaxel is an option in de novo disease, for men fit for it who want the most intensive treatment 〔ESMO III, C〕 〔NCCN 2B, other recommended〕
+      ・Prostate radiotherapy is an option in de novo disease 〔ESMO II, A〕 〔NCCN 2A, other recommended〕
+      ・Docetaxel may be added in de novo disease for fit men seeking the most intensive treatment 〔ESMO III, C〕 〔NCCN 2B, other recommended〕
       ・Docetaxel is not recommended in metachronous low-volume disease 〔ESMO II, E〕
       - STAMPEDE arm H {pmid 30355464}
-      ※ The trial was negative in all patients
-        ・The low-burden subgroup was prespecified
+      ※ The trial was negative overall, although the low-burden subgroup was prespecified
       ※ Arm H used ADT with or without docetaxel, without an ARSI
-      ※ With abiraterone, radiotherapy prolonged rPFS but not OS, and reduced serious urinary events
+      ※ With abiraterone, radiotherapy prolonged radiographic progression-free survival but not overall survival, and reduced serious urinary events
         ~ PEACE-1 radiotherapy {pmid 35405085}
       ※ Benefit was confined to fewer than 5 bone metastases
         - HORRAD {pmid 30266309}
         ~ STOPCAP radiotherapy {pmid 30826218}
     ② High volume: ADT with an ARSI and docetaxel 〔NCCN 1, preferred〕 〔ESMO II, A〕
       ・The ARSI is abiraterone or darolutamide
-      ・ADT with an ARSI alone for men unfit for or declining docetaxel 〔NCCN 1, preferred〕 〔ESMO I, A〕
-      ・ADT with docetaxel and an ARSI also in metachronous high-volume disease 〔ESMO II, B〕
-      ・Addition of radiotherapy to the prostate is an option in de novo disease, to prevent severe urinary symptoms 〔ESMO II, B〕
+      ・ADT with an ARSI alone is used for men unfit for or declining docetaxel 〔NCCN 1, preferred〕 〔ESMO I, A〕
+      ・Triplet therapy is also an option in metachronous high-volume disease 〔ESMO II, B〕
+      ・Prostate radiotherapy in de novo disease is an option to prevent severe urinary symptoms 〔ESMO II, B〕
       + PEACE-1 {pmid 35405085}
       + ARASENS {pmid 35179323}
-      ° Toxicity of note: more grade 3 or higher hypertension with abiraterone (PEACE-1)
-      ※ The comparator in both trials was ADT and docetaxel
-        ・Neither trial compared against ADT and an ARSI
-      ※ Docetaxel added to ADT alone improved OS in high volume and not in low volume
-        ・ADT with docetaxel alone only where no ARSI is available 〔ESMO I, A〕
+      ° Toxicity of note: higher rates of grade 3 or higher hypertension when abiraterone is added to docetaxel (PEACE-1)
+      ※ The comparator in both trials was ADT and docetaxel, not ADT and an ARSI
+      ※ Docetaxel added to ADT alone improved overall survival in high-volume but not low-volume disease
+        ・ADT with docetaxel alone is used only where no ARSI is available 〔ESMO I, A〕
         + CHAARTED {pmid 26244877}
         + STAMPEDE docetaxel {pmid 26719232}
         - GETUG-AFU 15 {pmid 23306100}
     ③ Relapse with 1 to 3 metastases: stereotactic radiotherapy to every site, with or without ADT 〔NCCN 2A, useful in certain circumstances〕 〔ESMO II, B〕
-      ・Neither trial had an OS endpoint
+      ・Neither trial had an overall survival endpoint
       ~ ORIOLE {pmid 32215577}
       ~ STOMP {pmid 29240541}
     ※ ADT alone is not recommended 〔NCCN 2A〕 〔ESMO I, D〕
-      ・Except for unfit men with a short life expectancy 〔ESMO I, C〕
+      ・It is reserved for unfit men with a short life expectancy 〔ESMO I, C〕
 
   Castration-resistant, no metastases on CT or bone scan
     branch: NM
     next: Metastatic, castration-resistant | Metastases appear
     ① PSA doubling time 10 months or less: apalutamide, enzalutamide or darolutamide, with ADT 〔NCCN 1, preferred〕 〔ESMO I, A〕
-      ・Life expectancy over 5 years 〔ESMO I, A〕
+      ・Life expectancy should exceed 5 years 〔ESMO I, A〕
     + SPARTAN {pmid 29420164}
     + PROSPER {pmid 29949494}
     + ARAMIS {pmid 30763142}
     ※ Metastasis-free survival approximately doubled in each trial
     ※ PSMA PET is optional at this stage 〔ESMO III, C〕
-    ※ Metastases on this treatment are classed as progression after an ARSI
+    ※ Metastases appearing on this treatment are classed as progression after an ARSI
 
   Metastatic, castration-resistant
     branch: CR
@@ -180,14 +178,13 @@ course: Advanced prostate cancer
     next: After ADT and docetaxel
     next: After ADT and an ARSI
     next: After ADT, an ARSI and docetaxel
-    Progression on ADT with testosterone below 50 ng/dL (1.7 nmol/L)
-    ※ The next treatment depends on what was given before
-    ※ Most trials at this stage enrolled ARSI-naive men
+    ① Progression on ADT with testosterone below 50 ng/dL (1.7 nmol/L): treatment selection is determined by prior therapy
+    ※ Most trials below enrolled ARSI-naive men before ARSIs moved into castration-sensitive disease
     ※ Mismatch repair deficient: pembrolizumab 〔NCCN 2B, useful in certain circumstances〕 〔ESMO IV, A〕
     ※ Oligometastatic disease: radiotherapy to every site with systemic therapy 〔NCCN 2A, useful in certain circumstances〕 〔ESMO II, B〕
     ※ Rapid progression with a low PSA: biopsy for neuroendocrine change 〔ESMO III, B〕
-      ・Platinum-based chemotherapy 〔ESMO II, B〕
-      ・Cabazitaxel with carboplatin 〔NCCN 2A, useful in certain circumstances〕
+      ・Platinum-based chemotherapy is recommended 〔ESMO II, B〕
+      ・Cabazitaxel with carboplatin is an option 〔NCCN 2A, useful in certain circumstances〕
 
   After ADT alone
     branch: CR pale
@@ -195,23 +192,19 @@ course: Advanced prostate cancer
     + COU-AA-302 {pmid 23228172}
     + PREVAIL {pmid 24881730}
     ② Docetaxel 〔NCCN 1, other recommended〕 〔ESMO I, A〕
-      ・50 mg/m² every 2 weeks for frail men 〔ESMO I, C〕
+      ・50 mg/m² every 2 weeks is an option for frail men 〔ESMO I, C〕
     + TAX 327 {pmid 15470213}
     ③ BRCA altered: olaparib or niraparib with abiraterone, or talazoparib with enzalutamide 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, A〕
-      ・Other HRR genes: talazoparib with enzalutamide 〔NCCN 1, useful in certain circumstances〕
-      ・No HRR alteration: talazoparib with enzalutamide or olaparib with abiraterone may be considered without a prior ARSI 〔ESMO II, C〕
-      ・EU licence for talazoparib with enzalutamide and for olaparib with abiraterone without a biomarker
+      ・For other HRR genes, talazoparib with enzalutamide is an option 〔NCCN 1, useful in certain circumstances〕
+      ・Without an HRR alteration, talazoparib with enzalutamide or olaparib with abiraterone may be considered without a prior ARSI 〔ESMO II, C〕
+      ・Both combinations hold EU licences without a biomarker restriction
     + TALAPRO-2 {pmid 37285865}
     ~ PROpel {pmid 38319800}
     ~ MAGNITUDE {pmid 36952634}
-    ※ Olaparib or niraparib with abiraterone prolonged rPFS
-      ・OS was not significantly longer
-    ※ Most men now start an ARSI in castration-sensitive disease
-      ・Few men reach this step
-    ※ Sipuleucel-T for asymptomatic or minimally symptomatic disease without liver metastases 〔NCCN 2A, useful in certain circumstances〕
-      ・US licence
-      ・EU authorisation withdrawn
-      ・Not available outside the US
+    ※ Olaparib or niraparib with abiraterone prolonged radiographic progression-free survival
+      ・Overall survival was not significantly longer
+    ※ Sipuleucel-T is an option for asymptomatic or minimally symptomatic disease without liver metastases 〔NCCN 2A, useful in certain circumstances〕
+      ・It holds a US licence, has no EU licence, and is unavailable outside the US
       + IMPACT {pmid 20818862}
 
   After ADT and docetaxel
@@ -220,52 +213,49 @@ course: Advanced prostate cancer
     + COU-AA-301 {pmid 21612468}
     + AFFIRM {pmid 22894553}
     ② Cabazitaxel 〔ESMO I, A〕
-      ・Cabazitaxel only after an ARSI and docetaxel 〔NCCN〕
+      ・Reserved for disease already exposed to both an ARSI and docetaxel 〔NCCN〕
     + TROPIC {pmid 20888992}
-    ※ All three trials predate ARSI use in castration-sensitive disease
 
   After ADT and an ARSI
     branch: CR pale
     ① Docetaxel 〔NCCN 1, preferred〕
       ・Preferred over a second ARSI 〔ESMO III, A〕
-    ※ Docetaxel at this step rests on TAX 327, in ARSI-naive men
     ② BRCA1 or BRCA2: olaparib or rucaparib 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, A〕
-      ・A PARP inhibitor before docetaxel and a second ARSI 〔ESMO III, A〕
-      ・Other HRR genes: olaparib 〔NCCN 2A, useful in certain circumstances〕
-      ・PALB2: a PARP inhibitor 〔ESMO II, B〕
-      ・Not for most men with CHEK2 or ATM alterations 〔ESMO II, D〕
-      ・Rucaparib is licensed in the US, not in the EU, for prostate cancer
+      ・A PARP inhibitor is used before docetaxel and a second ARSI 〔ESMO III, A〕
+      ・For other HRR genes, olaparib is an option 〔NCCN 2A, useful in certain circumstances〕
+      ・For PALB2 alterations, a PARP inhibitor is an option 〔ESMO II, B〕
+      ・PARP inhibitors are not recommended for most men with CHEK2 or ATM alterations 〔ESMO II, D〕
+      ・Rucaparib holds a US licence, with no EU licence, for prostate cancer
     + PROfound {pmid 32343890}
     ~ TRITON3 {pmid 36795891}
-    ③ PSMA PET positive, docetaxel not yet planned: Lu-177 PSMA-617 〔NCCN 2A, useful in certain circumstances〕 〔ESMO I, B〕
-      ・US licence, no EU licence before a taxane
+    ③ PSMA PET positive, docetaxel not yet planned: Lu-177 PSMA-617 (7.4 GBq every 6 weeks) 〔NCCN 2A, useful in certain circumstances〕 〔ESMO I, B〕
+      ・It holds a US licence, with no EU licence before a taxane
     ~ PSMAfore {pmid 39293462}
-    ※ Lu-177 PSMA-617 before a taxane prolonged rPFS
-      ・OS did not differ
-    ※ A second ARSI was inferior to cabazitaxel in CARD
+    ※ Lu-177 PSMA-617 before a taxane prolonged radiographic progression-free survival
+      ・Overall survival did not differ
+    ※ A second ARSI is discouraged, because cabazitaxel improved overall survival over a second ARSI in CARD after docetaxel
 
   After ADT, an ARSI and docetaxel
     branch: CR pale
     ① Cabazitaxel 〔NCCN 1, preferred〕 〔ESMO I, A〕
     + CARD {pmid 31566937}
-    ※ In CARD, cabazitaxel improved OS over a second ARSI
-    ② Lu-177 PSMA-617, 7.4 GBq every 6 weeks, if PSMA PET is positive with no PSMA-negative lesions 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, A〕
-      ・Cabazitaxel instead when PSMA uptake is low or does not match CT 〔ESMO II, B〕
+    ※ In CARD, cabazitaxel improved overall survival over a second ARSI
+    ② Lu-177 PSMA-617 (7.4 GBq every 6 weeks), if PSMA PET is positive with no PSMA-negative lesions 〔NCCN 1, useful in certain circumstances〕 〔ESMO I, A〕
+      ・Cabazitaxel is used instead when PSMA uptake is low or discordant with CT 〔ESMO II, B〕
     + VISION {pmid 34161051}
-    ※ Docetaxel again 〔NCCN 2A, preferred〕
-    ※ BRCA altered with no PARP inhibitor so far: olaparib 〔NCCN 1, useful in certain circumstances〕
+    ※ Docetaxel rechallenge is an option 〔NCCN 2A, preferred〕
+    ※ BRCA altered without prior PARP inhibitor therapy: olaparib 〔NCCN 1, useful in certain circumstances〕
 
 panel: ARSI options > Metastatic, castration-sensitive
   ① Abiraterone with prednisone 5 mg once daily 〔NCCN 1, preferred〕 〔ESMO I, A〕
     ・No EU or US licence in low-volume disease
-    ・De novo disease only 〔ESMO〕
+    ・Recommended for de novo disease only 〔ESMO〕
     + LATITUDE {pmid 28578607}
     + STAMPEDE arm G {pmid 28578639}
-    ° Toxicity of note: hypertension, hypokalaemia and oedema
-    ° Toxicity of note: hepatotoxicity, with liver tests monitored frequently in the first 12 weeks
-    ※ Abiraterone showed no OS benefit in men aged 75 or older
-      ・Abiraterone increased non-cancer deaths in this age group
-      ・Abiraterone improved prostate cancer-specific survival in every age group
+    ° Toxicity of note: hypertension, hypokalaemia, oedema and hepatotoxicity, with liver tests monitored frequently during the first 12 weeks
+    ※ Abiraterone showed no overall survival benefit in men aged 75 or older
+      ・Non-cancer deaths increased in this age group
+      ・Prostate cancer-specific survival improved across all age groups
       + STOPCAP ARPI [t-stopcap-arpi-individual-participant-data-meta-analysis]
   ② Enzalutamide 〔NCCN 1, preferred〕 〔ESMO I, A〕
     + ENZAMET {pmid 31157964}
@@ -274,13 +264,13 @@ panel: ARSI options > Metastatic, castration-sensitive
     + TITAN {pmid 31150574}
     ° Toxicity of note: rash, hypothyroidism and fracture
   ④ Darolutamide 〔NCCN 2A, other recommended〕 〔ESMO I, A〕
-    ・Low volume 〔NCCN 2B, other recommended〕
-    ・Low brain penetration
+    ・Low volume is graded lower 〔NCCN 2B, other recommended〕
+    ・Lower blood-brain barrier penetration than enzalutamide or apalutamide
     ~ ARANOTE {pmid 39279580}
     ° Toxicity of note: fatigue
-  ※ Drug interactions
+  ※ Drug interactions require review
     ・Enzalutamide and apalutamide are strong CYP3A4 inducers
-    ・Darolutamide increases rosuvastatin levels
+    ・Darolutamide increases rosuvastatin exposure
     ・Abiraterone inhibits CYP2D6
 
 panel: Investigational upfront triplet options > Metastatic, castration-sensitive
@@ -288,31 +278,30 @@ panel: Investigational upfront triplet options > Metastatic, castration-sensitiv
     ・BRCA2 only, high volume 〔NCCN 2A, useful in certain circumstances〕
     ・BRCA2 only, low volume 〔NCCN 2B, useful in certain circumstances〕
     ~ AMPLITUDE {pmid 41057655}
-    ※ No significant rPFS benefit with other HRR genes in a post hoc analysis
+    ※ No significant radiographic progression-free survival benefit occurred with other HRR genes in a post hoc analysis
   ② HRR altered: talazoparib with enzalutamide
     ・High volume 〔NCCN 2A, useful in certain circumstances〕
     ・Low volume 〔NCCN 2B, useful in certain circumstances〕
     ~ TALAPRO-3 {pmid 42223064}
     ° Toxicity of note: frequent grade 3 or higher anaemia
-  ※ The benefit of either PARP inhibitor combination in low-volume disease is unclear, because most patients in AMPLITUDE and TALAPRO-3 had high-volume disease 〔NCCN〕
+  ※ Most patients in AMPLITUDE and TALAPRO-3 had high-volume disease, so benefit in low-volume disease remains uncertain 〔NCCN〕
   ③ PTEN loss: capivasertib with abiraterone 〔NCCN 2B, very select patients only〕
-    ・PTEN loss is shown by IHC
-    ・US licence
+    ・PTEN loss is defined by immunohistochemistry
+    ・It holds a US licence
     ~ CAPItello-281 {pmid 41120017}
-    ※ OS was reported only in a later descriptive analysis
-  ④ PSMA PET positive: Lu-177 PSMA-617 with an ARSI 〔NCCN 2A, useful in certain circumstances〕
+    ※ Overall survival was reported only in a later descriptive analysis
+  ④ PSMA PET positive: Lu-177 PSMA-617 (7.4 GBq every 6 weeks) with an ARSI 〔NCCN 2A, useful in certain circumstances〕
     ・Low volume 〔NCCN 2B, useful in certain circumstances〕
     ~ PSMAddition {pmid 42561994}
 
 panel: Bone metastases, no visceral disease > Metastatic, castration-resistant
-  ① Radium-223 with a bone-protecting agent, for symptomatic bone metastases 〔NCCN 1, useful in certain circumstances〕
+  ① Radium-223 with a bone-modifying agent, for symptomatic bone metastases 〔NCCN 1, useful in certain circumstances〕
     ・After docetaxel or if unfit for it 〔ESMO I, A〕
     ・Not recommended as a single agent with nodal or visceral metastases 〔ESMO III, E〕
     + ALSYMPCA {pmid 23863050}
-    ※ Radium-223 is not recommended with abiraterone
-      ・Fractures were more frequent with the combination
+    ※ Radium-223 is not recommended with abiraterone because fractures were more frequent
       - ERA 223 {pmid 30738780}
-  ② Before any ARSI: radium-223 with enzalutamide and a bone-protecting agent 〔NCCN 1, useful in certain circumstances〕 〔ESMO II, C〕
+  ② Before any ARSI: radium-223 with enzalutamide and a bone-modifying agent 〔NCCN 1, useful in certain circumstances〕 〔ESMO II, C〕
     ・No EU or US licence for the combination
     ・Fractures were more frequent than with enzalutamide alone
     + PEACE-3 {pmid 40450503}

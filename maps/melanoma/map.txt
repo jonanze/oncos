@@ -112,25 +112,28 @@ band: AJCC 8th edition staging
 
 band: Molecular testing
   ① BRAF V600 testing in all stage III and IV disease 〔ESMO I, A〕 〔NCCN〕 〔ASCO〕, on a metastasis in preference to the primary 〔ESMO IV, A〕 〔NCCN〕
-    ・Testing in stage IIB to IIC is considered 〔ESMO V, C〕 when the result would guide adjuvant therapy 〔NCCN〕
+    ・Testing in stage IIB to IIC is considered 〔ESMO V, C〕 when the result determines adjuvant therapy 〔NCCN〕
     ・Circulating tumour DNA is an alternative when no tissue is available 〔ESMO III, C〕
   ② NRAS and KIT testing in unresectable disease 〔ESMO〕 〔NCCN〕, and NTRK fusion testing when no BRAF or RAS mutation is found 〔ESMO〕
     ・KIT testing is for mucosal or acral melanoma and melanoma on chronically sun-damaged skin 〔NCCN〕
     ・NTRK fusion testing is an option after progression on standard therapy 〔ASCO〕
-  ③ PD-L1 expression on tumour cells in unresectable stage III or IV, to select nivolumab with relatlimab under its EU licence 〔ESMO〕
-    ・PD-L1 expression does not guide the choice of treatment 〔NCCN〕
+  ③ PD-L1 expression on tumour cells in unresectable stage III or IV, to select nivolumab with relatlimab under its EU licence (tumour-cell PD-L1 under 1%) 〔ESMO〕
+    ・PD-L1 expression does not determine the choice of treatment 〔NCCN〕
   ④ Metastatic uveal melanoma: HLA-A*02:01 typing on blood 〔ESMO-EURACAN I, A〕 〔NCCN Uveal〕
     ・Typing can be considered in localised uveal melanoma for access to adjuvant trials 〔ESMO-EURACAN V, B〕
-  ※ Gene expression profiles of the primary are not recommended to stage or to select adjuvant therapy outside trials 〔ESMO〕 〔NCCN〕
+  ※ Standalone gene expression profiles of the primary are not recommended to stage or to select adjuvant therapy outside trials 〔ESMO〕 〔NCCN〕
 
 band: Regimens
   ① Nivolumab with ipilimumab: nivolumab 1 mg/kg with ipilimumab 3 mg/kg every 3 weeks for four doses, then nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks 〔NCCN〕 〔ASCO〕
-    ・Nivolumab 3 mg/kg with ipilimumab 1 mg/kg is an option when tolerance is a concern 〔NCCN〕
+    ・Nivolumab 3 mg/kg with ipilimumab 1 mg/kg is an option to reduce grade 3 or higher immune-related toxicity 〔NCCN〕
     ・Nivolumab 3 mg/kg with ipilimumab 1 mg/kg can be discussed for frail patients and is not recommended for general use 〔ESMO〕
       ~ CheckMate 511 {pmid 30811280}
   ② Nivolumab with relatlimab: nivolumab 480 mg with relatlimab 160 mg every 4 weeks 〔ASCO〕
   ③ Anti-PD-1 alone: nivolumab 240 mg every 2 weeks or 480 mg every 4 weeks, or pembrolizumab 200 mg every 3 weeks or 400 mg every 6 weeks 〔ASCO〕
-  ④ BRAF and MEK inhibitors: dabrafenib 150 mg twice daily with trametinib 2 mg once daily, encorafenib 450 mg once daily with binimetinib 45 mg twice daily, or vemurafenib 960 mg twice daily with cobimetinib 60 mg once daily on days 1 to 21 of 28 〔ASCO〕
+  ④ BRAF and MEK inhibitors 〔ASCO〕
+    ・Dabrafenib 150 mg twice daily with trametinib 2 mg once daily
+    ・Encorafenib 450 mg once daily with binimetinib 45 mg twice daily
+    ・Vemurafenib 960 mg twice daily with cobimetinib 60 mg once daily on days 1 to 21 of 28
   ⑤ Neoadjuvant nivolumab with ipilimumab: nivolumab 240 mg with ipilimumab 80 mg every 3 weeks for two doses, then surgery 〔NCCN〕
   ⑥ Neoadjuvant pembrolizumab: 200 mg every 3 weeks for three doses before surgery and up to 15 doses after it 〔NCCN〕 〔ASCO〕
   ⑦ Lifileucel: lymphodepleting chemotherapy, one infusion of tumour-infiltrating lymphocytes, then high-dose interleukin-2 〔NCCN〕
@@ -147,7 +150,7 @@ course: Melanoma | parallel
       ・Sentinel node biopsy is strongly recommended before adjuvant anti-PD-1 therapy in stage IIB to IIC 〔NCCN〕
       ~ MSLT-I {pmid 24521106}
     ③ T1b: sentinel node biopsy to be discussed with the patient 〔ESMO III, B〕 〔NCCN 2A〕
-      ・A clinicopathological gene expression profile may support the decision 〔NCCN〕
+      ・A validated clinicopathological gene expression profile may support the sentinel node decision 〔NCCN〕
     ④ T1a: no routine sentinel node biopsy 〔ESMO II, E〕 〔NCCN 2A〕
       ・Sentinel node biopsy can be discussed when the tumour is over 0.5 mm thick with an adverse feature: age 42 years or younger, a head and neck site, lymphovascular invasion, or two or more mitoses per mm² 〔NCCN〕
     ⑤ Stage IIB or higher: CT or PET-CT and brain MRI to stage the disease 〔ESMO III, B〕, in stage IIB to IIC before adjuvant therapy 〔NCCN〕
@@ -170,13 +173,14 @@ course: Melanoma | parallel
       ・Completion dissection is an option in stage IIIB to IIID when the patient cannot adhere to ultrasound surveillance or the predicted burden in non-sentinel nodes is high 〔NCCN〕
       - MSLT-II {pmid 28591523}
       - DeCOG-SLT {pmid 27161539}
-    ② CT or PET-CT and brain MRI to stage the disease before further treatment 〔ESMO〕
+    ② CT or PET-CT and brain MRI before further treatment 〔ESMO〕
       ・Cross-sectional imaging is considered in stage IIIA and performed in stage IIIB to IIID, with or without brain MRI 〔NCCN〕
     next: Resected stage III or IV: adjuvant therapy
   Resectable stage III with clinically detected nodes
     branch: NEO
-    ① Suspected nodal metastasis: core needle or fine-needle biopsy in place of excisional biopsy 〔NCCN〕, with CT or PET-CT and brain MRI before treatment 〔ESMO〕 〔NCCN〕
-    ② Pathologically proven clinically detected nodes or resectable in-transit metastases: neoadjuvant nivolumab with ipilimumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 or neoadjuvant pembrolizumab 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, then surgery, or upfront wide excision of the primary 〔ESMO III, B〕 with anatomically complete therapeutic lymph node dissection 〔NCCN 1〕, then adjuvant therapy as for resected stage III 〔ESMO I, A〕
+    ① Suspected nodal metastasis: core needle or fine-needle biopsy instead of excisional biopsy 〔NCCN〕, with baseline staging imaging 〔ESMO〕 〔NCCN〕
+    ② Clinically detected nodes or resectable in-transit metastases: neoadjuvant nivolumab with ipilimumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 or pembrolizumab 〔ESMO II, A〕 〔NCCN 2A, preferred〕 〔ASCO Moderate, Strong〕, then surgery
+      ・Upfront wide excision 〔ESMO III, B〕 with complete therapeutic lymph node dissection 〔NCCN 1〕, then adjuvant therapy 〔ESMO I, A〕, is the alternative
       ・Neither neoadjuvant regimen holds an EU or US licence 〔ESMO〕
       ・Neoadjuvant nivolumab alone or nivolumab with relatlimab is an option 〔NCCN 2A, other recommended〕
       ・Neoadjuvant dabrafenib with trametinib for 4 to 12 weeks is an option for a BRAF V600 mutation when immunotherapy is contraindicated 〔NCCN 2A, useful in certain circumstances〕
@@ -200,8 +204,9 @@ course: Melanoma | parallel
       ~ COMBI-AD {pmid 28891408}
     ② Stage IIIA with a sentinel node deposit under 1 mm: observation in preference to adjuvant therapy 〔ESMO I, D〕 〔NCCN〕
       ・Adjuvant therapy is an option after discussion of risk and benefit 〔ASCO〕
-    ③ Resected stage IV with no evidence of disease: nivolumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Weak〕 or pembrolizumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Low, Weak〕, nivolumab with ipilimumab 〔NCCN 2A, preferred〕 〔ASCO Low, Weak〕 for selected patients 〔ESMO II, C〕, or BRAF and MEK inhibitors for a BRAF V600 mutation 〔NCCN 2B, other recommended〕, including dabrafenib with trametinib for V600E or V600K 〔ASCO Low, Weak〕
-      ・Nivolumab with ipilimumab holds no EU or US licence as adjuvant therapy 〔ESMO〕
+    ③ Resected stage IV with no evidence of disease: nivolumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Moderate, Weak〕 or pembrolizumab 〔ESMO I, A〕 〔NCCN 1, preferred〕 〔ASCO Low, Weak〕
+      ・Nivolumab with ipilimumab is an option for fit patients who accept higher toxicity 〔NCCN 2A, preferred〕 〔ASCO Low, Weak〕 〔ESMO II, C〕, with no EU or US adjuvant licence 〔ESMO〕
+      ・BRAF and MEK inhibitors are options for a BRAF V600 mutation 〔NCCN 2B, other recommended〕, including dabrafenib with trametinib for V600E or V600K 〔ASCO Low, Weak〕
       ~ IMMUNED {pmid 32416781}
     ※ In resected stage III, adjuvant nivolumab with ipilimumab 〔ESMO I, D〕 〔NCCN〕 and adjuvant nivolumab with relatlimab are not recommended 〔NCCN〕
       - CheckMate 915 {pmid 36162037}
@@ -217,16 +222,16 @@ course: Melanoma | parallel
       ~ KEYNOTE-942 {pmid 38246194}
       ~ INTerpath-001 {pmid 43013837}
     ※ Radiotherapy to the nodal basin can be considered after therapeutic lymph node dissection at high risk of nodal relapse 〔ESMO III, C〕 〔NCCN 2B〕
-      ・Risk factors for nodal relapse include no neoadjuvant therapy or no response to it, extranodal extension, a parotid node, two or more cervical or axillary nodes, three or more inguinofemoral nodes, a cervical or axillary node of 3 cm or more, and an inguinal node of 4 cm or more 〔NCCN〕
+      ・High-risk factors include no neoadjuvant therapy or no response to it, extranodal extension, or parotid involvement 〔NCCN〕
+      ・Nodal burden thresholds are two or more cervical or axillary nodes, three or more inguinofemoral nodes, a cervical or axillary node of 3 cm or more, or an inguinal node of 4 cm or more 〔NCCN〕
       ~ ANZMTG 01.02/TROG 02.01 {pmid 26206146}
     ※ In resected mucosal melanoma, adjuvant temozolomide with cisplatin prolonged relapse-free survival over high-dose interferon in a randomised phase II trial in China
-      ・The result may reflect the small size and design of the trial 〔ASCO〕
       ~ Lian 2013 {pmid 23833309}
     ° Toxicity of note: grade 3 or 4 adverse events and discontinuation are more frequent with adjuvant dabrafenib with trametinib than with anti-PD-1 therapy 〔ASCO〕
 
   Unresectable stage III or stage IV cutaneous melanoma
     branch: MET
-    ① Stage IV at diagnosis: CT or PET-CT and brain MRI 〔ESMO〕 〔NCCN〕, with serum LDH 〔NCCN〕
+    ① Stage IV at diagnosis: baseline staging imaging 〔ESMO〕 〔NCCN〕 with serum LDH 〔NCCN〕
     ② Any line: a clinical trial where available 〔ESMO V, A〕 〔NCCN〕 〔ASCO〕
     ③ Oligometastatic disease: systemic therapy 〔ESMO I, A〕 〔NCCN 2A, preferred〕, neoadjuvant nivolumab with ipilimumab 〔ESMO〕 〔NCCN〕 or pembrolizumab 〔ESMO〕 〔NCCN〕 〔ASCO Moderate, Strong〕 then resection, or resection, stereotactic radiotherapy or ablation 〔ESMO V, C〕 〔NCCN 2A〕, then adjuvant therapy as for resected stage IV 〔ESMO I, A〕 〔NCCN〕
     ④ Unresectable satellite or in-transit metastases: systemic therapy 〔ESMO I, A〕 〔NCCN 2A, preferred〕, intralesional talimogene laherparepvec 〔ESMO I, B〕 〔NCCN 1, preferred〕 〔ASCO Low, Weak〕, or isolated limb perfusion or infusion at high-volume centres, radiotherapy or electrochemotherapy 〔ESMO IV, C〕 〔NCCN〕
@@ -242,7 +247,7 @@ course: Melanoma | parallel
       ・Nivolumab with ipilimumab is preferred when it can be given safely and a rapid response is not required 〔ESMO I, A〕
       ・The options are unranked 〔NCCN〕 〔ASCO〕
       ・Combination immunotherapy is for patients with a good performance status who accept greater toxicity 〔NCCN〕 〔ASCO〕
-      ・Nivolumab with relatlimab is licensed in the EU for tumour-cell PD-L1 under 1% and in the US whatever the PD-L1 expression 〔ESMO〕
+      ・Nivolumab with relatlimab holds a US licence regardless of PD-L1 expression (EU licence: tumour-cell PD-L1 under 1%) 〔ESMO〕
       ・Low-dose ipilimumab with pembrolizumab is an option 〔NCCN 2B, other recommended〕
       + CheckMate 067 {pmid 26027431}
       ~ RELATIVITY-047 {pmid 34986285}
@@ -259,8 +264,10 @@ course: Melanoma | parallel
       + COMBI-v {pmid 25399551}
       ~ coBRIM {pmid 25265494}
       ~ COLUMBUS {pmid 29573941}
-    ③ Recurrence on or within 6 months of adjuvant or neoadjuvant anti-PD-1 therapy: BRAF and MEK inhibitors for a BRAF V600 mutation 〔ESMO I, A〕, nivolumab with ipilimumab when a rapid response is not required 〔ESMO II, A〕, or nivolumab with relatlimab for BRAF wild-type disease with PD-L1 under 1% 〔ESMO I, B〕
-    ④ Recurrence on or within 6 months of adjuvant BRAF and MEK inhibitors: nivolumab with ipilimumab 〔ESMO I, A〕, nivolumab with relatlimab for PD-L1 under 1% 〔ESMO I, B〕, or anti-PD-1 alone 〔ESMO I, A〕
+    ③ Recurrence on or within 6 months of adjuvant or neoadjuvant anti-PD-1 therapy: BRAF and MEK inhibitors for a BRAF V600 mutation 〔ESMO I, A〕
+      ・Nivolumab with ipilimumab is an option when a rapid response is not required 〔ESMO II, A〕
+      ・Nivolumab with relatlimab is an option in BRAF wild-type disease (PD-L1 under 1% under EU licence) 〔ESMO I, B〕
+    ④ Recurrence on or within 6 months of adjuvant BRAF and MEK inhibitors: nivolumab with ipilimumab 〔ESMO I, A〕, nivolumab with relatlimab (PD-L1 under 1% under EU licence) 〔ESMO I, B〕, or anti-PD-1 alone 〔ESMO I, A〕
       ・With a contraindication to immunotherapy, the options are BRAF and MEK inhibitors given again more than 3 months after the adjuvant course 〔ESMO V, A〕 and chemotherapy 〔ESMO II, C〕
     ※ A PD-1 or PD-L1 inhibitor added to BRAF and MEK inhibitors is not recommended in the first line 〔NCCN〕 〔ASCO〕
       ・The three-drug combination is an option in later lines 〔NCCN 2A, useful in certain circumstances〕
@@ -289,7 +296,7 @@ course: Melanoma | parallel
       ~ C-144-01 {pmid 40454684}
     ④ Progression on first-line BRAF and MEK inhibitors: anti-PD-1-based therapy as in the first line 〔ESMO〕 〔NCCN〕 〔ASCO Low, Weak〕
     ⑤ Later lines: rechallenge with immune checkpoint inhibitors 〔ESMO IV, B〕 or BRAF and MEK inhibitors 〔ESMO IV, C〕, from the class not used in the preceding line 〔ESMO〕 〔NCCN〕, or chemotherapy 〔ESMO IV, C〕 〔NCCN 2A, useful in certain circumstances〕
-      ・Re-induction with the same class is an option when disease was controlled and relapse came more than 3 months after that treatment stopped 〔NCCN〕
+      ・Re-induction with the same class is an option when disease was controlled and relapse occurred more than 3 months after that treatment stopped 〔NCCN〕
       ・Lenvatinib with pembrolizumab is an option 〔NCCN 2A, useful in certain circumstances〕
       ・Lenvatinib with pembrolizumab holds no EU or US licence for melanoma 〔ESMO〕
       ~ LEAP-004 {pmid 35867951}
@@ -311,8 +318,8 @@ course: Melanoma | parallel
     ② Liver MRI and CT of the chest, abdomen and pelvis to stage the disease, with brain imaging only for neurological symptoms 〔ESMO-EURACAN〕 〔NCCN Uveal〕
     ③ Any line: a clinical trial where available 〔ESMO-EURACAN V, B〕 〔NCCN Uveal 2A, preferred〕 〔ASCO〕
     ④ Positive HLA-A*02:01 typing: tebentafusp 〔ESMO-EURACAN I, A〕 〔NCCN Uveal 1, preferred〕 〔ASCO Moderate, Strong〕
-      ・Tebentafusp comes first unless liver-directed therapy is needed for debulking 〔ESMO-EURACAN〕
-      ・In symptomatic patients, liver-directed therapy or nivolumab with ipilimumab can come before tebentafusp for palliation 〔NCCN Uveal〕
+      ・Tebentafusp is given before liver-directed therapy unless debulking is needed 〔ESMO-EURACAN〕
+      ・In symptomatic patients, liver-directed therapy or nivolumab with ipilimumab can precede tebentafusp for palliation 〔NCCN Uveal〕
       ・Tebentafusp is an option in any line 〔ASCO〕
       + IMCgp100-202 {pmid 34551229}
       ° Toxicity of note: cytokine release syndrome with the first doses of tebentafusp, with inpatient monitoring indicated 〔NCCN Uveal〕
@@ -320,7 +327,7 @@ course: Melanoma | parallel
       ・Nivolumab with ipilimumab is for fit patients with mainly extrahepatic disease 〔ESMO-EURACAN〕
       ~ GEM-1402 {pmid 33417511}
       ~ Pelster 2021 {pmid 33125309}
-      ※ Darovasertib with crizotinib prolonged progression-free survival over investigator's choice of therapy as first-line treatment of HLA-A*02:01-negative metastatic uveal melanoma in a randomised phase II/III trial reported as a congress abstract, and holds no EU or US licence
+      ※ Darovasertib with crizotinib prolonged progression-free survival over investigator's choice of therapy as first-line treatment of HLA-A*02:01-negative metastatic uveal melanoma, and holds no EU or US licence
         ~ OptimUM-02 [t-optimum-02]
     ⑥ Progression on tebentafusp: liver-directed therapy or anti-PD-1-based immunotherapy 〔ESMO-EURACAN V, B〕, or a systemic therapy used in cutaneous melanoma 〔NCCN Uveal〕
     ※ Other systemic options are ipilimumab alone 〔NCCN Uveal 2A, other recommended〕, chemotherapy or trametinib 〔NCCN Uveal 2A, useful in certain circumstances〕
@@ -330,7 +337,7 @@ course: Melanoma | parallel
     branch: UVE pale
     ① Oligometastatic liver-only disease: resection or thermal ablation 〔ESMO-EURACAN IV, B〕 〔NCCN Uveal 2A〕, or stereotactic radiotherapy 〔NCCN Uveal 2A〕 for patients not eligible for either 〔ESMO-EURACAN IV, B〕
       ・Resection is the treatment of choice with an interval over 24 months from the primary and up to four metastases 〔ESMO-EURACAN〕
-      ・In HLA-A*02:01-positive patients, tebentafusp is discussed before local treatment of the liver 〔ESMO-EURACAN〕
+      ・For HLA-A*02:01-positive patients, consider tebentafusp first 〔ESMO-EURACAN〕
     ② Multifocal liver-confined disease: percutaneous hepatic perfusion with melphalan 〔ESMO-EURACAN II, B〕 〔NCCN Uveal 2A〕, isolated hepatic perfusion 〔ESMO-EURACAN II, B〕, or chemoembolisation or radioembolisation 〔ESMO-EURACAN II, B〕 〔NCCN Uveal 2A〕
       ・Percutaneous hepatic perfusion is given at experienced centres with under 50% of the liver involved 〔NCCN Uveal〕
       ・The melphalan hepatic delivery system holds a US licence 〔ESMO-EURACAN〕 〔NCCN Uveal〕
@@ -349,7 +356,7 @@ panel: Brain metastases from cutaneous melanoma > Unresectable stage III or stag
     ~ COMBI-MB {pmid 28592387}
   ③ Symptoms requiring over 10 mg of prednisolone daily, no local option: BRAF and MEK inhibitors for a BRAF V600 mutation 〔ESMO III, A〕, nivolumab with ipilimumab 〔ESMO III, B〕, or chemotherapy in BRAF wild-type disease 〔ESMO IV, C〕
   ④ Local therapy: stereotactic radiosurgery 〔ESMO III, B〕 〔NCCN〕, with BRAF and MEK inhibitors held for at least 1 day before and after it 〔NCCN〕, and surgery for large or symptomatic lesions 〔NCCN〕
-    ・Local therapy comes first for symptomatic disease, haemorrhage, lesions in eloquent areas and brain metastases arising on systemic therapy 〔NCCN〕
+    ・Local therapy precedes systemic therapy for symptomatic disease, haemorrhage, lesions in eloquent areas and brain metastases arising on systemic therapy 〔NCCN〕
     ・Whole-brain radiotherapy after local therapy is not recommended 〔NCCN〕
   ⑤ Leptomeningeal disease: systemic therapy as for brain metastases, with radiotherapy 〔ESMO III, B〕 or intrathecal nivolumab 〔ESMO III, C〕, given with intravenous nivolumab 〔NCCN 2B〕
 

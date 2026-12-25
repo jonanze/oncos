@@ -85,9 +85,10 @@ branch: NCC | Non-clear-cell RCC | rose
 
 band: IMDC risk groups
   ① The IMDC model assigns risk in advanced disease 〔PAGA I, A〕 〔ESMO I, A〕 〔EAU〕
-  ② One point is given for each of six factors: Karnofsky performance status under 80%, less than 1 year from diagnosis to systemic therapy, haemoglobin below the lower limit of normal, corrected calcium above the upper limit of normal, neutrophils above the upper limit of normal and platelets above the upper limit of normal 〔EAU〕 〔NCCN〕
+  ② One point each for six factors: Karnofsky performance status under 80%, under 1 year from diagnosis to systemic therapy, and low haemoglobin 〔EAU〕 〔NCCN〕
+    ・Also one point each for raised corrected calcium, neutrophils or platelets 〔EAU〕 〔NCCN〕
   ③ Favourable risk is 0 points, intermediate risk 1 or 2 points and poor risk 3 to 6 points 〔EAU〕 〔NCCN〕
-    ・The MSKCC model uses LDH above 1.5 times the upper limit of normal in place of the neutrophil and platelet counts, and its poor-risk group is 3 to 5 points 〔EAU〕 〔NCCN〕
+    ・The MSKCC model uses LDH above 1.5 times the upper limit of normal instead of neutrophils and platelets, with poor risk defined as 3 to 5 points 〔EAU〕 〔NCCN〕
   ※ PD-L1 expression is not used to select treatment 〔PAGA〕 〔ESMO〕 〔EAU LE 2b〕
 
 band: Histology and germline testing
@@ -109,9 +110,9 @@ course: Renal cell carcinoma | parallel
   Localised RCC: local treatment
     branch: LOC
     ① Localised RCC at any T stage: surgical resection, by a minimally invasive or open approach according to tumour size and complexity 〔PAGA I, A〕 〔ESMO I, A〕 〔EAU Strong〕
-    ② T1, 7 cm or less: partial nephrectomy 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 2A〕, or radical nephrectomy when partial nephrectomy is not feasible 〔ESMO I, A〕 〔NCCN 2A〕
-      ・For T1b tumours, partial and radical nephrectomy are alternatives 〔NCCN 2A〕
-      ・Minimally invasive radical nephrectomy is not recommended for a T1 tumour when partial nephrectomy is feasible by any approach, including open surgery 〔EAU Strong〕
+    ② T1, 7 cm or less: partial nephrectomy 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 2A〕, or radical nephrectomy when partial nephrectomy is unfeasible 〔ESMO I, A〕 〔NCCN 2A〕
+      ・For T1b tumours, partial and radical nephrectomy are both options 〔NCCN 2A〕
+      ・Minimally invasive radical nephrectomy is not recommended when partial nephrectomy is feasible by any approach, including open surgery 〔EAU Strong〕
     ※ The one randomised trial of partial against radical nephrectomy closed early for poor accrual
       ・Non-inferiority of partial nephrectomy for overall survival was not shown
       ・Few deaths in the trial were from renal cancer
@@ -123,18 +124,17 @@ course: Renal cell carcinoma | parallel
       ・SBRT is an option for T1b tumours in patients who are not candidates for surgery 〔EAU Weak〕 〔NCCN 2A〕, and may be considered for stage II tumours up to 10 cm 〔NCCN 2B〕
       ・Watchful waiting is an option for highly frail patients with a limited life expectancy 〔EAU Weak〕
     ~ FASTRACK II {pmid 38423047}
-    ④ T2, larger than 7 cm: radical nephrectomy 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 2A〕, or partial nephrectomy 〔NCCN 2A〕
-      ・A minimally invasive approach is preferred for radical nephrectomy 〔ESMO〕 〔EAU Strong〕
+    ④ T2, larger than 7 cm: radical nephrectomy, preferably minimally invasive 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 2A〕, or partial nephrectomy 〔NCCN 2A〕
       ・Partial nephrectomy is an option for a solitary kidney or chronic kidney disease when technically feasible 〔EAU Weak〕
     ⑤ T3 to T4 or node-positive: radical nephrectomy 〔ESMO I, A〕 〔EAU〕 〔NCCN 2A〕, with removal of a venous tumour thrombus when present 〔EAU Strong〕
-      ・An open approach is standard for complex tumours, and a robotic or laparoscopic approach can be considered 〔ESMO〕
-      ・Lymph node dissection is recommended for clinically enlarged nodes 〔EAU Weak〕 〔NCCN〕, and is not routinely recommended without them 〔ESMO〕 〔EAU Weak〕
+      ・An open approach is standard for complex tumours, with robotic or laparoscopic surgery considered in expert centres 〔ESMO〕
+      ・Lymph node dissection is recommended for clinically enlarged nodes 〔EAU Weak〕 〔NCCN〕, and is not routine without them 〔ESMO〕 〔EAU Weak〕
       ・Adrenalectomy is not recommended without evidence of adrenal invasion 〔ESMO〕 〔EAU Strong〕 〔NCCN〕
     - EORTC 30881 {pmid 18848382}
     ⑥ Von Hippel-Lindau disease: surveillance until the largest tumour reaches 3 cm 〔EAU Strong〕 〔NCCN〕, then nephron-sparing surgery 〔ESMO〕 〔EAU〕 〔NCCN〕, or belzutifan for tumours that do not need immediate surgery 〔PAGA III, A〕 〔ESMO III, A〕 〔NCCN 2A, preferred〕
       ・Belzutifan is an option for patients who are not candidates for surgery 〔EAU Weak〕
       ・Belzutifan reduces or delays the need for surgery and does not replace surgery 〔PAGA〕
-      ・Belzutifan holds an FDA licence and a conditional EMA licence for von Hippel-Lindau disease 〔EAU〕
+      ・Belzutifan holds a US licence and a conditional EU licence for von Hippel-Lindau disease 〔EAU〕
       ・Pazopanib is a further option 〔NCCN 2A, useful in certain circumstances〕
     ~ LITESPARK-004 {pmid 34818478}
     ⑦ FH-deficient RCC: resection without a period of surveillance 〔EAU〕 〔NCCN〕
@@ -150,12 +150,15 @@ course: Renal cell carcinoma | parallel
     + CheckMate 9ER {pmid 33657295}
     + CLEAR {pmid 38227898}
     + CheckMate 214 {pmid 29562145}
-    ② IMDC favourable risk: axitinib with pembrolizumab, cabozantinib with nivolumab or lenvatinib with pembrolizumab 〔PAGA I, A〕 〔ESMO I, A〕 〔EAU Weak〕 〔NCCN 1, preferred〕, ipilimumab with nivolumab 〔PAGA I, C〕 〔ESMO I, C〕 〔EAU Weak〕 〔NCCN 1, preferred〕, sunitinib or pazopanib 〔PAGA I, C〕 〔ESMO I, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, tivozanib 〔PAGA II, C〕 〔ESMO II, C〕, or active surveillance for asymptomatic patients with indolent, low-volume disease 〔PAGA III, C〕 〔ESMO III, C〕 〔NCCN 2A, useful in certain circumstances〕
-      ・The PD-1 inhibitor and VEGFR TKI combinations improve progression-free survival and response over sunitinib in this group, without an overall survival gain 〔ESMO〕 〔EAU LE 2b〕
-      ・Ipilimumab with nivolumab is limited to patients unsuited to a VEGFR TKI, or with adverse tumour biology such as PD-L1-positive disease with sarcomatoid features 〔PAGA〕
-      ・Sarcomatoid differentiation alone is a supporting factor and not an indication in favourable risk 〔PAGA〕
-      ・Tivozanib is not recommended in the first line 〔EAU〕
-      ・Tivozanib holds an EMA licence for first-line treatment 〔EAU〕
+    ② IMDC favourable risk: axitinib with pembrolizumab, cabozantinib with nivolumab, or lenvatinib with pembrolizumab 〔PAGA I, A〕 〔ESMO I, A〕 〔EAU Weak〕 〔NCCN 1, preferred〕
+      ・Ipilimumab with nivolumab is another option 〔PAGA I, C〕 〔ESMO I, C〕 〔EAU Weak〕 〔NCCN 1, preferred〕
+      ・Ipilimumab with nivolumab is limited to patients unsuitable for a VEGFR TKI or with adverse tumour biology such as PD-L1-positive disease with sarcomatoid features 〔PAGA〕
+      ・Sarcomatoid differentiation alone is a supporting factor, not a standalone indication in favourable risk 〔PAGA〕
+      ・Sunitinib and pazopanib are alternatives 〔PAGA I, C〕 〔ESMO I, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕
+      ・Tivozanib is another alternative 〔PAGA II, C〕 〔ESMO II, C〕
+      ・Active surveillance is an option for asymptomatic patients with indolent, low-volume disease 〔PAGA III, C〕 〔ESMO III, C〕 〔NCCN 2A, useful in certain circumstances〕
+      ・PD-1 inhibitor plus VEGFR TKI combinations improve progression-free survival and response over sunitinib without an overall survival gain 〔ESMO〕 〔EAU LE 2b〕
+      ・Tivozanib holds a first-line EU licence 〔EAU〕, and is not recommended in the first line 〔EAU〕
     ~ Rini 2016 {pmid 27498080}
     ③ PD-1 inhibitor contraindicated or unavailable: sunitinib or pazopanib 〔PAGA I, A〕 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 2A, other recommended〕, cabozantinib in intermediate or poor risk 〔PAGA II, A〕 〔ESMO II, A〕 〔EAU Strong〕 〔NCCN 2A, preferred〕, or tivozanib 〔PAGA II, B〕 〔ESMO II, B〕
       ・Cabozantinib alone is a preferred option in intermediate or poor risk whether or not a PD-1 inhibitor can be given 〔NCCN 2A, preferred〕
@@ -169,16 +172,14 @@ course: Renal cell carcinoma | parallel
     ⑤ Recurrence during adjuvant pembrolizumab or within 6 months of its last dose: a VEGFR TKI, without a checkpoint inhibitor 〔EAU Weak〕
       ・For recurrence more than 12 months after pembrolizumab, the benefit of a checkpoint inhibitor combination is unknown 〔EAU〕
     ※ Axitinib with avelumab improved progression-free survival over sunitinib, without an overall survival gain 〔EAU LE 1b〕
-      ・The combination is an option when the other combinations are unavailable 〔PAGA I, B〕, and an option without that condition 〔NCCN 2A, other recommended〕
-      ・The combination is not recommended over a VEGFR TKI alone 〔ESMO I, D〕
-      ・The combination cannot currently be recommended 〔EAU〕
+      ・It is an option if standard combinations are unavailable 〔PAGA I, B〕, and is also listed without that condition 〔NCCN 2A, other recommended〕
+      ・It is not recommended over a VEGFR TKI alone 〔ESMO I, D〕, and routine use is not recommended 〔EAU〕
       ~ JAVELIN Renal 101 {pmid 30779531}
-    ※ Toripalimab with axitinib is an option in intermediate- or poor-risk disease where it is licensed 〔PAGA I, C〕 〔ESMO I, C〕
-      ・The combination improved progression-free survival over sunitinib in a trial run only in China 〔EAU LE 1b〕
-      ・Toripalimab with axitinib holds an RCC licence in China and has no EMA or FDA licence for RCC 〔PAGA〕 〔ESMO〕
+    ※ China only: toripalimab with axitinib in intermediate- or poor-risk disease 〔PAGA I, C〕 〔ESMO I, C〕 improved progression-free survival over sunitinib 〔EAU LE 1b〕
+      ・Licensed in China only, with no EU or US licence for RCC 〔PAGA〕 〔ESMO〕
       ~ RENOTORCH {pmid 37872020}
-    ※ Benmelstobart with anlotinib improved progression-free survival over sunitinib in a trial run only in China 〔EAU LE 1b〕
-      ・The combination holds a licence in China 〔PAGA〕 and has no EMA or FDA licence
+    ※ China only: benmelstobart with anlotinib improved progression-free survival over sunitinib 〔EAU LE 1b〕
+      ・Licensed in China only, with no EU or US licence 〔PAGA〕
       ~ ETER100 {pmid 40907513}
     ※ Adding cabozantinib to ipilimumab with nivolumab improved progression-free survival 〔EAU LE 1b〕, with more toxicity and no overall survival gain at the final analysis 〔EAU〕
       ・The triplet is not recommended 〔ESMO〕
@@ -192,17 +193,14 @@ course: Renal cell carcinoma | parallel
     ※ Breaks from VEGFR TKI treatment do not appear to reduce efficacy 〔PAGA I, C〕 〔ESMO I, C〕
       ・Intermittent VEGFR TKI treatment can be offered after a response or stable disease lasting more than 6 months 〔EAU Weak〕
       ~ STAR {pmid 36796394}
-    ° Toxicity of note: grade 3 or higher adverse events are frequent with ipilimumab with nivolumab and with the PD-1 inhibitor and VEGFR TKI combinations 〔EAU LE 1b〕
+    ° Toxicity of note: frequent grade 3 or higher adverse events, including immune-mediated events for ipilimumab plus nivolumab, and hypertension, diarrhoea, fatigue and palmar-plantar erythrodysaesthesia for PD-1 inhibitor plus VEGFR TKI combinations 〔EAU LE 1b〕
     next: Advanced clear-cell RCC: second and later lines | Progression
   Metastatic RCC: nephrectomy and local treatment of metastases
     branch: MET
-    ① Synchronous metastases with the primary tumour in place: systemic therapy without upfront cytoreductive nephrectomy 〔PAGA II, B〕 〔ESMO I, B〕 〔EAU Weak〕 〔NCCN 1〕, or upfront cytoreductive nephrectomy in selected patients 〔NCCN 2A〕
-      ・Candidates are selected at multidisciplinary review from patients at intermediate risk 〔PAGA〕 〔ESMO〕, and also from patients at favourable risk 〔ESMO〕
-      ・Selection is based on tumour biology, symptoms, metastatic burden and oligometastatic disease 〔PAGA〕
-      ・Candidates have an ECOG performance status of 0 or 1 and no brain metastases 〔NCCN〕
-      ・Systemic therapy is recommended first for large-volume metastases or a large sarcomatoid component 〔NCCN〕
-      ・Cytoreductive nephrectomy is not recommended in poor-risk disease 〔PAGA〕 〔EAU Strong〕
-      ・Upfront cytoreductive nephrectomy is an option for patients with a good performance status who do not need systemic therapy, and for oligometastatic disease when all sites can be treated locally 〔EAU Weak〕
+    ① Synchronous metastases with the primary tumour in place: systemic therapy without upfront cytoreductive nephrectomy 〔PAGA II, B〕 〔ESMO I, B〕 〔EAU Weak〕 〔NCCN 1〕, or upfront cytoreductive nephrectomy after multidisciplinary review 〔NCCN 2A〕
+      ・Eligible risk groups are intermediate 〔PAGA〕 〔ESMO〕 and favourable risk 〔ESMO〕, with ECOG performance status 0 or 1 and no brain metastases 〔NCCN〕
+      ・Multidisciplinary selection considers tumour biology, symptoms, metastatic burden and oligometastatic disease 〔PAGA〕 〔EAU Weak〕
+      ・Systemic therapy is preferred first for large-volume metastases or a large sarcomatoid component 〔NCCN〕, and cytoreductive nephrectomy is not recommended in poor-risk disease 〔PAGA〕 〔EAU Strong〕
     ~ CARMENA {pmid 29860937}
     ② After a response to systemic therapy: deferred cytoreductive nephrectomy 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Weak〕
       ・The option is for a durable, near-complete response at the metastatic sites 〔PAGA〕 〔ESMO〕
@@ -212,24 +210,24 @@ course: Renal cell carcinoma | parallel
       ・Repeat imaging is recommended before metastasectomy to exclude rapid progression 〔EAU Weak〕
       ・For oligometastatic disease that cannot be resected, a period of observation until progression is confirmed is discussed with the patient before systemic therapy 〔EAU Weak〕
       ・A VEGFR TKI is not recommended after metastasectomy that leaves no evidence of disease 〔EAU Strong〕
-    ④ No evidence of disease after complete resection of metastases: adjuvant pembrolizumab 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Strong〕 〔NCCN 2A〕
-      ・Adjuvant pembrolizumab applies when the metastases were resected within 1 year of nephrectomy 〔EAU〕 〔NCCN〕
+    ④ No evidence of disease after complete resection of metastases: adjuvant pembrolizumab (KEYNOTE-564, in After nephrectomy) 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Strong〕 〔NCCN 2A〕
+      ・Applies when metastases were resected within 1 year of nephrectomy 〔EAU〕 〔NCCN〕
       ・Metastasectomy within 1 year of nephrectomy is not routinely recommended 〔ESMO I, D〕
-      ・For recurrence within 1 year of nephrectomy, metastasectomy with adjuvant pembrolizumab has not been shown to be better than observation with systemic therapy at progression, and is not encouraged 〔EAU〕
-    + KEYNOTE-564 {pmid 34407342}
+      ・No survival advantage is proven over observation plus systemic therapy at progression for recurrence within 1 year 〔EAU〕
     ⑤ Brain metastases: stereotactic radiotherapy 〔PAGA III, B〕 〔ESMO III, B〕 〔EAU Weak〕 〔NCCN 2A〕
       ・Whole-brain radiotherapy should be avoided 〔PAGA III, D〕 〔ESMO III, D〕, and is reserved for palliation when stereotactic treatment is not feasible 〔NCCN〕
-    ⑥ Bone metastases: radiotherapy to symptomatic sites, preferably stereotactic 〔EAU Weak〕 〔NCCN〕, with or without zoledronic acid or denosumab 〔PAGA IV, C〕 〔ESMO IV, C〕 〔NCCN〕
-      ・Bone-targeted agents require a creatinine clearance of 30 mL/min (0.5 mL/s) or more 〔NCCN〕
+    ⑥ Bone metastases: radiotherapy to symptomatic sites, preferably stereotactic 〔EAU Weak〕 〔NCCN〕, with or without bone-modifying agents (zoledronic acid or denosumab with calcium and vitamin D) 〔PAGA IV, C〕 〔ESMO IV, C〕 〔NCCN〕
+      ・Bone-modifying agents require a creatinine clearance of 30 mL/min (0.5 mL/s) or more 〔NCCN〕
   Advanced non-clear-cell RCC
     branch: NCC
     ① Any subtype: enrolment in a clinical trial where one is available 〔EAU〕 〔NCCN 2A, preferred〕
       ・Trial enrolment is recommended for chromophobe, collecting duct, medullary and other non-papillary subtypes 〔PAGA IV, A〕 〔ESMO IV, A〕
-    ② Papillary: lenvatinib with pembrolizumab or cabozantinib with nivolumab 〔PAGA III, B〕 〔ESMO III, B〕 〔EAU Weak〕 〔NCCN 2A, preferred〕, ipilimumab with nivolumab 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, cabozantinib 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Weak〕 〔NCCN 2A, preferred〕, sunitinib 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A, other recommended〕 or pembrolizumab 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕
-      ・A PD-1 inhibitor combination is the preferred option 〔PAGA〕 〔ESMO〕, particularly for patients fit for a checkpoint inhibitor when a higher response rate is the aim of treatment 〔PAGA〕
-      ・Lenvatinib with pembrolizumab and cabozantinib with nivolumab have high response rates, without proven superiority over single agents 〔PAGA〕 〔ESMO〕
-      ・Cabozantinib is the preferred single agent 〔PAGA〕 〔ESMO〕
-      ・Pembrolizumab alone has no EMA or FDA licence for this use 〔PAGA〕 〔ESMO〕
+    ② Papillary: lenvatinib with pembrolizumab or cabozantinib with nivolumab 〔PAGA III, B〕 〔ESMO III, B〕 〔EAU Weak〕 〔NCCN 2A, preferred〕
+      ・Ipilimumab with nivolumab is a further PD-1 inhibitor combination 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕
+      ・Single-agent options are cabozantinib 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Weak〕 〔NCCN 2A, preferred〕, sunitinib 〔PAGA II, B〕 〔ESMO II, B〕 〔NCCN 2A, other recommended〕 and pembrolizumab 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕
+      ・A PD-1 inhibitor combination is preferred for fit patients when a higher response rate is the aim 〔PAGA〕 〔ESMO〕
+      ・Superiority of these combinations over single-agent therapy has not been proven 〔PAGA〕 〔ESMO〕
+      ・Cabozantinib is the preferred single agent, and pembrolizumab alone holds no EU or US licence for papillary RCC 〔PAGA〕 〔ESMO〕
       ・Bevacizumab with erlotinib, lenvatinib with everolimus and nivolumab alone are further options 〔NCCN 2A, other recommended〕
       ・Second-line treatment is an agent not given before 〔PAGA IV, C〕 〔ESMO IV, C〕
     ~ KEYNOTE-B61 {pmid 37451291}
@@ -237,9 +235,10 @@ course: Renal cell carcinoma | parallel
     + SUNNIFORECAST {pmid 40180121}
     ~ SWOG 1500 (PAPMET) {pmid 33592176}
     ~ KEYNOTE-427 (cohort B) {pmid 33529058}
-    ③ Chromophobe: sunitinib 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, ipilimumab with nivolumab 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, lenvatinib with everolimus 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, other recommended〕, everolimus 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, useful in certain circumstances〕, lenvatinib with pembrolizumab 〔PAGA III, C〕 〔ESMO III, C〕 〔EAU Weak〕 〔NCCN 2A, preferred〕 or pazopanib 〔PAGA IV, C〕 〔ESMO IV, C〕
-      ・Lenvatinib with everolimus and everolimus alone have no EMA or FDA licence for first-line treatment 〔PAGA〕 〔ESMO〕
+    ③ Chromophobe: sunitinib 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, ipilimumab with nivolumab 〔PAGA II, C〕 〔ESMO II, C〕 〔EAU Weak〕 〔NCCN 2A, other recommended〕, or lenvatinib with everolimus 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, other recommended〕
+      ・Everolimus 〔PAGA II, C〕 〔ESMO II, C〕 〔NCCN 2A, useful in certain circumstances〕, lenvatinib with pembrolizumab 〔PAGA III, C〕 〔ESMO III, C〕 〔EAU Weak〕 〔NCCN 2A, preferred〕 and pazopanib 〔PAGA IV, C〕 〔ESMO IV, C〕 are further options
       ・Cabozantinib is a further option 〔NCCN 2A, preferred〕
+      ・Lenvatinib with everolimus and everolimus alone hold no EU or US licence for first-line chromophobe RCC 〔PAGA〕 〔ESMO〕
       ・The chromophobe cohort of the phase II trial of cabozantinib with nivolumab closed early for lack of efficacy 〔NCCN〕
     ~ ASPEN {pmid 26794930}
     ④ Collecting duct carcinoma and SMARCB1-deficient medullary carcinoma: platinum-based chemotherapy 〔PAGA III, C〕 〔ESMO III, C〕 〔EAU〕 〔NCCN〕, cabozantinib 〔PAGA III, C〕 〔ESMO III, C〕, or sunitinib or pazopanib 〔PAGA V, C〕 〔ESMO V, C〕
@@ -248,7 +247,7 @@ course: Renal cell carcinoma | parallel
       ・In medullary carcinoma, checkpoint inhibitors should be avoided outside a clinical trial 〔NCCN〕
     ~ BONSAI {pmid 35420628}
     ⑤ FH-deficient RCC: bevacizumab with erlotinib 〔PAGA III, B〕 〔ESMO III, B〕 〔EAU〕 〔NCCN 2A, other recommended〕
-      ・The combination has no EMA or FDA licence for this use 〔PAGA〕 〔ESMO〕 〔NCCN〕
+      ・The combination holds no EU or US licence for FH-deficient RCC 〔PAGA〕 〔ESMO〕 〔NCCN〕
       ・Cabozantinib with nivolumab is a further option 〔NCCN 2A, useful in certain circumstances〕
     ~ Srinivasan 2025 {pmid 40532152}
     ※ In TFE3-rearranged RCC, retrospective series show responses to checkpoint inhibitors, alone or with a VEGFR TKI, and to cabozantinib 〔EAU〕
@@ -257,9 +256,9 @@ course: Renal cell carcinoma | parallel
     ① Clear-cell RCC at intermediate-high or high risk of recurrence: pembrolizumab 200 mg every 3 weeks for 17 cycles 〔PAGA I, A〕 〔ESMO I, A〕 〔EAU Strong〕 〔NCCN 1〕, or surveillance 〔NCCN 2A〕
       ・Intermediate-high risk is pT2 with grade 4 or sarcomatoid features, or pT3 of any grade, without nodal or distant metastases 〔PAGA〕 〔ESMO〕 〔EAU〕 〔NCCN〕
       ・High risk is pT4 of any grade, or nodal metastases with any pT stage, without distant metastases 〔PAGA〕 〔ESMO〕 〔EAU〕 〔NCCN〕
+      ・For pT4 N0 disease, adjuvant pembrolizumab is a lower-category option 〔NCCN 2A〕
       ・Treatment should start within 12 to 16 weeks of nephrectomy 〔PAGA〕 〔ESMO〕 〔EAU〕
       ・Counselling covers long-term immune toxicity, overtreatment of patients already cured and the negative results of the other adjuvant checkpoint inhibitor trials 〔ESMO〕 〔EAU Strong〕
-      ・In pT4 disease, adjuvant pembrolizumab is an option 〔NCCN 2A〕
     + KEYNOTE-564 {pmid 34407342}
     ※ Pembrolizumab with belzutifan is a further adjuvant option in the same risk groups and after complete resection of metastases 〔NCCN 2A〕
       ・The combination improved disease-free survival over pembrolizumab alone, with more toxicity of grade 3 or higher
@@ -282,10 +281,11 @@ course: Renal cell carcinoma | parallel
     ※ Adjuvant radiotherapy has shown no benefit 〔EAU〕 〔NCCN〕
   Advanced clear-cell RCC: second and later lines
     branch: CC pale
-    ① Second line after a PD-1 inhibitor combination: cabozantinib 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Strong〕 〔NCCN 2A, other recommended〕, lenvatinib with everolimus 〔PAGA II, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, axitinib or tivozanib 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, sunitinib or pazopanib 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, useful in certain circumstances〕, or belzutifan after a PD-1 inhibitor with a VEGFR TKI 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕
-      ・A VEGFR TKI not given before is the standard 〔PAGA I, B〕 〔ESMO I, B〕 〔EAU Strong〕
-      ・Cabozantinib and lenvatinib with everolimus are the preferred agents 〔PAGA〕
-      ・Cabozantinib alone is the preferred agent 〔ESMO〕 〔EAU LE 3〕
+    ① Second line after a PD-1 inhibitor combination: cabozantinib 〔PAGA II, B〕 〔ESMO II, B〕 〔EAU Strong〕 〔NCCN 2A, other recommended〕
+      ・Other options are lenvatinib with everolimus 〔PAGA II, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, axitinib or tivozanib 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕, and sunitinib or pazopanib 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, useful in certain circumstances〕
+      ・Belzutifan is an option after a PD-1 inhibitor with a VEGFR TKI 〔PAGA III, B〕 〔ESMO III, B〕 〔NCCN 2A, other recommended〕
+      ・A VEGFR TKI not given before is standard 〔PAGA I, B〕 〔ESMO I, B〕 〔EAU Strong〕
+      ・Cabozantinib and lenvatinib with everolimus are preferred 〔PAGA〕, whereas cabozantinib alone is preferred 〔ESMO〕 〔EAU LE 3〕
     ~ LenCabo {pmid 41115467}
     ※ Belzutifan with lenvatinib is a further option after a PD-1 inhibitor 〔NCCN 2A, other recommended〕
       ・The combination improved progression-free survival over cabozantinib, without a significant overall survival gain
