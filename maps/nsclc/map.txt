@@ -1,5 +1,5 @@
 # ONCOS board map: Advanced NSCLC
-# Rows reviewed: 01db095febc92a56cce1892e447ea27c34c720a4 (2026-12-23)
+# Rows reviewed: fa95da8de5df2d4a895bc83eabc29fc8e9509c76 (2026-12-25)
 #
 # How to read and edit this file
 #   Indent 2 spaces per level.
@@ -517,3 +517,4 @@ off:
   SYNSTAR01 {pmid 43139048} | No licence or recommendation
   NRG-LU002 {pmid 43071915} | No licence or recommendation
   Di Federico 2026 {pmid 43154167} | Meta-analysis across trials, no licence or recommendation rests on it (Jonan 2026-12-10)
+  TORG1938 {pmid 43222645} | Not a map statement
