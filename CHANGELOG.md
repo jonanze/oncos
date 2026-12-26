@@ -2,6 +2,11 @@
 
 All notable oncOS frontend releases are recorded here. Versions follow semantic versioning.
 
+## [2.2.50] - 2026-12-26
+
+- Style: a minimalist style can be chosen beside the dark mode control, or in the Sections sheet on a phone. It sets the site in Google Sans, black on white or white on black, with horizontal rules only, words in place of icons, and a top bar holding the five modules. The ruled form stays the default and is unchanged. The choice is kept on each device.
+- Guideline maps keep their colours, type and layout in both styles.
+
 ## [2.2.49] - 2026-11-27
 
 - Search: empty open shows a quiet search prompt and shortcut hint instead of "No matches"; adds an inline Clear button, backdrop click-to-close, sticky module bands, 2-column layout for non-Evidence modules, and highlighted match snippets.
