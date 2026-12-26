@@ -2,6 +2,12 @@
 
 All notable oncOS frontend releases are recorded here. Versions follow semantic versioning.
 
+## [2.2.52] - 2026-12-26
+
+- Minimalist style: the ruled form's icons and marks are back in place of words, in the bar, the sheet list and the pages. The 【】 bands stay off.
+- The Appendix is back at the foot of the sheet list, and in the menu on a phone.
+- The top bar is one narrow row without the ONCOS name: 41px on a computer, 45px on a phone, where it names the page.
+
 ## [2.2.51] - 2026-12-26
 
 - Guideline maps take the minimalist style when it is chosen: Google Sans, black on white or white on black, thin outlines in place of colour fills, trials as underlined names. The ruled form maps are unchanged.
