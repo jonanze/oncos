@@ -2936,7 +2936,7 @@ function drawCase() {
   L.appendChild(el('div', { class: 'strip' }, ['T', 'N', 'M', 'S'].map(k => {
     const v = picks[k], cls = done ? (v === truth[k] ? 'ok' : 'bad') : '';
     return el('button', { type: 'button', class: cls || null, 'aria-current': !done && step === k ? 'step' : null, on: { click: () => { if (!current.done) { current.step = k; drawCase(); } } } },
-      [el('b', { text: k === 'S' ? 'Stage' : k }), el('span', { text: v || '—' }), done && v !== truth[k] ? el('small', { text: truth[k] }) : null]);
+      [el('b', { text: k === 'S' ? 'Stage' : k }), el('span', { class: v ? null : 'unset', text: v || '—' }), done && v !== truth[k] ? el('small', { text: truth[k] }) : null]);
   })));
   if (!done) {
     L.appendChild(optGrid(optionsFor(step), v => {
