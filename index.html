@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="application-version" content="2.2.51">
+<meta name="application-version" content="2.2.52">
 <title>ONCOS</title>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#e8eff7">
@@ -808,8 +808,8 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
    (web/minimal.css there).
 
    Google Sans 400 and 700 at 16px, black on white (white on black in dark), horizontal #ccc rules
-   only: no fills, vertical rules, colour or form marks. Words replace icons; bold marks the current
-   item. The first block strips the ruled form from every element, so a new ruled rule needs nothing
+   only: no fills, vertical rules, colour or 【】 bands. The ruled form's icons and marks stay (Jonan,
+   2026-12-26); bold marks the current item. The first block strips the ruled form from every element, so a new ruled rule needs nothing
    here; the rest puts back size, weight, outline and layout. The guideline maps carry the style in their
    own sheet (maps/map.css in the site), which the editor's Maps Workbench loads too.
 
@@ -836,8 +836,8 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   --t-2xs:14px;--t-xs:14px;--t-sm:14px;--t-base:16px;--t-md:16px;--t-lg:16px;--t-xl:20px;--t-2xl:24px;--t-3xl:24px;--t-display:32px;
   --font-sans:'Google Sans','BIZ UDPGothic',Arial,sans-serif;--font-serif:var(--font-sans);--font-mono:var(--font-sans);
   /* The bar's height: what the open row, a jump to a row and the section sheet leave clear. */
-  --bar:calc(53px + env(safe-area-inset-top));--chrome-h:var(--bar);--side:212px;scroll-padding-top:var(--bar);
-  @media (max-width:760px){--bar:calc(93px + env(safe-area-inset-top));--strip-h:var(--bar)}
+  --bar:calc(41px + env(safe-area-inset-top));--chrome-h:var(--bar);--side:212px;scroll-padding-top:var(--bar);
+  @media (max-width:760px){--bar:calc(45px + env(safe-area-inset-top));--strip-h:var(--bar)}
 
   body,&[data-view] body{font:16px/1.5 var(--font-sans);background:var(--paper);color:var(--ink)}
 
@@ -847,8 +847,8 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     border-left-width:0!important;border-right-width:0!important;border-top-width:1px!important;border-bottom-width:1px!important;
     border-color:var(--hair)!important;border-radius:0!important;background-color:transparent!important;box-shadow:none!important;
     color:inherit!important;opacity:1!important;transition:none!important}
-  :is(.rf-b,.seclabel,.wl-group,.gs-band,.kf-note .kf-l,.reftag,.sgrid .block>h4,tr.secrow td,.ed,.azdiv,.drill .band,.drill .note,.rf-grp>summary)::before,
-  :is(.rf-b,.seclabel,.wl-group,.gs-band,.reftag,.sgrid .block>h4,tr.secrow td,.ed,.azdiv,.drill .band)::after{content:none!important}
+  :is(.rf-b,.seclabel,.wl-group,.gs-band,.sgrid .block>h4,tr.secrow td,.ed,.azdiv,.drill .band)::before,
+  :is(.rf-b,.seclabel,.wl-group,.gs-band,.sgrid .block>h4,tr.secrow td,.ed,.azdiv,.drill .band)::after{content:none!important}
   :is(button,input,select,textarea):disabled{color:color-mix(in srgb,var(--ink) 45%,var(--paper))!important}
   ::placeholder{color:color-mix(in srgb,var(--ink) 62%,var(--paper))!important}
   ::selection{background:var(--ink);color:var(--paper)}
@@ -856,74 +856,67 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   mark,.gs-mark{font-weight:700}
   a{color:inherit}
 
-  /* ── Bar: ONCOS and the five modules, then the page controls as words ── */
-  .oncos-rail :is(svg,.tico,.fold),.rail-float{display:none!important}
-  .oncos-rail :is(.rail-icon,.theme-toggle),.oncos-rail :is(.suite-nav,.rail-more) .suite-link{
-    display:inline-flex;flex:none;align-items:center;width:auto;height:44px;padding:0 10px;margin:0;border:0;font-size:15px;font-weight:400;line-height:1.2;white-space:nowrap}
+  /* ── Bar: one narrow row with the ruled form's icons ── */
+  .rail-float{display:none!important}
+  .oncos-rail :is(.rail-icon,.theme-toggle){width:36px;height:40px;padding:0;margin:0;border:0;color:var(--ink)!important}
+  .oncos-rail .suite-link{color:var(--ink);font-size:15px;font-weight:400}
   .oncos-rail .suite-link[aria-current=page]{font-weight:700}
-  .rail-home::after{content:'ONCOS';content:'ONCOS' / '';font-size:20px;font-weight:700}
-  .rail-top .theme-toggle::after{content:'Dark';content:'Dark' / ''}
-  &[data-theme=dark] .rail-top .theme-toggle::after{content:'Light';content:'Light' / ''}
-  .rail-top .style-toggle::after{content:'Ruled form';content:'Ruled form' / ''}
-  :is(.global-search-open,.rail-search-strip)::after{content:'Search';content:'Search' / ''}
-  :is(#rail-back,.rail-back-strip)::after{content:'Back';content:'Back' / ''}
-  #rail-forward::after{content:'Forward';content:'Forward' / ''}
-  .rail-collapse::after{content:'Hide list';content:'Hide list' / ''}
-  &.rail-collapsed .rail-collapse::after{content:'Show list';content:'Show list' / ''}
-  .rail-sections::after{content:'Menu';content:'Menu' / ''}
-  body.nav-open .rail-sections{font-weight:700}
-  .oncos-rail :is(.suite-nav,.rail-more){background:none;border:0;padding:0;margin:0;position:static}
-  .oncos-rail .rail-more .rail-group,.oncos-rail .rail-sheet-main,.oncos-rail .rail-sheet-appendix,.rail-here,.rail-top-fill{display:none}
-  .oncos-rail .rail-more .rail-appendix{display:flex;flex-direction:row;gap:0}
-  @media (hover:hover){.oncos-rail :is(.rail-icon,.theme-toggle,.suite-link,#viewnav button,#viewnav a):not(:disabled):hover{text-decoration:underline;text-underline-offset:3px}}
+  .oncos-rail :is(.suite-nav,.rail-more){background:none;border:0;padding:0;margin:0}
+  .oncos-rail .rail-group{font-size:15px;font-weight:400}
+  body.nav-open .rail-sections svg{stroke-width:3}
+  @media (hover:hover){.oncos-rail :is(.suite-link,.rail-group,#viewnav button,#viewnav a):not(:disabled):hover{text-decoration:underline;text-underline-offset:3px}}
 
   @media screen and (min-width:761px){
     body.oncos-railed{display:block}
     .oncos-rail,&.rail-collapsed .oncos-rail{display:flex;flex-direction:row;align-items:center;gap:0;position:fixed;inset:0 0 auto 0;width:auto;height:var(--bar);
-      padding:env(safe-area-inset-top) calc(22px + env(safe-area-inset-right)) 0 calc(32px + env(safe-area-inset-left));
+      padding:env(safe-area-inset-top) calc(22px + env(safe-area-inset-right)) 0 calc(22px + env(safe-area-inset-left));
       border:0!important;border-bottom:1px solid var(--hair)!important;background-color:var(--paper)!important;overflow:visible;animation:none}
-    .rail-top,.rail-foot{display:contents}
-    .rail-foot>*{display:none!important}
-    .rail-home{order:1;width:calc(var(--side) + 14px)!important;padding:0!important;justify-content:flex-start}
-    .oncos-rail .rail-main{order:2;flex:none;flex-direction:row;gap:0}
-    .oncos-rail .rail-more{order:3;display:flex;flex:none;margin-right:auto}
-    #rail-back{order:4}#rail-forward{order:5}.global-search-open{order:6}.rail-collapse{order:7;margin:0!important}.rail-top .theme-toggle{order:8}.rail-top .style-toggle{order:9}
-    .rail-scroll{position:fixed;top:var(--bar);bottom:0;left:env(safe-area-inset-left);width:calc(var(--side) + 40px);box-sizing:border-box;margin:0;padding:16px 8px 32px 32px;scrollbar-width:thin}
-    &.rail-collapsed .rail-scroll{display:none}
+    .rail-top{display:contents}
+    .rail-foot{display:none}
+    .rail-top-fill{order:3}
+    .rail-top-fill~*{order:4}
+    /* The modules start where the page does. */
+    .oncos-rail .rail-main{order:2;flex:none;flex-direction:row;gap:24px;position:static;margin-left:max(12px,calc(var(--side) + 34px - 4*36px))}
+    .oncos-rail .rail-main .suite-link{display:inline-flex;flex:none;align-items:center;gap:7px;width:auto;height:40px;padding:0;margin:0;border:0;white-space:nowrap}
+    .rail-scroll,.oncos-rail .rail-more{position:fixed;left:env(safe-area-inset-left);width:calc(var(--side) + 48px);box-sizing:border-box}
+    .rail-scroll{top:var(--bar);bottom:calc(40px + env(safe-area-inset-bottom));margin:0;padding:12px 8px 16px 32px;scrollbar-width:thin}
+    /* Appendix: at the foot of the list, opening upward. */
+    .oncos-rail .rail-more{bottom:0;padding:0 8px env(safe-area-inset-bottom) 32px;background-color:var(--paper)!important}
+    .oncos-rail .rail-more :is(.rail-group,.suite-link){height:40px;padding:0;gap:7px;border:0;border-top:1px solid var(--hair)!important}
+    .oncos-rail:has(#rail-appendix.open) .rail-scroll{bottom:calc(160px + env(safe-area-inset-bottom))}
+    &.rail-collapsed .oncos-rail :is(.rail-scroll,.rail-more){display:none}
     #viewroot,&.rail-collapsed #viewroot{margin-left:calc(var(--side) + 56px + env(safe-area-inset-left));padding:calc(var(--bar) + 16px) 32px 64px 0}
     &.rail-collapsed #viewroot{margin-left:calc(32px + env(safe-area-inset-left))}
-    @media (max-width:1080px){.oncos-rail :is(#rail-back,#rail-forward){display:none}.rail-home{width:auto!important;margin-right:14px!important}.oncos-rail :is(.rail-icon,.theme-toggle,.suite-nav .suite-link,.rail-more .suite-link):not(.rail-home){padding:0 7px}}
   }
   @media (max-width:760px){
-    .oncos-rail{display:flex;flex-flow:row wrap;align-items:center;gap:0;padding:calc(4px + env(safe-area-inset-top)) calc(6px + env(safe-area-inset-right)) 0 calc(6px + env(safe-area-inset-left));
-      height:var(--bar);box-sizing:border-box;align-content:flex-start;border:0!important;border-bottom:1px solid var(--hair)!important;background-color:var(--paper)!important}
-    .rail-foot,.rail-scroll{display:contents}
-    .rail-home-strip{order:1;margin-right:auto!important}.rail-back-strip{order:2}.rail-sections{order:3}.rail-search-strip{order:4}
-    .oncos-rail::after{content:'';order:5;flex:0 0 100%;height:0}
-    .oncos-rail .rail-main{order:6;display:flex;flex:none}.oncos-rail .rail-more{order:7;display:flex;flex:none}
-    .oncos-rail :is(.suite-nav,.rail-more) .suite-link{padding:0 8px}
-    .oncos-rail :is(.rail-icon){padding:0 8px}
-    body.nav-open .rail-section{padding:8px 14px calc(32px + env(safe-area-inset-bottom));background-color:var(--paper)!important}
-    .oncos-rail .rail-sheet-theme{border:0}
-    .oncos-rail .rail-sheet-theme .rail-theme-row{display:flex;width:100%;padding:0;border:0;border-bottom:1px solid var(--hair);font-size:16px}
-    #viewroot{padding:16px 14px 56px}
+    .oncos-rail{height:var(--bar);box-sizing:border-box;padding:env(safe-area-inset-top) calc(3px + env(safe-area-inset-right)) 0 calc(10px + env(safe-area-inset-left));border:0!important;border-bottom:1px solid var(--hair)!important;background-color:var(--paper)!important}
+    .oncos-rail .rail-foot .rail-icon{width:44px}
+    .oncos-rail .rail-foot{padding-left:0}
+    .oncos-rail .rail-here{padding:0 8px 0 0;font-size:16px;font-weight:700;line-height:1.2}
+    body.nav-open .rail-section{padding:0 14px calc(32px + env(safe-area-inset-bottom));background-color:var(--paper)!important}
+    .oncos-rail :is(.rail-sheet-main,.rail-sheet-appendix,.rail-sheet-theme){border:0}
+    .oncos-rail .rail-section :is(.suite-link,summary,.rail-theme-row){min-height:44px;height:44px;padding:0;border:0;border-bottom:1px solid var(--hair)!important;font-size:16px;font-weight:400;gap:8px}
+    .oncos-rail .rail-sheet-theme :is(.theme-toggle,.style-toggle){width:100%}
+    .oncos-rail .rail-section .suite-link[aria-current=page]{font-weight:700}
+    #viewroot{padding:12px 14px 56px}
+    /* The bar names the page. */
+    &[data-view] #viewroot #view-title{display:none}
   }
 
   /* ── List of sheets, cancers and topics ── */
   .oncos-rail #viewnav{
     :is(.navsec,.items,.sheets,.socnav,.facet,.allbtn){border:0}
-    :is(.items,.sheets,.socnav) :is(button,a)::before,:is(.secname,.sysname,.itemlink,.sbtn)::before{content:none!important}
-    .caret{display:none}
     :is(.secname,.sysname,.flabel,.allbtn button,.itemlink,.sbtn),:is(.items,.sheets,.socnav) :is(button,a){
       height:auto;min-height:0;padding:4px 0;border:0;font-size:15px;font-weight:400;line-height:1.4;white-space:normal;gap:8px;justify-content:flex-start}
-    .navsec>:is(.items,.sheets,.socnav) :is(button,a){padding-left:14px}
+    :is(.secname,.sysname){gap:6px}
+    .navsec>:is(.items,.sheets,.socnav) :is(button,a){padding-left:12px}
     .navsec:not(.collapsed)>:is(.secname,.sysname),.facet .flabel,:is(.items,.sheets) button.active,.socnav a.on,.itemlink.active,.allbtn button.active{font-weight:700}
     .facet+.facet{margin-top:20px}
     .cnt,.c{font-size:15px;font-weight:inherit}
     .az{gap:0;margin:4px 0 0 -8px;:is(a,span){width:30px;height:30px;font-size:15px}.has{text-decoration:underline;text-underline-offset:3px}.off{color:color-mix(in srgb,var(--ink) 35%,var(--paper))!important}}
     @media (max-width:760px){
       :is(.secname,.sysname,.flabel,.allbtn button,.itemlink,.sbtn),:is(.items,.sheets,.socnav) :is(button,a){min-height:44px;padding:9px 0;border-bottom:1px solid var(--hair);font-size:16px;align-items:center}
-      .navsec>:is(.items,.sheets,.socnav) :is(button,a){padding-left:16px}
+      .navsec>:is(.items,.sheets,.socnav) :is(button,a){padding-left:18px}
       .az :is(a,span){width:44px;height:44px}
       .cnt,.c{font-size:16px}
     }
@@ -978,7 +971,6 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     .inner{padding:0 0 24px!important}
     :is(.full,.fld){border:0!important;border-bottom:1px solid var(--hair)!important}
     .k{border:0;font-size:16px;font-weight:700}
-    :is(.epsub>span[aria-hidden],.kf-mark){display:none}
     .kf-lead{border:0;font-size:16px;font-weight:700}
     .kf-list+.kf-lead{border-top:1px solid var(--hair)}
     :is(.kf-l,.kf-v,.epsub,.epval){border:0;font-size:16px}
@@ -988,7 +980,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     .kf-arm .kf-l{font-weight:400;justify-content:flex-start;align-items:flex-start}
     .arm-vs{border:0;padding:0;min-width:0;margin:0 .3em;font-size:16px}
     .reftag{font-weight:700;font-size:inherit;margin-left:8px}
-    a{font-weight:400;text-decoration:underline;text-underline-offset:3px;&::before{content:none}}
+    a{font-weight:400;text-decoration:underline;text-underline-offset:3px}
     .refpm{padding-left:0}
     @container oncos (min-width:741px){
       .inner{grid-template-columns:168px fit-content(26%) minmax(0,1fr)}
@@ -1018,7 +1010,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   .wl-group:first-child{padding-top:8px!important}
   .wl-row{padding:10px 0!important;border-top:0!important}
   .wl-title{font-size:16px}.wl-meta{font-size:14px}
-  .wl-place{border:0;padding:0;font-size:14px;text-decoration:underline;text-underline-offset:3px;svg{display:none}}
+  .wl-place{border:0;padding:0;font-size:14px;text-decoration:underline;text-underline-offset:3px}
 
   /* Guideline map: the controls here, the map itself in maps/map.css */
   .om-bar{align-items:center!important;gap:0 20px!important;margin-bottom:8px!important}
@@ -1057,7 +1049,8 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   #viewroot .rf-line{padding:9px 0}
   #viewroot :is(.rf-two,.rf-three){gap:0 32px}
   #viewroot .rf-b:not(.rf-three *,.rf-plain){text-transform:lowercase!important;&::first-letter{text-transform:uppercase}}
-  #viewroot .rf-grp>summary{min-height:44px;padding:0;border:0;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+  #viewroot .rf-grp>summary{min-height:44px;padding:0;border:0;font-size:15px}
+  @media (hover:hover){#viewroot .rf-grp>summary:hover{font-weight:700}}
   #viewroot .azdiv{font-size:20px}
   #viewroot .azdiv~.rf{margin-top:16px}
   #viewroot .rf-mx :is(th,td){padding:9px 16px 9px 0;font-size:16px;text-align:left;vertical-align:top}
@@ -1121,7 +1114,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   .global-search-panel{width:min(1172px,100%);border:0!important;padding:0 32px;background-color:var(--paper)!important}
   .global-search-head{padding:16px 0;gap:16px;border:0!important;input{height:44px;border:1px solid var(--ink)!important;padding:0 12px;font-size:16px;background-color:var(--paper)!important}}
   :is(.global-search-clear,.global-search-close){width:auto;padding:0;border:0;font-size:15px}
-  .global-search-close{font-size:0;&::after{content:'Close';content:'Close' / '';font-size:15px}}
+  .global-search-close{width:32px;font-size:24px}
   .global-search-status{padding:0 0 8px;font-size:14px;border:0}
   .gs-band{text-transform:lowercase!important;&::first-letter{text-transform:uppercase}}
   .gs-band{padding:20px 0 8px;font-size:16px;font-weight:700;background-color:var(--paper)!important;border-top:0!important}
