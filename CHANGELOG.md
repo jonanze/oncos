@@ -2,6 +2,12 @@
 
 All notable oncOS frontend releases are recorded here. Versions follow semantic versioning.
 
+## [2.2.53] - 2026-12-26
+
+- Minimalist style: the lines are gone from the sheet list, the Appendix, the phone menu and Staging Practice, and from between the rows of the lists. One stays under the bar and each section's heading, round an open trial, and between the rows of tables with three columns or more.
+- The year stands next to the study's name on a computer.
+- Practice shows an answer only once it is given, in place of a dash, and lines up on the left.
+
 ## [2.2.52] - 2026-12-26
 
 - Minimalist style: the ruled form's icons and marks are back in place of words, in the bar, the sheet list and the pages. The 【】 bands stay off.

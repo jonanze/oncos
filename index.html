@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="application-version" content="2.2.52">
+<meta name="application-version" content="2.2.53">
 <title>ONCOS</title>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#e8eff7">
@@ -807,8 +807,10 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
    the ruled form is untouched without it. The Evidence Editor carries the same style
    (web/minimal.css there).
 
-   Google Sans 400 and 700 at 16px, black on white (white on black in dark), horizontal #ccc rules
-   only: no fills, vertical rules, colour or 【】 bands. The ruled form's icons and marks stay (Jonan,
+   Google Sans 400 and 700 at 16px, black on white (white on black in dark): no fills, colour or 【】
+   bands. A line stands only under the bar and a section's heading, round an open trial and between
+   the rows of a table of three columns or more (Jonan, 2026-12-26: "too many unnecessary lines");
+   space separates the rest. The strip takes every other line off, so one that stays needs !important. The ruled form's icons and marks stay (Jonan,
    2026-12-26); bold marks the current item. The first block strips the ruled form from every element, so a new ruled rule needs nothing
    here; the rest puts back size, weight, outline and layout. The guideline maps carry the style in their
    own sheet (maps/map.css in the site), which the editor's Maps Workbench loads too.
@@ -844,8 +846,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   /* ── Strip ── */
   :where(body *:not(svg,svg *,.om-view,.om-view *,.om-jump i)){
     font-family:inherit!important;letter-spacing:0!important;text-transform:none!important;text-indent:0!important;
-    border-left-width:0!important;border-right-width:0!important;border-top-width:1px!important;border-bottom-width:1px!important;
-    border-color:var(--hair)!important;border-radius:0!important;background-color:transparent!important;box-shadow:none!important;
+    border-width:0!important;border-color:var(--hair)!important;border-radius:0!important;background-color:transparent!important;box-shadow:none!important;
     color:inherit!important;opacity:1!important;transition:none!important}
   :is(.rf-b,.seclabel,.wl-group,.gs-band,.sgrid .block>h4,tr.secrow td,.ed,.azdiv,.drill .band)::before,
   :is(.rf-b,.seclabel,.wl-group,.gs-band,.sgrid .block>h4,tr.secrow td,.ed,.azdiv,.drill .band)::after{content:none!important}
@@ -879,11 +880,11 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     .oncos-rail .rail-main{order:2;flex:none;flex-direction:row;gap:24px;position:static;margin-left:max(12px,calc(var(--side) + 34px - 4*36px))}
     .oncos-rail .rail-main .suite-link{display:inline-flex;flex:none;align-items:center;gap:7px;width:auto;height:40px;padding:0;margin:0;border:0;white-space:nowrap}
     .rail-scroll,.oncos-rail .rail-more{position:fixed;left:env(safe-area-inset-left);width:calc(var(--side) + 48px);box-sizing:border-box}
-    .rail-scroll{top:var(--bar);bottom:calc(40px + env(safe-area-inset-bottom));margin:0;padding:12px 8px 16px 32px;scrollbar-width:thin}
+    .rail-scroll{top:var(--bar);bottom:calc(44px + env(safe-area-inset-bottom));margin:0;padding:12px 8px 16px 32px;scrollbar-width:thin}
     /* Appendix: at the foot of the list, opening upward. */
-    .oncos-rail .rail-more{bottom:0;padding:0 8px env(safe-area-inset-bottom) 32px;background-color:var(--paper)!important}
-    .oncos-rail .rail-more :is(.rail-group,.suite-link){height:40px;padding:0;gap:7px;border:0;border-top:1px solid var(--hair)!important}
-    .oncos-rail:has(#rail-appendix.open) .rail-scroll{bottom:calc(160px + env(safe-area-inset-bottom))}
+    .oncos-rail .rail-more{bottom:0;padding:4px 8px calc(8px + env(safe-area-inset-bottom)) 32px;background-color:var(--paper)!important}
+    .oncos-rail .rail-more :is(.rail-group,.suite-link){height:32px;padding:0;gap:7px}
+    .oncos-rail:has(#rail-appendix.open) .rail-scroll{bottom:calc(140px + env(safe-area-inset-bottom))}
     &.rail-collapsed .oncos-rail :is(.rail-scroll,.rail-more){display:none}
     #viewroot,&.rail-collapsed #viewroot{margin-left:calc(var(--side) + 56px + env(safe-area-inset-left));padding:calc(var(--bar) + 16px) 32px 64px 0}
     &.rail-collapsed #viewroot{margin-left:calc(32px + env(safe-area-inset-left))}
@@ -895,7 +896,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     .oncos-rail .rail-here{padding:0 8px 0 0;font-size:16px;font-weight:700;line-height:1.2}
     body.nav-open .rail-section{padding:0 14px calc(32px + env(safe-area-inset-bottom));background-color:var(--paper)!important}
     .oncos-rail :is(.rail-sheet-main,.rail-sheet-appendix,.rail-sheet-theme){border:0}
-    .oncos-rail .rail-section :is(.suite-link,summary,.rail-theme-row){min-height:44px;height:44px;padding:0;border:0;border-bottom:1px solid var(--hair)!important;font-size:16px;font-weight:400;gap:8px}
+    .oncos-rail .rail-section :is(.suite-link,summary,.rail-theme-row){min-height:44px;height:44px;padding:0;font-size:16px;font-weight:400;gap:8px}
     .oncos-rail .rail-sheet-theme :is(.theme-toggle,.style-toggle){width:100%}
     .oncos-rail .rail-section .suite-link[aria-current=page]{font-weight:700}
     #viewroot{padding:12px 14px 56px}
@@ -915,7 +916,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     .cnt,.c{font-size:15px;font-weight:inherit}
     .az{gap:0;margin:4px 0 0 -8px;:is(a,span){width:30px;height:30px;font-size:15px}.has{text-decoration:underline;text-underline-offset:3px}.off{color:color-mix(in srgb,var(--ink) 35%,var(--paper))!important}}
     @media (max-width:760px){
-      :is(.secname,.sysname,.flabel,.allbtn button,.itemlink,.sbtn),:is(.items,.sheets,.socnav) :is(button,a){min-height:44px;padding:9px 0;border-bottom:1px solid var(--hair);font-size:16px;align-items:center}
+      :is(.secname,.sysname,.flabel,.allbtn button,.itemlink,.sbtn),:is(.items,.sheets,.socnav) :is(button,a){min-height:44px;padding:9px 0;font-size:16px;align-items:center}
       .navsec>:is(.items,.sheets,.socnav) :is(button,a){padding-left:18px}
       .az :is(a,span){width:44px;height:44px}
       .cnt,.c{font-size:16px}
@@ -937,18 +938,18 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     .wl-tab[aria-selected=true]{font-weight:700}
     .st-tabs{margin:0 0 8px}
     thead th,thead th .sortbtn{padding:8px 16px 8px 0;font-size:14px;font-weight:400;text-align:left}
-    thead th{padding:0;border-bottom:1px solid var(--hair)}
+    thead th{padding:0}
     :is(table.list,table.stage) thead th{padding:8px 16px 8px 0}
-    table{border-top:0!important;border-bottom:0!important}
-    #results:has(>table),.listcard,.sgrid .block{border:0}
   }
-  &[data-view] #viewroot tr.secrow td,&[data-view] #viewroot table.list tbody tr.secrow:first-child td{padding:32px 0 8px;font-size:16px;font-weight:700;line-height:1.5;border-top:0!important;border-bottom:1px solid var(--hair)}
+  &[data-view] #viewroot tr.secrow td,&[data-view] #viewroot table.list tbody tr.secrow:first-child td{padding:32px 0 8px;font-size:16px;font-weight:700;line-height:1.5;border-bottom:1px solid var(--hair)!important}
   &[data-view] #viewroot :is(#results>table,table.list) tbody tr.secrow:first-child td{padding-top:16px}
-  &[data-view] #viewroot :is(tr.trial,table.list tr.row)>td{padding:9px 16px 9px 0;font-size:16px;font-weight:400;border-top:0!important;border-bottom:1px solid var(--hair);&:last-child{padding-right:0}}
+  &[data-view] #viewroot :is(tr.trial,table.list tr.row)>td{padding:7px 16px 7px 0;font-size:16px;font-weight:400;&:last-child{padding-right:0}}
+  &[data-view] #viewroot tr.secrow+:is(tr.trial,tr.row)>td{padding-top:12px}
   &[data-view] #viewroot table.list :is(.badge,.sub,.note,.desc){font-size:14px;border:0;padding:0;height:auto}
   @container oncos (max-width:740px){
     &[data-view] #viewroot :is(#results,.listcard):is(#results,.listcard){margin-inline:0}
-    &[data-view] #viewroot table.list tr.row{padding:10px 0;border:0!important;border-bottom:1px solid var(--hair)!important;&>td{padding:0;border:0!important}}
+    &[data-view] #viewroot table.list tr.row{padding:10px 0;&>td{padding:0}}
+    &[data-view] #viewroot tr.secrow+tr.row>td{padding-top:0}
     &[data-view] #viewroot table.list tr.secrow td{clip-path:none}
   }
   @media (hover:hover){#viewroot :is(tr.trial,tr.row):hover :is(.trial-toggle,.rowtoggle){text-decoration:underline;text-underline-offset:3px}}
@@ -958,24 +959,23 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     th.c-year,td[data-label=Year]{text-align:right}
     thead th{padding:0}
     thead th:last-child .sortbtn{text-align:right;padding-right:0}
-    tbody tr.trial.open>td{font-weight:700;background-color:var(--paper)!important}
+    /* The year stands by the name, with no line to lead the eye across the page. */
+    @container oncos (min-width:741px){th.c-year,td[data-label=Year]{text-align:left}th.c-year{width:auto}thead th:first-child{width:440px}thead th:last-child .sortbtn{text-align:left}}
+    tbody tr.trial.open>td{border-top:1px solid var(--hair)!important;font-weight:700;background-color:var(--paper)!important}
     @container oncos (max-width:740px){
       #results{margin-inline:0}
-      #results tbody tr.trial{padding:10px 0;border-bottom:1px solid var(--hair);&>td,&.open>td{padding:0;border:0!important}}
+      #results tbody tr.trial{padding:9px 0;&>td,&.open>td{padding:0;border:0!important}&.open{border-top:1px solid var(--hair)!important}}
       #results tbody tr.trial.open{background-color:var(--paper)!important}
       tr.secrow td{padding:28px 0 8px!important}
     }
   }
   :is(#viewroot,#om-card) .detail{
-    &>td{border:0!important;padding:0!important}
-    .inner{padding:0 0 24px!important}
-    :is(.full,.fld){border:0!important;border-bottom:1px solid var(--hair)!important}
-    .k{border:0;font-size:16px;font-weight:700}
-    .kf-lead{border:0;font-size:16px;font-weight:700}
-    .kf-list+.kf-lead{border-top:1px solid var(--hair)}
-    :is(.kf-l,.kf-v,.epsub,.epval){border:0;font-size:16px}
+    &>td{border-bottom:1px solid var(--hair)!important;padding:0!important}
+    .inner{padding:8px 0 16px!important}
+    .k{font-size:16px;font-weight:700}
+    .kf-lead{font-size:16px;font-weight:700}
+    :is(.kf-l,.kf-v,.epsub,.epval){font-size:16px}
     :is(.kf-note .kf-l,.kf-note .kf-v,.refpm){font-size:14px}
-    .kf-row+.kf-row>*,.kf-lead+.kf-list>.kf-row:first-child>*{border-top:1px solid var(--hair)}
     :is(.kf-l,.epsub){font-weight:700}
     .kf-arm .kf-l{font-weight:400;justify-content:flex-start;align-items:flex-start}
     .arm-vs{border:0;padding:0;min-width:0;margin:0 .3em;font-size:16px}
@@ -984,11 +984,10 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
     .refpm{padding-left:0}
     @container oncos (min-width:741px){
       .inner{grid-template-columns:168px fit-content(26%) minmax(0,1fr)}
-      :is(.full,.fld)>.k{padding:9px 16px 9px 0}
-      :is(.full,.fld)>div:last-child:not(:has(>.kf-list,>.epsub)),.findings.kf-prose{padding:9px 0}
-      :is(.kf-lead,.kf-v,.epval){padding:9px 0}
-      :is(.kf-l,.epsub){padding:9px 16px 9px 0}
-      .epval+.epsub,.epval+.epsub+.epval{border-top:1px solid var(--hair)}
+      :is(.full,.fld)>.k{padding:6px 16px 6px 0}
+      :is(.full,.fld)>div:last-child:not(:has(>.kf-list,>.epsub)),.findings.kf-prose{padding:6px 0}
+      :is(.kf-lead,.kf-v,.epval){padding:6px 0}
+      :is(.kf-l,.epsub){padding:6px 16px 6px 0}
     }
     @container oncos (max-width:740px){
       .k{padding:12px 0 4px}
@@ -997,18 +996,16 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
       .kf-lead{padding:0 0 8px}
       .kf-l,.epsub{padding:8px 0 0}
       .kf-v,.epval{padding:0 0 8px;border-top:0!important}
-      .epval+.epsub{border-top:1px solid var(--hair)}
-      .kf-row.kf-arm{grid-template-columns:24px minmax(0,1fr);.kf-l,.kf-v{padding:8px 0}&+.kf-arm .kf-v{border-top:1px solid var(--hair)!important}}
+      .kf-row.kf-arm{grid-template-columns:24px minmax(0,1fr);.kf-l,.kf-v{padding:8px 0}}
     }
   }
 
   /* Watch list */
   .wl-bar{margin:0 0 8px}
   .wl-select,#viewroot select,#viewroot .drill select{height:40px;padding:0 12px;border:1px solid var(--ink)!important;font-size:15px;background-color:var(--paper)!important;color:var(--ink)!important}
-  .wl-list{border:0!important}
-  .wl-group{padding:28px 0 8px!important;font-size:16px;font-weight:700;border-top:0!important}
+  .wl-group{padding:28px 0 8px!important;font-size:16px;font-weight:700;border-bottom:1px solid var(--hair)!important}
   .wl-group:first-child{padding-top:8px!important}
-  .wl-row{padding:10px 0!important;border-top:0!important}
+  .wl-row{padding:10px 0!important}
   .wl-title{font-size:16px}.wl-meta{font-size:14px}
   .wl-place{border:0;padding:0;font-size:14px;text-decoration:underline;text-underline-offset:3px}
 
@@ -1028,7 +1025,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   &.om-full{.oncos-rail,#view-title{display:none}}
   @media (min-width:761px){&:not(.om-full) #om-card{top:calc(var(--bar) + 8px);max-height:calc(100vh - var(--bar) - 24px)}}
   #om-card{border:1px solid var(--ink)!important;background-color:var(--paper)!important;color:var(--ink)!important;
-    .hd{padding:0 0 0 16px;border-bottom:1px solid var(--hair)}
+    .hd{padding:0 0 0 16px;border-bottom:1px solid var(--hair)!important}
     .hd button{border:0;color:var(--ink)}
     .cb{padding:0 16px}
     .ev{padding:10px 16px;border-bottom:0!important;&::after{content:none}}
@@ -1042,7 +1039,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   #viewroot .rf-h{padding:0 0 8px;border:0;&>:first-child{font-size:24px;line-height:1.2}&>.dname:first-child{font-size:20px}}
   #viewroot :is(.rf-b,.seclabel,.block>h4,.azdiv){margin:0;padding:24px 0 8px!important;border:0!important;border-bottom:1px solid var(--hair)!important;font-size:16px;font-weight:700}
   #viewroot :is(.rf-h+.rf-b,.rf-col>.rf-b,.rf-three .rf-b){padding-top:8px!important}
-  #viewroot .rf-kv{grid-template-columns:168px minmax(0,1fr);border-bottom:1px solid var(--hair)}
+  #viewroot .rf-kv{grid-template-columns:168px minmax(0,1fr)}
   #viewroot .rf-k{padding:9px 16px 9px 0;border:0;font-size:16px}
   #viewroot .rf-v{padding:9px 0}
   #viewroot .rf-r>*{padding:9px 16px 9px 0;font-size:16px;border:0}
@@ -1057,7 +1054,9 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   #viewroot .rf-mx th{font-weight:700}
   #viewroot .rf-mx :is(th,td):last-child{padding-right:0}
   #viewroot .sgrid{gap:0;max-width:900px}
-  #viewroot :is(table.stage,table:not(.list,.rf-mx)) :is(th,td){padding:9px 16px 9px 0;border:0;border-bottom:1px solid var(--hair);font-size:16px}
+  #viewroot :is(table.stage,table:not(.list,.rf-mx)) :is(th,td){padding:7px 16px 7px 0;font-size:16px}
+  /* Across three columns or more a line leads the eye. */
+  &:not([data-view=evidence]) #viewroot :is(table.stage,.rf-mx,table:not(.list)) tr:has(>:nth-child(3))>:is(th,td){border-bottom:1px solid var(--hair)!important}
   #viewroot table.stage :is(.cat,.stg){font-weight:700}
   @container oncos (max-width:740px){
     #viewroot .rf-kv{grid-template-columns:minmax(0,1fr)}
@@ -1078,7 +1077,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   #viewroot :is(.lookup,.decide,.aerout,.fncalc,.anaelig,.calc,.sblock,.fnres,.anares,.diares,.ladder){border:0!important;padding-left:0;padding-right:0}
 
   #viewroot :is(.ritem,.aeitem,.icard .ibody,.icard>summary,.term>summary,.term .body){padding-left:0;padding-right:0}
-  #viewroot :is(.fnbopt,.mucrow,.cipnrow,.anachk,.diachk){margin:0;padding:9px 0;border:0;border-bottom:1px solid var(--hair)!important;border-top:0!important}
+  #viewroot :is(.fnbopt,.mucrow,.cipnrow,.anachk,.diachk){margin:0;padding:9px 0}
   #viewroot :is(.fnbsel){gap:0}
   #viewroot :is(.fnseg,.reslist){border:0!important}
   #viewroot .sgrid .block>:not(h4,table){padding:9px 0}
@@ -1094,16 +1093,20 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
 
   /* Practice */
   #viewroot .drill{margin:0;padding-left:0;padding-right:0;--d-ok:var(--ink);--d-bad:var(--ink);
-    .frame{border:0}
-    .ed{padding:0 0 8px;font-size:14px;font-weight:400;border-top:0!important}
+    .ed{padding:0 0 8px;font-size:14px;font-weight:400}
     .scope{padding:0 0 4px;gap:12px;border:0;font-size:16px;:is(.k,.v){border:0;padding:0;font-size:16px}}
-    .band{padding:16px 0 8px;font-size:16px;font-weight:700;border-top:0!important}
+    .band{padding:16px 0 4px;font-size:16px;font-weight:700}
     :is(.vig,.desc,.verdict .head,.qual,.note,.more){padding-left:0;padding-right:0;font-size:16px}
     :is(.vig,.desc){line-height:1.5}
     :is(.strip b,.strip small,.why,.why .tr,.foot>div,.sum>div,.prompt b,.note,.sync){font-size:14px}
-    .why>div{padding:9px 16px 9px 0;font-size:16px}
-    .strip>button[aria-current=step] :is(b,span){font-weight:700;text-decoration:underline;text-underline-offset:4px}
+    .cols{column-gap:48px}
+    .verdict .head{padding-top:16px}
+    .why{grid-template-columns:88px minmax(0,1fr);&>div{padding:6px 16px 6px 0;font-size:16px}}
+    :is(.strip,.opts,.sum)>*{padding-left:0;text-align:left}
+    .strip>button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+    .strip>button[aria-current=step] :is(b,span){font-weight:700}
     .strip>button:not([aria-current=step],.ok,.bad) span{font-weight:400}
+    .strip .unset{visibility:hidden}
     .opts>button{font-size:16px;font-weight:400;&.hit{font-weight:700;outline:0;color:var(--ink)!important}}
     :is(.opts>.hit,.strip>.ok span){font-weight:700}
     .next{border:1px solid var(--ink)!important;margin-top:16px;font-size:16px}
@@ -1117,9 +1120,9 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   .global-search-close{width:32px;font-size:24px}
   .global-search-status{padding:0 0 8px;font-size:14px;border:0}
   .gs-band{text-transform:lowercase!important;&::first-letter{text-transform:uppercase}}
-  .gs-band{padding:20px 0 8px;font-size:16px;font-weight:700;background-color:var(--paper)!important;border-top:0!important}
+  .gs-band{padding:20px 0 8px;font-size:16px;font-weight:700;background-color:var(--paper)!important;border-bottom:1px solid var(--hair)!important}
   .gs-cell{padding:9px 16px 9px 0}
-  .gs-row{border:0;border-bottom:1px solid var(--hair);font-size:16px}
+  .gs-row{font-size:16px}
   .gs-snip,.gs-head{font-size:14px}
   @media (max-width:760px){.global-search-panel{padding:0 14px}.global-search-head{padding:calc(10px + env(safe-area-inset-top)) 0 10px}}
 
