@@ -527,7 +527,17 @@
     // about SCREEN_W x SCREEN_H beside the site's sidebar (16:9 in full screen). Each block takes the number of
     // columns that makes it about r times as tall as it is wide; of a range of r, the layout whose whole map
     // fits that area at the largest scale is kept, which brings most maps near 0.55 height to width
+    // read from the faces: document.fonts.status still says loading for a moment after the last one is in
+    function fontsComing(){
+      var on = false;
+      if (document.fonts && document.fonts.forEach) document.fonts.forEach(function(f){ if (f.status === 'loading') on = true; });
+      return on;
+    }
     function layout(){
+      // from a clean sheet, so a second layout comes out as a first one would: the last size of the map and the
+      // last places of its blocks and line labels would count in the first trial layout
+      world.style.width = world.style.height = '';
+      Array.prototype.forEach.call(world.querySelectorAll('.blk'), function(el){ el.style.left = el.style.top = ''; });
       flows.forEach(function(f){ f(); });
       blocks.forEach(function(b){ b.measure1(); });
       var maxC = course && steps.reduce(function(m, n){ return Math.max(m, n.col); }, 0) <= 2 ? 5 : COL_MAX;
@@ -538,10 +548,13 @@
         return Math.min(SCREEN_W / W, SCREEN_H / H);
       }
       // the shape chosen is kept for the page's life, under the map and the height of each block at one column, so
-      // opening the map again (or after the web font arrives with the same heights) lays it out once
-      var key = opts.id + ':' + blocks.map(function(b){ return b.h1 + '/' + b.c1; }).join(',');
+      // opening the map again lays it out once. A shape found while a font is still on its way is not kept: the
+      // heights can already be right while a few characters still take another font's width
+      var key = opts.id + ':' + (document.documentElement.getAttribute('data-style') || '') + ':' + blocks.map(function(b){ return b.h1 + '/' + b.c1; }).join(',');
       var best = opts.id ? SHAPES[key] : null;
-      if (!best) {
+      // a line label's width is held to the map's own: after the search the map has a size, and a kept shape needs one too
+      if (best) applyNs(best.ns, true);
+      else {
         var bestNs = null, bestFit = -1;
         // 1. Seed from a global aspect-ratio sweep
         for (var r = 0.05; r < 4; r *= 1.5) {
@@ -791,7 +804,7 @@
           treeFill(bestNs);
         }
         best = {ns: bestNs, fit: bestFit};
-        if (opts.id) SHAPES[key] = best;
+        if (opts.id && !fontsComing()) SHAPES[key] = best;
       }
       applyNs(best.ns);
     }
@@ -1864,7 +1877,7 @@
         clearTimeout(crispT);
         crispT = setTimeout(function(){
           crispT = null;
-          lastRasterScale = st.s;
+          lastRasterScale = st.s; hair();
           world.style.willChange = 'auto';
           crispRaf = requestAnimationFrame(function(){ crispRaf = 0; world.style.willChange = ''; });
         }, 250);
@@ -1880,7 +1893,13 @@
       clamp();
       if (!rafId) rafId = requestAnimationFrame(flush);
     }
-    function apply(){ flush(); }
+    // the thin outlines and lines of the minimalist style keep their width on the screen when the map is zoomed out
+    var hairW = '';
+    function hair(){
+      var w = Math.max(1.25, 1.25 / st.s).toFixed(2) + 'px';
+      if (w !== hairW) { hairW = w; world.style.setProperty('--om-hair', w); }
+    }
+    function apply(){ flush(); hair(); }
     function fit(){
       size();
       st.s = fitS; st.x = (vw - W * fitS) / 2; st.y = Math.max(0, (vh - H * fitS) / 2);
@@ -2040,22 +2059,32 @@
       if (saved && saved.s) { st = saved; saved = null; apply(); } else { open(); opened = JSON.stringify(st); }
       lastRasterScale = st.s;
     }
-    var opened = null, destroyed = false;
-    start();
+    var opened = null, destroyed = false, restyle = null, stale = false;
     // once the web font is in, steps change height: an untouched opening view is taken again from the new layout
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){
-      if (destroyed || !document.body.contains(world)) return;
+    // A map out of sight has no heights to lay out by: it waits for the resize() that comes when it is shown.
+    function relayout(){
+      if (destroyed) return;
+      stale = !world.offsetParent;
+      if (stale) return;
       var s = JSON.stringify(st); layout(); size();
       if (s === opened) { open(); opened = JSON.stringify(st); } else { st = JSON.parse(s); apply(); }
       lastRasterScale = st.s;
-    });
+    }
+    function settle(){ if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout); }
+    start(); settle();
+    // the ruled form and the minimalist style set the map in different type, so a change of style lays it out
+    // again: at once, which also asks for the other font, and once more when that font is in
+    if (window.MutationObserver) {
+      restyle = new MutationObserver(function(){ relayout(); settle(); });
+      restyle.observe(document.documentElement, {attributes: true, attributeFilter: ['data-style']});
+    }
     return {
       fit: fit,
       zoomIn: function(){ zoomAt(1.25, vw / 2, vh / 2); },
       zoomOut: function(){ zoomAt(0.8, vw / 2, vh / 2); },
       resetZoom: function(){ zoomAt(1 / st.s, vw / 2, vh / 2); },
       scale: function(){ return st.s; },
-      resize: function(){ size(); apply(); },
+      resize: function(){ if (stale && world.offsetParent) { relayout(); settle(); } else { size(); apply(); } },
       // moves the map the least distance that brings el into the part of the canvas the caller can see
       // (a client rect, such as the canvas above an open trial card); a part smaller than el gets its top
       reveal: function(el, box){
@@ -2072,7 +2101,7 @@
       },
       world: world,
       destroy: function(){
-        destroyed = true;
+        destroyed = true; if (restyle) restyle.disconnect();
         if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
         if (crispRaf) { cancelAnimationFrame(crispRaf); crispRaf = 0; }
         clearTimeout(saveT); clearTimeout(crispT); clearTimeout(rectIdleT);

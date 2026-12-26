@@ -1,9 +1,9 @@
 /* oncOS board maps: render check of the lines (Jonan 2026-11-11: no arrows, fix the geometry).
 
-   node maps/render-check.cjs [map-id ...]
+   node maps/render-check.cjs [--style ruled|minimal] [map-id ...]
 
    Serves this checkout, opens each map in the Evidence view (/evidence/?group=<sheet>#map) in
-   headless Chromium at light and dark themes, and fails when
+   headless Chromium in the ruled form and the minimalist style, light and dark, and fails when
    - a line label is not on a line (a label set just right of an upright, a panel lane, counts as on it)
    - a line label is off centre by more than 2 px on its visible run, the stretch of line between the
      nearest box edges or junctions, along the line or across it
@@ -285,7 +285,17 @@ class CDP {
   }
 }
 
-async function runWithChromeCDP(chromePath, port, list, withGrades){
+// what the page reads before its first paint: the grades choice and the style
+const setup = (withGrades, style) => `try { localStorage.setItem('oncos.map.grades', '${withGrades ? 1 : 0}'); ` +
+  `localStorage.${style === 'minimal' ? "setItem('oncos-style', 'minimal')" : "removeItem('oncos-style')"}; } catch (e) {}`;
+function report(m, look, out){
+  console.log(m.id + ' (' + look.style + ', ' + look.theme + '): ' + out.n + ' line labels, ' + (out.res.length ? out.res.length + ' fault(s)' : '0 faults'));
+  out.res.forEach(r => console.log('  ' + r));
+  out.warn.forEach(r => console.log('  note: ' + r));
+  return out.res.length;
+}
+
+async function runWithChromeCDP(chromePath, port, list, looks, withGrades){
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'oncos-rc-'));
   const proc = spawn(chromePath, [
     '--headless=new', '--remote-debugging-port=0', '--window-size=1440,900',
@@ -318,10 +328,12 @@ async function runWithChromeCDP(chromePath, port, list, withGrades){
     await pageCdp.send('Network.enable');
     await pageCdp.send('Network.setBlockedURLs', { urls: ['https://*'] });
     await pageCdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
-    await pageCdp.send('Page.addScriptToEvaluateOnNewDocument', { source: `try { localStorage.setItem('oncos.map.grades', ${withGrades ? "'1'" : "'0'"}); } catch (e) {}` });
     const measureSrc = measure.toString();
-    for (const m of list) for (const theme of ['light', 'dark']) {
-      await pageCdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: theme }] });
+    let script = null;
+    for (const m of list) for (const look of looks) {
+      if (script) await pageCdp.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: script });
+      script = (await pageCdp.send('Page.addScriptToEvaluateOnNewDocument', { source: setup(withGrades, look.style) })).identifier;
+      await pageCdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: look.theme }] });
       await pageCdp.send('Page.navigate', { url: 'http://127.0.0.1:' + port + '/evidence/?group=' + encodeURIComponent(m.sheet) + '#map' });
       await pageCdp.eval(`new Promise(resolve => {
         let tries = 0;
@@ -336,10 +348,7 @@ async function runWithChromeCDP(chromePath, port, list, withGrades){
         check();
       })`);
       const out = await pageCdp.eval('(' + measureSrc + ')()');
-      bad += out.res.length;
-      console.log(m.id + ' (' + theme + '): ' + out.n + ' line labels, ' + (out.res.length ? out.res.length + ' fault(s)' : '0 faults'));
-      out.res.forEach(r => console.log('  ' + r));
-      out.warn.forEach(r => console.log('  note: ' + r));
+      bad += report(m, look, out);
     }
     return bad;
   } finally {
@@ -351,26 +360,31 @@ async function runWithChromeCDP(chromePath, port, list, withGrades){
 }
 
 (async () => {
-  const args = process.argv.slice(2), withGrades = args.includes('--grades'), want = args.filter(a => a !== '--grades');
+  const args = process.argv.slice(2), withGrades = args.includes('--grades');
+  const at = args.indexOf('--style'), only = at < 0 ? null : args[at + 1];
+  if (at >= 0 && !['ruled', 'minimal'].includes(only)) { console.error('--style takes ruled or minimal'); process.exit(2); }
+  const want = args.filter((a, i) => a !== '--grades' && !(at >= 0 && (i === at || i === at + 1)));
+  const looks = ['ruled', 'minimal'].filter(s => !only || s === only).flatMap(style => ['light', 'dark'].map(theme => ({style, theme})));
   const list = maps().filter(m => !want.length || want.includes(m.id));
   const srv = await serve(), port = srv.address().port;
   const b = await tryPlaywright();
   let bad = 0;
   try {
     if (b) {
-      for (const m of list) for (const theme of ['light', 'dark']) {
-        const ctx = await b.newContext({viewport:{width:1440, height:900}, colorScheme:theme, serviceWorkers:'block'}), p = await ctx.newPage();
-        await ctx.addInitScript(g => { try { localStorage.setItem('oncos.map.grades', g ? '1' : '0'); } catch (e) {} }, withGrades);
+      const draw = async (m, look) => {
+        const ctx = await b.newContext({viewport:{width:1440, height:900}, colorScheme:look.theme, serviceWorkers:'block'}), p = await ctx.newPage();
+        await ctx.addInitScript(setup(withGrades, look.style));
         await p.route('**/*', r => r.request().url().startsWith('http://127.0.0.1:' + port) ? r.continue() : r.abort());
         await p.goto('http://127.0.0.1:' + port + '/evidence/?group=' + encodeURIComponent(m.sheet) + '#map', {waitUntil:'domcontentloaded'});
         try { await p.waitForSelector('.om-world .om-wires path', {timeout:15000, state:'attached'}); } catch (e) {}
         await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(800);
         const out = await p.evaluate(measure);
-        bad += out.res.length;
-        console.log(m.id + ' (' + theme + '): ' + out.n + ' line labels, ' + (out.res.length ? out.res.length + ' fault(s)' : '0 faults'));
-        out.res.forEach(r => console.log('  ' + r));
-        out.warn.forEach(r => console.log('  note: ' + r));
         await ctx.close();
+        return out;
+      };
+      for (const m of list) {
+        const outs = await Promise.all(looks.map(look => draw(m, look)));
+        outs.forEach((out, k) => { bad += report(m, looks[k], out); });
       }
       await b.close();
     } else {
@@ -380,7 +394,7 @@ async function runWithChromeCDP(chromePath, port, list, withGrades){
         process.exitCode = 1;
         return;
       }
-      bad = await runWithChromeCDP(chromePath, port, list, withGrades);
+      bad = await runWithChromeCDP(chromePath, port, list, looks, withGrades);
     }
   } finally {
     srv.close();

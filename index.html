@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="application-version" content="2.2.50">
+<meta name="application-version" content="2.2.51">
 <title>ONCOS</title>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#e8eff7">
@@ -810,8 +810,8 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
    Google Sans 400 and 700 at 16px, black on white (white on black in dark), horizontal #ccc rules
    only: no fills, vertical rules, colour or form marks. Words replace icons; bold marks the current
    item. The first block strips the ruled form from every element, so a new ruled rule needs nothing
-   here; the rest puts back size, weight, outline and layout. The guideline maps keep their colours and
-   type: their lines are checked against BIZ UDPGothic's widths (maps/render-check.cjs).
+   here; the rest puts back size, weight, outline and layout. The guideline maps carry the style in their
+   own sheet (maps/map.css in the site), which the editor's Maps Workbench loads too.
 
    build_shell.py puts this file in the shell after touch_css.gate_page(), whose reader does not
    take nested rules: a hover here needs its own @media (hover:hover).
@@ -933,7 +933,9 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   #viewroot #view-title{position:static!important;width:auto!important;height:auto!important;margin:0 0 4px!important;clip:auto!important;overflow:visible!important;
     font-size:24px;line-height:1.2;font-weight:700}
   &[data-view] #viewroot #view-title[data-here]{font-size:0;&::after{content:attr(data-here);content:attr(data-here) / '';font-size:24px}}
-  #viewroot:has(.rf-h h2:not(.dname),.soch h2,.h-title:not(:empty)) #view-title{display:none}
+  /* Not in Evidence: there a guideline map sets its boxes thousands of times to find its layout, and a :has()
+     that any new element could answer is worked out again each time. */
+  &:not([data-view=evidence]) #viewroot:has(.rf-h h2:not(.dname),.soch h2,.h-title:not(:empty)) #view-title{display:none}
   &[data-view=evidence] #viewroot .viewfrag{max-width:1172px}
   #viewroot .viewfrag:has(#map:not([hidden])){max-width:none}
   :is(#viewroot,#om-card){
@@ -1018,7 +1020,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   .wl-title{font-size:16px}.wl-meta{font-size:14px}
   .wl-place{border:0;padding:0;font-size:14px;text-decoration:underline;text-underline-offset:3px;svg{display:none}}
 
-  /* Guideline map: the controls follow the style, the map keeps its colours */
+  /* Guideline map: the controls here, the map itself in maps/map.css */
   .om-bar{align-items:center!important;gap:0 20px!important;margin-bottom:8px!important}
   :is(.om-bar,.om-fs){
     .om-zoom{border:0!important;gap:4px}
@@ -1030,9 +1032,8 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   .om-fit{white-space:nowrap}
   @media (max-width:760px){.om-bar .wl-tabs{flex:1 1 100%!important}.om-bar .om-zoom,.om-bar .om-fit{flex:none!important}.om-bar .om-zoom{margin-left:-9px!important}}
   .om-fs{border:1px solid var(--ink)!important;background-color:var(--paper)!important}
-  .om-view{border-radius:0!important;border-color:var(--hair)!important;font-family:'BIZ UDPGothic',-apple-system,'Helvetica Neue',system-ui,sans-serif}
   .om-jump :is(a,button){border:0!important}
-  &.om-full{.oncos-rail,#view-title{display:none}#map{background-color:var(--paper)!important}}
+  &.om-full{.oncos-rail,#view-title{display:none}}
   @media (min-width:761px){&:not(.om-full) #om-card{top:calc(var(--bar) + 8px);max-height:calc(100vh - var(--bar) - 24px)}}
   #om-card{border:1px solid var(--ink)!important;background-color:var(--paper)!important;color:var(--ink)!important;
     .hd{padding:0 0 0 16px;border-bottom:1px solid var(--hair)}
@@ -1046,7 +1047,7 @@ body{background:#fff!important;color:#111!important;-webkit-print-color-adjust:e
   #viewroot .dvhead{margin:0 0 8px;padding:0;border:0}
   #viewroot .dvmeta{margin-top:6px;font-size:14px}
   #viewroot .rf{margin:0 0 32px;border:0}
-  #viewroot .rf-h{padding:0 0 8px;border:0;&>:first-child{font-size:24px;line-height:1.2}&:has(.dname)>:first-child{font-size:20px}}
+  #viewroot .rf-h{padding:0 0 8px;border:0;&>:first-child{font-size:24px;line-height:1.2}&>.dname:first-child{font-size:20px}}
   #viewroot :is(.rf-b,.seclabel,.block>h4,.azdiv){margin:0;padding:24px 0 8px!important;border:0!important;border-bottom:1px solid var(--hair)!important;font-size:16px;font-weight:700}
   #viewroot :is(.rf-h+.rf-b,.rf-col>.rf-b,.rf-three .rf-b){padding-top:8px!important}
   #viewroot .rf-kv{grid-template-columns:168px minmax(0,1fr);border-bottom:1px solid var(--hair)}
