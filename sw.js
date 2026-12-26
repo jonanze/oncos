@@ -2,13 +2,13 @@
  * STORAGE FIRST (Jonan, 2026-11-10): the release in storage opens at once; a new
  * release installs in the background and shows at the next open. Every file is
  * stored under its own content hash, so a release downloads only what changed. */
-const VERSION = '8ffeedc2955e';
+const VERSION = 'f5625470c3e1';
 const STORE = 'oncos-one-files';
 const RUNTIME = 'oncos-one-runtime';
 const PREFIX = 'oncos-one-';
 const ASSETS = [
-  ['./', 'e94370cdb1467e33'],
-  ['./index.html', 'e94370cdb1467e33'],
+  ['./', 'd726a6ffada3edf7'],
+  ['./index.html', 'd726a6ffada3edf7'],
   ['./manifest.webmanifest', '2760e395c2ad5372'],
   ['./icon-192.png', '5a5c1ffe7e24816d'],
   ['./icon-512.png', 'ce1e5434261aca67'],
@@ -16,7 +16,7 @@ const ASSETS = [
   ['./apple-touch-icon-180.png', 'd4c8e006d10ba297'],
   ['./search_runtime.js', '8827946cea335b51'],
   ['./search_ui.js', '0fad8f7c7be7b0da'],
-  ['./search/manifest.json', 'abc70053c418ac7f'],
+  ['./search/manifest.json', '8fe8fcf5a4f7d175'],
   ['./cell-loader.js', 'c3c3767ed7602a79'],
   ['./cell-loader.png', 'b543a3ef1b48ed09'],
   ['./views/evidence.html', 'c8380e7193ba79e8'],
