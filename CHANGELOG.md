@@ -2,6 +2,12 @@
 
 All notable oncOS frontend releases are recorded here. Versions follow semantic versioning.
 
+## [2.2.51] - 2026-12-26
+
+- Guideline maps take the minimalist style when it is chosen: Google Sans, black on white or white on black, thin outlines in place of colour fills, trials as underlined names. The ruled form maps are unchanged.
+- Switching style lays the open map out again. Outlines and lines keep their width when a map is zoomed out.
+- Maps open several times faster in the minimalist style than in 2.2.50.
+
 ## [2.2.50] - 2026-12-26
 
 - Style: a minimalist style can be chosen beside the dark mode control, or in the Sections sheet on a phone. It sets the site in Google Sans, black on white or white on black, with horizontal rules only, words in place of icons, and a top bar holding the five modules. The ruled form stays the default and is unchanged. The choice is kept on each device.

@@ -85,11 +85,12 @@
   }
 
   // The map styles load with the first map shown, not with every Evidence visit.
-  var css = null;
+  var css = null, styled = null;   // styled: the sheet is in, so the first layout is the right one
   function styles(){
     if (css) return;
     css = document.createElement('link');
     css.rel = 'stylesheet'; css.href = '/maps/map.css';
+    styled = new Promise(function(ok){ css.onload = css.onerror = function(){ ok(); }; });
     document.head.appendChild(css);
   }
 
@@ -277,7 +278,13 @@
     });
     // The Evidence rows fill live figures; without them the map still draws, figures left blank.
     var ev = evidenceRows().catch(function(){ return null; });
-    loaded[id] = Promise.all([txt, engine, ev]).then(function(v){ return {src: v[0], rows: v[2]}; });
+    // The minimalist style's type comes in parts, some first asked for by the map: they are in before the map is
+    // drawn, so it is laid out once.
+    var type = txt.then(function(src){
+      if (!document.fonts || document.documentElement.getAttribute('data-style') !== 'minimal') return;
+      return Promise.all(['', 'bold '].map(function(w){ return document.fonts.load(w + "15px 'Google Sans','BIZ UDPGothic'", src); })).catch(function(){});
+    });
+    loaded[id] = Promise.all([txt, engine, ev, type, styled]).then(function(v){ return {src: v[0], rows: v[2]}; });
     loaded[id].catch(function(){ delete loaded[id]; });
     return loaded[id];
   }
